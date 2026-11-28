@@ -234,6 +234,11 @@ Do. 07.01.2027,
 16.00 Uhr
 fbs umsEck Saal
 271F2131
+★ [Kleiner Kindergarten für Eltern mit Kindern ab 1,5 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Kleiner-Kindergarten-fuer-Eltern-mit-Kindern-ab-15-Jahren/271F91112)
+Fr. 08.01.2027,
+9.15 Uhr
+Matthäuskirche
+271F91112
 ★ [Eltern-Kind-Spielgruppe für Eltern mit Kindern von 1-3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Eltern-Kind-Spielgruppe-fuer-Eltern-mit-Kindern-von-1-3-Jahren/271F91522)
 Fr. 08.01.2027,
 9.15 Uhr
@@ -244,11 +249,6 @@ Fr. 08.01.2027,
 9.30 Uhr
 fbs umsEck Spielzimmer
 271F2062
-★ [Der kleine Kindergarten für Eltern mit Kindern ab 1,5 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Der-kleine-Kindergarten-fuer-Eltern-mit-Kindern-ab-15-Jahren/271F2071)
-Mo. 11.01.2027,
-9.15 Uhr
-fbs umsEck Spielzimmer
-271F2071
 
 ## Quelle: https://www.fbs-koeln.org/kurse/schwanger-baby
 ★ Schwanger Baby
@@ -464,6 +464,11 @@ Mi. 13.01.2027,
 9.30 Uhr
 fbs umsEck Saal
 271F2115
+★ [Babyzeit (Kinder geboren 03 - 04/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-03-0426/271F20305)
+Mi. 13.01.2027,
+11.15 Uhr
+fbs umsEck Studio eins
+271F20305
 ★ [Babyzeit (Kinder geboren 07-08/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-07-0826/271F20315)
 Mi. 13.01.2027,
 11.15 Uhr
@@ -489,11 +494,6 @@ Do. 14.01.2027,
 14.00 Uhr
 "Wolke 14"
 271F8101
-★ [Elternstart NRW](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Elternstart-NRW/271F8102)
-Do. 14.01.2027,
-15.45 Uhr
-"Wolke 14"
-271F8102
 
 ## Quelle: https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse
 ★ [Eltern Kinder Familien](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kategorie/Eltern+Kinder+Familien/457) Musik-, Tanz- und Turnkurse
@@ -636,6 +636,36 @@ Mo. 11.01.2027,
 11.30 Uhr
 fbs umsEck Saal
 271F2113
+★ [Turn Tiger Eltern-Kind-Turnen - Maxis für Kinder von 2 bis 3 Jahre)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Maxis-fuer-Kinder-von-2-bis-3-Jahre/271F21603)
+Mo. 11.01.2027,
+15.30 Uhr
+EKV Bewegungsraum
+271F21603
+★ [Turn Tiger Eltern-Kind-Turnen - Maxis für Kinder von 2 bis 3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Maxis-fuer-Kinder-von-2-bis-3-Jahren/271F21604)
+Mo. 11.01.2027,
+16.30 Uhr
+EKV Bewegungsraum
+271F21604
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 09/25-1/26)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-0925-126/271F21605)
+Di. 12.01.2027,
+9.30 Uhr
+EKV Bewegungsraum
+271F21605
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 07-10/2025)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-07-102025/271F21606)
+Di. 12.01.2027,
+10.30 Uhr
+EKV Bewegungsraum
+271F21606
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 06-10/25)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-06-1025/271F21607)
+Di. 12.01.2027,
+15.45 Uhr
+EKV Bewegungsraum
+271F21607
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 02-06/25)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-02-0625/271F21608)
+Di. 12.01.2027,
+16.45 Uhr
+EKV Bewegungsraum
+271F21608
 ★ [Baby-Musikgarten mit Kindern ab 6 Monaten](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Baby-Musikgarten-mit-Kindern-ab-6-Monaten/271F2115)
 Mi. 13.01.2027,
 9.30 Uhr
@@ -651,8 +681,58 @@ Mi. 13.01.2027,
 11.30 Uhr
 fbs umsEck Saal
 271F2117
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 05-09/25)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-05-0925/271F21611)
+Mi. 13.01.2027,
+15.30 Uhr
+EKV Bewegungsraum
+271F21611
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 12/2024 - 4 /2025)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-122024-4-2025/271F21612)
+Mi. 13.01.2027,
+16.30 Uhr
+EKV Bewegungsraum
+271F21612
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 02-08/25)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-02-0825/271F21613)
+Do. 14.01.2027,
+15.15 Uhr
+EKV Bewegungsraum
+271F21613
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 10/2025-02/2026)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-102025-022026/271F21615)
+Fr. 15.01.2027,
+9.30 Uhr
+EKV Bewegungsraum
+271F21615
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 06-10/2025)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-06-102025/271F21616)
+Fr. 15.01.2027,
+10.30 Uhr
+EKV Bewegungsraum
+271F21616
+★ [Turn Tiger Eltern-Kind-Turnen - Maxis für Kinder von 2 - max. 3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Maxis-fuer-Kinder-von-2-max-3-Jahren/271F21631)
+Fr. 15.01.2027,
+15.30 Uhr
+EKV Bewegungsraum
+271F21631
 ★ [Rumba Kids - Kindertanz mit Yarisbel für Mütter und Kinder von 4-6 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Rumba-Kids-Kindertanz-mit-Yarisbel-fuer-Muetter-und-Kinder-von-4-6-Jahren/271F91526)
 Fr. 15.01.2027,
 16.00 Uhr
 CSH Großer Saal
 271F91526
+★ [Turn Tiger Eltern-Kind-Turnen - Maxis für Kinder von 2 - max. 3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Maxis-fuer-Kinder-von-2-max-3-Jahren/271F21633)
+Fr. 15.01.2027,
+16.30 Uhr
+EKV Bewegungsraum
+271F21633
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 9/2025 - 1/2026)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-92025-12026/271F21601)
+Mo. 18.01.2027,
+10.00 Uhr
+EKV Bewegungsraum
+271F21601
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 02-03/26)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-02-0326/271F21602)
+Mo. 18.01.2027,
+11.00 Uhr
+EKV Bewegungsraum
+271F21602
+★ ["Komm tanz mit mir" für Eltern mit ihren Kindern 5-7 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Komm-tanz-mit-mir-fuer-Eltern-mit-ihren-Kindern-5-7-Jahren/271F2141)
+Mo. 15.02.2027,
+15.30 Uhr
+fbs umsEck Saal
+271F2141
