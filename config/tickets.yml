@@ -13,9 +13,6 @@ seiten:
   js: true
 - url: https://www.horizont-theater.de/produktionen/kuhswantje.html
   note: Die Kuh Swantje (Krabbeltheater), mehrere Termine
-- url: https://www.qultor.de/veranstaltungen/peppa-feiert-weihnachten-tanztheater-clowneske-fuer-kinder-ab-3-jahren
-  note: Peppa feiert Weihnachten, Sa 28.11.
-  bis: '2026-11-28'
 - url: https://www.guerzenich-orchester.de/en/event-detail/das-geheimnis-der-weihnachtswichtel
   note: Gürzenich-Familienkonzert, So 13.12.
   bis: '2026-12-13'
@@ -126,3 +123,15 @@ seiten:
   note: Die Weihnachtsgeschichte erzählt vom Engel und vom Esel, 13.12. bis 24.12.
   bis: '2026-12-24'
   seit: '2026-11-28'
+- url: https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-familienoper-koeln-huerth/
+  note: Die chinesische Nachtigall, Familienoper, 5.12.
+  bis: '2026-12-05'
+  seit: '2026-11-29'
+- url: https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/
+  note: Drache Kokosnuss feiert Weihnachten, 10.12. bis 14.12.
+  bis: '2026-12-14'
+  seit: '2026-11-29'
+- url: https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/
+  note: Engel und Esel Weihnachtskonzert, 21.12. bis 22.12.
+  bis: '2026-12-22'
+  seit: '2026-11-29'

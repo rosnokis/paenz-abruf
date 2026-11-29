@@ -542,3 +542,9 @@ quellen:
   url: https://www.familienbildung-koeln.de/
   note: Familiencafés, Eltern-Kind-Kurse und Familiennachmittage für 0 bis 6 Jahre.
   seit: '2026-11-27'
+- id: theater-im-puppenpavillon-bergisch-gladbach-bensbe
+  name: Theater im Puppenpavillon (Bergisch Gladbach-Bensberg)
+  group: Musik & Bühne
+  url: https://www.theater-im-puppenpavillon.de/spielplan/
+  note: Regelmäßiges Puppentheater für Kinder ab 3 Jahren mit Adventsspielplan.
+  seit: '2026-11-29'
