@@ -3,9 +3,13 @@ name: Quellen abrufen
 on:
   schedule:
     # Ziel: fertig vor dem Morgenlauf um 06:16 Europe/Berlin (05:16 UTC im Winter).
-    # GitHub startet geplante Läufe oft stark verspätet oder gar nicht, deshalb mehrere Termine zu
-    # ungeraden Minuten. Der erste, der durchläuft, zählt; spätere am selben Tag brechen sofort ab
+    # GitHub startet geplante Läufe oft stark verspätet (im Nov. 2026 meist 7–10 Stunden) oder gar
+    # nicht, deshalb mehrere Termine zu ungeraden Minuten, seit 29.11.2026 auch am Vorabend.
+    # Der erste, der durchläuft, zählt; spätere desselben Abruftags brechen sofort ab
     # (Schritt "Heute schon abgerufen?"), die Quellen werden also nur einmal pro Nacht besucht.
+    # Abruftag: ein Abruf ab 18:00 Uhr (Berlin) gilt schon für den nächsten Tag.
+    - cron: "13 19 * * *"
+    - cron: "47 20 * * *"
     - cron: "17 1 * * *"
     - cron: "23 2 * * *"
     - cron: "11 3 * * *"
@@ -33,9 +37,17 @@ jobs:
       - name: Heute schon abgerufen?
         id: heute
         run: |
-          heute=$(TZ=Europe/Berlin date +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && head -1 out/heute.md | grep -q "^STAND: $heute"; then
-            echo "Abruf von heute liegt schon vor, nichts zu tun."
+          # Abruftag = Datum (Berlin) sechs Stunden später: ab 18:00 Uhr zählt schon der nächste Tag.
+          abruftag() { TZ=Europe/Berlin date -d "@$(( $1 + 21600 ))" +%F; }
+          jetzt=$(abruftag "$(date +%s)")
+          stand=$(head -1 out/heute.md | sed -n 's/^STAND: \([0-9-]*\)T\([0-9:]*\).*/\1 \2/p')
+          letzter=""
+          if [ -n "$stand" ]; then
+            letzter=$(abruftag "$(TZ=Europe/Berlin date -d "$stand" +%s)") || letzter=""
+          fi
+          echo "Abruftag jetzt: $jetzt, letzter Abruf: ${stand:-unbekannt} (Abruftag ${letzter:-?})"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$letzter" = "$jetzt" ]; then
+            echo "Abruf für diesen Abruftag liegt schon vor, nichts zu tun."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
 
