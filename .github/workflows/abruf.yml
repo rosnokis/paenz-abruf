@@ -16,6 +16,11 @@ on:
     - cron: "41 3 * * *"
     - cron: "7 4 * * *"
   workflow_dispatch:
+    inputs:
+      wenn_noetig:
+        description: "Nur abrufen, wenn für diesen Abruftag noch nichts vorliegt (für den Anstoß von außen, z. B. Synology)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -36,6 +41,9 @@ jobs:
 
       - name: Heute schon abgerufen?
         id: heute
+        env:
+          EREIGNIS: ${{ github.event_name }}
+          WENN_NOETIG: ${{ inputs.wenn_noetig }}
         run: |
           # Abruftag = Datum (Berlin) sechs Stunden später: ab 18:00 Uhr zählt schon der nächste Tag.
           abruftag() { TZ=Europe/Berlin date -d "@$(( $1 + 21600 ))" +%F; }
@@ -46,7 +54,7 @@ jobs:
             letzter=$(abruftag "$(TZ=Europe/Berlin date -d "$stand" +%s)") || letzter=""
           fi
           echo "Abruftag jetzt: $jetzt, letzter Abruf: ${stand:-unbekannt} (Abruftag ${letzter:-?})"
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$letzter" = "$jetzt" ]; then
+          if { [ "$EREIGNIS" = "schedule" ] || [ "$WENN_NOETIG" = "true" ]; } && [ "$letzter" = "$jetzt" ]; then
             echo "Abruf für diesen Abruftag liegt schon vor, nichts zu tun."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
