@@ -9,21 +9,17 @@ Alle Termine
 Monat wählen — oder alle Termine auf einen Blick
 Keine passenden Termine gefunden. Bitte einen anderen Suchbegriff versuchen.
 November 2026
-Sa.
-Nov.
-28
-15:00
-★ [Frau Holle – Seifenblasen Figurentheater Familienprogramm](https://www.eventbrite.de/e/frau-holle-seifenblasen-figurentheater-familienprogramm-tickets-1989795416655)
-★ Das Märchen von Frau Holle – Passend zur Winterzeit für die ganze FamilieFrei nach dem Märchen der Brüder GrimmFrau…
-★ [Tickets](https://www.eventbrite.de/e/frau-holle-seifenblasen-figurentheater-familienprogramm-tickets-1989795416655)
 ★ [AUSVERKAUFT](https://www.eventbrite.de/e/eintritt-frei-kinder-impro-show-mit-den-taubenhauchern-tickets-1984487222704)
 So.
+Nov.
 29
+15:00
 ★ [EINTRITT FREI – Kinder Impro Show mit den Taubenhauchern](https://www.eventbrite.de/e/eintritt-frei-kinder-impro-show-mit-den-taubenhauchern-tickets-1984487222704)
 EINTRITT FREI – kostenlose Platzreservierung über Eventbrite. Alle Plätze sind weg. Es gibt keine Tageskasse!EINTRITT…
 ★ [Ausverkauft](https://www.eventbrite.de/e/eintritt-frei-kinder-impro-show-mit-den-taubenhauchern-tickets-1984487222704)
 Dezember 2026
 ★ [AUSVERKAUFT](https://www.eventbrite.de/e/familienkonzert-rubin-quartett-das-schafchen-und-der-stern-tickets-1992568346563)
+Sa.
 Dez.
 05
 ★ [Familienkonzert – Rubin Quartett -Das Schäfchen und der Stern](https://www.eventbrite.de/e/familienkonzert-rubin-quartett-das-schafchen-und-der-stern-tickets-1992568346563)

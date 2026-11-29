@@ -2,39 +2,28 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 November 2026
-[Klaviermatinee - Fällt leider aus.](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-11-2026-klaviermatinee/)
-28.11.2026
-11:00
-Uhr
-Kammermusiksaal
-Köln
-Klaviermatinee
-Fällt leider aus.
-[Cello Klassenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-11-2026-cello-klassenabend/)
-19:00
-Raum 114
-Cello Klassenabend
-[Gitarrenabend - Fällt leider aus.](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-01-2024-gitarrenabend-1-2-1-1/)
-19:30
-Konzertsaal Wuppertal
-Wuppertal
-Gitarrenabend
-[FESTLICHES BLÄSERKONZERT](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-11-2026-festliches-blaeserkonzert/)
-Konzertsaal
-FESTLICHES BLÄSERKONZERT
 [Herzensangelegenheit](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/23-11-2025-herzensangelegenheit-1/)
 29.11.2026
+11:00
+Uhr
+Konzertsaal Wuppertal
+Wuppertal
 Herzensangelegenheit
 [Trompetenmatinee](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/29-11-2026-trompetenabend/)
+Konzertsaal
 Aachen
 Trompetenmatinee
 [Fagottnachmittag - Fällt leider aus.](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/29-11-2026-fagottnachmittag/)
 15:00
+Kammermusiksaal
+Köln
 Fagottnachmittag
+Fällt leider aus.
 [Jahreskonzert - Erstes Kölner Akkordeon-Orchester 1935 e. V](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/29-11-2026-jahreskonzert-erstes-koelner-akkordeon-orchester-1935-e-v/)
 17:00
 Jahreskonzert - Erstes Kölner Akkordeon-Orchester 1935 e. V
 [Klavierabend - Fällt leider aus.](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/29-11-2026-klavierabend/)
+19:00
 Klavierabend
 Dezember 2026
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/01-12-2026-lunchtime-konzerte-in-st-kunibert/)
@@ -45,6 +34,7 @@ Lunchtime-Konzerte in St. Kunibert
 [Violinenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/01-12-2026-violinenabend/)
 Violinenabend
 [Big Band Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/01-12-2026-big-band-konzert/)
+19:30
 Big Band Konzert
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-12-2026-ringvorlesung-kanons-in-der-krise/)
 02.12.2026
@@ -56,6 +46,7 @@ Loft
 WDR 3 Campus Jazz
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2023-gitarrenabend-1-1-1-1-1-1/)
 03.12.2026
+Gitarrenabend
 [Kurtág 100](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-12-2026-kurtag-100/)
 Kurtág 100
 [Adventsmusik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-12-2026-adventsmusik/)

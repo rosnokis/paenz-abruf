@@ -1,56 +1,21 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Nov 27 to Nov 28](https://www.bumannundsohn.de/programm/2026/11/27/shade)
+[Nov 28 to Nov 29](https://www.bumannundsohn.de/programm/2026/11/28/touch)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[PARTY // SHADE](https://www.bumannundsohn.de/programm/2026/11/27/shade)
-Fri, Nov 27, 2026
+[PARTY w/ TOUCH](https://www.bumannundsohn.de/programm/2026/11/28/touch)
+Sat, Nov 28, 2026
 10:00 PM
 22:00
-Sat, Nov 28, 2026
+Sun, Nov 29, 2026
 5:00 AM
 05:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20SHADE&dates=20261127T210000Z/20261128T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/27/shade?format=ical)
-FREITAG / 27.11.26 / 22:00 - 05:00
-DJs: LEO (Cupidon) & STRICTLY JOHNNY (Shade)
-MUSIC: HIP HOP x RnB x WORLD CLUB MUSIC x HOUSE
-FREE ENTRY
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/27/shade)
-[Nov 28 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/11/28/extasia)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[Extasia - Day Party](https://www.bumannundsohn.de/programm/2026/11/28/extasia)
-Saturday, November 28, 2026
-2:00 PM
-14:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Extasia%20-%20Day%20Party&dates=20261128T130000Z/20261128T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/28/extasia?format=ical)
-SAMSTAG / 28.11.26 / 14:00 - 22:00
-[TICKETS](https://t.rausgegangen.de/tickets/extasia-day-party-3)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/28/extasia)
-[Nov 28 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg)
-[Sport](https://www.bumannundsohn.de/programm?category=Sport)
-[1. FC Köln - Elversberg](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg)
-5:30 PM
-17:30
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=1.%20FC%20K%C3%B6ln%20-%20Elversberg&dates=20261128T130000Z/20261128T163000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg?format=ical)
-SAMSTAG / 28.11.26 / 14:00 - 17:30
-1. Bundesliga
-1. FC Köln - Elversberg (Anstoß: 15:30 Uhr)
-LIVE im BACKYARD
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/1-bundesliga-1-fc-koln-elversberg)
-Auch ohne Reservierung könnt ihr das Spiel bei uns gucken.
-Eintritt ist frei
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg)
-[Nov 28 to Nov 29](https://www.bumannundsohn.de/programm/2026/11/28/touch)
-[PARTY w/ TOUCH](https://www.bumannundsohn.de/programm/2026/11/28/touch)
-Sun, Nov 29, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20w%2F%20TOUCH&dates=20261128T210000Z/20261129T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/11/28/touch?format=ical)
 SAMSTAG / 28.11.26 / 23:00 - 05:00
 DJs: TOUCH
 MUSIC: HOUSE x DISCO
+FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/28/touch)
 ★ [Nov 29 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
 ★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
@@ -67,6 +32,7 @@ SONNTAG / 29.11.26 / 14:45 - 16:00
 ★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/vorlesenachmittag-mit-anna-fur-kinder-familien)
 ★ [View Event →](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
 [Dec 1 5:00 PM 17:00](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
+[Sport](https://www.bumannundsohn.de/programm?category=Sport)
 [Kiel - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
 Tuesday, December 1, 2026
 5:00 PM
@@ -78,7 +44,10 @@ Tuesday, December 1, 2026
 DIENSTAG / 01.12.26 / 17:00 - 20:00
 DFB Pokal, Achtelfinale
 Kiel - 1. FC Köln (Anstoß: 18:00 Uhr)
+LIVE im BACKYARD
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/dfb-pokal-kiel-1-fc-koln)
+Auch ohne Reservierung könnt ihr das Spiel bei uns gucken.
+Eintritt ist frei
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
 [Dec 1 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
 [Event](https://www.bumannundsohn.de/programm?category=Event)
@@ -127,9 +96,12 @@ CRUSH
 MUSIC: HIPHOP x RnB x CLASSICS
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/04/crush)
 [Dec 5 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [GIRLHOOD - XMAS TOUR](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
 Saturday, December 5, 2026
+2:00 PM
 6:00 PM
+14:00
 18:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=GIRLHOOD%20-%20XMAS%20TOUR&dates=20261205T130000Z/20261205T170000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour?format=ical)
@@ -139,10 +111,13 @@ SAMSTAG / 05.12.26 / 14:00 - 18:00
 [Dec 5 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
 [Augsburg - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
 3:30 PM
+5:30 PM
 15:30
+17:30
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Augsburg%20-%201.%20FC%20K%C3%B6ln&dates=20261205T143000Z/20261205T163000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln?format=ical)
 SAMSTAG / 05.12.26 / 15:30 - 17:30
+1. Bundesliga
 Augsburg - 1. FC Köln
 LIVE auf dem Ehrenfelder Weihnachtsmarkt
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
@@ -362,6 +337,31 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Nov 28 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg)
+[1. FC Köln - Elversberg](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg)
+Saturday, November 28, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=1.%20FC%20K%C3%B6ln%20-%20Elversberg&dates=20261128T130000Z/20261128T163000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg?format=ical)
+SAMSTAG / 28.11.26 / 14:00 - 17:30
+1. FC Köln - Elversberg (Anstoß: 15:30 Uhr)
+[RESERVIERUNG](https://t.rausgegangen.de/tickets/1-bundesliga-1-fc-koln-elversberg)
+[View Event →](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg)
+[Nov 28 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/11/28/extasia)
+[Extasia - Day Party](https://www.bumannundsohn.de/programm/2026/11/28/extasia)
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Extasia%20-%20Day%20Party&dates=20261128T130000Z/20261128T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/11/28/extasia?format=ical)
+SAMSTAG / 28.11.26 / 14:00 - 22:00
+[TICKETS](https://t.rausgegangen.de/tickets/extasia-day-party-3)
+[View Event →](https://www.bumannundsohn.de/programm/2026/11/28/extasia)
+[Nov 27 to Nov 28](https://www.bumannundsohn.de/programm/2026/11/27/shade)
+[PARTY // SHADE](https://www.bumannundsohn.de/programm/2026/11/27/shade)
+Fri, Nov 27, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20SHADE&dates=20261127T210000Z/20261128T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/11/27/shade?format=ical)
+FREITAG / 27.11.26 / 22:00 - 05:00
+DJs: LEO (Cupidon) & STRICTLY JOHNNY (Shade)
+MUSIC: HIP HOP x RnB x WORLD CLUB MUSIC x HOUSE
+[View Event →](https://www.bumannundsohn.de/programm/2026/11/27/shade)
 [Nov 27 4:30 PM 16:30](https://www.bumannundsohn.de/programm/2026/11/27/whipped-up-the-queer-art-magazine)
 [Whipped Up - The Queer Art Magazine](https://www.bumannundsohn.de/programm/2026/11/27/whipped-up-the-queer-art-magazine)
 Friday, November 27, 2026
@@ -623,31 +623,3 @@ MITTWOCH / 04.11.26 / 21.00 - 23:00
 21:00 - BVB - Betis
 BACKYARD ÖFFNET UM 18:00
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/4/championsleague)
-[Nov 4 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/11/04/26/loveatfirstslidequeeredition)
-[Love at first slide - Queer Edition](https://www.bumannundsohn.de/programm/2026/11/04/26/loveatfirstslidequeeredition)
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Love%20at%20first%20slide%20-%20Queer%20Edition&dates=20261104T180000Z/20261104T223000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/04/26/loveatfirstslidequeeredition?format=ical)
-MITTWOCH / 04.11.26 / 19:00 - 23:30
-[TICKETS](https://rausgegangen.de/events/love-at-first-slide-queer-edition-koln-power-point-dating-by-8/)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/04/26/loveatfirstslidequeeredition)
-[Nov 3 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/11/03/florachroma)
-[Concert: FLORA CHROMA](https://www.bumannundsohn.de/programm/2026/11/03/florachroma)
-Tuesday, November 3, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20FLORA%20CHROMA&dates=20261103T180000Z/20261103T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/03/florachroma?format=ical)
-DIENSTAG / 03.11.26 / 19:00 - 22:00
-FLORA CHROMA
-w/ LILLI BELLE
-[GOOD TIX](https://www.getgoodtix.com/event/flora-chroma)
-[TICKET i/O](https://popanz.ticket.io/HFDC9zMh/)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/03/florachroma)
-[Nov 3 6:45 PM 18:45](https://www.bumannundsohn.de/programm/2026/11/3/championsleague)
-[Champions League](https://www.bumannundsohn.de/programm/2026/11/3/championsleague)
-6:45 PM
-18:45
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Champions%20League&dates=20261103T174500Z/20261103T220000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/3/championsleague?format=ical)
-DIENSTAG / 03.11.26 / 18.45 - 23:00
-18:45 - Galatasaray - Stuttgart
-21:00 - Atl. Madrid - Bayern
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/3/championsleague)

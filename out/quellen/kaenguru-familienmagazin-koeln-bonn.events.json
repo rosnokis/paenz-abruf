@@ -4,26 +4,17 @@
   "location": {
    "name": "Mechernich-Kommern"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/advent-fuer-alle-sinne/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/museum/advent-fuer-alle-sinne-1/2026-11-29",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
   "name": "Adventsbasar",
   "location": {
-   "name": "Bergisch Gladbach"
+   "name": "Solingen"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/adventsbasar-1/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/adventsbasar-6/2026-11-29",
   "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Adventsbäckerei",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/adventsbaeckerei-1/2026-11-28",
-  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -31,25 +22,25 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/adventsfahrten-mit-der-koelner-seilbahn/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/adventsfahrten-mit-der-koelner-seilbahn/2026-11-29",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Carrerabahn-Rennen",
+  "name": "Adventsmarkt",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/carrerabahn-rennen/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/adventsmarkt/2026-11-29",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Die Olchis – Das große Weltraumabenteuer",
+  "name": "Die Römermaus Musculus erzählt: Das Leben im römischen Köln",
   "location": {
-   "name": "Erkrath"
+   "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/die-olchis-das-grosse-weltraumabenteuer/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/museum/die-roemermaus-musculus-erzaehlt-das-leben-im-roemischen-koeln/2026-11-29",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -58,7 +49,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/die-grosse-schoko-schule/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/museum/die-grosse-schoko-schule/2026-11-29",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -67,25 +58,34 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/die-kleine-schoko-schule-1/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/museum/die-kleine-schoko-schule-1/2026-11-29",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Familienbacktag an der Gymnicher Mühle",
+  "name": "Familiencafé",
   "location": {
-   "name": "Erftstadt"
+   "name": "Frechen"
   },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/familienbacktag-an-der-gymnicher-muehle/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/familiencafe/2026-11-29",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Familiensauna-Tag",
+  "name": "Familienflohmarkt",
   "location": {
-   "name": "Troisdorf"
+   "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/sport/familiensauna-tag/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/maerkte/familienflohmarkt-4/2026-11-29",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Familiensonntag beim Kurzfilmfestival Köln",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/kino/familiensonntag-beim-kurzfilmfestival-koeln/2026-11-29",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -94,44 +94,8 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/figuren-werkstatt/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/museum/figuren-werkstatt/2026-11-29",
   "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "JUBi - Die Jugendbildungsmesse",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/jubi-die-jugendbildungsmesse-2/2026-11-28",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Kinderflohmarkt",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/maerkte/kinderflohmarkt-203/2026-11-28",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Kindersachen-Flohmarkt",
-  "location": {
-   "name": "Lohmar"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/maerkte/1-kindersachen-flohmarkt/2026-11-28",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Kindersachen-Flohmarkt",
-  "location": {
-   "name": "Mechernich"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/maerkte/3-kindersachen-flohmarkt/2026-11-28",
-  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -139,7 +103,7 @@
   "location": {
    "name": "Siegburg"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-11-29",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -148,16 +112,7 @@
   "location": {
    "name": "Rösrath"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/romantischer-weihnachtsmarkt-2/2026-11-28",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Tag der offenen Tür",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/tag-der-offenen-tur/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/romantischer-weihnachtsmarkt-2/2026-11-29",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -166,16 +121,61 @@
   "location": {
    "name": "Hennef"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/traditioneller-hennefer-weihnachtsmarkt/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/traditioneller-hennefer-weihnachtsmarkt/2026-11-29",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Die Kuh Swantje\"",
+  "name": "Wochenendspaß in der MutReiferei: Freude verschenken – Anhänger basteln",
+  "location": {
+   "name": "Leverkusen"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/wochenendspass-in-der-mutreiferei-freude-verschenken-anhaenger-basteln/2026-11-29",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "neander*Sternchen - Der aktuelle Sternenhimmel für Kinder",
+  "location": {
+   "name": "Erkrath"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/neandersternchen-der-aktuelle-sternenhimmel-fuer-kinder/2026-11-29",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Bibi Blocksberg – Die total verhexte Zeitreise“",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/kino/bibi-blocksberg-die-total-verhexte-zeitreise-3/2026-11-29",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Moby Dünn\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-kuh-swantje/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-11-29",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Pippi Langstrumpf\"",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/theater/pippi-langstrumpf-2/2026-11-29",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Robin Hood\"",
+  "location": {
+   "name": "Siegburg"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/theater/robin-hood-1/2026-11-29",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  }

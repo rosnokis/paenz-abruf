@@ -53,29 +53,15 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-27.11.
-Fr 17:00 Uhr
+28.11.
+Sa 15:00 Uhr
 [Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
 Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
 bis 22:00 Uhr
-Fr 18:00 Uhr
-[Fortsetzung Antragstellung-Workshop mit Ulrike Seybold »](https://comedia-koeln.de/ueber-uns/510-comedia-in-koeln-muelheim/lab-freitag-in-der-510-comedia/)
-In der 510 Comedia in Köln- Mühlheim
-28.11.
-Sa 15:00 Uhr
 Sa 19:00 Uhr
 DJ Session
 Live in der Halle!
 [Tickets](https://halle.comedia-koeln.de/)
-Sa 19:30 Uhr
-[Jugend ohne Gott »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/jugend-ohne-gott/)
-in einer Bearbeitung von Markolf Naujoks nach dem Roman von Ödön von Horváth
-Comedia Theater (Grüner Saal)
-[Tickets](https://api.qultor.de/jugend-ohne-gott/jugend-ohne-gott-2026-11-28-1930/tickets)
-Sa 20:00 Uhr
-[Helene Bockhorst: LEBEFRAU »](https://comedia-koeln.de/programm/unsere-gaeste/helene-bockhorst-lebefrau/)
-Comedia Theater (Roter Saal)
-[Tickets](https://api.qultor.de/helene-bockhorst-lebefrau/helene-bockhorst-lebefrau-2026-11-28-2000/tickets)
 29.11.
 So 12:00 Uhr
 [24. Kölner Theaternacht - das Festival der darstellenden Künste Köln »](https://comedia-koeln.de/programm/festivals/festival-der-darstellenden-kuenste/)
@@ -85,9 +71,13 @@ Die Kölner Theaternacht geht in die 24. Runde! Auf verschiedenen Bühnen im Dep
 In der Halle der Comedia.
 Eintritt frei!
 So 19:30 Uhr
+[Jugend ohne Gott »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/jugend-ohne-gott/)
+in einer Bearbeitung von Markolf Naujoks nach dem Roman von Ödön von Horváth
+Comedia Theater (Grüner Saal)
 Entfällt
 So 20:00 Uhr
 [Nessi Tausendschön: rum•ei•ern »](https://comedia-koeln.de/programm/unsere-gaeste/nessi-tausendschoen-rum-ei-ern/)
+Comedia Theater (Roter Saal)
 [Tickets](https://api.qultor.de/nessi-tausendschoen-rumoeioern/nessi-tausendschoen-rumoeioern-2026-11-29-2000/tickets)
 1.12.
 Di 11:00 Uhr
@@ -111,5 +101,15 @@ Do 19:00 Uhr
 4.12.
 Fr 09:00 Uhr
 Fr 11:00 Uhr
+Fr 17:00 Uhr
+Fr 18:00 Uhr
+[Tickets](https://api.qultor.de/was-fuer-ein-chaos/was-fuer-ein-chaos-2026-12-04-1800/tickets)
+[Floor-Dance-Technik für Beginners mit Elin Tezel »](https://comedia-koeln.de/ueber-uns/510-comedia-in-koeln-muelheim/lab-freitag-in-der-510-comedia/)
+In der 510 Comedia in Köln- Mühlheim
+Fr 20:00 Uhr
+[Quichotte: Guter Dinge »](https://comedia-koeln.de/programm/unsere-gaeste/quichotte-guter-dinge/)
+[Tickets](https://api.qultor.de/quichotte-guter-dinge/quichotte-guter-dinge-2026-12-04-2000/tickets)
+5.12.
+Sa 14:00 Uhr
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

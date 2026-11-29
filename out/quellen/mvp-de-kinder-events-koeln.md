@@ -49,71 +49,18 @@ bis 50 €
 ab 200 €
 ★ Kinder-Events in Köln
 Link kopiert!
-1 - 40 von 90
+1 - 40 von 87
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Dein Kartenauschnitt wurde verändert. Aktualisiere für neue Ergebnisse
-★ [Engel&Esel-Produktionen - Fridolino Al(l)aaf - Für Menschen ab 4 Jahren](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-al-l-aaf-fridolino-entdeckt-den/)
-★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
-Senftöpfchen-Theater, Köln
-★ Samstag, 28. November 2026 bis Samstag, 30. Januar 2027 - Senftöpfchen-Theater - Köln - Engel&Esel-Produktionen - Fridolino Al(l)aaf - Für Menschen ab 4 Jahren
-28.11.26 - 30.01.27
-(heute)
-ab
-18,70 €
-[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-al-l-aaf-fridolino-entdeckt-den/)
-★ [Frau Holle - Seifenblasen Figurentheater Familienprogramm - Frau Holle](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/frau-holle-seifenblasen-figurentheater-familienprogramm-frau-pulheim/)
-★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event
-Theater im Walzwerk, Pulheim
-★ Samstag, 28. November 2026 - Theater im Walzwerk - Pulheim - Frau Holle - Seifenblasen Figurentheater Familienprogramm - Frau Holle
-28.11.2026
-14,75 €
-★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/frau-holle-seifenblasen-figurentheater-familienprogramm-frau-pulheim/)
-[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2618717)
-Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-11-29&checkout=2026-12-03&q=koeln&label=ms4)
-freie Objekte in Köln bei casamundo.de
-Deine Reisedaten:
-29.11. bis 03.12.26
-ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-11-29&checkout=2026-12-03&q=koeln&label=ms4)
-Hier ist noch ein Plätzchen frei
-So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
-aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
-Anzeigen zu einer Pause.
-[Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
-Anzeigen finanzieren dieses Portal.
-★ [Kinderkonzert „Das Schäfchen und der Stern“ - Zauberhaftes Schauspiel und Streicherklang](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/kinderkonzert-das-schaefchen-und-der-stern-zauberhaftes-pulheim/)
-★ Konzert - Klassik, Kinderfreundliches Event
-LVR-Kulturzentrum Abtei Brauweiler - Kaisersaal, Pulheim
-★ Samstag, 28. November 2026 - LVR-Kulturzentrum Abtei Brauweiler - Kaisersaal - Pulheim - Kinderkonzert „Das Schäfchen und der Stern“ - Zauberhaftes Schauspiel und...
-7,20 €
-★ [zum Konzert](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/kinderkonzert-das-schaefchen-und-der-stern-zauberhaftes-pulheim/)
-[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2589737)
-[Yakari - Freunde fürs Leben - HÜRTH](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/yakari-freunde-fuers-leben-buergerhaus-huerth-huerth/)
-★ Kinderfreundliches Event
-Bürgerhaus Hürth, HÜRTH
-★ Samstag, 28. November 2026 - Bürgerhaus Hürth - Yakari - Freunde fürs Leben - Yakari - Freunde fürs Leben - Das Musical für die ganze Familie
-32 €
-[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/yakari-freunde-fuers-leben-buergerhaus-huerth-huerth/)
-[Tickets kaufen](https://www.eventim.de/noapp/event/21691828/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
-★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
-★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
-★ Puppenspiele der Stadt Köln, KÖLN
-★ bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech zom Chressfess | Puppenspiele...
-28.11. bis 20.12.26
-17,50 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Familienkonzert »Jauchzet, frohlocket!« mit Bachs Weihnachtsoratorium](https://www.mvp.de/koeln/veranstaltungen/familienkonzert-jauchzet-frohlocket-mit-bachs-weihnachtsoratorium/)
+★ Kinderfreundliches Event
 Kölner Philharmonie, KÖLN
 ★ Sonntag, 29. November 2026 und Sonntag, 29. November 2026 - Kölner Philharmonie - Familienkonzert »Jauchzet, frohlocket!« mit Bachs Weihnachtsoratorium -...
 29.11.2026
-(morgen)
+(heute)
+ab
 18 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/familienkonzert-jauchzet-frohlocket-mit-bachs-weihnachtsoratorium/)
 [Große Musik für kleine Ohren - Das Schäfchen und der Stern - Kulturkirche Brüggen](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/grosse-musik-fuer-kleine-ohren-das-schaefchen-und-der-stern-kerpen/)
@@ -122,6 +69,26 @@ Sonntag, 29. November 2026 - Kulturkirche Brüggen - KERPEN - Große Musik für 
 7,30 €
 [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/grosse-musik-fuer-kleine-ohren-das-schaefchen-und-der-stern-kerpen/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21939570/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+Anzeige
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-11-30&checkout=2026-12-04&q=koeln&label=ms4)
+freie Objekte in Köln bei casamundo.de
+Deine Reisedaten:
+30.11. bis 04.12.26
+ändern
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-11-30&checkout=2026-12-04&q=koeln&label=ms4)
+Hier ist noch ein Plätzchen frei
+So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
+aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
+Anzeigen zu einer Pause.
+[Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
+Anzeigen finanzieren dieses Portal.
+★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
+★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
+★ Puppenspiele der Stadt Köln, KÖLN
+★ bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech zom Chressfess | Puppenspiele...
+29.11. bis 20.12.26
+17,50 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
 ★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 ★ Kinderoper, KÖLN
 ★ Dienstag, 1. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
@@ -134,6 +101,10 @@ Comedia - Roter Saal, KÖLN
 01.12.2026
 4 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-funkelzeit-fuer-comedia-roter-saal/)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre - Bürgerzentrum Ehrenfeld (Büze)](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-buergerzentrum-ehrenfeld-bueze/)
 Bürgerzentrum Ehrenfeld (Büze), KÖLN
 ★ Mittwoch, 2. Dezember 2026 - Bürgerzentrum Ehrenfeld (Büze) - KÖLN - PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre
@@ -166,11 +137,14 @@ KAMMEROPER KÖLN, KÖLN-HÜRTH
 ★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-familienoper-koeln-huerth/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/22091042/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 ★ [Familienkonzert - Rubin Quartett -Das Schäfchen und der Stern - Rubin Quartett -Das Schäfchen und der Stern](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienkonzert-rubin-quartett-das-schaefchen-und-der-stern-pulheim/)
+★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event
+Theater im Walzwerk, Pulheim
 ★ Samstag, 5. Dezember 2026 - Theater im Walzwerk - Pulheim - Familienkonzert - Rubin Quartett -Das Schäfchen und der Stern - Rubin Quartett -Das Schäfchen und der Stern
 7,60 €
 ★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienkonzert-rubin-quartett-das-schaefchen-und-der-stern-pulheim/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2618722)
 [Der satanarchäolügenialkohöllische Wunschpunsch - Leverkusen](https://www.mvp.de/leverkusen/veranstaltungen/der-satanarchaeoluegenialkohoellische-wunschpunsch-forum-grosser-saal/)
+★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
 Forum Großer Saal, Leverkusen
 Sonntag, 6. Dezember 2026 - Forum Großer Saal - Leverkusen - Der satanarchäolügenialkohöllische Wunschpunsch
 06.12.2026
@@ -187,6 +161,7 @@ Donnerstag, 10. Dezember 2026 bis Sonntag, 13. Dezember 2026 - Brunosaal - KÖLN
 22,56 €
 [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
 ★ [Das Schäfchen und der Stern - KiTA / Familienkonzert](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/das-schaefchen-und-der-stern-kita-familienkonzert-frechen/)
+★ Konzert - Klassik, Kinderfreundliches Event
 Stadtsaal, Frechen
 ★ Freitag, 11. Dezember 2026 - Stadtsaal - Frechen - Das Schäfchen und der Stern - KiTA / Familienkonzert - Rubin Quartett und Schauspielerin Stephanie Jost
 11.12.2026
@@ -216,6 +191,7 @@ Sonntag, 13. Dezember 2026 und Sonntag, 13. Dezember 2026 - Theater am Tanzbrunn
 30 €
 [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-theater-am-tanzbrunnen-koeln-deutz/)
 [Pippi Langstrumpf - HÜRTH](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/pippi-langstrumpf-buergerhaus-huerth-huerth/)
+Bürgerhaus Hürth, HÜRTH
 Sonntag, 13. Dezember 2026 - Bürgerhaus Hürth - Pippi Langstrumpf - Pippi Langstrumpf - Bürgerhaus Hürth
 23,50 €
 [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/pippi-langstrumpf-buergerhaus-huerth-huerth/)
@@ -227,8 +203,10 @@ Sonntag, 13. Dezember 2026 - Bürgerhaus Hürth - Pippi Langstrumpf - Pippi Lang
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/kokosnuss-feiert-weihnachten-familientag-brunosaal-koeln-klettenberg/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21684538/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 [Engel&Esel-Produktionen - Weihnachtskonzert](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/)
+Senftöpfchen-Theater, Köln
 Montag, 21. Dezember 2026 und Dienstag, 22. Dezember 2026 - Senftöpfchen-Theater - Köln - Engel&Esel-Produktionen - Weihnachtskonzert
 21.12. bis 22.12.26
+18,70 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/)
 [Aladin - das Musical - HÜRTH](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-buergerhaus-huerth-huerth/)
 Montag, 21. Dezember 2026 - Bürgerhaus Hürth - Aladin - das Musical - Aladin - das Musical | Theater Liberi
@@ -238,6 +216,7 @@ Montag, 21. Dezember 2026 - Bürgerhaus Hürth - Aladin - das Musical - Aladin -
 ★ [Familienprogramm - Tobis kleines Weihnachtswunder - Figurentheater Seifenblasen](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienprogramm-tobis-kleines-weihnachtswunder-figurentheater-pulheim/)
 ★ Mittwoch, 23. Dezember 2026 - Theater im Walzwerk - Pulheim - Familienprogramm - Tobis kleines Weihnachtswunder - Figurentheater Seifenblasen - Seifenblasen...
 23.12.2026
+14,75 €
 ★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienprogramm-tobis-kleines-weihnachtswunder-figurentheater-pulheim/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2618894)
 [Linus Faber - Eine magische Elfenmission - KÖLN](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
@@ -259,6 +238,10 @@ LANXESS arena, KÖLN
 09.01. bis 16.01.27
 25,90 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/lachende-paenzarena-2027-lanxess-arena-koeln/)
+★ [Engel&Esel-Produktionen - Fridolino Al(l)aaf - Für Menschen ab 4 Jahren](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-al-l-aaf-fridolino-entdeckt-den/)
+★ bis Samstag, 30. Januar 2027 - Senftöpfchen-Theater - Köln - Engel&Esel-Produktionen - Fridolino Al(l)aaf - Für Menschen ab 4 Jahren
+10.01. bis 30.01.27
+[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-al-l-aaf-fridolino-entdeckt-den/)
 ★ [Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks - Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienspecial-youtuber-matthias-berger-uncut-keine-kameratricks-pulheim/)
 ★ Sonntag, 10. Januar 2027 - Theater im Walzwerk - Pulheim - Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks - Familienspecial YouTuber Matthias...
 10.01.2027
@@ -309,6 +292,20 @@ Donnerstag, 11. Februar 2027 und Freitag, 12. Februar 2027 - Stadthalle Köln - 
 11.02. bis 12.02.27
 48,50 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/tkkg-das-geheimnis-der-siegelringe-live-hoerspiel-2027-koeln/)
+★ [PhilharmonieVeedel: Pänz »So bin ich« - für Kinder ab 2 Jahren - Bürgerzentrum Nippes- Altenberger Hof](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren-koeln-buergerzentrum/)
+★ Freitag, 12. Februar 2027 und Freitag, 12. Februar 2027 - Bürgerzentrum Nippes- Altenberger Hof - KÖLN - PhilharmonieVeedel: Pänz »So bin ich« - für Kinder ab 2 Jahren
+12.02.2027
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren-koeln-buergerzentrum/)
+[Engel & Esel Produktionen - Remmidemmi unter Baum Nr. 5](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-remmidemmi-unter-baum-nr-5/)
+★ Samstag, 13. Februar 2027 - Senftöpfchen-Theater - Köln - Engel & Esel Produktionen - Remmidemmi unter Baum Nr. 5 - für Kinder ab 3 Jahren und die ganze Familie
+13.02.2027
+[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-remmidemmi-unter-baum-nr-5/)
+[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2638047)
+★ [PhilharmonieVeedel: Pänz »So bin ich« - für Kinder ab 2 Jahren - Bürgerhaus Kalk](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren-buergerhaus-kalk/)
+Bürgerhaus Kalk, KÖLN
+★ Samstag, 13. Februar 2027 - Bürgerhaus Kalk - KÖLN - PhilharmonieVeedel: Pänz »So bin ich« - für Kinder ab 2 Jahren
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren-buergerhaus-kalk/)
+[Tickets kaufen](https://www.eventim.de/noapp/event/22319366/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 Karte schließen
 vorherige Seite
 Suchen während ich die Karte bewege

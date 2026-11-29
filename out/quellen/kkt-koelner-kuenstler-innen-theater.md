@@ -24,18 +24,11 @@ Wir werden gefördert von der Stadt Köln
 ★ sowie von weiteren [Förderern](https://www.k-k-t.de/mitmachen/foerderer).
 Unsere nächsten Aufführungen
 ★ Kindertheater
-[Pettersson und Findus: Feuerwerk für den Fuchs](https://www.k-k-t.de/stuecke/pettersson-und-findus-fuchs)
-Pettersson und Findus erleben ein Abenteuer
-Nächste Termine
-Samstag, 28. November 2026
-16:00 Uhr
-Ausverkauft
-Samstag, 23. Januar 2027
-Sonntag, 24. Januar 2027
-15:00 Uhr
 [Das kleine Zottel Mottel feiert Weihnachten](https://www.k-k-t.de/stuecke/das-kleine-zottel-mottel-feiert-weihnachten)
 Das kleine Zottel Mottel erlebt sein erstes Weihnachtsfest
+Nächste Termine
 Sonntag, 29. November 2026
+15:00 Uhr
 Montag, 30. November 2026
 10:00 Uhr
 verschoben auf den 1.12.
@@ -46,3 +39,7 @@ Mr. Scrooge und eine Weihnachtsnacht voller Geister
 Mittwoch, 02. Dezember 2026
 Donnerstag, 03. Dezember 2026
 Freitag, 04. Dezember 2026
+Erwachsenentheater
+[Wortcafé](https://www.k-k-t.de/stuecke/wortcafe)
+Beim Wortcafé geht es um die Kunst und um die Menschen dahinter.
+19:00 Uhr

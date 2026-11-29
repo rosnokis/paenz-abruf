@@ -34,13 +34,10 @@ Fr [27](https://www.fwt-koeln.de/spielplan/tag/2026/11/27)
 Sa [28](https://www.fwt-koeln.de/spielplan/tag/2026/11/28)
 So [29](https://www.fwt-koeln.de/spielplan/tag/2026/11/29)
 Mo [30](https://www.fwt-koeln.de/spielplan/tag/2026/11/30)
-27.11.2026
-Fr, 10:00 Uhr
-Wege in und durch die freie Szene in schwierigen Zeiten Fishbowl & World Café im Rahmen des flukks+ Netzwerktreffens #2 am Freitag, 27. November 2026, 10–12 Uhr im FWT: Köln. Kommt vorbei! Eintritt frei
 28.11.2026
 Sa, 20:00 Uhr
 Grenzerfahrungen und Lebensläufe | Theater-Performance von Emel Aydoğdu | Dieser außergewöhnlich sinnliche Theaterabend macht das Unsagbare spürbar, lässt Raum für zutiefst persönliche Erinnerungen und zeigt, wie intensiv uns familiäre Bande prägen, halten und bewegen. Die tief emotionale Musik und der kurdisch-türkische Gesang entstehen live auf der Bühne. Nominiert für den Kurt-Hackenberg-Preis für politisches Theater 2026
-[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2026-12-27&tx_calendarize_calendar%5BstartDate%5D=2026-11-27&cHash=f9d7b6072fa9577d7d2e6a25b0f61e6b)
+[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2026-12-28&tx_calendarize_calendar%5BstartDate%5D=2026-11-28&cHash=afa363d84b296e0e6d1ba0a1cf8af4ad)
 [Tickets](https://tickets.qultor.de/event/touch-the-line/touch-the-line-2026-11-28-2000)
 29.11.2026
 So, 18:00 Uhr
@@ -52,6 +49,12 @@ Wir öffnen das Foyer ab November immer Montag abends. An den ersten drei Montag
 Mi, 11:00 Uhr
 ★ Theater für die Allerkleinsten | Babys erforschen ihre Umwelt mit allen Sinnen. Kunst spielend erfahren: Für Babys im Alter von 0-14 Monaten und ihre Eltern. Koproduktion wehrli-theater/andrea bleikamp & FWT
 Seit 12 Jahren auf der FWT-Bühne!
-[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2026-12-27&tx_calendarize_calendar%5BstartDate%5D=2026-11-27&cHash=f9d7b6072fa9577d7d2e6a25b0f61e6b)
+[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2026-12-28&tx_calendarize_calendar%5BstartDate%5D=2026-11-28&cHash=afa363d84b296e0e6d1ba0a1cf8af4ad)
 ★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-02-1100)
+Mi, 20:00 Uhr
+Schauspiel | Sivan Ben Yishais Stück ist ein radikaler, krasser und zugleich komischer Selbstversuch über die Liebe. Darüber, wie sich Jedefrau (und Jedermann) darin verändert. Heute mit Einführung in die Inszenierung um 19:30 Uhr
+NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2022
+AUTORIN SIVAN BEN YISHAI AUSGEZEICHNET MIT DEM MÜLHEIMER DRAMATIKPREIS 2024
+[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2026-12-28&tx_calendarize_calendar%5BstartDate%5D=2026-11-28&cHash=afa363d84b296e0e6d1ba0a1cf8af4ad)
+[Tickets](https://tickets.qultor.de/event/liebe-eine-argumentative-uebung/liebe-eine-argumentative-uebung-2026-12-02-2000)
 [Gesamter Spielplan](https://www.fwt-koeln.de/spielplan)

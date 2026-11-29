@@ -10,13 +10,11 @@ Stadtteil
 ★ [Für Kinder](https://www.rodenkirchen.de/kalender)
 ★ [Jeden Tag einzeln](https://www.rodenkirchen.de/kalender?kinder=1&einzeln=1)
 [Veranstaltungsorte](https://www.rodenkirchen.de/adressen?orte=1)
-Heute, Samstag, 28. November 2026
-Sa 28 Nov.
-Sonstiges · 9:00 Uhr [Tag der offenen Tür Gesamtschule Rodenkirchen](https://www.rodenkirchen.de/termin/273-tag-der-offenen-tuer-gesamtschule-rodenkirchen)
-Samstag, 28. November 2026, Gesamtschule Rodenkirchen, Sürther Str. 191 · Rodenkirchen · kostenlos
-Markt · 15:00 Uhr [Weißer Weihnachtsmarkt](https://www.rodenkirchen.de/termin/265-weisser-weihnachtsmarkt)
-Samstag, 28. November 2026, Kirchplatz Weiß, Kirchplatz · Weiß · kostenlos
-Seit 27. Nov. · täglich bis 29. Nov.
+Heute, Sonntag, 29. November 2026
+So 29 Nov.
+Markt · 14:00 Uhr [Weißer Weihnachtsmarkt](https://www.rodenkirchen.de/termin/266-weisser-weihnachtsmarkt)
+Sonntag, 29. November 2026, Kirchplatz Weiß, Kirchplatz · Weiß · kostenlos
+Seit 27. Nov. · letzter Termin
 Samstag, 5. Dezember 2026
 Sa 5 Dez.
 Markt · 15:30 Uhr [Glöckchenmarkt](https://www.rodenkirchen.de/termin/9-gloeckchenmarkt)
@@ -54,6 +52,6 @@ Di 9 Feb.
 Karneval · 0:00 Uhr [Zollstocker Dienstagszug](https://www.rodenkirchen.de/termin/321-zollstocker-dienstagszug)
 Dienstag, 9. Februar 2027, Markusstraße 50968 Köln · Zollstock · kostenlos
 Termine nach Veedel
-[Godorf 1](https://www.rodenkirchen.de/kalender/godorf) [Immendorf 4](https://www.rodenkirchen.de/kalender/immendorf) [Meschenich 1](https://www.rodenkirchen.de/kalender/meschenich) [Raderthal 1](https://www.rodenkirchen.de/kalender/raderthal) [Rodenkirchen 91](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 10](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 32](https://www.rodenkirchen.de/kalender/suerth) [Weiß 3](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 39](https://www.rodenkirchen.de/kalender/zollstock)
+[Immendorf 4](https://www.rodenkirchen.de/kalender/immendorf) [Meschenich 1](https://www.rodenkirchen.de/kalender/meschenich) [Raderthal 1](https://www.rodenkirchen.de/kalender/raderthal) [Rodenkirchen 88](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 8](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 31](https://www.rodenkirchen.de/kalender/suerth) [Weiß 2](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 38](https://www.rodenkirchen.de/kalender/zollstock)
 Termine nach Thema
-★ [Markt 114](https://www.rodenkirchen.de/kalender/markt) [Kultur 13](https://www.rodenkirchen.de/kalender/kultur) [Musik 10](https://www.rodenkirchen.de/kalender/musik) [Kinder 2](https://www.rodenkirchen.de/kalender/kinder) [Senioren 4](https://www.rodenkirchen.de/kalender/senioren) [Karneval 24](https://www.rodenkirchen.de/kalender/karneval) [Kunst 1](https://www.rodenkirchen.de/kalender/kunst) [Vortrag & Lesung 1](https://www.rodenkirchen.de/kalender/vortrag) [Kirche & Glaube 1](https://www.rodenkirchen.de/kalender/kirche) [Workshop 4](https://www.rodenkirchen.de/kalender/workshop) [Beratung …
+★ [Markt 108](https://www.rodenkirchen.de/kalender/markt) [Kultur 12](https://www.rodenkirchen.de/kalender/kultur) [Musik 10](https://www.rodenkirchen.de/kalender/musik) [Kinder 2](https://www.rodenkirchen.de/kalender/kinder) [Senioren 4](https://www.rodenkirchen.de/kalender/senioren) [Karneval 24](https://www.rodenkirchen.de/kalender/karneval) [Kunst 1](https://www.rodenkirchen.de/kalender/kunst) [Vortrag & Lesung 1](https://www.rodenkirchen.de/kalender/vortrag) [Kirche & Glaube 1](https://www.rodenkirchen.de/kalender/kirche) [Workshop 4](https://www.rodenkirchen.de/kalender/workshop) [Beratung …

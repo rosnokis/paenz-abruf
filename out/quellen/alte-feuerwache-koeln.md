@@ -27,12 +27,7 @@ SA
 25
 26
 27
-SA 28.11.
-[Kultur COMPUTING MUSIC XIV– Karlsruhe – Köln 15:00 · Halle](https://altefeuerwachekoeln.de/programm/computing-music-xiv-karlsruhe-koeln/)
-[Kultur A.TONAL.THEATER: Plädoyer für die unglückliche Liebe 20:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/a-tonal-theater-plaedoyer-fuer-die-unglueckliche-liebe-3/)
-[SA 28.11. Kreative Kommunikation im Dialog 10:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/kreative-kommunikation-im-dialog/)
-[SA 28.11. Griechische Folklore Tanzgruppe | Tanz und Kultur 15:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/griechische-folklore-tanzgruppe-tanz-und-kultur/)
-★ [SA 28.11. Babykickers - Geboren für den Fußball 15:15 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/babykickers-geboren-fuer-den-fussball-kopie/)
+28
 SO 29.11.
 [Kultur COMPUTING MUSIC XIV– Karlsruhe – Köln 15:00 · Halle](https://altefeuerwachekoeln.de/programm/computing-music-xiv-karlsruhe-koeln-2/)
 [Kultur A.TONAL.THEATER: Plädoyer für die unglückliche Liebe 18:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/a-tonal-theater-plaedoyer-fuer-die-unglueckliche-liebe-4/)

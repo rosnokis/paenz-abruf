@@ -123,6 +123,19 @@
   "quelle": "https://in-gl.de/event-type/kinder-familie/"
  },
  {
+  "name": "Puppentheater: Jonas und die Weihnachtsuhr",
+  "startDate": "2026-12-12T16:00+1:00",
+  "endDate": "2026-12-13T00:50+1:00",
+  "location": {
+   "name": "Theater im Puppenpavillon",
+   "address": "Kaule 21, Bergisch Gladbach"
+  },
+  "url": "https://in-gl.de/events/puppentheater-jonas-und-die-weihnachtsuhr/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://in-gl.de/event-type/kinder-familie/"
+ },
+ {
   "name": "Eintrittsfreier Museums-Tag für Alle!",
   "startDate": "2026-12-4T11:00+1:00",
   "endDate": "2026-12-4T18:00+1:00",

@@ -45,15 +45,6 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
-  "name": "Kinder singen hier & jetzt",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/kinder-singen-hier-jetzt-1/2026-11-28",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
   "name": "KinderHausMusik: Singen im Advent",
   "location": {
    "name": "Köln"
@@ -83,9 +74,9 @@
  {
   "name": "„Das Schäfchen und der Stern\"",
   "location": {
-   "name": "Pulheim"
+   "name": "Frechen"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern-1/2026-11-28",
+  "url": "https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern-2/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
@@ -113,6 +104,15 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-10",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "„Der König verschenkt was\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },

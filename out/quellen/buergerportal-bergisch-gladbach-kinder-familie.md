@@ -51,6 +51,7 @@ Boule-Platz im Buchmühlenpark
 Buchhandlung Funk
 Buchmühle Eventlocation
 BÜGGEL, Bergisch unverpackt
+Bühne auf dem Weihnachtsmarkt
 Bürgerhaus Bergischer Löwe
 Bürgerhaus Herzogenhof
 Bürgerhaus Kürten
@@ -540,6 +541,7 @@ Evangelische Andreaskirche und Kath. Bildungswerk
 Evangelische Begegnungsstätte
 ★ evangelische Elterninitiative Heilsbrunner Hosenmätze
 Evangelische Gemeinde Refrath
+Evangelische Kantorei Bergisch Gladbach, quirlsingers, Kirchenchor Brück-Merheim, DonnaTöne
 Evangelische Kantoreien Stadtmitte und Hand
 Evangelische Kirche Bergisch Gladbach
 Evangelische Kirche Herkenrath
@@ -982,3 +984,22 @@ Unter folgendem Link läuft die Anmeldung für das Turnen: [https://www.ts79.de/
 [TS 79](https://in-gl.de/event-location/ts-79/)
 [Langemarckweg 24, Bergisch Gladbach](https://in-gl.de/event-location/ts-79/)
 ★ [Kalender](https://in-gl.de/export-events/384923_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Nikolaus-Turnen+und+Parkour&dates=20261206T090000Z/20261206T114500Z&ctz=Europe/Berlin&details=Nikolaus-Turnen+und+Parkour&location=TS+79Langemarckweg+24%2C+Bergisch+Gladbach)
+★ Theater im Puppenpavillon Kaule 21, Bergisch Gladbach
+★ 12 Dez 15:00 Puppentheater: Jonas und die Weihnachtsuhr
+Weitere Vorstellungen: Sa. 19.12.2026 | 15 UhrDo. 24.12.2026 | 11 Uhr
+★ Eine poetische Inszenierung mit Tischfiguren nach der alten Nikolauslegende "Der unschuldige Diener". Darin geht
+Weitere Vorstellungen:
+Sa. 19.12.2026 | 15 Uhr
+Do. 24.12.2026 | 11 Uhr
+★ Eine poetische Inszenierung mit Tischfiguren nach der alten Nikolauslegende “Der unschuldige Diener”.
+Darin geht es um den kleinen Jonas, der bei einem reichen Herrn als Diener arbeitet. Damit ist Jonas sehr glücklich, denn der Reiche ist ein guter und freundlicher Mann: Die Arbeit ist nicht zu schwer, und Jonas darf sogar seinen kleinen Hund mit im Haus wohnen lassen. Doch eines Tages geschieht etwas Sonderbares: Die wertvolle Uhr, die der reiche Herr eben erst von einem Händler gekauft hat, ist plötzlich spurlos verschwunden. Ein Dieb? Ein Einbrecher? Außer Jonas war doch niemand im Haus! Also fällt der Verdacht auf den unschuldigen Diener. Und der muss seine Koffer packen und zusammen mit s …
+★ Das Stück eignet sich für Kinder ab drei Jahre; jüngere Kinder können die Vorstellungen nicht besuchen.
+★ Der Eintritt beträgt 9,00 € für Kinder und 11,00 € für Erwachsene. Kartenreservierungen sind erforderlich und erst nach Bestätigung gültig.
+Tel. 0172 / 245 67 69 oder per E-Mail unter [E-Mail].
+★ Den Spielplan 2026/2027 des Theaters im Puppenpavillon können Sie unter [www.theater-im-puppenpavillon.de/](https://www.theater-im-puppenpavillon.de/) herunterladen.
+12. Dezember 2026 15:00 (GMT+00:00)
+★ [Ort](https://in-gl.de/event-location/theater-im-puppenpavillon/)
+★ [Theater im Puppenpavillon](https://in-gl.de/event-location/theater-im-puppenpavillon/)
+★ [Kaule 21, Bergisch Gladbach](https://in-gl.de/event-location/theater-im-puppenpavillon/)
+★ [Theater im Puppenpavillon](https://in-gl.de/event-organizer/theater-im-puppenpavillon/)
+★ [Kalender](https://in-gl.de/export-events/385484_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Puppentheater%3A++Jonas+und+die+Weihnachtsuhr&dates=20261212T150000Z/20261212T235000Z&ctz=UTC&details=Puppentheater%3A++Jonas+und+die+Weihnachtsuhr&location=Theater+im+PuppenpavillonKaule+21%2C+Bergisch+Gladbach)

@@ -10,12 +10,12 @@ Kinoprogramm
 ★ [→ Zum Kinderprogramm](https://www.cinenova.de/kinderprogramm/)
 Kommende
 Filmstarts
-AUF DER SUCHE NACH DER WEIHNACHTSWERKSTATT – 26.11.26
-FROM INSIDE OUT – 26.11.26
 ZUSAMMEN IST MAN WENIGER GETRENNT – 03.12.26
 YOU CAN SEE EVERYTHING – 03.12.26
 PAPAYAS GROSSE REISE – 03.12.26
 NO GOOD MEN – 10.12.26
+WIR, DAS ORCHESTER – 17.12.26
+NUR GETRÄUMT – 17.12.26
 Unsere
 Besonderheiten
 [SURF & OUTDOORFILME](https://www.cinenova.de/surf-outdoor-filme/)
