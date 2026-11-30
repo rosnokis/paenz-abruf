@@ -67,26 +67,16 @@ Bürgerzentrum Engelshof e. V.
 
 ## Quelle: https://www.koelner-philharmonie.de/en/events?tags=26
 Concerts
-Sun
-29.11.2026
-1. Advent
-11:00
-[6-10 years](https://www.koelner-philharmonie.de/en/events?tags=58)
-[Christmas](https://www.koelner-philharmonie.de/en/events?tags=52)
-[Family](https://www.koelner-philharmonie.de/en/events?tags=26)
-[»Jauchzet, frohlocket!«](https://www.koelner-philharmonie.de/en/events/jauchzet-frohlocket/9205)
-★ Familienkonzert
-[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=7896&language=en)
-14:00
-[»Jauchzet, frohlocket!«](https://www.koelner-philharmonie.de/en/events/jauchzet-frohlocket/9206)
-[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=7899&language=en)
 Tue
 01.12.2026
+11:00
 [0-2 years](https://www.koelner-philharmonie.de/en/events?tags=46)
+[Family](https://www.koelner-philharmonie.de/en/events?tags=26)
 [Im Veedel](https://www.koelner-philharmonie.de/en/events?tags=29)
 COMEDIA Theater
 ★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9530)
 »Funkelzeit«
+14:00
 ★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9531)
 Wed
 02.12.2026
@@ -101,11 +91,24 @@ Fri
 Bürgerzentrum Nippes – Altenberger Hof
 ★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9534)
 ★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9535)
+Sun
 13.12.2026
 3. Advent
+[6-10 years](https://www.koelner-philharmonie.de/en/events?tags=58)
+[Christmas](https://www.koelner-philharmonie.de/en/events?tags=52)
 ★ [Das Geheimnis der Weihnachtswichtel – Familienkonzert](https://www.koelner-philharmonie.de/en/events/das-geheimnis-der-weihnachtswichtel-familienkonzert/9372)
 Gürzenich-Orchester Köln
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=260&event=26343&language=en)
 [#comecloser](https://www.koelner-philharmonie.de/en/events?tags=38)
 ★ [Das Geheimnis der Weihnachtswichtel – Familienkonzert](https://www.koelner-philharmonie.de/en/events/das-geheimnis-der-weihnachtswichtel-familienkonzert/9432)
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=260&event=26350&language=en)
+24.12.2026
+Heiligabend
+15:00
+[#festive](https://www.koelner-philharmonie.de/en/events?tags=55)
+[Wir warten aufs Christkind](https://www.koelner-philharmonie.de/en/events/wir-warten-aufs-christkind/9402)
+[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8055&language=en)
+27.12.2026
+[Three Wishes for Cinderella](https://www.koelner-philharmonie.de/en/events/three-wishes-for-cinderella/9190)
+The original film with live orchestra
+[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=7793&language=en)

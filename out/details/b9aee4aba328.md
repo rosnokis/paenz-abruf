@@ -1,5 +1,5 @@
 URL: https://eventfrog.de/de/p/kinderveranstaltungen/puppentheater/warten-auf-das-christkind-kindertheater-zauberfloeckchen-koeln-7512532382420854205.html
-ABGERUFEN: 2026-11-29T04:36
+ABGERUFEN: 2026-11-30T02:18
 VON: tickets.yml
 
 Quellenangabe: (C) Annette Völckner

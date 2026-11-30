@@ -49,33 +49,33 @@ bis 50 €
 ab 200 €
 ★ Kinder-Events in Köln
 Link kopiert!
-1 - 40 von 87
+1 - 40 von 85
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Dein Kartenauschnitt wurde verändert. Aktualisiere für neue Ergebnisse
-★ [Familienkonzert »Jauchzet, frohlocket!« mit Bachs Weihnachtsoratorium](https://www.mvp.de/koeln/veranstaltungen/familienkonzert-jauchzet-frohlocket-mit-bachs-weihnachtsoratorium/)
+★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 ★ Kinderfreundliches Event
-Kölner Philharmonie, KÖLN
-★ Sonntag, 29. November 2026 und Sonntag, 29. November 2026 - Kölner Philharmonie - Familienkonzert »Jauchzet, frohlocket!« mit Bachs Weihnachtsoratorium -...
-29.11.2026
-(heute)
+★ Kinderoper, KÖLN
+★ Dienstag, 1. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
+01.12.26 - 02.01.27
+(morgen)
 ab
-18 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/familienkonzert-jauchzet-frohlocket-mit-bachs-weihnachtsoratorium/)
-[Große Musik für kleine Ohren - Das Schäfchen und der Stern - Kulturkirche Brüggen](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/grosse-musik-fuer-kleine-ohren-das-schaefchen-und-der-stern-kerpen/)
-Kulturkirche Brüggen, KERPEN
-Sonntag, 29. November 2026 - Kulturkirche Brüggen - KERPEN - Große Musik für kleine Ohren - Das Schäfchen und der Stern
-7,30 €
-[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/grosse-musik-fuer-kleine-ohren-das-schaefchen-und-der-stern-kerpen/)
-[Tickets kaufen](https://www.eventim.de/noapp/event/21939570/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+26,50 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
+★ [PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre - Comedia - Roter Saal](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-funkelzeit-fuer-comedia-roter-saal/)
+Comedia - Roter Saal, KÖLN
+★ Dienstag, 1. Dezember 2026 und Dienstag, 1. Dezember 2026 - Comedia - Roter Saal - KÖLN - PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre
+01.12.2026
+4 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-funkelzeit-fuer-comedia-roter-saal/)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-11-30&checkout=2026-12-04&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-01&checkout=2026-12-05&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
 Deine Reisedaten:
-30.11. bis 04.12.26
+01.12. bis 05.12.26
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-11-30&checkout=2026-12-04&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-01&checkout=2026-12-05&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
@@ -86,25 +86,9 @@ Anzeigen finanzieren dieses Portal.
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
 ★ Puppenspiele der Stadt Köln, KÖLN
 ★ bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech zom Chressfess | Puppenspiele...
-29.11. bis 20.12.26
+02.12. bis 20.12.26
 17,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
-★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
-★ Kinderoper, KÖLN
-★ Dienstag, 1. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
-01.12.26 - 02.01.27
-26,50 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
-★ [PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre - Comedia - Roter Saal](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-funkelzeit-fuer-comedia-roter-saal/)
-Comedia - Roter Saal, KÖLN
-★ Dienstag, 1. Dezember 2026 und Dienstag, 1. Dezember 2026 - Comedia - Roter Saal - KÖLN - PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre
-01.12.2026
-4 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-funkelzeit-fuer-comedia-roter-saal/)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre - Bürgerzentrum Ehrenfeld (Büze)](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-buergerzentrum-ehrenfeld-bueze/)
 Bürgerzentrum Ehrenfeld (Büze), KÖLN
 ★ Mittwoch, 2. Dezember 2026 - Bürgerzentrum Ehrenfeld (Büze) - KÖLN - PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre
@@ -118,6 +102,10 @@ Bürgerzentrum Chorweiler, KÖLN
 3 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-funkelzeit-buergerzentrum-chorweiler/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/22057657/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre - Bürgerzentrum Nippes- Altenberger Hof](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-buergerzentrum-nippes-altenberger-hof/)
 Bürgerzentrum Nippes- Altenberger Hof, KÖLN
 ★ Freitag, 4. Dezember 2026 und Freitag, 4. Dezember 2026 - Bürgerzentrum Nippes- Altenberger Hof - KÖLN - PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre
@@ -176,6 +164,7 @@ Sonntag, 13. Dezember 2026 - Bürgerhaus Bergischer Löwe - BERGISCH GLADBACH - 
 [zur Veranstaltung](https://www.mvp.de/bergisch-gladbach/veranstaltungen/ingo-siegner-der-kleine-drache-kokosnuss-bergisch-gladbach/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21377458/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 [Das Geheimnis der Weihnachtswichtel](https://www.mvp.de/koeln/veranstaltungen/das-geheimnis-der-weihnachtswichtel-koelner-philharmonie/)
+Kölner Philharmonie, KÖLN
 ★ Sonntag, 13. Dezember 2026 und Sonntag, 13. Dezember 2026 - Kölner Philharmonie - Das Geheimnis der Weihnachtswichtel - Für alle - Familienkonzerte | Gürzenich Orchester
 25 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/das-geheimnis-der-weihnachtswichtel-koelner-philharmonie/)
@@ -306,6 +295,17 @@ Bürgerhaus Kalk, KÖLN
 ★ Samstag, 13. Februar 2027 - Bürgerhaus Kalk - KÖLN - PhilharmonieVeedel: Pänz »So bin ich« - für Kinder ab 2 Jahren
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren-buergerhaus-kalk/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/22319366/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[GALILEO KIDS - Live on Tour - KÖLN](https://www.mvp.de/koeln/veranstaltungen/galileo-kids-live-on-tour-koeln/)
+★ Kinderfreundliches Event, Open-Air / Erlebnisshow, Theater, Musical, Bühne & Comedy
+Carlswerk Victoria, KÖLN
+Sonntag, 14. Februar 2027 - Carlswerk Victoria - KÖLN - GALILEO KIDS - Live on Tour
+14.02.2027
+41,55 €
+[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/galileo-kids-live-on-tour-koeln/)
+[Tickets kaufen](https://www.eventim.de/noapp/event/22164700/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+★ [PhilharmonieVeedel: Pänz »So bin ich« - für Kinder ab 2 Jahren - Comedia - Roter Saal](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren/)
+★ Sonntag, 14. Februar 2027 und Sonntag, 14. Februar 2027 - Comedia - Roter Saal - KÖLN - PhilharmonieVeedel: Pänz »So bin ich« - für Kinder ab 2 Jahren
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren/)
 Karte schließen
 vorherige Seite
 Suchen während ich die Karte bewege

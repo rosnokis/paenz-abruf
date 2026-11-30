@@ -1,5 +1,5 @@
 URL: https://www.mvp.de/nordrhein-westfalen/veranstaltungen/planschemaloeoers-kinderweihnachtsplansch-kulturkirche-koeln-koeln-nippes/
-ABGERUFEN: 2026-11-29T04:36
+ABGERUFEN: 2026-11-30T02:18
 VON: tickets.yml
 
 [Urlaub & Freizeit in Deutschland Urlaub & Freizeit](https://www.mvp.de/)

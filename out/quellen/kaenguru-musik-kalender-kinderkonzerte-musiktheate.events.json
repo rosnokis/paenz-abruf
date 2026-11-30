@@ -58,15 +58,6 @@
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/alles-brahms/2026-11-29",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Alles Brahms\"",
-  "location": {
-   "name": "Bonn"
-  },
   "url": "https://www.kaenguru-online.de/kalender/musik/alles-brahms/2026-11-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
@@ -117,6 +108,24 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
+  "name": "„Der Nussknacker\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-12",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "„Der Nussknacker\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-13",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
   "name": "„Die chinesische Nachtigall\"",
   "location": {
    "name": "Hürth"
@@ -131,15 +140,6 @@
    "name": "Hürth"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/die-chinesische-nachtigall-3/2026-12-06",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Jauchzet, frohlocket\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/jauchzet-frohlocket-1/2026-11-29",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },

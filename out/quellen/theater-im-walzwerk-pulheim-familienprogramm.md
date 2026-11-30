@@ -8,20 +8,12 @@
 Alle Termine
 Monat wählen — oder alle Termine auf einen Blick
 Keine passenden Termine gefunden. Bitte einen anderen Suchbegriff versuchen.
-November 2026
-★ [AUSVERKAUFT](https://www.eventbrite.de/e/eintritt-frei-kinder-impro-show-mit-den-taubenhauchern-tickets-1984487222704)
-So.
-Nov.
-29
-15:00
-★ [EINTRITT FREI – Kinder Impro Show mit den Taubenhauchern](https://www.eventbrite.de/e/eintritt-frei-kinder-impro-show-mit-den-taubenhauchern-tickets-1984487222704)
-EINTRITT FREI – kostenlose Platzreservierung über Eventbrite. Alle Plätze sind weg. Es gibt keine Tageskasse!EINTRITT…
-★ [Ausverkauft](https://www.eventbrite.de/e/eintritt-frei-kinder-impro-show-mit-den-taubenhauchern-tickets-1984487222704)
 Dezember 2026
 ★ [AUSVERKAUFT](https://www.eventbrite.de/e/familienkonzert-rubin-quartett-das-schafchen-und-der-stern-tickets-1992568346563)
 Sa.
 Dez.
 05
+15:00
 ★ [Familienkonzert – Rubin Quartett -Das Schäfchen und der Stern](https://www.eventbrite.de/e/familienkonzert-rubin-quartett-das-schafchen-und-der-stern-tickets-1992568346563)
 musikalische Geschichte v. Wolfgang A. Mozart, Smetana, Humperdinck und Bartók, Kindgerecht mit dem Rubin QuartettDas…
 ★ [Ausverkauft](https://www.eventbrite.de/e/familienkonzert-rubin-quartett-das-schafchen-und-der-stern-tickets-1992568346563)
@@ -32,6 +24,7 @@ Mi.
 Eine kleine Geschichte zur Weihnachtszeit! Neu im Programm des Seifenblasen-Figurentheaters.Der kleine Hund Tobi ist…
 ★ [Tickets](https://www.eventbrite.de/e/1100-familien-weihnachtsspecial-tobis-kleines-weihnachtswunder-tickets-2002282891027)
 Januar 2027
+So.
 Jan.
 17
 [Ein Koffer voll Dornröschen](https://www.eventbrite.de/e/ein-koffer-voll-dornroschen-tickets-2003790796212)

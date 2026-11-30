@@ -1,36 +1,6 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Nov 28 to Nov 29](https://www.bumannundsohn.de/programm/2026/11/28/touch)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[PARTY w/ TOUCH](https://www.bumannundsohn.de/programm/2026/11/28/touch)
-Sat, Nov 28, 2026
-10:00 PM
-22:00
-Sun, Nov 29, 2026
-5:00 AM
-05:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20w%2F%20TOUCH&dates=20261128T210000Z/20261129T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/28/touch?format=ical)
-SAMSTAG / 28.11.26 / 23:00 - 05:00
-DJs: TOUCH
-MUSIC: HOUSE x DISCO
-FREE ENTRY
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/28/touch)
-★ [Nov 29 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
-★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
-★ [VORLESENACHMITTAG FÜR KINDER](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
-Sunday, November 29, 2026
-2:45 PM
-4:00 PM
-14:45
-16:00
-★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=VORLESENACHMITTAG%20F%C3%9CR%20KINDER&dates=20261129T134500Z/20261129T150000Z)
-★ [ICS](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna?format=ical)
-SONNTAG / 29.11.26 / 14:45 - 16:00
-★ VORLESENACHMITTAG MIT ANNA
-★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/vorlesenachmittag-mit-anna-fur-kinder-familien)
-★ [View Event →](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
 [Dec 1 5:00 PM 17:00](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
 [Sport](https://www.bumannundsohn.de/programm?category=Sport)
 [Kiel - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
@@ -65,6 +35,8 @@ Power Point Dating by Rausgegangen
 [Dec 2 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
 [Concert: COILGUNS](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
 Wednesday, December 2, 2026
+10:00 PM
+22:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20COILGUNS&dates=20261202T180000Z/20261202T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/02/coliguns?format=ical)
 MITTWOCH / 02.12.26 / 19:00 - 22:00
@@ -86,14 +58,18 @@ Auch ohne Reservierung dürft ihr mitspielen.
 Eintritt ist frei.
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
 [Dec 4 to Dec 5](https://www.bumannundsohn.de/programm/2026/12/04/crush)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // CRUSH](https://www.bumannundsohn.de/programm/2026/12/04/crush)
 Fri, Dec 4, 2026
 Sat, Dec 5, 2026
+5:00 AM
+05:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20CRUSH&dates=20261204T210000Z/20261205T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/04/crush?format=ical)
 FREITAG / 04.12.26 / 22:00 - 05:00
 CRUSH
 MUSIC: HIPHOP x RnB x CLASSICS
+FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/04/crush)
 [Dec 5 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
@@ -131,6 +107,7 @@ Boogie Nights
 MUSIC: HOUSE
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
 ★ [Dec 6 2:30 PM 14:30](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
+★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
 ★ [DER NIKOLAUS KOMMT](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
 Sunday, December 6, 2026
 2:30 PM
@@ -224,6 +201,10 @@ DJ: LEON HAGEN
 [Dec 13 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
 ★ [ZAUBEREI & CLOWNERIE FÜR KINDER](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
 Sunday, December 13, 2026
+2:45 PM
+4:00 PM
+14:45
+16:00
 ★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=ZAUBEREI%20%26amp%3B%20CLOWNERIE%20F%C3%9CR%20KINDER&dates=20261213T134500Z/20261213T150000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco?format=ical)
 SONNTAG / 13.12.26 / 14:45 - 16:00
@@ -337,6 +318,25 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+★ [Nov 29 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
+★ [VORLESENACHMITTAG FÜR KINDER](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
+Sunday, November 29, 2026
+★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=VORLESENACHMITTAG%20F%C3%9CR%20KINDER&dates=20261129T134500Z/20261129T150000Z)
+★ [ICS](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna?format=ical)
+SONNTAG / 29.11.26 / 14:45 - 16:00
+★ VORLESENACHMITTAG MIT ANNA
+★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/vorlesenachmittag-mit-anna-fur-kinder-familien)
+★ [View Event →](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
+[Nov 28 to Nov 29](https://www.bumannundsohn.de/programm/2026/11/28/touch)
+[PARTY w/ TOUCH](https://www.bumannundsohn.de/programm/2026/11/28/touch)
+Sat, Nov 28, 2026
+Sun, Nov 29, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20w%2F%20TOUCH&dates=20261128T210000Z/20261129T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/11/28/touch?format=ical)
+SAMSTAG / 28.11.26 / 23:00 - 05:00
+DJs: TOUCH
+MUSIC: HOUSE x DISCO
+[View Event →](https://www.bumannundsohn.de/programm/2026/11/28/touch)
 [Nov 28 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg)
 [1. FC Köln - Elversberg](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg)
 Saturday, November 28, 2026
@@ -606,20 +606,3 @@ Fri, Nov 6, 2026
 FREITAG / 06.11.26 / 22:00 - 05:00
 DJ: FINCHI x NORA
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/06/crush)
-[Nov 5 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/11/05/bingo)
-[BINGO](https://www.bumannundsohn.de/programm/2026/11/05/bingo)
-Thursday, November 5, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=BINGO&dates=20261105T173000Z/20261105T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/05/bingo?format=ical)
-DONNERSTAG / 05.11.26 / 18:30 - 22:00
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/bingo-175)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/05/bingo)
-[Nov 4 9:00 PM 21:00](https://www.bumannundsohn.de/programm/2026/11/4/championsleague)
-[Champions League](https://www.bumannundsohn.de/programm/2026/11/4/championsleague)
-Wednesday, November 4, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Champions%20League&dates=20261104T200000Z/20261104T220000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/4/championsleague?format=ical)
-MITTWOCH / 04.11.26 / 21.00 - 23:00
-21:00 - BVB - Betis
-BACKYARD ÖFFNET UM 18:00
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/4/championsleague)

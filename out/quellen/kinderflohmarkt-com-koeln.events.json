@@ -65,6 +65,19 @@
   "quelle": "https://kinderflohmarkt.com/de/koeln/"
  },
  {
+  "name": "Kindersachen Basar &quot;Rund ums Kind&quot;, Gesamtschule-Hennef-West",
+  "startDate": "2027-03-06T12:30:00+01:00",
+  "endDate": "2027-03-06T15:00:00+01:00",
+  "location": {
+   "name": "Gesamtschule-Hennef-West",
+   "address": "Fritz-Jacobi-Straße 10, 53773 Hennef"
+  },
+  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hennef-sieg/gesamtschule-hennef-west-53773-hennef-1001/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://kinderflohmarkt.com/de/koeln/"
+ },
+ {
   "name": "Mein Kinderkram Hilden, Gemeindezentrum an der Friedenskirche Hilden",
   "startDate": "2027-03-13T14:00:00+01:00",
   "endDate": "2027-03-13T17:00:00+01:00",
@@ -86,6 +99,45 @@
    "address": "Hippolytusstraße 49, 53840 Troisdorf"
   },
   "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/troisdorf/familienzentrum-hippolytusgarten-53840-troisdorf-9662/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://kinderflohmarkt.com/de/koeln/"
+ },
+ {
+  "name": "Kindersachen Basar &quot;Rund ums Kind&quot;, Gesamtschule-Hennef-West",
+  "startDate": "2027-06-05T12:30:00+02:00",
+  "endDate": "2027-06-05T15:00:00+02:00",
+  "location": {
+   "name": "Gesamtschule-Hennef-West",
+   "address": "Fritz-Jacobi-Straße 10, 53773 Hennef"
+  },
+  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hennef-sieg/gesamtschule-hennef-west-53773-hennef-1001/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://kinderflohmarkt.com/de/koeln/"
+ },
+ {
+  "name": "Kindersachen Basar &quot;Rund ums Kind&quot;, Gesamtschule-Hennef-West",
+  "startDate": "2027-09-04T12:30:00+02:00",
+  "endDate": "2027-09-04T15:00:00+02:00",
+  "location": {
+   "name": "Gesamtschule-Hennef-West",
+   "address": "Fritz-Jacobi-Straße 10, 53773 Hennef"
+  },
+  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hennef-sieg/gesamtschule-hennef-west-53773-hennef-1001/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://kinderflohmarkt.com/de/koeln/"
+ },
+ {
+  "name": "Kindersachen Basar &quot;Rund ums Kind&quot;, Gesamtschule-Hennef-West",
+  "startDate": "2027-11-20T12:30:00+01:00",
+  "endDate": "2027-11-20T15:00:00+01:00",
+  "location": {
+   "name": "Gesamtschule-Hennef-West",
+   "address": "Fritz-Jacobi-Straße 10, 53773 Hennef"
+  },
+  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hennef-sieg/gesamtschule-hennef-west-53773-hennef-1001/",
   "eventStatus": "EventScheduled",
   "kinder": true,
   "quelle": "https://kinderflohmarkt.com/de/koeln/"

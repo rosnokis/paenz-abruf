@@ -36,6 +36,15 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
+  "name": "Ich werde Vater – bloß kein Stress",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/ich-werde-vater-bloss-kein-stress-4/2026-12-05",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
   "name": "KUNST+KIND: Mit Baby unterwegs ins Museum Schnütgen",
   "location": {
    "name": "Köln"
@@ -51,6 +60,24 @@
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-02",
   "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
+  "name": "Nikolaus Spezial „Kleiner Drache, wünsch dir was\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/nikolaus-spezial-kleiner-drache-wuensch-dir-was/2026-12-05",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
+  "name": "Nikolaus Spezial „Kleiner Drache, wünsch dir was\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/nikolaus-spezial-kleiner-drache-wuensch-dir-was/2026-12-06",
+  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
@@ -90,20 +117,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "„BlubberBlasen SeifenZauber\"",
+  "name": "Spuren und Farben",
   "location": {
-   "name": "Köln"
+   "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-11-29",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
-  "name": "„Das kleine Zottel Mottel feiert Weihnachten\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-11-29",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/spuren-und-farben/2026-12-05",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
@@ -126,11 +144,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "„Kleiner Drache, wünsch dir was\"",
+  "name": "„Kalophonios Clown\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-11-29",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kalophonios-clown/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
@@ -144,29 +162,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "„Moby Dünn\"",
+  "name": "„Paw Patrol“",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-11-29",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
-  "name": "„Remmidemmi unter Baum Nr. 5\"",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/remmidemmi-unter-baum-nr-5-4/2026-11-29",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
-  "name": "„Zu Besuch in meinem Buch\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/zu-besuch-in-meinem-buch-1/2026-11-29",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/paw-patrol/2026-12-05",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },

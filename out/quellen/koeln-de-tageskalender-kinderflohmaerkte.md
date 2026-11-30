@@ -6,16 +6,13 @@ Foto: IMAGO / Eibner
 ★ Kindersachen sind teuer – und Kinder wachsen schnell! Wie gut, dass es Kinderflohmärkte gibt. Hier bekommt ihr günstig gebrauchte Kleidung, Schuhe und Spielsachen sowie die benötigte Ausstattung für Babys und Kleinkinder. Das spart bares Geld – und entlastet die Umwelt.
 ★ Deine KiTa, deine Schule oder deine Kirchengemeinde veranstaltet auch einen Kinderflohmarkt? Dann schreib uns über das Formular und wir nehmen den Flohmarkt gerne in unsere Übersicht auf.
 ★ Die Kinderflohmärkte und Familienflohmärkte in Köln und Umgebung:
-29. November 2026
-11:00
-★ [Kinderflohmarkt in Ehrenfeld](https://www.koeln.de/event/kinderflohmarkt-von-tante-astrid-e-v/2026-11-29/)
-[Adventsmarkt und Spielzeugmarkt in Raderthal](https://www.koeln.de/event/adventsmarkt-und-spielzeugmarkt-in-raderthal/)
-★ [Spiele- und Geschenkeflohmarkt in Raderthal](https://www.koeln.de/event/spiele-und-geschenkeflohmarkt-in-raderthal/)
 6. Dezember 2026
+11:00
 ★ [Kinderflohmarkt in Ehrenfeld](https://www.koeln.de/event/kinderflohmarkt-von-tante-astrid-e-v/2026-12-06/)
 13. Dezember 2026
 ★ [Kinderflohmarkt in Ehrenfeld](https://www.koeln.de/event/kinderflohmarkt-von-tante-astrid-e-v/2026-12-13/)
 ★ Ich kenne noch einen Kinderflohmarkt:
+Phone
 Dieses Feld dient zur Validierung und sollte nicht verändert werden.
 Name (erforderlich)
 Name

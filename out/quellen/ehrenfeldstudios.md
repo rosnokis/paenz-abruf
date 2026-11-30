@@ -2,11 +2,6 @@
 
 ## Quelle: https://www.ehrenfeldstudios.de
 [Hier findet ihr unser aktuelles Programm im PDF Format](https://www.ehrenfeldstudios.de/wp-content/uploads/2026/07/Broschuere_efs_SeptDez_26_DRUCK.pdf)
-[Into it | performing:group & Marie-Lena Kaiser](https://www.ehrenfeldstudios.de/into-it-performing-group/)
-★ Für alle ab 11 Jahren
-Fr, 27.11.2026 | 11 Uhr (Schulvorstellung)
-Sa, 28.11.2026 | 16 Uhr
-[mehr lesen](https://www.ehrenfeldstudios.de/into-it-performing-group/)
 [The Ageing Body – das Fest! | Performance Labor mit Silke Z. & Caroline Simon](https://www.ehrenfeldstudios.de/the-ageing-body-das-fest-performance-labor-mit-silke-z-caroline-simon/)
 Mo, 30.11.2026 – Fr, 04.12.2026 | 10 – 15 Uhr
 [mehr lesen](https://www.ehrenfeldstudios.de/the-ageing-body-das-fest-performance-labor-mit-silke-z-caroline-simon/)
@@ -20,7 +15,7 @@ Sa, 05.12.2026 | 20 Uhr
 [MIT UNS! ZWEI | Silke Z.](https://www.ehrenfeldstudios.de/mit-uns-zwei-silke-z/)
 So, 06.12.2026 | 18 Uhr (KÖLN PREMIERE)
 [mehr lesen](https://www.ehrenfeldstudios.de/mit-uns-zwei-silke-z/)
-[dernière! | von Caroline Simon](https://www.ehrenfeldstudios.de/derniere-von-caroline-simon/)
+[dernière | von Caroline Simon](https://www.ehrenfeldstudios.de/derniere-von-caroline-simon/)
 Fr, 11.12.2026 | 20 Uhr (in deutscher Sprache)
 Sa, 12.12.2026 | 20 Uhr (in englischer Sprache)
 [mehr lesen](https://www.ehrenfeldstudios.de/derniere-von-caroline-simon/)

@@ -3,9 +3,13 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
+[16 Weihnachtsmärkte in den Kölner Veedeln, die einen Besuch wert sind](https://verliebtinkoeln.com/weihnachtsmaerkte-koeln-veedel-2026/)
+Nicht nur rund um den Dom, auf dem Neumarkt oder am Heumarkt gibt es in Köln Weihnachtsmärkte. Auch in den Veedeln finden in der Adventszeit zahlreiche kleinere Märkte statt. Manche öffnen mehrere Wochen, andere nur für ein Wochenende. Viele dieser Veranstaltungen werden…
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 29.11.2026 • 3 Min. Lesedauer
+[Kölsche Sudoku am Sonntag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-sonntag-hier-kostenlos-am-handy-oder-computer-spielen/)
+29.11.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Stadt Köln weitet Feuerwerksverbote an Silvester aus](https://verliebtinkoeln.com/silvester-koeln-feuerwerksverbot-2026/)
-Auf der Hohenzollernbrücke, an der Deutzer Rheinpromenade und in Teilen der Altstadt dürfen in der Silvesternacht weder Raketen noch Böller mitgebracht oder gezündet werden. Die Stadt Köln weitet ihre Feuerwerksverbote zum Jahreswechsel 2026/2027 aus. Die neue Regel gilt vom 31. Dezember 2026…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 27.11.2026 • 3 Min. Lesedauer
+27.11.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
 ★ [„Stage för Pänz“ in Köln: Elf Tanzgruppen auf der Bühne, 22.222 Euro für KölleAlarm](https://verliebtinkoeln.com/stage-foer-paenz-in-koeln-elf-tanzgruppen-auf-der-buehne-22-222-euro-fuer-koellealarm/)
 27.11.2026 • [Karneval in Köln](https://verliebtinkoeln.com/category/karneval-in-koeln/), [Köln](https://verliebtinkoeln.com/category/koeln/)
 [8 Adventstraditionen aus den Kölner Veedeln, die Nachbarn zusammenbringen](https://verliebtinkoeln.com/koelner-adventstraditionen/)
@@ -13,17 +17,13 @@ Auf der Hohenzollernbrücke, an der Deutzer Rheinpromenade und in Teilen der Alt
 [„Brod der en Ääz!“ – Verstehst du diese 7 kölschen Redensarten? Mach den Test!](https://verliebtinkoeln.com/koelsche-redensarten-quiz/)
 27.11.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/)
 [11 KVB-Baustellen in Köln: Hier fahren 2027 Busse statt Bahnen](https://verliebtinkoeln.com/kvb-baustellen-koeln-2027/)
-27.11.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-[Das Köln-Rätsel: Welche kölschen Wörter gehören zusammen?](https://verliebtinkoeln.com/koeln-raetsel-koeln-hoch-vier/)
-26.11.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-[Adventsverkehr in Köln: Stadt setzt kostenlose Shuttle-Busse ein](https://verliebtinkoeln.com/adventsverkehr-koeln-deutzer-bruecke-b55a/)
-25.11.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-★ Elf Kinder- und Jugendtanzgruppen haben vergangenes bei „Stage för Pänz“ in den Kölner Sartory-Sälen ihr Können gezeigt. Bei der zweiten Ausgabe des Vorstelltags nahm KölleAlarm…
-[Karneval in Köln](https://verliebtinkoeln.com/category/karneval-in-koeln/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 27.11.2026 • 2 Min. Lesedauer
-Seit Januar bauen elf Ehrenamtliche in Chorweiler an einer Weihnachtskrippe. Am ersten Advent zeigen sie die Figuren zum ersten Mal. In den nächsten Jahren sollen…
-[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 27.11.2026 • 3 Min. Lesedauer
+Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder direkt auf…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 29.11.2026 • 3, 3 Min. Lesedauer
+Auf der Hohenzollernbrücke, an der Deutzer Rheinpromenade und in Teilen der Altstadt dürfen in der Silvesternacht weder Raketen noch Böller mitgebracht oder gezündet werden. Die…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 27.11.2026 • 3 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
 Seit Januar bauen elf Ehrenamtliche in Chorweiler an einer Weihnachtskrippe. Am ersten Advent zeigen sie die Figuren zum ersten Mal. In den nächsten…
+[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 27.11.2026 • 3 Min. Lesedauer
 [Rückblick: Über den Ursprung des Veedel-Lieds 1973](https://verliebtinkoeln.com/en-unserem-veedel-blaeck-foeoess/)
 En unserem Veedel: Das Veedel-Lied der Bläck Fööss ist fast 50 Jahre alt – und dennoch aktueller denn je. Zuletzt hat die Corona-Krise…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 24.11.2026 • 2 Min. Lesedauer
@@ -46,6 +46,7 @@ Die kölsche Sprache ist weit mehr als nur ein Dialekt – sie ist Ausdruck eine
 Wenn die Tage kälter werden, kommt auch wieder die Zeit der Frostbeulen. Kalte Füße, kalte Ohren, kalte Hände, sprich: Mir ist kalt. Doch…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 28.10.2026 • 2 Min. Lesedauer
 [Ausflugstipps Köln](https://stage.verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/)
+Nicht nur rund um den Dom, auf dem Neumarkt oder am Heumarkt gibt es in Köln Weihnachtsmärkte. Auch in den Veedeln finden in…
 [Neuer Weihnachtsmarkt im Mediapark kommt laut Umfrage sehr unterschiedlich an](https://verliebtinkoeln.com/weihnachtsmarkt-mediapark-koeln-stimmen/)
 Seit dem 19. November gibt es in Köln einen neuen Weihnachtsmarkt. Auf dem Platz vor dem KölnTower findet zum ersten Mal „Santas Weihnachtsmarkt“…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 25.11.2026 • 3 Min. Lesedauer
@@ -55,18 +56,14 @@ Seit dem 19. November gibt es in Köln einen neuen Weihnachtsmarkt. Auf dem Plat
 [Kölner Weihnachtsmärkte 2026: Programm und Termine](https://verliebtinkoeln.com/programm-auf-koelner-weihnachtsmaerkten-alle-termine-im-ueberblick/)
 Finder auf dem Handy speichern So habt ihr das Weihnachtsmarkt-Programm schnell wieder zur Hand: Speichert diese Seite als Symbol auf eurem Handy. iPhone…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 23.11.2026 • 2 Min. Lesedauer
-★ [Der Gertrudenhof bei Köln ist jetzt ein Weihnachtspark für Familien](https://verliebtinkoeln.com/weihnachtspark-gertrudenhof-huerth/)
-★ Eine beleuchtete Weihnachtspyramide, ein Streichelzoo und eine Scheune zum Toben: Der Erlebnisbauernhof Gertrudenhof in Hürth hat seinen Familien-Weihnachtspark geöffnet. Vom 19. November 2026…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 22.11.2026 • 2 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
+[Das Köln-Rätsel: Welche kölschen Wörter gehören zusammen?](https://verliebtinkoeln.com/koeln-raetsel-koeln-hoch-vier/)
 ★ Was haben der Dom, Groß St. Martin, St. Gereon und St. Kunibert gemeinsam? Es sind vier Kölner Kirchen. Genau solche Verbindungen suchst du…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 26.11.2026 • 2 Min. Lesedauer
 [Kölsche Sudoku am Mittwoch: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-mittwoch-hier-kostenlos-am-handy-oder-computer-spielen/)
 Willkommen beim kölschen Sudoku am Mittwoch und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 25.11.2026 • 2, 2, 2 Min. Lesedauer
-[Wie gut kennst du das Köln zur Römerzeit? Mach den Test](https://verliebtinkoeln.com/koeln-zur-roemerzeit/)
-Wenn man durch die Straßen der Kölner Altstadt läuft, ahnt man manchmal gar nicht, wie viel Geschichte unter den eigenen Füßen liegt. Denn…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 24.11.2026 • 2 Min. Lesedauer
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/)
 [1. FC Köln nach dem 1:1 beim FC Bayern: Was gegen Elversberg jetzt zählt](https://verliebtinkoeln.com/1-fc-koeln-bayern-elversberg-dreierkette/)
 Mikey Moore schießt sein erstes Tor für den 1. FC Köln, der FC nimmt beim FC Bayern einen Punkt mit. Nach dem 1:1…

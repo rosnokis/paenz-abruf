@@ -40,7 +40,6 @@ Exkursion
 Film
 Führung
 Gespräch
-Konzert
 Kurator*innenführung
 Kurs
 Lesung

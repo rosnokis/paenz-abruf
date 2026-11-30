@@ -1,37 +1,18 @@
 # Hochschule für Musik und Tanz Köln – Veranstaltungen (hochschule-fuer-musik-und-tanz-koeln-veranstaltung)
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
-November 2026
-[Herzensangelegenheit](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/23-11-2025-herzensangelegenheit-1/)
-29.11.2026
-11:00
-Uhr
-Konzertsaal Wuppertal
-Wuppertal
-Herzensangelegenheit
-[Trompetenmatinee](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/29-11-2026-trompetenabend/)
-Konzertsaal
-Aachen
-Trompetenmatinee
-[Fagottnachmittag - Fällt leider aus.](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/29-11-2026-fagottnachmittag/)
-15:00
-Kammermusiksaal
-Köln
-Fagottnachmittag
-Fällt leider aus.
-[Jahreskonzert - Erstes Kölner Akkordeon-Orchester 1935 e. V](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/29-11-2026-jahreskonzert-erstes-koelner-akkordeon-orchester-1935-e-v/)
-17:00
-Jahreskonzert - Erstes Kölner Akkordeon-Orchester 1935 e. V
-[Klavierabend - Fällt leider aus.](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/29-11-2026-klavierabend/)
-19:00
-Klavierabend
 Dezember 2026
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/01-12-2026-lunchtime-konzerte-in-st-kunibert/)
 01.12.2026
 13:30
+Uhr
 St. Kunibert
+Köln
 Lunchtime-Konzerte in St. Kunibert
 [Violinenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/01-12-2026-violinenabend/)
+19:00
+Konzertsaal
+Aachen
 Violinenabend
 [Big Band Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/01-12-2026-big-band-konzert/)
 19:30
@@ -39,6 +20,7 @@ Big Band Konzert
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-12-2026-ringvorlesung-kanons-in-der-krise/)
 02.12.2026
 18:00
+Kammermusiksaal
 Ringvorlesung - KANONS IN DER KRISE
 [WDR 3 Campus Jazz](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-12-2026-wdr-3-campus-jazz/)
 20:00
@@ -46,6 +28,8 @@ Loft
 WDR 3 Campus Jazz
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2023-gitarrenabend-1-1-1-1-1-1/)
 03.12.2026
+Konzertsaal Wuppertal
+Wuppertal
 Gitarrenabend
 [Kurtág 100](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-12-2026-kurtag-100/)
 Kurtág 100
@@ -94,6 +78,7 @@ Zwischen den Fronten: Hugo Wolf und die Kunst der Originalität
 ZWEI KLANGWELTEN EINES GEDANKENS
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-12-2026-klavierabend/)
 10.12.2026
+Klavierabend
 [AIX•TENT 2026](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-12-2026-aixtent-2026/)
 AIX•TENT 2026
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-12-2026-klavierabend/)
@@ -103,8 +88,10 @@ Die Zauberflöte - W. A. Mozart
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-12-2026-klavierabend-1/)
 [Cello Matinée](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-cello-matinee/)
 12.12.2026
+11:00
 Cello Matinée
 [Kontrabassabend der Klasse Róbert Grondžel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-kontrabassabend-der-klasse-robert-grondzel/)
+15:00
 Kontrabassabend der Klasse Róbert Grondžel
 [Bodies / Between / Beyond](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-bodies-/-between-/-beyond/)
 Studiotheater ZZT
@@ -253,6 +240,7 @@ Violoncellomatinée
 [STERNSTUNDEN 3](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-01-2027-sternstunden-3/)
 STERNSTUNDEN 3
 [Violaabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-01-2024-violaabend-1-1-1-1-1-1-1/)
+17:00
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-01-2027-gitarrenabend/)
 18.01.2027
 [Mandolinenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/05-02-2024-mandolinenabend-1-1-1-1-2/)

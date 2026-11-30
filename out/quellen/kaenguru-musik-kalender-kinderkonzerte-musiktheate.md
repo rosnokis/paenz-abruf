@@ -6,24 +6,18 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Jauchzet, frohlocket"](https://www.kaenguru-online.de/kalender/musik/jauchzet-frohlocket-1/2026-11-29)
-★ Bachs Weihnachtsoratorium für die ganze Familie – Familienkonzert für Kinder von 6 bis 10 Jahren
-29.11.2026
-11:00 Uhr
-14:00 Uhr
-Philharmonie
-Köln
-[„Alles Brahms"](https://www.kaenguru-online.de/kalender/musik/alles-brahms/2026-11-29)
+[„Alles Brahms"](https://www.kaenguru-online.de/kalender/musik/alles-brahms/2026-11-30)
 ★ Familienkonzert mit Werken von Johannes Brahms für Kinder ab 8 Jahren
+30.11.2026
+11:00 Uhr
 Beethovenhalle Bonn
 Bonn
-[„Alles Brahms"](https://www.kaenguru-online.de/kalender/musik/alles-brahms/2026-11-30)
-30.11.2026
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-01)
 ★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
 01.12.2026
 11:30 Uhr
 ★ Kinderoper Köln
+Köln
 ★ [KinderHausMusik: Singen im Advent](https://www.kaenguru-online.de/kalender/musik/kinderhausmusik-singen-im-advent/2026-12-01)
 ★ Kinder können Musik und Instrumente auf vielfältige Art und Weise kennenlernen
 16:30 Uhr
@@ -76,3 +70,10 @@ Hochschule für Musik und Tanz
 Stadtsaal Frechen
 Frechen
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-11)
+[„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-12)
+★ Kinderkonzert mit Musik aus Tschaikowskis Ballett „Der Nussknacker“ für Grundschulkinder
+12.12.2026
+16:00 Uhr
+Bürgerzentrum Nippes/Altenberger Hof
+[„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-13)
+13.12.2026

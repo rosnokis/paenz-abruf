@@ -4,19 +4,20 @@
 Previous
 Next
 Aktuelle Termine
-29. Nov. 2026
-So.., 08:55 Uhr | [Sonntagskirche im WDR 4](https://www.lutherkirche-nippes.de/termin/kirche-wdr4-261129/)
-WDR4 | Radio
-Dialog | Online
-★ So.., 11:00 Uhr | [Gottesdienst für Kinder](https://www.lutherkirche-nippes.de/termin/kindergottesdienst-2611/)
-Gemeindehaus
-★ Gottesdienst | Gottesdienste für Kinder | Zeit für Kinder
-So.., 11:00 Uhr | [Gottesdienst zum ersten Advent](https://www.lutherkirche-nippes.de/termin/gottesdienst-261129/)
-Lutherkirche Nippes
-Gottesdienst
 30. Nov. 2026
 Mo.., 19:30 Uhr | [Zeit für Stille](https://www.lutherkirche-nippes.de/termin/zeitfuerstille-2611/)
+Gemeindehaus
 Entspannen | Freizeit
+3. Dez. 2026
+Do.., 19:00 Uhr | [Gruppenstart: Zeit für Trauer](https://www.lutherkirche-nippes.de/termin/zeitfuertrauer26/)
+Dialog
+6. Dez. 2026
+So.., 11:00 Uhr | [Gottesdienst](https://www.lutherkirche-nippes.de/termin/gottesdienst-261206/)
+Lutherkirche Nippes
+Gottesdienst
+12. Dez. 2026
+Sa.., 12:00 Uhr | [Weihnachtsmarkt 2026](https://www.lutherkirche-nippes.de/termin/weihnachtsmarkt-26/)
+Fest
 [Alle Termine](https://www.lutherkirche-nippes.de/termine/)
 [Gottes­dienste](https://www.lutherkirche-nippes.de/lutherkirche/gottesdienste/)
 Podcasts unserer Gemeinde
