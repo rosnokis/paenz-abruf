@@ -3,10 +3,6 @@
 # Felder: url (Pflicht), note (frei), bis (letzter Termin, JJJJ-MM-TT; danach wird die Seite nicht mehr geprüft),
 # js: true (Seite braucht JavaScript), seit (Tag der Aufnahme). Pflege per Werkzeug: python -m scraper.pflege
 seiten:
-- url: https://www.koelner-philharmonie.de/en/events/jauchzet-frohlocket/9205
-  note: Familienkonzert Weihnachtsoratorium, So 29.11.
-  bis: '2026-11-29'
-  js: true
 - url: https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9534
   note: PhilharmonieVeedel Baby Funkelzeit, bis 4.12.
   bis: '2026-12-04'
@@ -47,10 +43,6 @@ seiten:
   note: Circus Charles Monroe, 18.12.2026 bis 03.01.2027
   bis: '2027-01-03'
   seit: '2026-11-20'
-- url: https://www.eventbrite.de/e/eintritt-frei-kinder-impro-show-mit-den-taubenhauchern-tickets-1984487222704
-  note: Kinder-Impro-Show Taubenhaucher (Pulheim), 29.11.2026
-  bis: '2026-11-29'
-  seit: '2026-11-21'
 - url: https://www.qultor.de/veranstaltungen/die-schoene-und-das-biest
   note: Die Schöne und das Biest (Metropol Theater), 28.11.–30.12.2026
   bis: '2026-12-30'
@@ -135,3 +127,19 @@ seiten:
   note: Engel und Esel Weihnachtskonzert, 21.12. bis 22.12.
   bis: '2026-12-22'
   seit: '2026-11-29'
+- url: https://in-gl.de/events/nikolaus-turnen-und-parkour/
+  note: Nikolaus-Turnen und Parkour TS 79, 06.12.2026
+  bis: '2026-12-06'
+  seit: '2026-11-30'
+- url: https://www.gut-leidenhausen.de/aktuelles/kreativkurs-malen-auf-holzscheiten-12/
+  note: Kreativkurs Malen auf Holzscheiten Gut Leidenhausen, 11.12.2026
+  bis: '2026-12-11'
+  seit: '2026-11-30'
+- url: https://kunstfreunde.koeln/events/surrealismus-traumhaft-verrueckt/
+  note: Kunst und Kind mit Baby im Museum Ludwig, 16.12.2026
+  bis: '2026-12-16'
+  seit: '2026-11-30'
+- url: https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen
+  note: Ein Weihnachtsmärchen KKT, bis 27.12.2026
+  bis: '2026-12-27'
+  seit: '2026-11-30'
