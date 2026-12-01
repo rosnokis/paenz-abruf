@@ -7,8 +7,6 @@ Aber was bietet gerade eine spezielle Sparte? Was findet genau heute, morgen ode
 Finde es heraus und filtere das breite Angebot genau nach deinen Interessen!
 Schnellauswahl:
 Dienstag, 1. Dezember 2026
-★ [KKT Kölner Künstler:innen Theater 3+ Kinder Theater Das kleine Zottel Mottel feiert Weihnachten Das kleine Zottel Mottel erlebt sein erstes Weihnachtsfest – Gemeinsam mit den Rüsselbohnen entdeckt das kleine Zottel Mottel, was Weihnachten bedeuten kann mit Weihnachtsliedern zum Mitsingen und viel Spaß beim Mitmachen. 10:00 Uhr KKT Kölner Künstler:innen Theater | Köln](https://www.qultor.de/veranstaltungen/das-kleine-zottel-mottel-feiert-weihnachten)
-[Ticketlink](https://k-k-t.de/tickets-preise)
 [Literaturhaus Köln Lesung und Gespräch Lutz Seiler: »Das tickende Herz« Nach Kruso und Stern 111 erzählt Lutz Seiler in Das tickende Herz (Suhrkamp) das Leben seines Protagonisten Carl Bischoff weiter. 19:30 Uhr ab 10,40 € MAKK – Museum für Angewandte Kunst Köln | Köln](https://www.qultor.de/veranstaltungen/lutz-seiler-das-tickende-herz)
 Tickets
 Mittwoch, 2. Dezember 2026
@@ -43,3 +41,4 @@ Freitag, 4. Dezember 2026
 [6+ Schauspiel Was für ein Chaos eine Stückentwicklung von Manuel Moser und Ensemble, eine Produktion des theaterkohlenpott, Herne – THEATER | Zwei Chaot*innen versuchen, ein Stück auf die Bühne zu bringen, und wir schauen ihnen dabei zu, wie sie immer wieder scheitern. Sie tanzen, sie singen, sie spielen und erzählen und am Ende e… 18:00 Uhr ab 5,00 € Comedia Theater (Grüner Saal) | Köln](https://www.qultor.de/veranstaltungen/was-fuer-ein-chaos)
 [Kabarett A-Z 12+ Theater Heilige Scheine Die neue Komödie! – Von und mit Corinne Walter + Frank Zollner 19:30 Uhr Kabarett A-Z | Köln](https://www.qultor.de/veranstaltungen/heilige-scheine)
 [Ticketlink](https://kabarett-a-z.de/start/karten/)
+[Comedy und Kabarett Quichotte: Guter Dinge STAND-UP & MUSIK | Keine Sorge, das ist hier nicht irgendeine Feelgoodscheiße oder so. Nein, der diesem Programm zugrundeliegende Optimismus ist hart erkämpft – den Widrigkeiten der Realität zum Trotz sozusagen. Und die daraus resultierende Show ist in all ihrem Facettenreichtum sowohl federleicht a… 20:00 Uhr ab 5,00 € Comedia Theater (Roter Saal) | Köln](https://www.qultor.de/veranstaltungen/quichotte-guter-dinge)

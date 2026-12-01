@@ -1,24 +1,6 @@
 [
  {
   "name": "Kölner Geschichten Haus &#8211; Systemisch",
-  "startDate": "2026-11-30",
-  "endDate": "2026-11-30",
-  "location": {
-   "name": "Scheune"
-  },
-  "offers": [
-   {
-    "price": "10€/ erm.5€",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/premiere-koelner-geschichten-haus-systemisch-277/?occurrence=2026-11-30&",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
-  "name": "Kölner Geschichten Haus &#8211; Systemisch",
   "startDate": "2026-12-01",
   "endDate": "2026-12-01",
   "location": {
@@ -87,6 +69,24 @@
   "url": "https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit/?occurrence=2026-12-04&",
   "eventStatus": "EventScheduled",
   "kinder": true,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "NIPPES TANZT",
+  "startDate": "2026-12-05",
+  "endDate": "2026-12-05",
+  "location": {
+   "name": "Scheune"
+  },
+  "offers": [
+   {
+    "price": "16€ inkl. Gebühren",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/nippes-tanzt-663/?occurrence=2026-12-05",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
   "quelle": "https://www.buergerzentrum-nippes.de"
  }
 ]

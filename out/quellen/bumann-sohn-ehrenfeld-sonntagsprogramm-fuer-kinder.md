@@ -275,6 +275,16 @@ Ich mach dich gesund, sagte der Bär - THEATER ROSENFISCH
 ★ Theater mit Figuren für Kinder ab 4 Jahren und Familienpublikum.
 ★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/ich-mach-dich-gesund-sagte-der-bar-figurentheater-fur-kinder)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
+[Dec 21 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
+[Kölschmas Club - Mitsingkonzert](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
+Monday, December 21, 2026
+11:00 PM
+23:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=K%C3%B6lschmas%20Club%20-%20Mitsingkonzert&dates=20261221T180000Z/20261221T220000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert?format=ical)
+MONTAG / 21.12.26 / 19:00
+[TICKETS](https://t.rausgegangen.de/tickets/kolschmas-club-mitsingkonzert)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
 [Dec 22 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
 Tuesday, December 22, 2026
@@ -283,6 +293,19 @@ Tuesday, December 22, 2026
 DIENSTAG / 22.12.26 / 18:30 - 22:00
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-10)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
+[Dec 23 to Dec 24](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
+[Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
+[KARAOKE](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
+Wed, Dec 23, 2026
+Thu, Dec 24, 2026
+1:00 AM
+01:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261223T180000Z/20261224T000000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/23/karaoke?format=ical)
+MITTWOCH / 23.12.26 / 19:00
+KARAOKE
+BRING YOUR FAVOURITE SONGS & FRIENDS!
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 [Dec 25 to Dec 26](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
 [PARTY // TOO HOT](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
 Fri, Dec 25, 2026
@@ -294,6 +317,14 @@ TOO HOT
 DJ: JULES MILANO
 MUSIC: HIPHOP x R&B x HOUSE x LATE 90s x EARLY 00s
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
+[Dec 27 to Dec 28](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
+[KARAOKE](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
+Sun, Dec 27, 2026
+Mon, Dec 28, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261227T180000Z/20261228T000000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/27/karaoke?format=ical)
+SONNTAG / 27.12.26 / 19:00
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
 [Dec 28 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
 Monday, December 28, 2026
@@ -303,7 +334,6 @@ MONTAG / 28.12.26 / 18:30 - 22:00
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-11)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
 [Dec 31 to Jan 1](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
-[Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
 [SILVESTER PARTY // LIBERTÉ - Die schönste Party der Welt!](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
 Thu, Dec 31, 2026
 Fri, Jan 1, 2027
@@ -387,8 +417,6 @@ Bringt gerne eure eigenen Stifte mit – so seid ihr bestens vorbereitet.
 [Nov 25 9:00 PM 21:00](https://www.bumannundsohn.de/programm/2026/11/25/championsleague)
 [Champions League](https://www.bumannundsohn.de/programm/2026/11/25/championsleague)
 Wednesday, November 25, 2026
-11:00 PM
-23:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Champions%20League&dates=20261125T200000Z/20261125T220000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/11/25/championsleague?format=ical)
 MITTWOCH / 25.11.26 / 21.00 - 23:00
@@ -493,13 +521,9 @@ Second Hand, Drinks & Freunde!
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/11/16/karaoke)
 Mon, Nov 16, 2026
 Tue, Nov 17, 2026
-1:00 AM
-01:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261116T180000Z/20261117T000000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/11/16/karaoke?format=ical)
 MONTAG / 16.11.26 / 19:00
-KARAOKE
-BRING YOUR FAVOURITE SONGS & FRIENDS!
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/16/karaoke)
 [Nov 15 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/11/15/zaubershow-markuspoetes)
 ★ [ZAUBERSHOW FÜR KINDER](https://www.bumannundsohn.de/programm/2026/11/15/zaubershow-markuspoetes)

@@ -13,24 +13,13 @@
 [Kalker KunstRasen](https://www.buergerhauskalk.de/veranstaltungen/kalker-kunstrasen/?no_cache=1)
 [downstairs deluxe feat.](https://www.buergerhauskalk.de/veranstaltungen/downstairs-deluxe-feat/?no_cache=1)
 [Video-Archiv](https://www.buergerhauskalk.de/veranstaltungen/video-archiv/?no_cache=1)
-Dienstag,
-01.12.2026
-15:30 Uhr
-& 16:30 Uhr
-★ KinderHausMusik
-Singen im Advent
-Klicken, um Details einzublenden.
-★ Kinder im Alter von 4-8 Jahren können bei der KinderHausMusik ganz nach Lust und Laune in unterschiedliche Klangwelten eintauchen. Das Konzept basiert auf der Idee der Community Music und bietet „Musik für alle“ - so wird ein unkomplizierter und spielerischer Zugang zur Musik ermöglicht. Passend zur Jahreszeit steht im Dezember adventliches Singen mit der Musikpädagogin Mia Stuart auf dem Programm.
-Eintritt frei - Spende erwünscht | Ohne Anmeldung
-Glashaus (Eingang über den Hof),
-Kalk-Mülheimer Str. 58, 51103 Köln
-Annette Pelzer-Ettaissi, [E-Mail]
 Mittwoch,
 09.12.2026
 09:30 Uhr
 & 11:00 Uhr
 Der kleinste Engel und sein größter Wunsch
 Mimikry Theater
+Klicken, um Details einzublenden.
 ★ Jetzt dauert es gar nicht mehr lange, dann ist Weihnachten! Eine Zeit der Kerzen und der Tannenbäume. Und: eine Zeit der Engel. Und: Es gibt unsichtbare Engel - die können wir im Herzen fühlen, und die machen uns glücklich. Der kleinste aller Engel, Amadeus, hat einen großen Wunsch: Einmal hinab auf die Erde zu fliegen und einem Menschen den sehnlichsten Weihnachtswunsch erfüllen! Ob ihm das wohl gelingt, erfahrt ihr in diesem Kindertheater.
 ★ Alter: 3-7 Jahre | Eintritt: 5,00 €/Person
 Anmeldung unter: [E-Mail]
@@ -42,12 +31,14 @@ Donnerstag,
 ★ LUK-Puppentheater
 ★ Im Königsschloss sind alle an einem schlimmen Schnupfen erkrankt. Deshalb kann die Prinzessin nicht mal Weihnachten feiern. Einzig Kasperle hat eine rettende Idee. Er baut einen Roboter, der das Fest vorbereiten soll. Leider bringt der Roboter dabei einiges durcheinander... Ein lustiges Puppentheaterstück für Kinder zum Mitmachen, mit einem tanzenden Roboter und einem Kasperle der viel Hilfe braucht.
 ★ Alter: 2-7 Jahre | Eintritt: 5,00 €/Person
+Dienstag,
 15.12.2026
 16:00 Uhr
 ★ Kasperle vermisst seinen Weihnachtsengel
 ★ Kurz vor Weihnachten darf der Kasperle seiner Großmutter bei den Weihnachtsvorbereitungen helfen. Aber irgendwie läuft alles schief, Kasperle stolpert, die Weihnachtskugeln zerbrechen und er schneidet sich in den Finger. Vielleicht liegt es daran, dass sein Schutzengel plötzlich verschwunden ist. Der wird nämlich vom Zauberer festgehalten und als Weihnachtsengel beschäftigt. Hoffentlich kann Kasperle ihn mithilfe der Kinder wieder befreien. Ein lustiges Puppenspiel mit Weihnachtsliedern zum Mitmachen und Mitlachen.
 ★ Alter: 2-6 Jahren | Eintritt: 3 €/Kind, 4,00 €/Erw. | Ohne Reservierung
 Keller (Eingang über den Hof),
+Kalk-Mülheimer Str. 58, 51103 Köln
 17.12.2026
 DAS FEST
 Ein Clownprogramm mit Clown Otsch

@@ -6,7 +6,6 @@ Kategorie
 Aktueller Monat
 Datum
 Alle
-Ausstellungen
 Beratung - Info
 Bildung - Wissenschaft
 Essen und Trinken
@@ -15,6 +14,8 @@ Gesundheit
 Jugend
 Karneval
 Kultur
+Kunst
+Musik
 Politik
 Sport
 Ort

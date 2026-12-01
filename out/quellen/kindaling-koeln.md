@@ -6,11 +6,12 @@ Dienstag, 01. Dezember
 ★ [15:30 KinderHausMusik - Singen im Advent Köln Kalk](https://www.kindaling.de/kreatives/kinderhausmusik-singen-im-advent/koeln-kalk)
 ★ [19:00 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
 ★ [19:30 Elternschlafsprechstunde für Babys und Kleinkinder online](https://www.kindaling.de/online-events/elternschlafsprechstunde-fuer-babys-und-kleinkinder/online)
+★ [19:30 Bewegung im Familienalltag -einfach und wirksam online](https://www.kindaling.de/online-events/bewegung-im-familienalltag-einfach-und-wirksam/online)
 Mittwoch, 02. Dezember
 ★ [18:00 Wir bekommen ein Baby! - Hilfe bei Bürokratiedschungel Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/wir-bekommen-ein-baby-hilfe-bei-buerokratiedschungel/koeln-innenstadt)
+[ALLE VERANSTALTUNGEN](https://www.kindaling.de/veranstaltungen/koeln)
 Donnerstag, 03. Dezember
 [10:00 KölnTag in den Museen der Stadt Köln Ort nach Vereinbarung](https://www.kindaling.de/sonstige-veranstaltungen/koelntag-in-den-museen-der-stadt-koeln/koeln)
-[ALLE VERANSTALTUNGEN](https://www.kindaling.de/veranstaltungen/koeln)
 ★ [19:30 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
 Freitag, 04. Dezember
 ★ [17:30 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
@@ -31,8 +32,7 @@ Sonntag, 06. Dezember
 [14:30 Advent-Mittelalterkrimi: Das magische Schwert des Ritters Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/advent-mittelalterkrimi-das-magische-schwert-des-ritters/koeln-innenstadt)
 Montag, 07. Dezember
 [18:00 Beatbox Schnupperkurs online](https://www.kindaling.de/musik/beatbox-schnupperkurs/online)
-Mittwoch, 09. Dezember
-★ [9:30 Der kleinste Engel und sein größter Wunsch - Mimikry Theater Köln Kalk](https://www.kindaling.de/kindertheater-shows/der-kleinste-engel-und-sein-groesster-wunsch-mimikry-theater/koeln-kalk)
+[19:30 Understanding Childcare: Education, Routine & Settling In online](https://www.kindaling.de/online-events/understanding-childcare-education-routine-settling-in/online)
 [Die Schlittschuhzeit ist da - die schönsten Eisbahnen auf einen Blick](https://www.kindaling.de/magazin/eislaufen-koeln-die-tollsten-eisbahnen-in-deiner-naehe)
 BELIEBTE KURSE & FERIENCAMPS
 [Jetzt buchen](https://www.kindaling.de/naturcamps/englisches-reitcamp-wiehl/wiehl)

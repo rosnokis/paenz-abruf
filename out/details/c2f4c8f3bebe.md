@@ -1,5 +1,5 @@
 URL: https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/
-ABGERUFEN: 2026-12-01T04:39
+ABGERUFEN: 2026-12-01T18:33
 VON: tickets.yml
 
 [Urlaub & Freizeit in Deutschland Urlaub & Freizeit](https://www.mvp.de/)
@@ -26,7 +26,7 @@ ab
 20.
 [Apple / Outlook (.ics)](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/kalender.ics?start=2026-12-20T11%3A00)
 [Google Kalender](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Die%20Weihnachtsgeschichte%20erz%C3%A4hlt%20vom%20Engel%20und%20vom%20Esel&dates=20261220T100000Z/20261220T120000Z&details=Alle%20Infos%3A%20https%3A%2F%2Fwww.mvp.de%2Fkoeln%2Fveranstaltungen%2Fdie-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln%2F&location=Volksb%C3%BChne%20am%20Rudolfplatz%2C%20Aachener%20Stra%C3%9Fe%205%2C%2050674%20K%C3%96LN)
-[Tickets kaufen](https://www.eventim.de/noapp/event/21660323/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[Zum Ticketshop](https://www.eventim.de/noapp/event/21660323/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 Mittwoch
 23.
 [Apple / Outlook (.ics)](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/kalender.ics?start=2026-12-23T11%3A00)
@@ -79,12 +79,12 @@ Aachener Straße 5, 50674 KÖLN
 Schaltfläche: Suche
 Schaltfläche: Menü
 Schaltfläche: Unterkünfte
-Schaltfläche: Weitere Kategorien (18)
+Schaltfläche: Weitere Kategorien (19)
 Schaltfläche: Entdecken
 Schaltfläche: Angebote
 Schaltfläche: Weitere Kategorien (25)
 Schaltfläche: Veranstaltungen
-Schaltfläche: Weitere Kategorien (9)
+Schaltfläche: Weitere Kategorien (12)
 Schaltfläche: Reiseziel ändern
 Schaltfläche: In Kalender eintragen
 Schaltfläche: suchen

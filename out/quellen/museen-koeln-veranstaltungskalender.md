@@ -2,7 +2,7 @@
 
 ## Quelle: https://www.museen.koeln/besuchen/veranstaltungen
 Filter nach:
-November 2026
+Dezember 2026
 Alle
 Erwachsene
 ★ Familien

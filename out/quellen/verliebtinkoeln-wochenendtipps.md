@@ -3,21 +3,23 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
+[Der brutale Niedergang der Ford-Werke in Köln](https://verliebtinkoeln.com/ford-koeln-niedergang-ford-werke/)
+Einst arbeiteten fast 50.000 Menschen bei Ford in Köln. Die Autos, die in Niehl vom Band rollten, wurden millionenfach verkauft. Noch vor wenigen Jahren investierte der US-Autobauer zwei Milliarden US-Dollar in die Zukunft des Kölner Standorts. Nun soll Mitte 2028 Schluss mit…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 01.12.2026 • 6 Min. Lesedauer
+[1. FC Köln nach Elversberg: Jetzt funktioniert, was lange ein Problem war](https://verliebtinkoeln.com/1-fc-koeln-elversberg-kiel-dreierkette/)
+01.12.2026 • [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/), [Köln](https://verliebtinkoeln.com/category/koeln/)
+[Dat kölsche Sudoku am Dienstag – hier kostenlos Rätseln](https://verliebtinkoeln.com/sudoku-koeln-dienstag/)
+01.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Der versteckte Weihnachtsmarkt am Kölner Dom](https://verliebtinkoeln.com/weihnachtsmarkt-im-lichte-des-doms-koeln/)
-Wer in der Adventszeit über den Roncalliplatz am Kölner Dom schlendert, ahnt möglicherweise gar nicht, dass sich nur wenige Meter entfernt noch ein weiterer Weihnachtsmarkt befindet. Seit dem 23. November 2026 gibt es unterhalb des Roncalliplatzes an der Straße Am Hof einen…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 30.11.2026 • 3 Min. Lesedauer
+30.11.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
 [Wie gut kennst du Köln im Jahr 1900? Mach den Test](https://verliebtinkoeln.com/wie-gut-kennst-du-koeln-im-jahr-1900-mach-den-test/)
 30.11.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Kennst du die alten Namen dieser 7 Kölner Orte? Mach den Test!](https://verliebtinkoeln.com/wie-hiess-das-frueher-in-koeln-quiz/)
 [Dat kölsche Sudoku am Montag](https://verliebtinkoeln.com/dat-koelsche-sudoku-am-montag/)
-[Nach welchem Rudolf wurde der Rudolfplatz eigentlich benannt?](https://verliebtinkoeln.com/verliebtinkoeln-com-rudolfplatz-koeln-namensgeber-geschichte/)
-[16 Weihnachtsmärkte in den Kölner Veedeln, die einen Besuch wert sind](https://verliebtinkoeln.com/weihnachtsmaerkte-koeln-veedel-2026/)
-29.11.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/)
-[Kölsche Sudoku am Sonntag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-sonntag-hier-kostenlos-am-handy-oder-computer-spielen/)
-29.11.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-Wir schreiben das Jahr 1900. Hinter der Stadt Köln liegt ein Jahrhundert, in dem sie sich grundlegend verändert hat. Innerhalb weniger Jahrzehnte ist aus einer…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 30.11.2026 • 5 Min. Lesedauer
-Manche Namen halten sich bei den Kölnern noch viele Jahre, nachdem ein Ort längst anders heißt. Bei anderen ist die Umbenennung schon so lange her,…
+Ein 1:1 beim FC Bayern, ein 5:0 gegen Elversberg und die Aussicht, im DFB-Pokal zu überwintern: Beim 1. FC Köln hat sich die Stimmung innerhalb…
+[1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 01.12.2026 • 4 Min. Lesedauer
+Herzlich Wlilkommen beim kölschen Sudoku am Dienstag. Hier kannst du kostenlos und ohne werbung zwischen den Artikeln testen, ob du das heutige Zahlenrätsel lösen kannst.…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 01.12.2026 • 2, 2 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
 [8 Adventstraditionen aus den Kölner Veedeln, die Nachbarn zusammenbringen](https://verliebtinkoeln.com/koelner-adventstraditionen/)
 Seit Januar bauen elf Ehrenamtliche in Chorweiler an einer Weihnachtskrippe. Am ersten Advent zeigen sie die Figuren zum ersten Mal. In den nächsten…
@@ -46,6 +48,8 @@ Wenn die Tage kälter werden, kommt auch wieder die Zeit der Frostbeulen. Kalte 
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 28.10.2026 • 2 Min. Lesedauer
 [Ausflugstipps Köln](https://stage.verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/)
 Wer in der Adventszeit über den Roncalliplatz am Kölner Dom schlendert, ahnt möglicherweise gar nicht, dass sich nur wenige Meter entfernt noch ein…
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 30.11.2026 • 3 Min. Lesedauer
+[16 Weihnachtsmärkte in den Kölner Veedeln, die einen Besuch wert sind](https://verliebtinkoeln.com/weihnachtsmaerkte-koeln-veedel-2026/)
 Nicht nur rund um den Dom, auf dem Neumarkt oder am Heumarkt gibt es in Köln Weihnachtsmärkte. Auch in den Veedeln finden in…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 29.11.2026 • 3 Min. Lesedauer
 [Neuer Weihnachtsmarkt im Mediapark kommt laut Umfrage sehr unterschiedlich an](https://verliebtinkoeln.com/weihnachtsmarkt-mediapark-koeln-stimmen/)
@@ -55,12 +59,14 @@ Seit dem 19. November gibt es in Köln einen neuen Weihnachtsmarkt. Auf dem Plat
 ★ Seit Montag, 23. November, ist Heinzels Wintermärchen auf dem Alter Markt und dem Heumarkt geöffnet. Auf dem Heumarkt könnt ihr bis zum 10.…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 23.11.2026 • 3 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+Herzlich Wlilkommen beim kölschen Sudoku am Dienstag. Hier kannst du kostenlos und ohne werbung zwischen den Artikeln testen, ob du das heutige Zahlenrätsel…
 Wir schreiben das Jahr 1900. Hinter der Stadt Köln liegt ein Jahrhundert, in dem sie sich grundlegend verändert hat. Innerhalb weniger Jahrzehnte ist…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 30.11.2026 • 5 Min. Lesedauer
 Manche Namen halten sich bei den Kölnern noch viele Jahre, nachdem ein Ort längst anders heißt. Bei anderen ist die Umbenennung schon so…
 Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 30.11.2026 • 2 Min. Lesedauer
-★ Fast jeder Kölner kennt den Rudolfplatz. Ob beim Umsteigen in die Straßenbahn, beim Bummel über die Kölner Ringe oder beim Besuch des Nikolausdorfs…
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/)
+Ein 1:1 beim FC Bayern, ein 5:0 gegen Elversberg und die Aussicht, im DFB-Pokal zu überwintern: Beim 1. FC Köln hat sich die…
 [1. FC Köln nach dem 1:1 beim FC Bayern: Was gegen Elversberg jetzt zählt](https://verliebtinkoeln.com/1-fc-koeln-bayern-elversberg-dreierkette/)
 Mikey Moore schießt sein erstes Tor für den 1. FC Köln, der FC nimmt beim FC Bayern einen Punkt mit. Nach dem 1:1…
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 24.11.2026 • 3 Min. Lesedauer
@@ -70,9 +76,6 @@ Beim 1. FC Köln stehen nach neun Spielen neun Punkte auf dem Konto – ein durc
 [1. FC Köln nach Leverkusen: „Ich hoffe, dass es dann nicht schon zu spät ist“](https://verliebtinkoeln.com/1-fc-koeln-trainerdiskussion-nach-leverkusen/)
 Nach der Niederlage gegen Bayer Leverkusen wächst beim 1. FC Köln die Unruhe. Der FC steht unmittelbar vor den Abstiegsplätzen, offensiv fehlt die…
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 10.11.2026 • 3 Min. Lesedauer
-[1. FC Köln nach dem Union-Doppel: Hui oder pfui?](https://verliebtinkoeln.com/fc-union-dreierkette-el-mala-brueder/)
-Ein Punkt in Berlin, ein besonderer Moment für die El-Mala-Brüder – und trotzdem viele Fragen zum Spiel des 1. FC Köln: Nach dem…
-[1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 02.11.2026 • 3 Min. Lesedauer
 [Kölsche Witze](https://verliebtinkoeln.com/category/koeln-witze-koelsche-tuennes-schael-duesseldorf/)
 [Kölsche Witze: Was passiert, wenn ein Kölner 40 Kölsch in 20 Minuten trinken soll?](https://verliebtinkoeln.com/ein-duesseldorfer-wettet-kann-ein-koelner-40-koelsch-in-20-minuten-trinken-witze-op-koelsch/)
 Kommt ein Düsseldorfer in Köln in eine Kneipe und sagt:„Hey, ich hab gehört, ihr Kölner könnt so viel trinken?“ „Ich wette keiner von…

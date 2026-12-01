@@ -189,6 +189,13 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
+  "name": "Abgesagt – MINT-Vorlesen",
+  "endDate": "2026-12-11T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-41",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
   "name": "LeseWelten",
   "endDate": "2026-12-11T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-543",
@@ -199,13 +206,6 @@
   "name": "MINT-Vorlesen",
   "endDate": "2026-12-11T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-43",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "MINT-Vorlesen",
-  "endDate": "2026-12-11T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-41",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -364,6 +364,13 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
+  "name": "Abgesagt – MINT-Vorlesen",
+  "endDate": "2026-12-18T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-42",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
   "endDate": "2026-12-18T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-523",
@@ -374,13 +381,6 @@
   "name": "LeseWelten",
   "endDate": "2026-12-18T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-544",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "MINT-Vorlesen",
-  "endDate": "2026-12-18T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-42",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },

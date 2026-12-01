@@ -17,8 +17,11 @@ Violinenabend
 [Big Band Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/01-12-2026-big-band-konzert/)
 19:30
 Big Band Konzert
-[Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-12-2026-ringvorlesung-kanons-in-der-krise/)
+[Hochschulinterner Wettbewerb für Holzblasinstrumente und Saxophon](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-12-2026-hochschulinterner-wettbewerb-fuer-holzblasinstrumente-und-saxophon/)
 02.12.2026
+10:00
+Hochschulinterner Wettbewerb für Holzblasinstrumente und Saxophon
+[Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-12-2026-ringvorlesung-kanons-in-der-krise/)
 18:00
 Kammermusiksaal
 Ringvorlesung - KANONS IN DER KRISE
@@ -118,8 +121,11 @@ Konzert der Rheinischen Musikschule Köln
 Gesangsabend zum 3. Advent der Klasse von Prof. Viktor Rud
 [Violaabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-bratschenabend/)
 Violaabend
-[WDR3 CAMPUS KONZERT](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-wdr3-campus-konzert/)
+[Abschlusskonzert Master Lied­gestaltung Klavier und Master Gesang Lied/Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-abschlusskonzert-master-liedgestaltung-klavier-und-master-gesang-lied/konzert/)
 14.12.2026
+13:00
+Abschlusskonzert Master Lied­gestaltung Klavier und Master Gesang Lied/Konzert
+[WDR3 CAMPUS KONZERT](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-wdr3-campus-konzert/)
 WDR3 CAMPUS KONZERT
 [Vortragsabend der Trompetenklasse](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-vortragsabend-der-trompetenklasse/)
 Vortragsabend der Trompetenklasse
@@ -132,17 +138,17 @@ Jazzlines – Songlines
 Fagottissimo – Musik aus 4 Jahrhunderten für 2-20 Fagotte
 [Fortepiano-Abend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-fortepiano-abend/)
 Fortepiano-Abend
-[SPITZENTÖNE 2026 - AVE MARIA](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-spitzentoene-2026-ave-maria/)
-SPITZENTÖNE 2026 - AVE MARIA
+[SPITZENTÖNE 2026 - AVE MARIA - ausverkauft](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-spitzentoene-2026-ave-maria/)
+SPITZENTÖNE 2026 - AVE MARIA - ausverkauft
 [TrompetenEcho](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-trompetenecho/)
 TrompetenEcho
-[Weihnachtssingen Vorchor](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-weihnachtssingen-vorchor/)
+[Offenes Weihnachtssingen mit dem Vorchor](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-weihnachtssingen-vorchor/)
 16.12.2026
 15:45
-Weihnachtssingen Vorchor
-★ [Weihnachtssingen Kinderchor](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-weihnachtssingen-kinderchor/)
+Offenes Weihnachtssingen mit dem Vorchor
+★ [Offenes Weihnachtssingen mit dem Kinderchor](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-weihnachtssingen-kinderchor/)
 16:30
-★ Weihnachtssingen Kinderchor
+★ Offenes Weihnachtssingen mit dem Kinderchor
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-ringvorlesung-kanons-in-der-krise/)
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-gitarrenabend/)
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/23-01-2024-klavierabend-4-1-2-1-2-1/)
@@ -160,7 +166,6 @@ Heimspiel
 Saxophone Summit
 [Mittagsmusik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-mittagsmusik/)
 18.12.2026
-13:00
 Mittagsmusik
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-klavierabend/)
 [Weihnachtliches Blechbläserkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2023-weihnachtliches-blechblaeserkonzert-1-1/)
@@ -339,7 +344,6 @@ Violinenmatinee
 Saxophonabend
 [Internationale Tagung: „Figurations and Fantasies of Freedom in the Performing Arts“](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-02-2027-internationale-tagung-figurations-and-fantasies-of-freedom-in-the-performing-arts/)
 18.02.2027
-10:00
 Internationale Tagung: „Figurations and Fantasies of Freedom in the Performing Arts“
 [Lions-Musikpreis 2027: Preisträgerkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-02-2027-lions-musikpreis-2027-preistraegerkonzert/)
 28.02.2027

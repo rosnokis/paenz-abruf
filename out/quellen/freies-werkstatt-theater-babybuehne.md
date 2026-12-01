@@ -3,55 +3,58 @@
 ## Quelle: https://www.fwt-koeln.de
 [LIEBE/ EINE ARGUMENTATIVE ÜBUNG](https://www.fwt-koeln.de/veranstaltung/liebe-eine-argumentative-uebung-20261202) Von Sivan Ben Yishai. Nominiert für den Kölner Theaterpreis 2022 Am 2. und 9. Dezember, 20 Uhr. Am 2.12. mit Einführung in die Inszenierung um 19:30 Uhr
 [TOUCH THE LINE](https://www.fwt-koeln.de/veranstaltung/touch-the-line-20261126) Von Emel Aydoğdu. Nominiert für den Kurt-Hackenberg-Preis für politisches Theater 2026 Am 4. und 5. Dezember, jew. 20 Uhr und am 6. Dezember, 18 Uhr
-[Vorheriger Monat «](https://www.fwt-koeln.de/spielplan/monat/2026/10) November 2026 [Nächster Monat »](https://www.fwt-koeln.de/spielplan/monat/2026/12)
-So 01
-Mo 02
-Di 03
-Mi [04](https://www.fwt-koeln.de/spielplan/tag/2026/11/4)
-Do [05](https://www.fwt-koeln.de/spielplan/tag/2026/11/5)
-Fr [06](https://www.fwt-koeln.de/spielplan/tag/2026/11/6)
-Sa [07](https://www.fwt-koeln.de/spielplan/tag/2026/11/7)
-So 08
-Mo 09
-Di 10
-Mi 11
-Do [12](https://www.fwt-koeln.de/spielplan/tag/2026/11/12)
-Fr [13](https://www.fwt-koeln.de/spielplan/tag/2026/11/13)
-Sa [14](https://www.fwt-koeln.de/spielplan/tag/2026/11/14)
-So [15](https://www.fwt-koeln.de/spielplan/tag/2026/11/15)
-Mo 16
-Di 17
-Mi 18
-Do [19](https://www.fwt-koeln.de/spielplan/tag/2026/11/19)
-Fr [20](https://www.fwt-koeln.de/spielplan/tag/2026/11/20)
-Sa [21](https://www.fwt-koeln.de/spielplan/tag/2026/11/21)
-So 22
-Mo 23
-Di 24
-Mi 25
-Do [26](https://www.fwt-koeln.de/spielplan/tag/2026/11/26)
-Fr [27](https://www.fwt-koeln.de/spielplan/tag/2026/11/27)
-Sa [28](https://www.fwt-koeln.de/spielplan/tag/2026/11/28)
-So [29](https://www.fwt-koeln.de/spielplan/tag/2026/11/29)
-Mo [30](https://www.fwt-koeln.de/spielplan/tag/2026/11/30)
-30.11.2026
-Mo, 19:00 Uhr
-Wir öffnen das Foyer ab November immer Montag abends. An den ersten drei Montagen im Monat treffen sich abwechselnd politisch aktive Gruppen im Foyer, um hier zu arbeiten und zu diskutieren. Am letzten Montag im Monat von 19:00 bis 21:00 Uhr wird es eine OPEN STAGE geben.
+[Vorheriger Monat «](https://www.fwt-koeln.de/spielplan/monat/2026/11) Dezember 2026 [Nächster Monat »](https://www.fwt-koeln.de/spielplan/monat/2027/1)
+Di 01
+Mi [02](https://www.fwt-koeln.de/spielplan/tag/2026/12/2)
+Do [03](https://www.fwt-koeln.de/spielplan/tag/2026/12/3)
+Fr [04](https://www.fwt-koeln.de/spielplan/tag/2026/12/4)
+Sa [05](https://www.fwt-koeln.de/spielplan/tag/2026/12/5)
+So [06](https://www.fwt-koeln.de/spielplan/tag/2026/12/6)
+Mo 07
+Di 08
+Mi [09](https://www.fwt-koeln.de/spielplan/tag/2026/12/9)
+Do [10](https://www.fwt-koeln.de/spielplan/tag/2026/12/10)
+Fr 11
+Sa 12
+So [13](https://www.fwt-koeln.de/spielplan/tag/2026/12/13)
+Mo 14
+Di 15
+Mi [16](https://www.fwt-koeln.de/spielplan/tag/2026/12/16)
+Do [17](https://www.fwt-koeln.de/spielplan/tag/2026/12/17)
+Fr [18](https://www.fwt-koeln.de/spielplan/tag/2026/12/18)
+Sa [19](https://www.fwt-koeln.de/spielplan/tag/2026/12/19)
+So 20
+Mo 21
+Di 22
+Mi 23
+Do 24
+Fr 25
+Sa 26
+So 27
+Mo 28
+Di 29
+Mi 30
+Do 31
 02.12.2026
 Mi, 11:00 Uhr
 ★ Theater für die Allerkleinsten | Babys erforschen ihre Umwelt mit allen Sinnen. Kunst spielend erfahren: Für Babys im Alter von 0-14 Monaten und ihre Eltern. Koproduktion wehrli-theater/andrea bleikamp & FWT
 Seit 12 Jahren auf der FWT-Bühne!
-[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2026-12-30&tx_calendarize_calendar%5BstartDate%5D=2026-11-30&cHash=99c05a56b5db6f7d90dd69f12a761f32)
+[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2026-12-31&tx_calendarize_calendar%5BstartDate%5D=2026-12-01&cHash=52790d000bd27a62675555082af8684b)
 ★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-02-1100)
 Mi, 20:00 Uhr
 Schauspiel | Sivan Ben Yishais Stück ist ein radikaler, krasser und zugleich komischer Selbstversuch über die Liebe. Darüber, wie sich Jedefrau (und Jedermann) darin verändert. Heute mit Einführung in die Inszenierung um 19:30 Uhr
 NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2022
 AUTORIN SIVAN BEN YISHAI AUSGEZEICHNET MIT DEM MÜLHEIMER DRAMATIKPREIS 2024
-[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2026-12-30&tx_calendarize_calendar%5BstartDate%5D=2026-11-30&cHash=99c05a56b5db6f7d90dd69f12a761f32)
+[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2026-12-31&tx_calendarize_calendar%5BstartDate%5D=2026-12-01&cHash=52790d000bd27a62675555082af8684b)
 [Tickets](https://tickets.qultor.de/event/liebe-eine-argumentative-uebung/liebe-eine-argumentative-uebung-2026-12-02-2000)
 03.12.2026
 Do, 11:00 Uhr
 ★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-03-1100)
 Do, 15:00 Uhr
 ★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-03-1500)
+04.12.2026
+Fr, 20:00 Uhr
+Grenzerfahrungen und Lebensläufe | Theater-Performance von Emel Aydoğdu | Dieser außergewöhnlich sinnliche Theaterabend macht das Unsagbare spürbar, lässt Raum für zutiefst persönliche Erinnerungen und zeigt, wie intensiv uns familiäre Bande prägen, halten und bewegen. Die tief emotionale Musik und der kurdisch-türkische Gesang entstehen live auf der Bühne. Nominiert für den Kurt-Hackenberg-Preis für politisches Theater 2026
+[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2026-12-31&tx_calendarize_calendar%5BstartDate%5D=2026-12-01&cHash=52790d000bd27a62675555082af8684b)
+[Tickets](https://tickets.qultor.de/event/touch-the-line/touch-the-line-2026-12-04-2000)
 [Gesamter Spielplan](https://www.fwt-koeln.de/spielplan)

@@ -1,5 +1,5 @@
 URL: https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623
-ABGERUFEN: 2026-12-01T04:39
+ABGERUFEN: 2026-12-01T18:33
 VON: tickets.yml
 
 Der König verschenkt was
@@ -59,31 +59,25 @@ Orchester
 [Gürzenich-Orchester Köln](https://www.oper.koeln/guerzenich-orchester-koeln)
 Please refer to the respective event listings for the current cast.
 December 2026
-Tuesday, 1 December 2026
-Tue
-01
+Wednesday, 9 December 2026
+Wed
+09
 [Der König verschenkt was](https://www.oper.koeln/en/production/der-konig-verschenkt-was)
 11:30 AM
 to
 12:40 PM
 ★ Kinderoper
 ★ Keine Pause | Für alle ab 6 Jahren
-[buy ticket Der König verschenkt was December 01, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2230)
+[buy ticket Der König verschenkt was December 09, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2231)
 23.00 €
-Tue, 01.12.2026, 11:30
+Wed, 09.12.2026, 11:30
 ★ Libretto von Martin Baltscheit
 ★ Auftragswerk der Kinderoper Köln
 ★ Für alle ab 6 Jahren
-[Lena Geiger](https://www.oper.koeln/geiger-lena)
-[Wonjun Kim](https://www.oper.koeln/kim-wonjun)
-Wednesday, 9 December 2026
-Wed
-09
-[buy ticket Der König verschenkt was December 09, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2231)
-Wed, 09.12.2026, 11:30
 [Laura Kriese](https://www.oper.koeln/kriese-laura)
 [Geonmuk Lim](https://www.oper.koeln/lim-geonmuk)
 [Ferhat Baday](https://www.oper.koeln/baday-ferhat)
+[Lena Geiger](https://www.oper.koeln/geiger-lena)
 [Wolfgang Stefan Schwaiger](https://www.oper.koeln/schwaiger-wolfgang-stefan)
 [KS Dalia Schaechter](https://www.oper.koeln/schaechter-ks-dalia)
 Thursday, 10 December 2026
@@ -92,6 +86,7 @@ Thu
 [buy ticket Der König verschenkt was December 10, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2232)
 Thu, 10.12.2026, 11:30
 [Lana Sophie Westendorf](https://www.oper.koeln/westendorf-lana-sophie)
+[Wonjun Kim](https://www.oper.koeln/kim-wonjun)
 Friday, 11 December 2026
 Fri
 11
@@ -104,6 +99,7 @@ Mon
 [buy ticket Der König verschenkt was December 14, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2234)
 Mon, 14.12.2026, 11:30
 Tuesday, 15 December 2026
+Tue
 15
 [buy ticket Der König verschenkt was December 15, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2235)
 Tue, 15.12.2026, 11:30
@@ -147,6 +143,7 @@ Wednesday, 30 December 2026
 Wed, 30.12.2026, 15:00
 January 2027
 Friday, 1 January 2027
+01
 [buy ticket Der König verschenkt was January 01, 2027 15:01](https://shop.oper.koeln/webshop/webticket/shop?event=2245)
 Fri, 01.01.2027, 15:00
 Saturday, 2 January 2027
@@ -225,6 +222,9 @@ Thursday, 19 November 2026
 [buy ticket Der König verschenkt was November 19, 2026 11:11](https://shop.oper.koeln/webshop/webticket/shop?event=2299)
 Thu, 19.11.2026, 11:30
 anschließend Nachgespräch
+Tuesday, 1 December 2026
+[buy ticket Der König verschenkt was December 01, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2230)
+Tue, 01.12.2026, 11:30
 Trailer
 Connect to an external provider?
 To play this content, a connection to an external service will be established. Personal data (e.g. your IP address) will be transmitted to the respective provider.

@@ -22,6 +22,14 @@ Mit „Bildung à la Carte“ buchen Sie Workshops und Kurse exklusiv für Ihre 
 Ob kreativ, entspannend oder alltagspraktisch: Entdecken Sie neue Interessen, probieren Sie etwas aus und verbringen Sie gemeinsam eine besondere Zeit.
 Individuell. Persönlich. Zum Wunschtermin.
 ★ [Zum Kursangebot](https://www.familienbildung-koeln.de/themen/Bildung_a_la_Carte/)
+Unser neues Programmheft 2027 ist da!
+★ Unser [Programmheft](https://www.familienbildung-koeln.de/export/sites/familienbildung-koeln/.galleries/downloads/Programmheft_2027_FFK.pdf) für das Jahr 2027 ist online abrufbar.
+Entdecken Sie unsere vielfältigen Kurse und Workshops in Köln. Auf unserer Website finden Sie ein abwechslungsreiches Programm mit Kursen, Workshops und Veranstaltungen für alle Altersgruppen – bei uns ist für jeden etwas dabei!
+Besuchen Sie uns an einem unserer vier Standorte: im Agnesviertel, in Deutz-Mülheim, in der Südstadt und in Vogelsang.
+Unser Kursangebot wird regelmäßig aktualisiert, damit Sie jederzeit neue spannende Inhalte entdecken können. Schauen Sie also öfter vorbei und sichern Sie sich einen Platz in Ihrem Lieblingskurs!
+Wir freuen uns, Sie in einem unserer Häuser begrüßen zu dürfen.
+★ Ihr Team des FamilienForum Köln
+Sie haben noch Ideen und Anregungen oder Ihnen fehlt etwas in unserem Angebot? Dann schreiben Sie uns eine gerne eine E-Mail oder kontaktieren Sie uns persönlich in unserem Haus.
 ★ [Rund um Geburt und Baby](https://www.familienbildung-koeln.de/themen/baby-geburt/)
 ★ [Leben mit ­Kindern](https://www.familienbildung-koeln.de/themen/leben-mit-kindern/)
 ★ [Angebote für Erwachsene](https://www.familienbildung-koeln.de/themen/erwachsene/)

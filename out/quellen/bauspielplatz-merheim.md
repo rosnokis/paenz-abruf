@@ -4,7 +4,6 @@
 Veranstaltungskalender
 Laden…
 Alle zukünftigen Termine auf einen Blick:
-[Creativ Clübchen](https://bauspielplatz-merheim.de/events/event/creativ-cluebchen-6/) am 30.11.2026 16:30
 [Kreativ im Treff](https://bauspielplatz-merheim.de/events/event/kreativ-im-treff-2/) am 01.12.2026 16:30
 [Die Fahrradwerkstatt](https://bauspielplatz-merheim.de/events/event/die-fahrradwerkstatt-7/) am 02.12.2026 14:00
 [Time for Kids](https://bauspielplatz-merheim.de/events/event/time-for-kids-6/) am 03.12.2026 16:30
