@@ -572,3 +572,9 @@ quellen:
   url: https://www.kammeroper-koeln.de/gastspieltermine/
   note: Familien- und Kinderopern, zum Beispiel Die chinesische Nachtigall ab 5.
   seit: '2026-11-30'
+- id: kaethe-kollwitz-museum-koeln-kalender
+  name: Käthe Kollwitz Museum Köln – Kalender
+  group: Übersichten
+  url: https://www.kollwitz.de/kalender
+  note: Offene Druckwerkstatt, Kinderworkshops und Elternzeit mit Baby.
+  seit: '2026-12-01'
