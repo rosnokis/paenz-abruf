@@ -11,25 +11,6 @@ ab jetzt für euch geöffnet
 Bauchgefühl 2026, Bittertropfen Series
 Ausstellung: Kamalanetra Hung
 [Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/ausstellung-bauchgefuehl-2026-bittertropfen-series/)
-5+
-Der Zauber von Oz
-von Sergej Gößner in einer Inszenierung von Manuel Moser
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
-14+
-Jugend ohne Gott
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/jugend-ohne-gott/)
-WeArtHere!
-Dress to impress - Wie politisch ist Mode?
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/wearthere/)
-Helene Bockhorst: LEBEFRAU
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/helene-bockhorst-lebefrau/)
-24.Kölner Theaternacht
-Festival der darstellenden Künste Köln im Depot
-[Mehr erfahren](https://comedia-koeln.de/programm/festivals/festival-der-darstellenden-kuenste/)
-Südstadtflair Christmas Edition.
-[Mehr erfahren](https://comedia-koeln.de/magazin/suedstadtflair-christmas-edition/)
-Nessi Tausendschön: rum-ei-ern
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/nessi-tausendschoen-rum-ei-ern/)
 Philharmonie
 ★ Veedel Baby
 Funkelzeit
@@ -38,14 +19,23 @@ Funkelzeit
 Emil und die Detektive
 Die Kölner Fassung für drei Spieler nach Erich Kästner
 [Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/emil-und-die-detektive/)
+Was für ein Chaos
+Stückentwicklung von Manuel Moser und Ensemble eine Produktion des theaterkohlenpott
+[Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/was-fuer-ein-chaos/)
+Netzlehrer Bob Blume: FUN FACTS
+[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-mit-netzlehrer-bob-blume/)
+Quichotte: Guter Dinge
+[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/quichotte-guter-dinge/)
+Kölner Stadt-Anzeiger:
+Fantastische Frauen aus 150 Jahren Kölner Stadtgeschichte
+[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/koelner-stadt-anzeiger-fantastische-frauen-aus-150-jahren-koelner-stadtgeschichte/)
 Willkommen
 Willkommen in der HALLE
 Ausstellung
-Helene Bockhorst
-Theaternacht
-Südstadtflair
-Nessi Tausendschön
 ★ PhilharmonieVeedel Baby
+FUN FACTS
+Quichotte
+KStA
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/barrierefreiheit/)
 COMEDIA
 Theater
@@ -53,32 +43,6 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-28.11.
-Sa 15:00 Uhr
-[Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
-Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
-bis 22:00 Uhr
-Sa 19:00 Uhr
-DJ Session
-Live in der Halle!
-[Tickets](https://halle.comedia-koeln.de/)
-29.11.
-So 12:00 Uhr
-[24. Kölner Theaternacht - das Festival der darstellenden Künste Köln »](https://comedia-koeln.de/programm/festivals/festival-der-darstellenden-kuenste/)
-Die Kölner Theaternacht geht in die 24. Runde! Auf verschiedenen Bühnen im Depot Köln präsentieren freie Kölner Gruppen, Ensembles und Häuser Ausschnitte aus ihren aktuellen und kommenden Produktionen.
-[Tickets](https://rausgegangen.de/events/24-kolner-theaternacht-das-festival-der-darstellenden-kunste-0/)
-[Südstadtflair Christmas Edition. »](https://comedia-koeln.de/magazin/suedstadtflair-christmas-edition/)
-In der Halle der Comedia.
-Eintritt frei!
-So 19:30 Uhr
-[Jugend ohne Gott »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/jugend-ohne-gott/)
-in einer Bearbeitung von Markolf Naujoks nach dem Roman von Ödön von Horváth
-Comedia Theater (Grüner Saal)
-Entfällt
-So 20:00 Uhr
-[Nessi Tausendschön: rum•ei•ern »](https://comedia-koeln.de/programm/unsere-gaeste/nessi-tausendschoen-rum-ei-ern/)
-Comedia Theater (Roter Saal)
-[Tickets](https://api.qultor.de/nessi-tausendschoen-rumoeioern/nessi-tausendschoen-rumoeioern-2026-11-29-2000/tickets)
 1.12.
 Di 11:00 Uhr
 ★ [PhilharmonieVeedel Baby Funkelzeit »](https://comedia-koeln.de/programm/unsere-gaeste/philharmonieveedel-baby-funkelzeit/)
@@ -87,6 +51,7 @@ Di 14:00 Uhr
 2.12.
 Mi 11:00 Uhr
 [Emil und die Detektive »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/emil-und-die-detektive/)
+Comedia Theater (Roter Saal)
 [Tickets »](https://comedia-koeln.de/schulvorstellungen/)
 3.12.
 Do 09:00 Uhr
@@ -94,6 +59,7 @@ Do 09:00 Uhr
 Do 11:00 Uhr
 [Was für ein Chaos »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/was-fuer-ein-chaos/)
 eine Stückentwicklung von Manuel Moser und Ensemble, eine Produktion des theaterkohlenpott, Herne
+Comedia Theater (Grüner Saal)
 [Tickets](https://comedia-koeln.de/schulvorstellungen/)
 Do 19:00 Uhr
 [Netzlehrer Bob Blume: FUN FACTS »](https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-mit-netzlehrer-bob-blume/)
@@ -102,6 +68,9 @@ Do 19:00 Uhr
 Fr 09:00 Uhr
 Fr 11:00 Uhr
 Fr 17:00 Uhr
+[Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
+Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
+bis 22:00 Uhr
 Fr 18:00 Uhr
 [Tickets](https://api.qultor.de/was-fuer-ein-chaos/was-fuer-ein-chaos-2026-12-04-1800/tickets)
 [Floor-Dance-Technik für Beginners mit Elin Tezel »](https://comedia-koeln.de/ueber-uns/510-comedia-in-koeln-muelheim/lab-freitag-in-der-510-comedia/)
@@ -111,5 +80,23 @@ Fr 20:00 Uhr
 [Tickets](https://api.qultor.de/quichotte-guter-dinge/quichotte-guter-dinge-2026-12-04-2000/tickets)
 5.12.
 Sa 14:00 Uhr
+Sa 15:00 Uhr
+Sa 19:30 Uhr
+[Fantastische Frauen aus 150 Jahren Kölner Stadtgeschichte »](https://comedia-koeln.de/programm/unsere-gaeste/koelner-stadt-anzeiger-fantastische-frauen-aus-150-jahren-koelner-stadtgeschichte/)
+[Tickets](https://rausgegangen.de/events/die-150-groten-kolnerinnen-aus-150-jahren-1/)
+Sa 20:30 Uhr
+[Berni Wagner: Monster »](https://comedia-koeln.de/programm/unsere-gaeste/berni-wagner-monster/)
+[Tickets](https://api.qultor.de/berni-wagner-monster/berni-wagner-monster-2026-12-05-2030/tickets)
+6.12.
+So 14:00 Uhr
+So 14:30 Uhr
+[Die Schnetts und die Schmoos | Eintritt frei »](https://comedia-koeln.de/programm/unsere-gaeste/die-schnetts-und-die-schmoos/)
+★ Lesung für Kinder
+Comedia Theater (Halle/Garten)
+4+
+So 15:30 Uhr
+So 19:00 Uhr
+[Tino Bomelino: Alles wird super gut »](https://comedia-koeln.de/programm/unsere-gaeste/tino-bomelino-alles-wird-super-gut/)
+[Tickets](https://api.qultor.de/tino-bomelino-alles-wird-super-gut/tino-bomelino-alles-wird-super-2026-12-06-1900/tickets)
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

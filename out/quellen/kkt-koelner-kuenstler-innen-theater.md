@@ -27,13 +27,13 @@ Unsere nächsten Aufführungen
 [Das kleine Zottel Mottel feiert Weihnachten](https://www.k-k-t.de/stuecke/das-kleine-zottel-mottel-feiert-weihnachten)
 Das kleine Zottel Mottel erlebt sein erstes Weihnachtsfest
 Nächste Termine
-Montag, 30. November 2026
-10:00 Uhr
-verschoben auf den 1.12.
 Dienstag, 01. Dezember 2026
+10:00 Uhr
 Bitte vorab reservieren
 Samstag, 12. Dezember 2026
 16:00 Uhr
+Sonntag, 13. Dezember 2026
+15:00 Uhr
 ★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
 Mr. Scrooge und eine Weihnachtsnacht voller Geister
 Mittwoch, 02. Dezember 2026

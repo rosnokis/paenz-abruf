@@ -22,11 +22,6 @@ Mit „Bildung à la Carte“ buchen Sie Workshops und Kurse exklusiv für Ihre 
 Ob kreativ, entspannend oder alltagspraktisch: Entdecken Sie neue Interessen, probieren Sie etwas aus und verbringen Sie gemeinsam eine besondere Zeit.
 Individuell. Persönlich. Zum Wunschtermin.
 ★ [Zum Kursangebot](https://www.familienbildung-koeln.de/themen/Bildung_a_la_Carte/)
-Wir suchen Verstärkung!
-Wir bauen unser Kursangebot weiter aus und suchen dafür engagierte freiberufliche Kursleitungen.
-Du bist auf der Suche nach einer sinnstiftenden Tätigkeit und arbeitest gerne mit unterschiedlichen Zielgruppen? Dann wirf einen Blick auf unsere aktuellen Stellenangebote.
-Wir freuen uns auf deine Bewerbung!
-★ [Hier geht es zu unseren Stellenangeboten](https://www.familienbildung-koeln.de/service/stellenangebote/)
 ★ [Rund um Geburt und Baby](https://www.familienbildung-koeln.de/themen/baby-geburt/)
 ★ [Leben mit ­Kindern](https://www.familienbildung-koeln.de/themen/leben-mit-kindern/)
 ★ [Angebote für Erwachsene](https://www.familienbildung-koeln.de/themen/erwachsene/)

@@ -10,7 +10,7 @@ Mo, 30.11.2026 – Fr, 04.12.2026 | 10 – 15 Uhr
 Fr, 04.12.2026 | 20 Uhr
 [mehr lesen](https://www.ehrenfeldstudios.de/fragil-compania-nomada-es/)
 [The Ageing Body Pro Series #1 | von Silke Z. in Kooperation mit Liisa Pentti (FIN)](https://www.ehrenfeldstudios.de/the-ageing-body-on-stage-von-silke-z-in-kooperation-mit-liisa-pentti-fin/)
-Sa, 05.12.2026 | 20 Uhr
+Abgesagt wegen Krankheit
 [mehr lesen](https://www.ehrenfeldstudios.de/the-ageing-body-on-stage-von-silke-z-in-kooperation-mit-liisa-pentti-fin/)
 [MIT UNS! ZWEI | Silke Z.](https://www.ehrenfeldstudios.de/mit-uns-zwei-silke-z/)
 So, 06.12.2026 | 18 Uhr (KÖLN PREMIERE)

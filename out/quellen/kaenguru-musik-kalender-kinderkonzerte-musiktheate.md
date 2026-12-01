@@ -6,12 +6,6 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Alles Brahms"](https://www.kaenguru-online.de/kalender/musik/alles-brahms/2026-11-30)
-★ Familienkonzert mit Werken von Johannes Brahms für Kinder ab 8 Jahren
-30.11.2026
-11:00 Uhr
-Beethovenhalle Bonn
-Bonn
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-01)
 ★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
 01.12.2026
@@ -20,8 +14,8 @@ Bonn
 Köln
 ★ [KinderHausMusik: Singen im Advent](https://www.kaenguru-online.de/kalender/musik/kinderhausmusik-singen-im-advent/2026-12-01)
 ★ Kinder können Musik und Instrumente auf vielfältige Art und Weise kennenlernen
-16:30 Uhr
 15:30 Uhr
+16:30 Uhr
 Bürgerhaus Kalk
 [„Marla, die Maifliege"](https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-02)
 ★ Eine Insektenoper als mobile Produktion für KiTas
@@ -49,6 +43,7 @@ Hürth
 ★ Singen für die ganze Familie
 06.12.2026
 13:00 Uhr
+11:00 Uhr
 Stiftung Schloss und Park Benrath
 Düsseldorf
 [„Ox und Esel"](https://www.kaenguru-online.de/kalender/musik/ox-und-esel/2026-12-06)
@@ -77,3 +72,7 @@ Frechen
 Bürgerzentrum Nippes/Altenberger Hof
 [„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-13)
 13.12.2026
+[„Das Geheimnis der Weihnachtswichtel"](https://www.kaenguru-online.de/kalender/musik/das-geheimnis-der-weihnachtswichtel/2026-12-13)
+★ Weihnachtskonzert nach einer Geschichte von Sven Nordqvist für Kinder ab 5 Jahren
+14:00 Uhr
+Gürzenich-Orchester Köln

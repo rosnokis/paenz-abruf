@@ -18,6 +18,15 @@
   "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
  },
  {
+  "name": "Modellspielzeug-Markt",
+  "location": {
+   "name": "Troisdorf"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/maerkte/7-modellspielzeug-markt/2026-12-13",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
+ },
+ {
   "name": "Trödelmarkt",
   "location": {
    "name": "Köln"

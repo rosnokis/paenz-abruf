@@ -1,6 +1,6 @@
 URL: https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen
-ABGERUFEN: 2026-11-28T05:26
-VON: kkt-koelner-kuenstler-innen-theater
+ABGERUFEN: 2026-12-01T04:39
+VON: tickets.yml
 
 ★ Ein Weihnachtsmärchen
 Mr. Scrooge und eine Weihnachtsnacht voller Geister

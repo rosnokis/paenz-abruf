@@ -3,22 +3,15 @@
 ## Quelle: https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/
 ★ Veranstaltungskalender Familie & Kinder in Leverkusen.
 ★ Finde die besten Events und Tickets für Familie & Kinder.
-49 kommende Veranstaltungen in dieser Kategorie
+48 kommende Veranstaltungen in dieser Kategorie
 Große Abenteuer für kleine Entdecker in ganz Leverkusen
 ★ Das Beste für die Kleinen! Vom Puppentheater über Kinderfeste bis hin zu Ferienangeboten – wir zeigen dir die familienfreundlichsten Events in Leverkusen.
 Aktuell laufend (0)
 Veranstaltungen
-(49)
-29
-Nov
-[Advent & Weihnachten](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/advent-weihnachten/)
-★ [Familie & Kinder](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/)
-So
-15:00 Uhr
-★ [Weihnachtskonzert. Leverkusener Kinder- und Jugendchor.](https://lust-auf-leverkusen.de/veranstaltung/weihnachtskonzert-leverkusener-kinder-und-jugendchor/)
-[Christuskirche](https://lust-auf-leverkusen.de/veranstaltungsort/christuskirche/)
+(48)
 01
 Dez
+★ [Familie & Kinder](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/)
 Di
 09:30 Uhr
 Ausverkauft
@@ -53,6 +46,8 @@ Do
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2026-12-03-16-00/)
 06
 [Tickets](https://leverkusen-kultur.reservix.de/p/reservix/event/2518438)
+So
+15:00 Uhr
 [Der satanarchäolügenialkohöllische Wunschpunsch](https://lust-auf-leverkusen.de/veranstaltung/der-satanarchaeoluegenialkohoellische-wunschpunsch/)
 07
 Mo
@@ -67,3 +62,10 @@ Mo
 10
 [Fledermaus-Basteln](https://lust-auf-leverkusen.de/veranstaltung/fledermaus-basteln/)
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2026-12-10-16-00/)
+12
+[Theater & Schauspiel](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/theater-schauspiel/)
+★ [Tickets](https://vbnlev.de/maerchen)
+Sa
+14:00 Uhr
+[Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-12-14-00/)
+[Erholungshaus](https://lust-auf-leverkusen.de/veranstaltungsort/erholungshaus/)

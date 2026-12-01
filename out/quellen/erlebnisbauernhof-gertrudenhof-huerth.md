@@ -24,11 +24,11 @@ vorbestellen
 Weihnachtsbaum
 Verkauf ab dem 19.11.26
 Heutige Öffnungszeiten
-Sonntag, 29.11.2026
+Montag, 30.11.2026
 Erlebnisgelände
 10.00 – 19.00 Uhr
 Bauernmarktgelände
-11.00 Uhr – 16.00 Uhr
+9.30 Uhr – 18.30 Uhr
 Erlebnis-Gelände auf dem Gertrudenhof
 Geländebereich A
 Gertrudenhof Weihnachts-Park 2026
@@ -78,9 +78,6 @@ Sonn- & Feiertage: 10.30 – 17.30 Uhr
 Unsere nächsten Events auf dem Bauernmarkt-Gelände
 Weihnachtslieder-Mitsingkonzert mit den Funky Marys
 🗓️ am Sa 12. Dezember von 20 - 22 Uhr
-★ Puppentheater mit Bluey in der Strohtenne
-🗓️ am 28. & 29. November 2026 ab 15 Uhr
-[Tickets sichern](https://shop.erlebnisbauernhof-gertrudenhof.de/de/tickets/)
 ★ Puppentheater mit dem Grüffelo in der Strohtenne
 🗓️ am 5. & 6. Dezember 2026 ab 15 Uhr
 ★ Puppentheater mit dem Grüffelo-Kind in der Strohtenne

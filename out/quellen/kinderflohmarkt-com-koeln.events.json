@@ -1,44 +1,5 @@
 [
  {
-  "name": "Alles rund ums Kind, Pfarrzentrum St. Kilian",
-  "startDate": "2026-11-29T10:00:00+01:00",
-  "endDate": "2026-11-29T14:00:00+01:00",
-  "location": {
-   "name": "Pfarrzentrum St. Kilian",
-   "address": "Franz-Busbach Str. 9, 50374 Erftstadt"
-  },
-  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/erftstadt/pfarrzentrum-st-kilian-50374-erftstadt-11467/",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://kinderflohmarkt.com/de/koeln/"
- },
- {
-  "name": "Winterbasar 2026 - Förderverein KiTa Bärenhöhle e.V., Jugendkulturhaus CULTRA",
-  "startDate": "2026-11-29T10:00:00+01:00",
-  "endDate": "2026-11-29T15:00:00+01:00",
-  "location": {
-   "name": "Jugendkulturhaus CULTRA",
-   "address": "Schildgesstraße 112, 50321 Brühl"
-  },
-  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/bruehl/jugendkulturhaus-cultra-50321-bruehl-11607/",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://kinderflohmarkt.com/de/koeln/"
- },
- {
-  "name": "Trödelmarkt und Adventsbazar, Kita Apostelplatz",
-  "startDate": "2026-11-29T15:00:00+01:00",
-  "endDate": "2026-11-29T18:00:00+01:00",
-  "location": {
-   "name": "Kita Apostelplatz",
-   "address": "Apostelplatz 2, 40625 Düsseldorf"
-  },
-  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/duesseldorf/kita-apostelplatz-40625-duesseldorf-10588/",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://kinderflohmarkt.com/de/koeln/"
- },
- {
   "name": "Kindersachenflohmarkt Kath. Kita St. Adelheid in Pützchen, Kath. Kita St. Adelheid Pützchen",
   "startDate": "2027-01-23T10:00:00+01:00",
   "endDate": "2027-01-23T13:00:00+01:00",

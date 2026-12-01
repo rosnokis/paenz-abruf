@@ -13,8 +13,13 @@ Tolle Schnäppchen machen in Ehrenfeld
 11:00 - 14:00 Uhr
 Tante Astrid e.V.
 Köln
-★ [Familienflohmarkt](https://www.kaenguru-online.de/kalender/maerkte/familienflohmarkt-4/2026-12-13)
+[Modellspielzeug-Markt](https://www.kaenguru-online.de/kalender/maerkte/7-modellspielzeug-markt/2026-12-13)
+Modelleisenbahnen, Modellautos, Zubehör und altes Blechspielzeug
 13.12.2026
+11:00 - 15:00 Uhr
+Adler-Märkte
+Troisdorf
+★ [Familienflohmarkt](https://www.kaenguru-online.de/kalender/maerkte/familienflohmarkt-4/2026-12-13)
 [Trödelmarkt](https://www.kaenguru-online.de/kalender/maerkte/troedelmarkt/2026-12-20)
 innen und außen!
 20.12.2026

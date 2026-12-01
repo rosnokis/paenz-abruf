@@ -18,18 +18,6 @@ Siegburg - Von Freitag, den 20. November bis Dienstag, den 22. Dezember 2026 tau
 Mittelalterliche Marktstände füllen den Platz, Handwerksmeister sind bei der Arbeit, liebliche und derbe Lieder des Mittelalters werden vorgetragen,Gaukelei und Schabernack unterhalten das Publikum auf dem zentral gelegenen Marktplatz. (PR)
 Kommentar von Redaktion am 09.12.2024
 Wir kommen gerne hierher. Die Anfahrt mit der Bahn ist auch vom Mülheimer Bahnhof schnell gemacht, das Auto kann definitiv stehen bleiben. Die Verbindung zwischen Markt und Mittelalter ist stimmig. Die Preise passen, es gibt für jeden Geschmack etwas zu essen. Die Spanferkel am Drehspieß sind sehr beliebt. Unsere Reibekuchen kriegen wir etwas versteckt am Nordrand des Platzes. Auf der Marktübersicht ist der Stand leider nicht drauf. Wer Samstags kommt, freut sich über ein noch breiteres Angebot: Dann ist zusätzlich der Wochenmarkt..
-SPD Bürgerbüro, Mülheimer Freiheit 132, 51063 Köln-Mülheim (rb/MF)
-Bürgersprechstunde der SPD - online
-Mülheim - Am Montag, den 30. November 2026 lädt von 14:00 Uhr bis 16:00 Uhr die SPD-Landtagsabgeordnete des Stadtbezirks Mülheim, [Carolin Kirsch](https://de.wikipedia.org/wiki/Carolin_Kirsch), zu einer [Bürgersprechstunde](https://www.carolin-kirsch.de/termine/) ein.
-Bis 16:00 Uhr können die Bürger sich mit ihrer Landtagsabgeordneten über aktuelle politische Fragen und Themen austauschen. Die Bürgersprechstunden sind an jeden letzten Montag im Monat. Um Anmeldung wird gebeten:
-Per Mail an [E-Mail] oder telefonisch unter 0221-29808457 anmelden. Frau Carolin Kirsch betreibt das Bürgerbüro zusammen mit [Prof. Dr. Karl Lauterbach](https://de.wikipedia.org/wiki/Karl_Lauterbach), unseren ehemaligen Bundes-Gesundheitsminister. (PR)
-Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
-[Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
-[Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
-Lichtspiele Kalk: Her Private Hell
-Kalk - Am Montag, den 30. November 2026 zeigen die Lichtspiele Kalk um 21:45 Uhr den Film [Her Private Hell](https://www.filmstarts.de/kritiken/1000023438.html) in der Originalversion ohne Untertitel.
-Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
-Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
 KaKiWeiKos 2026 - Stadthalle Köln Mülheim, Jan-Wellem-Platz 2, 51065 Köln
 [Frau Höpker](https://frauhoepker.de/)
 [Stadthalle Köln-Mülheim](http://www.stadthalle-koeln-muelheim.de/)
@@ -39,8 +27,13 @@ KaKiWeiKos 2026 - Stadthalle Köln Mülheim, Jan-Wellem-Platz 2, 51065 Köln
 Zur Geschichte der Stadthalle: Pläne für eine Veranstaltungs- halle gab es lange. Aber der Stadtgarten war schon 50 Jahre alt, als die Stadthalle 1963 endlich eröffnet wurde. In den 70- und 80ern zog sie internationale Rockgrößen an:
 Hier waren The Cure, Mother’s Finest und Klaus Lage zu Gast. 1983 auch die damals wenig bekannte Band Metallica. Zum 01. November 2022 übergab der bisherige Leiter Marco Jülich den Betrieb an das Ehepaar Rabe. (PR)
 (PR)
+Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
+[Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
+[Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
 Lichtspiele Kalk: Butterfly - Rückkehr nach Gran Canaria
 Kalk - Am Dienstag, den 01. Dezember 2026 zeigen die Lichtspiele Kalk um 14:45 Uhr den Film [Butterfly - Rückkehr nach Gran Canaria](https://www.filmstarts.de/kritiken/1000037553.html) in der Originalsprachfassung mit deutschen Untertiteln.
+Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
+Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
 Bezirksrathaus Mülheim, Wiener Platz 2a, 51065 Köln-Mülheim (© rb/MF)
 [Stadtteilbibliothek Mülheim](https://www.stadt-koeln.de/service/adressen/stadtteilbibliothek-muelheim)
 Wir spielen Schach
@@ -105,12 +98,6 @@ KölnTag - Einmal im Monat freier Eintritt
 Köln - Am Donnerstag, den 03. Dezember 2026 können alle Bürger mit Wohnsitz in Köln - wie an jedem am 1. Donnerstag im Monat außer an Feiertagen - kostenlos die ständigen Sammlungen der städtischen Museen besuchen.
 Als Eintrittskarte für die Museen Ludwig, Wallraf-Richartz, Römisch-Germanisches, Angewandte Kunst, Ostasiatische Kunst, Schnütgen, Rautenstrauch-Joest, Stadtmuseum, NS-Dok-Zentrum, Fondation Corboud und das Praetorium reicht der Personalausweis.
 Für den Besuch von Sonderausstellungen gilt der reguläre Eintrittspreis. Die Häuser haben am KölnTag durchgehend bis 22 Uhr geöffnet. Dann gibt es ein umfangreiches Programm gerade für Gäste, die selten ins Museum kommen. (Stadt Köln)
-Stadtteilbibliothek Mülheim, Wiener Platz 2a, 51065 Köln-Mülheim. (© Bild rb/MF)
-[Lageplan / OSM](http://www.openstreetmap.org/)
-Parolen-Paroli - Stadtteilbibliothek
-Mülheim - Am Donnerstag, den 03. Dezember 2026 bietet die Stadtteilbibliothek Köln-Mülheim von 17:30 - 21:00 Uhr ein Argumentationstraining gegen Stammtischparolen an.
-Wir erarbeiten in diesem Workshop, wo die Grenzen zwischen demokratischer Auseinandersetzung und Rechtspopulismus verlaufen - und wie man populistische Behauptungen mit Gesprächsstrategien entkräften kann.
-In einfachen Übungen sammeln wir Kommunikationsmethoden und Gegenargumente, um uns künftig noch mutiger und bewusster für Vielfalt, Freiheit und Menschenrechte einsetzen zu können. [(Stadtteilbibliothek Mülheim)](https://www.koelner-vhs.de/politik-gesellschaft/kurs/Parolen-Paroli/26Z111032)
 Wochenmarkt Wiener Platz (rb/MF)
 [Marktverwaltung / Stadt Köln](http://www.stadt-koeln.de/service/adressen/marktverwaltung)
 [Wochenmärkte / Stadt Köln](https://www.stadt-koeln.de/wirtschaft/maerkte/wochenmaerkte/)
@@ -130,13 +117,6 @@ Beim Neubau der Osthallen waren Fahrradparkpätze Mangelware. Das wurde geänder
 Köln - Am Donnerstag, den 03. Dezember 2026 findet, wie jeden Donnerstag, von 08:00 Uhr bis 14:00 Uhr der [Ökomarkt](https://oekomarkt.de/) auf dem [Neusser Platz](https://www.openstreetmap.org/) neben der Agneskirche in der Neustadt-Nord statt.
 Die Ökomärkte in Köln werden von der Firma Agrarkonzept GmbH ofganisiert. Die Kölner Ökomärkte bieten ausschließlich kontrolliert ökologisch erzeugte Lebensmittel vorzugsweise mit regionalem Bezug an.
 Landwirtschaftliche Biobetriebe aus der Region sind vorwiegend die Produktanbieter auf den Märkten. Konventionelle Produkte werden auf diesen Märkten ausgeschlossen. [(Stadt Köln)](https://www.stadt-koeln.de/wirtschaft/maerkte/wochenmaerkte/koelner-oekomaerkte)
-Topos, Hauptstraße 124, 51373 Leverkusen-Wiesdorf (Bild Jazz Lev e.V.)
-[Aktuelle Termine](https://www.jazz-lev.de/vorschau-2026.html)
-[Jazz Leverkusen e.V.](http://www.jazz-lev.de/)
-Jo Aldinger's Downbeatclub im Topos
-Leverkusen - Am Donnerstag den 03. Dezember 2026 ist die Band [Heart Cover](https://www.jazz-lev.de/03.12.-26-jo-aldinger-.html) zu Gast im Topos, dem Vereinslokal des Jazz e.V. Einlass ist um 19:00 Uhr, Konzertbeginn um 20:00 Uhr.
-In unserem Vereinslokal topos bieten wir von Jazz und Blues - Konzerten, Lesungen, Jazzfestivals, Riverboatshuffles, Street Life und dem Leverkusener Kneipenfestival ein vielfältiges Programm an.
-Wir verfolgen auschließlich gemeinnützige Zwecke zur Förderung von Kunst und Kultur, besonders aller live dargestellten Musikrichtungen, um ihren Freunden lebendige Konzerte bieten zu können. (PR)
 Markttreiben in Waldbröl "Am Marktplatz". (Bild Stadt Waldbröl)
 [Aktuelle Termine](https://www.waldbroel.de/veranstaltungen/)
 [Vieh- und Krammarkt Waldbröl](https://www.wir-fuer-waldbroel.de/vieh-und-krammarkt/)
@@ -146,12 +126,25 @@ Hühner und anderes Federvieh gibt es weiterhin, aber auch alles, was man im Hau
 Auch heute kommen die Menschen zum Viehmarkt, um sich Hühner, Küken oder anderes Kleinvieh zu besorgen, Kühe handelt man nicht mehr. (PR)
 TRIGGERFINGER - im Gebäude 9
 Mülheim - Am Donnerstag, den 03. Dezember 2026 tritt "TRIGGERFINGER" im Gebäude 9 an der Deutz-Mülheimer Straße auf. Einlass ist um 19:00 Uhr, Beginn 20:00 Uhr. Die Halle liegt zwischen Kleinbetrieben und Künstler- Ateliers im KHD-Hallen-Komplex.
+Topos, Hauptstraße 124, 51373 Leverkusen-Wiesdorf (Bild Jazz Lev e.V.)
+[Aktuelle Termine](https://www.jazz-lev.de/vorschau-2026.html)
+[Jazz Leverkusen e.V.](http://www.jazz-lev.de/)
+Jo Aldinger's Downbeatclub im Topos
+Leverkusen - Am Donnerstag den 03. Dezember 2026 ist die Band [Heart Cover](https://www.jazz-lev.de/03.12.-26-jo-aldinger-.html) zu Gast im Topos, dem Vereinslokal des Jazz e.V. Einlass ist um 19:00 Uhr, Konzertbeginn um 20:00 Uhr.
+In unserem Vereinslokal topos bieten wir von Jazz und Blues - Konzerten, Lesungen, Jazzfestivals, Riverboatshuffles, Street Life und dem Leverkusener Kneipenfestival ein vielfältiges Programm an.
+Wir verfolgen auschließlich gemeinnützige Zwecke zur Förderung von Kunst und Kultur, besonders aller live dargestellten Musikrichtungen, um ihren Freunden lebendige Konzerte bieten zu können. (PR)
 Therese Lorscheid und Karin (l.) gründeten mit fünf weiteren Personen den Grembergertreff e.V. (Bild Antonia Raabe)
 [Gremberger Treff / Facebook](https://www.facebook.com/grembergertreff/)
 Mittagstisch im Gremberger Treff
 Humboldt-Gremberg - Am Donnerstag, den 03. Dezember 2026, hört man von 12:00 Uhr bis 14:00 Uhr in der [Odenwaldstraße 38](https://www.openstreetmap.org/) in 51105 Köln-Gremberg wieder das Geschirr und Besteck klappern.
 Im [Gremberger Treff](https://www.grembergertreff.de/) gibt es jeden Donnerstag ein Mittagessen für Rentner. Ins Leben gerufen wurde dieser Ort von Therese Lorscheid und ihren engagierten Mitstreitern. Ihr Motto: „Gemeinsam statt einsam“.
 Jeden Morgen gibt es Frühstück, dazu kommt das wöchentliche warme Mittagessen und einmal in der Woche bringt die Kölner Tafel Lebensmittel zur Ausgabe. Etwa 50 Leute kommen regelmäßig zum Treff. ( [EXPRESS)](https://www.express.de/koeln/koeln-grembergertreff-ist-wichtige-anlaufstelle-fuer-beduerftige-630770)
+Stadtteilbibliothek Mülheim, Wiener Platz 2a, 51065 Köln-Mülheim. (© Bild rb/MF)
+[Lageplan / OSM](http://www.openstreetmap.org/)
+Parolen-Paroli - Stadtteilbibliothek
+Mülheim - Am Donnerstag, den 03. Dezember 2026 bietet die Stadtteilbibliothek Köln-Mülheim von 17:30 - 21:00 Uhr ein Argumentationstraining gegen Stammtischparolen an.
+Wir erarbeiten in diesem Workshop, wo die Grenzen zwischen demokratischer Auseinandersetzung und Rechtspopulismus verlaufen - und wie man populistische Behauptungen mit Gesprächsstrategien entkräften kann.
+In einfachen Übungen sammeln wir Kommunikationsmethoden und Gegenargumente, um uns künftig noch mutiger und bewusster für Vielfalt, Freiheit und Menschenrechte einsetzen zu können. [(Stadtteilbibliothek Mülheim)](https://www.koelner-vhs.de/politik-gesellschaft/kurs/Parolen-Paroli/26Z111032)
 Gaffel im Linkewitz, Niehler Damm 179, 50735 Köln-Niehl (Eigenes Bild)
 [KStA dazu - 25.08.15 (pdf)](https://koeln-muelheim.de/dok/LinkewitzKStA.pdf)
 Kultur & Kleinkunst im Linkewitz - Christmas Special
@@ -162,12 +155,6 @@ An der alten Adresse Niehler Damm 171 lief der Vertrag aus. Man kaufte das Haus 
 Herrengedeck – Schöne Bescherung! - Stadthalle Köln Mülheim, Jan-Wellem-Platz 2, 51065 Köln (© Stadthalle Köln)
 Herrengedeck – Schöne Bescherung!
 ★ Mülheim - Am Freitag, den 04. Dezember 2026 um 19:00 Uhr, gibt es in der Stadthalle Köln Mülheim Weihnachten mit dem Herrengedeck, eine Weihnachtsshow mit Martin Schopps, JP Weber und Volker Weininger sowie einem exquisiten Drei-Gänge-Menü.
-Flohberg, Pützrather Weg 1, 53797 Lohmar (Montags Ruhetag)
-[Flohberg](https://www.flohberg.com/)
-Schwoof im Flohberg
-Lohmar - Am Freitag, den 04. Dezember 2026 ist ab 20:00 Uhr wieder Tanzparty im Flohberg. Die Gaststätte Flohberg liegt an der Sülztalstraße zwischen Rösrath und Lohmar. Zu Schwoof Zeiten bleibt die Küche allerdings geschlossen.
-Die Flohberger: "Come in and slow down. Einfach entspannen und genießen. Im Flohberg seid Ihr richtig. Ob draußen im Biergarten oder drinnen an der Theke. Beim Brunch am Sonntag oder bei einer Leckerei von unserer außergewöhnlichen Speisekarte.
-Ob Big-Kahuna-Burger oder Hähnchenbrust mit frischer Tomaten-Rosmarin-Basilikum Sauce. Ob Ingwer-Möhrensuppe oder das klassische Flohberg-Schnitzel. Ob Salat mit Ziegenkäse oder Flammkuchen. Bei uns findet jeder etwas für seinen Geschmack." (PR)
 ★ Bild Volkssternwarte Köln im Schiller-Gymnasium, Nikolausstraße 55, 50937 Köln
 [Aktuelle Termine](https://pretix.eu/volkssternwartekoeln.de/)
 [Volkssternwarte Köln](https://www.volkssternwartekoeln.de/)
@@ -187,26 +174,26 @@ Altenberger Adventsmarkt 2026
 Odenthal - Von Freitag, den 04. bis Sonntag, den 06. Dezember 2026 ist wieder der Adventsmarkt vor der einmaligen Kulisse des [Altenberger Domes](https://www.openstreetmap.org/). Die Besucher flanieren unter illuminierten Bäumen entlang an liebevoll gestalteten Häuschen.
 An den festlich dekorierten Ständen finden sich viele interessante kunsthandwerkliche Dinge. Ein musikalisches Rahmenprogramm unterhält und fasziniert die großen und kleinen Gäste, und für das leibliche Wohl wird bestens gesorgt.
 Es duftet nach selbstgemachten Köstlichkeiten, Glühwein und Punsch. Altenberger Dom, Eugen-Heinen-Platz 2, 51519 Odenthal. Bitte rechtzeitig z.B. am Sportplatz parken, direkt am Dom ist der Parkraum begrenzt. (rb/MF)
-★ Jeden Freitag von 12 bis 14 Uhr Reibekuchen beim Café Kind, Waldecker Straße 35, 51065 Köln-Buchforst (© rb/MF)
-★ [Café Kind](https://cafe-kind.de/)
-★ Café Kind - heiß und fettig!
-★ Buchforst - Am Freitag, den 04. Dezember 2026, gibt es vor dem Café Kind wieder frische Reibekuchen. Auf dem Weg von Mülheim nach Kalk fahre ich häufig über die Waldecker Straße, bislang ohne besondere Vorkommnisse.
-Aber eines Tages steigt mir beim Vorbeifahren der bekannte und verführerische Duft in die Nase: Kartoffel-Reibekuchen! Ich lange als bekennender Rievkooche-Junkie sofort in die Bremsen und besuche den Reibekuchenstand vor der Bäckerei.
-Die Schlange vor mir ist schnell abgearbeitet. Ich bekomme die gewünschten Reibekuchen, die Verkäuferin spottet: "Wie Sie wollten, hell, nicht zu braun, also nur halb durch.." Aber der Spott stört mich nicht, denn so mag ich sie am liebsten.. (rb/MF)
 Fahrradwerkstatt im SeniorenNetzwerk Mülheim, AWO Kreisverband Köln e.V., August Bebel Haus, Krahnenstr.1, 51063 Köln-Mülheim. (© rb/MF)
 [Seniorennetzwerk Köln-Mülheim](https://seniorennetzwerke-koeln.de/muelheim/)
 Die Fahrradwerkstatt - Neues Angebot!
 Mülheim - Am Freitag, den 04. Dezember 2026, von 15:30 Uhr bis 18.00 Uhr heißt es wieder bei uns: Die Fahrradwerkstatt – Gemeinsam schrauben statt allein verzweifeln! Vorkenntnisse sind nicht erforderlich.
 Das Licht funktioniert nicht, die Bremse macht Probleme oder die Kette quietscht? Dann kommen Sie in unsere Fahrrad-Werkstatt! Hier können Sie unter Anleitung selbst Hand anlegen oder sich bei kleineren Reparaturen helfen lassen.
 Ob ein kurzer Fahrradcheck oder gemeinsames Schrauben – wir bringen Ihr Fahrrad zusammen wieder in Schuss. Ohne Anmeldung – einfach mit dem Fahrrad vorbeikommen. An jedem ersten und dritten Freitag im Monat. (PR)
-BURNOUT OSTWEST - im Gebäude 9
-Mülheim - Am Freitag, den 04. Dezember 2026 tritt "BURNOUT OSTWEST" im Gebäude 9 an der Deutz-Mülheimer Straße auf. Einlass ist um 19:00 Uhr, Beginn 20:00 Uhr. Die Halle liegt zwischen Kleinbetrieben und Künstler- Ateliers im KHD-Hallen-Komplex.
+★ Jeden Freitag von 12 bis 14 Uhr Reibekuchen beim Café Kind, Waldecker Straße 35, 51065 Köln-Buchforst (© rb/MF)
+★ [Café Kind](https://cafe-kind.de/)
+★ Café Kind - heiß und fettig!
+★ Buchforst - Am Freitag, den 04. Dezember 2026, gibt es vor dem Café Kind wieder frische Reibekuchen. Auf dem Weg von Mülheim nach Kalk fahre ich häufig über die Waldecker Straße, bislang ohne besondere Vorkommnisse.
+Aber eines Tages steigt mir beim Vorbeifahren der bekannte und verführerische Duft in die Nase: Kartoffel-Reibekuchen! Ich lange als bekennender Rievkooche-Junkie sofort in die Bremsen und besuche den Reibekuchenstand vor der Bäckerei.
+Die Schlange vor mir ist schnell abgearbeitet. Ich bekomme die gewünschten Reibekuchen, die Verkäuferin spottet: "Wie Sie wollten, hell, nicht zu braun, also nur halb durch.." Aber der Spott stört mich nicht, denn so mag ich sie am liebsten.. (rb/MF)
 Stadtteilzentrum II (Interkulturelles Zentrum), Kalk-Mülheimer Straße 318, 51065 Köln-Buchforst (Filmplakat)
 [Interkulturelles Zentrum II](https://stadtteilzentrum-buchforst.de/interkulturelles-z)
 Vorstadtkino - Once
 Buchforst - Am Freitag, den 04. Dezember 2026 zeigt das Stadtteilkino Buchforst den Musik-Film [Once](https://www.filmstarts.de/kritiken/125922.html). In Dublins Straßen singt sich ein Straßenmusiker die Seele aus dem Leib und träumt von der großen Musikkarriere.
 Während dessen repariert er Staubsauger im Geschäft seines Vaters. Eines Tages wird eine junge Pianistin auf ihn aufmerksam. Ihr gefallen seine Lieder und - sie hat einen kaputten Staubsauger. Sie treffen sich wieder..
 Da ahnen sie noch nicht, dass man im Leben vielleicht nur ein einziges Mal den richtigen Menschen trifft. Eine bezaubernde Liebesgeschichte beginnt. Einlass ist um 19:30 Uhr, Beginn um 20:00 Uhr. Der Eintritt ist frei, für die Getränke wird eine Spende erbeten. (rb/MF)
+BURNOUT OSTWEST - im Gebäude 9
+Mülheim - Am Freitag, den 04. Dezember 2026 tritt "BURNOUT OSTWEST" im Gebäude 9 an der Deutz-Mülheimer Straße auf. Einlass ist um 19:00 Uhr, Beginn 20:00 Uhr. Die Halle liegt zwischen Kleinbetrieben und Künstler- Ateliers im KHD-Hallen-Komplex.
 Höhner Weihnacht 2026
 Leverkusen - Am Freitag, den 04. Dezember 2026 sind ab 20:00 Uhr die Höhner mit ihrer [Höhner Weihnacht 2026](https://lust-auf-leverkusen.de/veranstaltung/hoehner-weihnacht/) zu Gast im Forum Leverkusen.
 Zentraler Spielort ist das Kulturzentrum Forum mit angeschlossenem Restaurant, das außer einem Theater mit fast 1.000 Plätzen Räume für Messen, Ausstellungen und Versammlungen von Unternehmen, Organisationen und Vereinen bietet. [(Kulturstadt Lev)](https://www.kulturstadtlev.de/)
@@ -216,6 +203,12 @@ Peter Nonn Blues Band im Topos
 Leverkusen - Am Freitag, den 04. Dezember 2026 ist ab 20:00 Uhr die Peter Nonn Blues Band zu Gast im Topos.
 Blues ist zwar nicht die Wurzel allen Übels, aber die Grundlage für viele schöne Lieder. Ob Country, Reggae, Folk, Rock, was auch immer, der Blues ist stets enthalten. Dies spiegelt sich auch im Repertoire der Peter Nonn Blues Band wieder.
 Das Topos (griechisch für Ort, Stelle) ist das Vereinslokal des Vereins Jazz Lev e.V. zur Förderung der Jazzmusik, Hauptstraße 124, Leverkusen-Wiesdorf, Tel 0214/41555 (ab 19:00 Uhr).
+Flohberg, Pützrather Weg 1, 53797 Lohmar (Montags Ruhetag)
+[Flohberg](https://www.flohberg.com/)
+Schwoof im Flohberg
+Lohmar - Am Freitag, den 04. Dezember 2026 ist ab 20:00 Uhr wieder Tanzparty im Flohberg. Die Gaststätte Flohberg liegt an der Sülztalstraße zwischen Rösrath und Lohmar. Zu Schwoof Zeiten bleibt die Küche allerdings geschlossen.
+Die Flohberger: "Come in and slow down. Einfach entspannen und genießen. Im Flohberg seid Ihr richtig. Ob draußen im Biergarten oder drinnen an der Theke. Beim Brunch am Sonntag oder bei einer Leckerei von unserer außergewöhnlichen Speisekarte.
+Ob Big-Kahuna-Burger oder Hähnchenbrust mit frischer Tomaten-Rosmarin-Basilikum Sauce. Ob Ingwer-Möhrensuppe oder das klassische Flohberg-Schnitzel. Ob Salat mit Ziegenkäse oder Flammkuchen. Bei uns findet jeder etwas für seinen Geschmack." (PR)
 Chanukkia (Stadtmuseum Göttingen, gemeinfrei, Wikipedia)
 [Feiertage](https://koeln-muelheim.de/termine.php?KatID=190)
 Chanukka-Fest 2026
@@ -259,14 +252,6 @@ Bergische Museumsbahnen - Fahrtag
 Wuppertal - Am Samstag, den 05. Dezember 2026 ist von 11:00 Uhr bis 17:00 Uhr wieder Besuch- und Fahrtag im Bergischen Straßenbahnmuseum. Das Museum will an die zahlreichen Straßenbahnbetriebe im Bergischen erinnern.
 Betreiber ist der [Bergische Museumsbahnen e. V. (BMB)](https://www.bmb-wuppertal.de/). Anlass zur Einrichtung des Straßenbahnmuseums waren die immer weiter fortschreitenden Stilllegungen der Straßenbahnbetriebe im Bergischen Land.
 Die Museums-Straßenbahnen verkehren von April bis Oktober an jedem 2. und 4. Sonntag im Monat. Sie fahren von der Kohlfurther Brücke bis Möschenborn ca. alle 30 Minuten und wieder zurück. Das Ticket für die Rundfahrt kostet 7 Euro. (PR)
-Die Kölner Seilbahn (Bild Kölner Seilbahn)
-[Kölner Seilbahn](http://www.koelner-seilbahn.de/german/index.html)
-[Rheinseilbahn / Wikipedia](http://de.wikipedia.org/wiki/Rheinseilbahn_%28K%C3%B6ln%29)
-[Seilbahn - Lageplan / OSM](https://www.openstreetmap.org/)
-Kölner Seilbahn - Adventsfahrten 2026
-Riehl - Am Adventswochenende, Samstag, den 05. und Sonntag, den 06. Dezember 2026 bietet die Kölner Seilbahn von 10:00 Uhr bis 18:00 Uhr Adventsfahrten an. Die Fahrten wurden 2021 erstmalig angeboten und wurden gut angenommen.
-Für den Ein- und Ausstieg in die Seilbahn stehen die Stationen „Zoo“ und „Rheinpark“ zur Verfügung. Letzter „Eincheck“ ist jeweils um 17.45 Uhr. In etwa 15 Minuten geht es zwei Mal über den Rhein, mit Ausblick auf den herbstlichen Rheinpark und das Altstadtpanorama.
-Es gelten die normalen Fahrpreise. Die weiteren Sonderfahrten zum Advent sind an den Wochenenden 12. und 13. Dezember sowie am 19. und 20. Dezember 2026. [(Kölner Seilbahn)](https://www.koelner-seilbahn.de/fahrten.html)
 Von links: Info-Veranstaltungen, Heide-Kids, Heide-Spaziergänge, Landschaftspflege. (Alle Bilder BUND)
 [BUND-Termine](https://www.bund-koeln.de/service/termine/)
 [BUND Kreisgruppe Köln](http://www.bund-köln.de/)
@@ -303,6 +288,14 @@ Hitdorf - Am Samstag, den 05. Dezember 2026 wird im Matchbox-Theater um 20:00 Uh
 Eine junge Frau wird während ihres ersten Dates von einem älteren Ehepaar angesprochen.
 Sie sei Veronika, wie aus dem Gesicht geschnitten. Aber Veronika ist tot! Sie bitten die junge Frau mitzukommen und kurz in deren Rolle zu schlüpfen, um damit Veronikas totkranker Schwester, die ihren Tod nicht wahrhaben will, eine letzte kleine Freude zu bereiten.
 Lesen Sie auf der Homepage des "Matchbox-Theaters" über die bewegte Vergangenheit der Zündholzfabrik und ihr aktuelles Kulturprogramm. In Hitdorf können Sie mit der Fähre auf die andere Rheinseite wechseln. (rb/MF)
+Die Kölner Seilbahn (Bild Kölner Seilbahn)
+[Kölner Seilbahn](http://www.koelner-seilbahn.de/german/index.html)
+[Rheinseilbahn / Wikipedia](http://de.wikipedia.org/wiki/Rheinseilbahn_%28K%C3%B6ln%29)
+[Seilbahn - Lageplan / OSM](https://www.openstreetmap.org/)
+Kölner Seilbahn - Adventsfahrten 2026
+Riehl - Am Adventswochenende, Samstag, den 05. und Sonntag, den 06. Dezember 2026 bietet die Kölner Seilbahn von 10:00 Uhr bis 18:00 Uhr Adventsfahrten an. Die Fahrten wurden 2021 erstmalig angeboten und wurden gut angenommen.
+Für den Ein- und Ausstieg in die Seilbahn stehen die Stationen „Zoo“ und „Rheinpark“ zur Verfügung. Letzter „Eincheck“ ist jeweils um 17.45 Uhr. In etwa 15 Minuten geht es zwei Mal über den Rhein, mit Ausblick auf den herbstlichen Rheinpark und das Altstadtpanorama.
+Es gelten die normalen Fahrpreise. Die weiteren Sonderfahrten zum Advent sind an den Wochenenden 12. und 13. Dezember sowie am 19. und 20. Dezember 2026. [(Kölner Seilbahn)](https://www.koelner-seilbahn.de/fahrten.html)
 BRUCHBUDE - im Gebäude 9
 Mülheim - Am Samstag, den 05. Dezember 2026 tritt "BRUCHBUDE" im Gebäude 9 an der Deutz-Mülheimer Straße auf. Einlass ist um 19:00 Uhr, Beginn 20:00 Uhr. Die Halle liegt zwischen Kleinbetrieben und Künstler- Ateliers im KHD-Hallen-Komplex.
 Weihnachtsmarkt auf Schloss Eulenbroich (Foto Robert Scheuermeyer)
@@ -318,6 +311,12 @@ Toyota Collection Museum - Besuchertag
 Köln - Am Samstag, den 05. Dezember 2026 können Sie von 10:00 Uhr bis 14:00 Uhr das Toyota-Museum besuchen. Die Marke Toyota: Über zehn Millionen verkaufte Hybridfahrzeuge, der Mirai als erstes Großserien- Brennstoffzellenfahrzeug.
 Erfolge von Toyota Racing und das Bekenntnis zu Kundenorientierung, Fahrspaß und der Mobilität für alle. Kreativität und Leidenschaft finden sich schon in der Geschichte des Unternehmens und seinen Wurzeln in der japanischen Textilindustrie des 19. Jahrhunderts. (PR)
 Kommentar: Die Ausstellung ist an jeden ersten Samstag im Monat von 10:00 Uhr bis 14:00 Uhr geöffnet. Sonderveranstaltungen sind auf der Homepage von Toyota. Der Eintritt ist frei. Toyota-Ausstellungshalle, Toyota-Allee 2, 50858 Köln-Marsdorf. (rb/MF)
+Die Marktbeschicker treffen sich zum Gruppenfoto.. (Bild Werbe- und Fördergemeinschaft Schlebusch)
+[Werbe- und Fördergemeinschaft Schlebusch](https://www.schlebusch-online.net/bauernmarkt/)
+Bauernmarkt Schlebusch - am Samstag
+Schlebusch - Am Samstag, den 05. Dezember 2026 ist von 09:00 Uhr bis 13:00 Uhr der Bauernmarkt auf dem Arkadenplatz und der Fußgängerzone. Hier erhalten Sie frische und lokale Produkte, teils in Bio-Qualität.
+Blumen und Pflanzen, internationale Spezialitäten und Nützliches für den Haushalt ergänzen das frische, regionale und hochwertige Sortiment. Bauernmarkt Schlebusch, alles für Topf und Tafel und das gesunde Leben. Der Markt ist jeweils donnerstags und samstags.
+Wer von Mülheim aus mit dem Rad zum Markt nach Schlebusch möchte, stellt sich auf 10 weitgehend flache Kilometer und je nach Ehrgeiz 30-40 Minuten Fahrzeit ein. Man kann auch mit der Linie 4 bis zur Endhaltestelle Schlebusch fahren und den Rest, ca. 2 km, zu Fuß gehen. (rb/MF)
 Planetarium Köln, Blücherstraße 15-17, 50733 Köln-Nippes (Kuppelraum und Vorführgerät, Bild Ulaanbaatar91, CC BY-SA 4.0, Wikipedia)
 [Aktuelle Termine](http://www.koelner-planetarium.de/veranstaltungen.html)
 [Planetarium Köln](http://www.koelner-planetarium.de/)
@@ -326,12 +325,6 @@ Der Sternenhimmel im Dezember - Planetarium Köln
 Nippes - Am Samstag, den 05. Dezember 2026 ist im Planetarium Köln Zeit für Astronomie für alle. Das Thema der allgemeinen Führung lautet: Der Sternenhimmel im Oktober. Einlass ist um 17:30 Uhr, Beginn um 18:00 Uhr. Ein späterer Einlass ist leider nicht möglich.
 Das Planetarium im Keller des Leonardo-da-Vinci-Gymnasiums auf der Blücherstraße 15-17 ist schon seit 50 Jahren im Betrieb. Hier projiziert das Zeiss ZKP-1 den Sternenhimmel an die Decke des ehemaligen Heizungskellers.
 Im Planetarium wird den Besuchern das Weltall und ferne Galaxien näher gebracht. Auf der Internetseite finden Sie die nächsten Besichtigungstermine und Informationsveranstaltungen. Live long and prosper! würde Mister Spock jetzt sagen..(rb/MF)
-Die Marktbeschicker treffen sich zum Gruppenfoto.. (Bild Werbe- und Fördergemeinschaft Schlebusch)
-[Werbe- und Fördergemeinschaft Schlebusch](https://www.schlebusch-online.net/bauernmarkt/)
-Bauernmarkt Schlebusch - am Samstag
-Schlebusch - Am Samstag, den 05. Dezember 2026 ist von 09:00 Uhr bis 13:00 Uhr der Bauernmarkt auf dem Arkadenplatz und der Fußgängerzone. Hier erhalten Sie frische und lokale Produkte, teils in Bio-Qualität.
-Blumen und Pflanzen, internationale Spezialitäten und Nützliches für den Haushalt ergänzen das frische, regionale und hochwertige Sortiment. Bauernmarkt Schlebusch, alles für Topf und Tafel und das gesunde Leben. Der Markt ist jeweils donnerstags und samstags.
-Wer von Mülheim aus mit dem Rad zum Markt nach Schlebusch möchte, stellt sich auf 10 weitgehend flache Kilometer und je nach Ehrgeiz 30-40 Minuten Fahrzeit ein. Man kann auch mit der Linie 4 bis zur Endhaltestelle Schlebusch fahren und den Rest, ca. 2 km, zu Fuß gehen. (rb/MF)
 Burgweihnacht Burg Satzvey (© Burg Satzvey)
 [Aktuelle Termine](https://www.burgsatzvey.de/veranstaltungen/)
 [Burg Satzvey](http://www.burgsatzvey.de/)
@@ -351,14 +344,13 @@ Dampfbahn Leverkusen - Adventsfahrtag
 Leverkusen - Unser nächster Fahrtag ist am Sonntag, den 06. Dezember 2026 von 11:00 Uhr bis 17:00 Uhr. Der Dampfbahn Leverkusen e.V. ist ein gemeinnütziger Gartenbahnverein und betreibt im Stadtpark Leverkusen-Wiesdorf eine Bahnanlage.
 Unsere Mitglieder bauen ihre Lokomotiven originalgetreu in liebevoller Handarbeit, das sieht und spürt man auch. Ob Klein oder Groß, eine Mitfahrt ist für jeden ein Erlebnis. Schauen Sie doch einfach mal an einem unserer öffentlichen Fahrtage vorbei.
 Die Anlage wird ständig erweitert. Bitte schauen Sie vor einem Besuch auf unsere Homepage, witterungsbedingte Änderungen sind kurzfristig möglich. Unsere Anschrift: Am Stadtpark 37, 51373 Leverkusen. Wir freuen uns auf ihren Besuch! (PR)
-Galileum, Walter-Horn-Weg 1, 42697 Solingen
-[Aktuelle Termine](https://galileum-solingen.de/programm/)
-[Galileum Solingen](http://galileum-solingen.de/)
-[Wikipedia](https://de.wikipedia.org/wiki/Galileum_Solingen)
-Der Stern von Bethlehem - im Galileum
-Solingen - Am Sonntag, den 06. Dezember 2026 geht es um 16:30 Uhr im Planetarium im Rahmen unsereres Weihnachtsprogramms um das Thema [Der Stern von Bethlehem](https://galileum-solingen.de/shows/der-stern-von-bethlehem/).
-★ Die Show ist für die ganze Familie mit Kindern ab dem Grundschulalter geeignet. Viele Jahre sammelte der Verein Walter-Horn-Gesellschaft Geld, jetzt ist das Planetarium fertig.
-Entstanden ist ein hochmodernes Planetarium, das in Europa einzigartig sein dürfte. m Juli 2019 wurde das Planetarium das erste Mal für's Publikum geöffnet. (Galileum)
+Kattwinkel'sche Fabrik (Bistro), Kattwinkelstraße 3, 42929 Wermelskirchen (Bistro, eigenes Bild)
+[Aktuelle Termine](https://www.kattwinkelsche-fabrik.de/Kultur/Programm/index.php)
+[Kattwinkel'sche Fabrik](http://www.kattwinkelsche-fabrik.de/)
+★ Frauenkleider und Kindersachenbörse - Kattwinkel'sche Fabrik
+★ Wermelskirchen - Am Sonntag, den 06. Dezember 2026 ist ab 11:00 Uhr wieder Zeit für den Markt für gebrauchte Frauen- und Kinderkleidung in der Kattwinkel'schen Fabrik. Der Eintritt ist frei.
+★ Kleider machen Leute, also kommet zuhauf! Die Kattwinkel'sche Fabrik ist aber auch sonst ein bemerkenswerter Ort für Kultur: Hier finden Konzerte, Kleinkunst, Lesungen, aber auch Frauen- und Kinder-Kleidermärkte und Bilderbuch-Kino statt.
+Auch Kleinkunstgrößen wie Jochen Malmsheimer und Dieter Nuhr kommen gern hierhin, Dieter Nuhr immerhin schon seit 1994! Von Mülheim aus sind es ca. 30 Km und eine halbe Stunde Fahrzeit mit dem Auto. (rb/MF)
 Skulpturenpark, Eingang Riehler Straße, nahe der Zoobrücke, 50668 Köln-Riehl (Bild Skulpturenpark)
 Öffentliche Führung durch den Skulpturenpark Köln
 Riehl - Am Sonntag, den 06. Dezember 2026 sind sie um 15:00 Uhr zu einer Führung in unserem [Skulpturenpark](https://skulpturenparkkoeln.de/) eingeladen. Er zeigt in Wechselausstellungen eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel.
@@ -373,12 +365,6 @@ Spenden werden natürlich gerne entgegen genommen. Unsere Redaktion hat letztes 
 Das Orchester besteht nicht nur aus [Mandolinen](https://de.wikipedia.org/wiki/Mandoline) - Spielern. Es wird auch von Akustikgitarristen, einem Cello und einem Kontrabass rhythmisch unterstützt. Am Ende gab es stehende Ovationen und ein gut gefülltes Spendenkörbchen. (rb/MF)
 Kommentar von Redaktion am 10.11.2026
 Vom Bahnhof Mülheim bis zum Bahnhof Leverkusen-Mitte sind es nur ein paar Minuten. Wie auch vom Bahnhof Lev weiter zu Fuß zur Christuskirche..
-Palladium Köln, Schanzenstraße 40, 51063 Köln-Mülheim (© rb/MF)
-[Palladium](http://www.palladium-koeln.de/)
-Filow im Palladium
-Mülheim - Am Sonntag, den 06. Dezember 2026 um 20:00 Uhr, ist Filow zu Gast im Palladium. Einlass ist um 18:30 Uhr. Das Gebäude wurde 1899 als Maschinenbauhalle gebaut und dient seit 1998 als Veranstaltungsort, hauptsächlich für Konzerte.
-Betrieben wird das Palladium von der Köln Event Veranstaltungs- Gesellschaft mbH, die auch das E-Werk betreibt. Das Palladium hat Platz für bis zu 4.000 Besucher. (Wikipedia)
-Das Palladium ist mit dem KVB-Bus 150 gut zu erreichen, der zwischen Corintostraße und Bahnhof Mülheim pendelt. Mit der Bahn geht es bis zu Keupstraße und dann einige Meter zu Fuß. Wer mit dem Auto kommt, sollte auf der Carlswerkstraße einen Parkplatz finden. (rb/MF)
 HofAdvent im Bürgerhaus Kalk, Kalk-Mülheimer Str. 58, 51103 Köln (Grafik: Bürgerhaus Kalk)
 [Bürgerhaus Kalk](http://www.buergerhauskalk.de/herzlich-willkommen-im-buergerhaus-kalk/)
 HofAdvent im Bürgerhaus Kalk
@@ -398,6 +384,12 @@ Mülheim - Am Sonntag, den 06. Dezember 2026 tritt "KID KAPICHI" im Gebäude 9 a
 Köln - Am Sonntag, dem 06. Dezember 2026 findet von 10:00 bis 18:00 Uhr am RheinEnergie Stadion in Müngersdorf ein Floh- und Antikmarkt des Veranstalters Cölln Konzept statt.
 Laut Veranstalter sorgen viele Händler auf dem Vorplatz vor dem Stadion, gegenüber den Jahnwiesen, für eine einzigartige Atmosphäre. Auf dem Marktplatz werden Antiquitäten und Trödel angeboten.
 ★ Ob Antik-Kunst-Design-Markt auf dem Neptunplatz, Buch & Papier im Rheinauhafen, Antik & Design in der Flora oder der Südstadt-Flohmarkt - Cölln Konzept veranstaltet regelmäßig beliebte Märkte in Köln. Ein Besuch lohnt sich. (md/MF)
+Palladium Köln, Schanzenstraße 40, 51063 Köln-Mülheim (© rb/MF)
+[Palladium](http://www.palladium-koeln.de/)
+Filow im Palladium
+Mülheim - Am Sonntag, den 06. Dezember 2026 um 20:00 Uhr, ist Filow zu Gast im Palladium. Einlass ist um 18:30 Uhr. Das Gebäude wurde 1899 als Maschinenbauhalle gebaut und dient seit 1998 als Veranstaltungsort, hauptsächlich für Konzerte.
+Betrieben wird das Palladium von der Köln Event Veranstaltungs- Gesellschaft mbH, die auch das E-Werk betreibt. Das Palladium hat Platz für bis zu 4.000 Besucher. (Wikipedia)
+Das Palladium ist mit dem KVB-Bus 150 gut zu erreichen, der zwischen Corintostraße und Bahnhof Mülheim pendelt. Mit der Bahn geht es bis zu Keupstraße und dann einige Meter zu Fuß. Wer mit dem Auto kommt, sollte auf der Carlswerkstraße einen Parkplatz finden. (rb/MF)
 Alte Drahtzieherei, Wupperstraße 8, 51688 Wipperfürth (Grafik OSM)
 [Aktuelle Termine](https://altedrahtzieherei.de/events/)
 [Alte Drahtzieherei](http://www.altedrahtzieherei.de/)
@@ -406,13 +398,14 @@ Springmaus - Merry Christmaus
 Wipperfürth - Am Sonntag, den 06. Dezember 2026, präsentiert das Springmaus Improvisationstheater um 19:00 Uhr ist in der alten Drahtzieherei: Merry Christmaus
 Lichtdurchflutet und großzügig präsentiert sich das Kultur- und Veranstaltungs- Zentrum "Alte Drahtzieherei" in der Wupperstraße mit der Hausnummer 8 in Wipperfürth.
 Hier veranstaltet die Bürgerstiftung "Wir Wipperfürther" ein abwechslungsreiches Kulturprogramm. Ob Konzerte, Kleinkunst, Lesungen oder Theateraufführungen - hier ist für jeden Geschmack etwas dabei. (Alte Drahtzieherei)
-Kattwinkel'sche Fabrik (Bistro), Kattwinkelstraße 3, 42929 Wermelskirchen (Bistro, eigenes Bild)
-[Aktuelle Termine](https://www.kattwinkelsche-fabrik.de/Kultur/Programm/index.php)
-[Kattwinkel'sche Fabrik](http://www.kattwinkelsche-fabrik.de/)
-★ Frauenkleider und Kindersachenbörse - Kattwinkel'sche Fabrik
-★ Wermelskirchen - Am Sonntag, den 06. Dezember 2026 ist ab 11:00 Uhr wieder Zeit für den Markt für gebrauchte Frauen- und Kinderkleidung in der Kattwinkel'schen Fabrik. Der Eintritt ist frei.
-★ Kleider machen Leute, also kommet zuhauf! Die Kattwinkel'sche Fabrik ist aber auch sonst ein bemerkenswerter Ort für Kultur: Hier finden Konzerte, Kleinkunst, Lesungen, aber auch Frauen- und Kinder-Kleidermärkte und Bilderbuch-Kino statt.
-Auch Kleinkunstgrößen wie Jochen Malmsheimer und Dieter Nuhr kommen gern hierhin, Dieter Nuhr immerhin schon seit 1994! Von Mülheim aus sind es ca. 30 Km und eine halbe Stunde Fahrzeit mit dem Auto. (rb/MF)
+Galileum, Walter-Horn-Weg 1, 42697 Solingen
+[Aktuelle Termine](https://galileum-solingen.de/programm/)
+[Galileum Solingen](http://galileum-solingen.de/)
+[Wikipedia](https://de.wikipedia.org/wiki/Galileum_Solingen)
+Der Stern von Bethlehem - im Galileum
+Solingen - Am Sonntag, den 06. Dezember 2026 geht es um 16:30 Uhr im Planetarium im Rahmen unsereres Weihnachtsprogramms um das Thema [Der Stern von Bethlehem](https://galileum-solingen.de/shows/der-stern-von-bethlehem/).
+★ Die Show ist für die ganze Familie mit Kindern ab dem Grundschulalter geeignet. Viele Jahre sammelte der Verein Walter-Horn-Gesellschaft Geld, jetzt ist das Planetarium fertig.
+Entstanden ist ein hochmodernes Planetarium, das in Europa einzigartig sein dürfte. m Juli 2019 wurde das Planetarium das erste Mal für's Publikum geöffnet. (Galileum)
 Radiomuseum Dellbrück (Eigenes Bild)
 [RadiomuseumKöln](http://www.radiomuseum-koeln.de/)
 Radiomuseum Dellbrück
@@ -424,6 +417,11 @@ Stunde der Wintervögel mit Kaffee & Kuchen
 Porz - Am Sonntag, den 06. Dezember 2026 von 14:00 bis 16:00 Uhr, lädt das Umweltbildungszentrum Gut Leidenhausen gemeinsam mit dem NABU Köln zu einer naturkundlichen Vogelbeobachtung in gemütlicher Atmosphäre ein.
 Ganz im Warmen bei Kaffee und Kuchen lassen sich mit dem Fernglas die kleinen, flinken Vögel gut bei ihrer Mahlzeit an der Futterstelle beobachten.
 Eine verbindliche Anmeldung ist erforderlich unter: Tel: 02203 / 9800541 oder E-Mail: [E-Mail]. Veranstaltungsort ist Gut Leidenhausen. Die Teilnahmegebühr beträgt 8,00 Euro. (Heideportal Turmhof)
+Kaffeekutsche am Mülheimer Bahnhof (rb/MF)
+Mülheimer Kaffeekutsche
+Mülheim - Unsere Kaffeekutsche ist am Montag, den 07. Dezember 2026 um 18:30 Uhr am Mülheimer Bahnhof und um 19:00 Uhr am Wiener Platz. Wir haben ein altes Postrad mit Kaffee, Tee, Kaltgetränken, Kuchen, Frikadellen und Obst beladen.
+"Damit beglücken wir seit dem April 2020 durstige und hungrige Menschen in Mülheim" sagt die Gründerin, Katharina Becker. "Der Mülheimer Wochenmarkt versorgt uns mit übrig Gebliebenem, sowie Nachbarn, Freiwillige und der ein oder andere Bäcker.
+Wir sind montags und dienstags ab 18:30 Uhr am Bahnhof Mülheim und ab 19:00 Uhr am Wiener Platz. Wir freuen uns auf Unterstützung, Mitarbeit und Spenden. Machen wir Mülheim zu einem Ort, an dem man sich wohlfühlt." (Anne & Kathi)
 Bezirksrathaus Mülheim, Wiener Platz 2a, 51065 Köln-Mülheim (Grafik Stadt Köln)
 [Sitzungskalender](https://ratsinformation.stadt-koeln.de/si0041.asp?__ctopic=gr&__kgrnr=28)
 [Bezirksvertretung Mülheim](http://www.stadt-koeln.de/politik-und-verwaltung/bezirksvertretungen/bezirksvertretung-muelheim)
@@ -446,11 +444,6 @@ Wissenschaft im Rathaus - Populismus, Propaganda, Zensur, Überwachung?
 Köln - Am Montag, den 07. Dezember 2026 lautet das Thema im Rahmen von "Wissenschaft im Rathaus" von 18:00 Uhr bis 19:30 Uhr: "Populismus, Propaganda, Zensur, Überwachung? Mediale Machtausübung in der digitalen Transformation".
 Kölner Bürger können jeden ersten Montag im Monat einen Blick auf aktuelle und spannende Projekte in der Forschung werfen. Im Rathaus berichten Wissenschaftler aus ihren Fachgebieten. Die Themen Gesundheit, Soziales, Integration, Sicherheit und Umwelt stehen immer wieder im Vordergrund.
 Veranstaltungsort ist der Ratssaal im Kölner Rathaus, Spanischer Bau, Rathausplatz 1, 50667 Köln. Die Teilnachme ist kostenfrei und können ohne vorherige Anmeldung besucht werden. Möglicherweise finden einzelne Termine online statt: #WiRdigital. (md/MF)
-Kaffeekutsche am Mülheimer Bahnhof (rb/MF)
-Mülheimer Kaffeekutsche
-Mülheim - Unsere Kaffeekutsche ist am Montag, den 07. Dezember 2026 um 18:30 Uhr am Mülheimer Bahnhof und um 19:00 Uhr am Wiener Platz. Wir haben ein altes Postrad mit Kaffee, Tee, Kaltgetränken, Kuchen, Frikadellen und Obst beladen.
-"Damit beglücken wir seit dem April 2020 durstige und hungrige Menschen in Mülheim" sagt die Gründerin, Katharina Becker. "Der Mülheimer Wochenmarkt versorgt uns mit übrig Gebliebenem, sowie Nachbarn, Freiwillige und der ein oder andere Bäcker.
-Wir sind montags und dienstags ab 18:30 Uhr am Bahnhof Mülheim und ab 19:00 Uhr am Wiener Platz. Wir freuen uns auf Unterstützung, Mitarbeit und Spenden. Machen wir Mülheim zu einem Ort, an dem man sich wohlfühlt." (Anne & Kathi)
 Hilfe zur Selbsthilfe gibt es im Reparatur-Café im Bürgertreff, Bergisch Gladbacher Straße 1006, 51069 Köln-Dellbrück (Bild Reparatur Café)
 [Bürgertreff 1006](http://www.buergertreff1006.koeln/)
 [Reparatur Café Köln Dellbrück](https://reparaturcafekoelndellbrueck.webador.de/)
@@ -520,6 +513,11 @@ Ratssitzung Online
 Köln - Am Donnerstag, den 10. Dezember 2026 ab 14:00 Uhr können Sie die Sitzung des Kölner Stadtrats verfolgen. Dazu müssen Sie nicht mal ins Rathaus pilgern. Besonders die FDP setzte sich für eine Liveübertragung im Internet ein.
 Die Bürger sollten für Politik begeistert werden und Anteil nehmen an Entscheidungen, die in ihrem Namen gefällt werden. Nun ist die ["Ratssitzung Online"](https://www.stadt-koeln.de/politik-und-verwaltung/stadtrat/index.html) seit einigen Jahren auf Sendung, aber das Zuschauer- Interesse hält sich in Grenzen.
 Vielleicht fehlt dem Format der Unterhaltungswert? Würde ein Kabarettist wie Jürgen Becker die Übertragung moderieren, wäre der Zuspruch größer. So ist auch das [Amtsblatt](https://www.stadt-koeln.de/politik-und-verwaltung/bekanntmachungen/amtsblatt/index.html) der Stadt kein Medienrenner. Das kann die "Medienstadt" doch besser.. (rb/MF)
+Veranstaltungsort Stadtteilbibliothek Mülheim, Wiener Platz 2a, 51065 Köln - Mülheim (© rb/MF)
+★ Bücherbabys – die literarische Krabbelgruppe
+★ Mülheim - Am Donnerstag, den 10. Dezember 2026 ist von 11:00 Uhr bis 12:00 Uhr in der Stadtteilbibliothek Zeit für die [Bücherbabys](https://www.stadt-koeln.de/artikel/05024/index.html). Im Zentrum der literatischen Krabbelgruppe steht die Sprach- und Sinnesförderung.
+★ Daüber hinaus wird natürlich vorgelesen und es werden gemeinsam Lieder, Singspiele, Kniereiter und Fingerspiele im Rhythmus der Kinder eingeübt. Anschließend wird eine Bücherkiste mit allen Sinnen entdeckt.
+★ Danach können sich die Eltern austauschen. Die Gruppe ist für Kinder von 6 bis 24 Monaten. Der Eintritt ist frei, eine Anmeldung über das Buchungssystem der VHS ist erforderlich. (Stadtteilbibliothek Mülheim)
 Blick vom Schloss auf den Kölner Dom. (Bild Frank Vincentz, CC BY-SA 3.0, Wikipedia)
 Weihnachtsmarkt vor Schloss Bensberg 2026
 Bergisch-Gladbach - Der Weihnachtsmarkt lädt von Donnerstag, den 10. bis Sonntag, dem 13. Dezember 2026 unter dem Motto „Unikat“ ein und eröffnet allen eine Welt, die mehr wollen als Schoko-Nikoläuse, Vanille-Kipferl und Duftkerzen.
@@ -533,26 +531,27 @@ Kalker Kunstrasen
 Kalk - Am Donnerstag, den 10. Dezember 2026 ist um 20:00 Uhr wieder Zeit für den KalkerKunstRasen im Bürgerhaus Kalk. Und das ist Kurzkunst:
 Neun Minuten werden den Künstlerinnen und Künstler hier zugestanden für ihre Auftritte. „Kurz und schmerzlos!“ „Nein, Herrn Ernst, kurz und großartig!“ Wie auch immer: Dem Publikum gefällt’s seit vielen, vielen Jahren.
 Das Bürgerhaus Kalk ist ein Kultur- und Freizeitzentrum der Stadt Köln. In den Schwerpunkten Freizeit und Theater, Musik, Stadtteilkultur und Projekten gibt es viele verschiedene Angebote und Veranstaltungen. (Bürgerhaus Kalk)
-Veranstaltungsort Stadtteilbibliothek Mülheim, Wiener Platz 2a, 51065 Köln - Mülheim (© rb/MF)
-★ Bücherbabys – die literarische Krabbelgruppe
-★ Mülheim - Am Donnerstag, den 10. Dezember 2026 ist von 11:00 Uhr bis 12:00 Uhr in der Stadtteilbibliothek Zeit für die [Bücherbabys](https://www.stadt-koeln.de/artikel/05024/index.html). Im Zentrum der literatischen Krabbelgruppe steht die Sprach- und Sinnesförderung.
-★ Daüber hinaus wird natürlich vorgelesen und es werden gemeinsam Lieder, Singspiele, Kniereiter und Fingerspiele im Rhythmus der Kinder eingeübt. Anschließend wird eine Bücherkiste mit allen Sinnen entdeckt.
-★ Danach können sich die Eltern austauschen. Die Gruppe ist für Kinder von 6 bis 24 Monaten. Der Eintritt ist frei, eine Anmeldung über das Buchungssystem der VHS ist erforderlich. (Stadtteilbibliothek Mülheim)
 Gasthof Röttgen, Kirchweg 6, 53819 Seelscheid (Eigenes Bild)
 [Gasthof Röttgen](http://www.gasthof-roettgen.de/)
 Jazzsession im Gasthof Röttgen
 Seelscheid - Am Donnerstag, den 10. Dezember 2026 ist um 19:30 Uhr wieder Zeit für die Jazzsession im Gasthof Röttgen. Bundesweit bekannt wurde der Gasthof als Dorfkneipe in der TV-Erfolgsserie ["Mord mit Aussicht"](https://de.wikipedia.org/wiki/Mord_mit_Aussicht).
 Ortskundige wissen natürlich, dass das Lokal nicht in Hengasch in der Gemeinde Liebernich, sondern im Bergischen Land liegt. Schon die vorigen Gastleute hatten ein gutes Händchen mit ihren Kulturveranstaltungen.
 Da waren auch schon mal Künstler wie Konrad Beikircher, Biggi Wanninger, Gerd Köster und Sebastian Pufpaff zu Gast. Die Nachfolger geben jetzt der Jazzmusik den Vorzug. Kenner werden das zu schätzen wissen. (rb/MF)
-„Hell ist die Nacht“ - Bergischer Löwe, Konrad-Adenauer-Platz, 51465 Bergisch Gladbach
-[Aktuelle Termine](https://www.bergischerloewe.de/programm.aspx)
-[Bergischer Löwe](http://www.bergischerloewe.de/)
-[Wikipedia](http://de.wikipedia.org/wiki/B%C3%BCrgerhaus_Bergischer_L%C3%B6we)
-Comedian Harmonists im Bürgerhaus
-Bergisch Gladbach - Am Freitag, den 11. Dezember 2026, stimmen [The Real Comedian Harmonists](https://www.bergischerloewe.de/programmdetails.aspx?vid=e072a94e-b1da-4dda-8edd-25fdac5612b5&datum=11.12.2026) im Bergischen Löwen um 20:00 Uhr mit "Hell ist die Nacht" musikalisch auf Weihnachten ein.
-Nach ihrer erfolgreichen Tour „Ein kleines bisschen Glück“ sind die sechs stilvoll auftretenden Herren im Frack nun zurück mit ihrem Weihnachtsprogramm „Hell ist die Nacht“ und entführen ihr Publikum einmal mehr in eine Welt aus Harmonie, Humor und musikalischer Raffinesse.
-Steppende Rentiere, tanzende Schneemänner und augenzwinkernde Szenen machen das Konzert zu einer ebenso charmanten wie kurzweiligen Weihnachtsrevue. (PR)
+Das Christkind von der Post.. (Bild Gemeinde Engelskirchen)
+[Gemeinde Engelskirchen](http://www.engelskirchen.de/)
+[Weihnachtsmarkt / OSM](https://www.openstreetmap.org/)
+[XDREAM-Events / Veranstaltungen](https://xdream-events.de/aktuelles/)
+Christkindmarkt in Engelskirchen 2026
+Engelskirchen - Von Freitag, dem 11. bis Sonntag, dem 13. Dezember 2026 findet wieder der stimmungsvolle Christkindmarkt auf dem Veranstaltungsplatz hinter dem Rathaus, Friedrich-Engels-Platz 4, in 51766 Engelskirchen statt.
+Zwischen dem Duft von Tannengrün gibt es in einheitlichen Fachwerk- Häuschen außergewöhnliches Kunsthandwerk. Die Öffnungszeiten sind Freitag, von 14:00 Uhr -21:00 Uhr, Samstag von 11:00 Uhr bis 21:30 Uhr und Sonntag von 11:00 bis 20:00 Uhr.
+★ Kinder können beim Christkind der Deutschen Post ihre Wunschzettel abgeben. Absender nicht vergessen und Dienstzeiten beachten: Freitag von 15:00 Uhr bis 18:00 Uhr, Samstag und Sonntag von 13.00 Uhr bis 18:00 Uhr. (rb/MF)
 Benrath - Am Wochenende von Freitag, 11. bis Sonntag, 13. Dezember 2026 bildet Schloss Benrath im Düsseldorfer Süden wieder die stimmungsvolle Kulisse für einen außergewöhnlichen Weihnachtsmarkt.
+Auch auf der Hundemesse in Köln-Mülheim war die Tiertafel vertreten (Foto: Tiertafel Köln-Höhenhaus)
+[Tiertafel Köln e.V.](https://tiertafel-koeln.jimdofree.com/)
+Ausgabetermin der Tiertafel
+Gremberg - Am Freitag, den 11. Dezember 2026 von 11:00 - 12:00 Uhr, ist der nächste Ausgabetermin der Tiertafel Köln e.V. in Gremberg. Eine Anmeldung zur Tiertafel ist bei jedem Ausgabetermin ab 11:00 Uhr möglich.
+Da die Tafel noch nicht dauerhaft durch Sponsoren oder Firmen unterstützt wird, ist ein Kostenbeitrag von 2 Euro pro Tier zu entrichten. Von dem eingenommen Geld wird bei Bedarf neues Futter gekauft.
+Zu den jeweiligen Terminen findet man die Tiertafel an der Rolshover Str. 100 in 51105 Köln, erreichbar mit den Buslinien 153 und 159. Die Ausgabestelle Köln-Höhenhaus ist dauerhaft geschlossen. (Tiertafel Köln e.V.)
 Bürgerhaus Kalk, Kalk-Mülheimer Straße 58, 51103 Köln-Kalk (Eingang über den Hof)
 downstairsdeluxe im Bürgerhaus Kalk
 Kalk - Am Freitag, den 11. Dezember 2026 ist ab 20:00 Uhr wieder die Pop-Up-Disko im Bürgerhaus Kalk. Wechselnde Plattenkünstler*innen oder Kalker Kollektive sind hierbei die Co-Hosts und laden zum Tanzen und Feiern in den Keller ein.
@@ -562,11 +561,17 @@ Diesmal heißt es DSD featuring DJ Sum 1. An diesem Freitagabend kredenzt er uns
 ★ Mülheim - Am Freitag, den 11. Dezember 2026, ist von 16:00 Uhr bis 17:00 Uhr die nächste [Vorlesezeit](https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41049/index.html) für Kinder ab 3 Jahren in der Stadtteilbibliothek Köln-Mülheim am Wiener Platz.
 Bekannte Helden wie Findus, Lieselotte und Zilly sind ebenso im Programm wie neue und ungewöhnliche Bilderbücher.
 Bei der gemeinsamen Betrachtung kommen wir ins Gespräch und erleben lustige und spannende Geschichten. Die Teilnahme ist kostenlos, eine Anmeldung ist nicht erforderlich. (Stadtteilbibliothek Mülheim)
-Die Helge Band im Topos
-Leverkusen - Am Freitag den 11. Dezember 2026 ist [Die Helge Band](https://www.jazz-lev.de/11.12.-26-oldschool-rock.html) zu Gast im Topos, dem Vereinslokal des Jazz e.V. Einlass ist um 19:00 Uhr, Konzertbeginn um 20:00 Uhr.
 Still Collins, Scala-Club, Uhlandstr. 9, 51379 Leverkusen
 Still Collins im Scala
 Leverkusen - Am Freitag, den 11. Dezember 2026 um 20:00 Uhr, ist im Scala Club die Band Still Collins zu Gast und paräsentiert "Best of Phil Collins und Genesis".
+„Hell ist die Nacht“ - Bergischer Löwe, Konrad-Adenauer-Platz, 51465 Bergisch Gladbach
+[Aktuelle Termine](https://www.bergischerloewe.de/programm.aspx)
+[Bergischer Löwe](http://www.bergischerloewe.de/)
+[Wikipedia](http://de.wikipedia.org/wiki/B%C3%BCrgerhaus_Bergischer_L%C3%B6we)
+Comedian Harmonists im Bürgerhaus
+Bergisch Gladbach - Am Freitag, den 11. Dezember 2026, stimmen [The Real Comedian Harmonists](https://www.bergischerloewe.de/programmdetails.aspx?vid=e072a94e-b1da-4dda-8edd-25fdac5612b5&datum=11.12.2026) im Bergischen Löwen um 20:00 Uhr mit "Hell ist die Nacht" musikalisch auf Weihnachten ein.
+Nach ihrer erfolgreichen Tour „Ein kleines bisschen Glück“ sind die sechs stilvoll auftretenden Herren im Frack nun zurück mit ihrem Weihnachtsprogramm „Hell ist die Nacht“ und entführen ihr Publikum einmal mehr in eine Welt aus Harmonie, Humor und musikalischer Raffinesse.
+Steppende Rentiere, tanzende Schneemänner und augenzwinkernde Szenen machen das Konzert zu einer ebenso charmanten wie kurzweiligen Weihnachtsrevue. (PR)
 ★ Buchforst - Am Freitag, den 11. Dezember 2026, gibt es vor dem Café Kind wieder frische Reibekuchen. Auf dem Weg von Mülheim nach Kalk fahre ich häufig über die Waldecker Straße, bislang ohne besondere Vorkommnisse.
 © Still Collins
 Still Collins im Eltzhof
@@ -574,6 +579,12 @@ Porz - Am Freitag, den 11. Dezember 2026 ist um 20:00 Uhr „Still Collins“, e
 Heute beherbergt der Eltzhof u.a. ein Theater und eine Brauhaus- Gaststätte, die in den Räumen der ehemaligen Landarbeiter ist. Auf dem geschlossenen Innenhof finden Open Air-Veranstaltungen aller Art statt. (Wikipedia)
 Sondaschule im Palladium
 Mülheim - Am Freitag, den 11. Dezember 2026 um 20:00 Uhr, ist Sondaschule zu Gast im Palladium. Einlass ist um 18:30 Uhr. Das Gebäude wurde 1899 als Maschinenbauhalle gebaut und dient seit 1998 als Veranstaltungsort, hauptsächlich für Konzerte.
+[Dellbrücker Heide - Termine](https://www.dellbruecker-heide.net/veranstaltungen.php)
+[Haltestelle Dellbrück S11](https://www.openstreetmap.org/)
+Naturschutz Aktiv - Dellbrücker Heide
+Dellbrück - Am Freitag, den 11. Dezember 2026 heißt es von 10:00 bis 14:00 Uhr wieder "Naturschutz aktiv" in der Dellbrücker Heide. Jede*r kann hier im Team seinen praktischen Beitrag zum Naturschutz leisten.
+Die Ehrenamtler*innen vor Ort freuen sich über Verstärkung. Treffpunkt ist die Haltestelle Dellbrück der S11, am Kiosk. Die Kreisgruppe des BUND (Bund für Umwelt und Naturschutz Deutschland) engagiert sich für Natur- und Umweltschutz vor Ort.
+★ Der BUND betreut außerdem auch das Naturschutzgebiet am Höhenfelder See. Ebenfalls in der Dellbrücker Heide bietet der BUND die Dellbrücker Heidespaziergänge und die Kinder-Heide-Exkursionen an. (rb/MF)
 Bild Kölner Zoo
 [Aktuelle Termine](https://www.koelnerzoo.de/aktuell)
 [Kölner Zoo](https://www.koelnerzoo.de/)

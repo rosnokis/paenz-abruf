@@ -26,14 +26,8 @@ Veranstaltungen
 ★ So bunt & divers das Veedel, so unterschiedlich sind auch unsere Veranstaltungen. Einiges organisiert das Team des Bürgerzentrums, anderes wird von externen Veranstaltern angeboten… Von Kabarett, Lesungen, Podiumsdiskussionen, Kindertheater, (Open-Air-) Konzerten über Tischtennis-Rundlauf-Turnieren bis hin zu den mitreißenden Sinfonie-Konzerten des Flora Sinfonie Orchesters…
 Alle zwei Monate erscheint hier auch der Veranstaltungskalender als PDF zum Download.
 [Mehr erfahren](https://buergerzentrum-nippes.de/veranstaltungen/)
-Do. 26
-November
-10:00 - 12:00
-Herrenhaus
-[„Offener Treff“ – Das SeniorenNetzwerk Nippes lädt ein](https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-504/?occurrence=2026-11-26&time=1795687200)
-Sie möchten neue Kontakte in Ihrem Viertel knüpfen, Ihren Ruhestand aktiv gestalten, Informationen und Angebote für unsere Generation erhalten? Dann kommen Sie zum Kennenlernen zu unserem „Offenen Treff“. Eine Anmeldung ist notwendig. Mail: [E-Mail] oder Tel.: 0157 – 55718091 Neuinteressierte begrüßen wir ab 09:45 Uhr im Foyer für eine Vorabinformation.Beim „Offenen Treff“ frühstücken wir gemeinsam, […]...
-[Details anzeigen](https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-504/?occurrence=2026-11-26&time=1795687200)
 Mo. 30
+November
 20:00 - 21:20
 Scheune
 [Kölner Geschichten Haus – Systemisch](https://buergerzentrum-nippes.de/events/premiere-koelner-geschichten-haus-systemisch-277/?occurrence=2026-11-30&time=1796068800)
@@ -53,6 +47,11 @@ Mi. 02
 [De Knippschaff – Hinger de Stääne](https://buergerzentrum-nippes.de/events/de-knippschaff-hinger-de-staeaene/?occurrence=2026-12-02)
 Winter- und Weihnachtslieder zum Mitsingen Die „Knippsche Weihnachtszeit“ beschert uns nicht nur adventliche Musik, die uns in urige Nostalgie versetzt, sondern die Lieder verbinden uns auch. Hans Knipps einzigartig beschriebenen Szenerien lassen einen unmittelbaren Teil dieser Welt werden und vermitteln Wärme und Geborgenheit. Auch seine Lieder für die Winter- und Vorweihnachtszeit speisen sich zumeist aus Beobachtungen […]...
 [Details anzeigen](https://buergerzentrum-nippes.de/events/de-knippschaff-hinger-de-staeaene/?occurrence=2026-12-02)
+Fr. 04
+11:00 - 11:45
+★ [PhilharmonieVeedel Baby – »Funkelzeit «](https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit/?occurrence=2026-12-04&time=1796382000)
+Wenn es draußen kälter wird und der Winter die Welt in leise Töne hüllt, wird es drinnen umso gemütlicher. In dieser magischen Zeit laden wir dazu ein, gemeinsam bekannten und unbekannten Winterliedern zu lauschen. Melodien werden zu Sonnenstrahlen und bunten Farben. Hier darf mitgesummt, mitgebrummt, mitgewippt und mitgesungen werden!...
+★ [Details anzeigen](https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit/?occurrence=2026-12-04&time=1796382000)
 [Aktuelles – der Bürgerzentrum Blog](https://buergerzentrum-nippes.de/aktuelles/)
 [30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/) 14. August 2026
 Unglaublich aber war – das Bürgerzentrum Nippes gibt es schon seit 30 Jahren im Altenberger Hof – Zeit sich einmal… [Weiterlesen: 30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/)

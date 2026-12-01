@@ -2,30 +2,42 @@
 
 ## Quelle: https://familienhopper.de/koeln/
 ★ [← Alle Familien-Events](https://familienhopper.de/index.html)
-Sonntags-Highlights
-5 ausgewählte Veranstaltungen
-29 NOV
-Führung
-★ [Die Römermaus Musculus erzählt: Das Leben im römischen Köln](https://familienhopper.de/events/die-roemermaus-musculus-erzaehlt-das-leben-im-roemischen-koeln-koeln-2026-11-29)
-So, 29. Nov. | 11 Uhr Köln · Römisch-Germanisches Museum
-★ ab 5 Jahren Indoor
+Hier besonders oft angesehen
+8 ausgewählte Veranstaltungen
+6 DEZ
+Fest
+★ [Weihnachten in Köln](https://familienhopper.de/events/weihnachten-in-koeln-koeln-2026-12-06)
+So, 6. Dez. Köln · Innenstadt
 Mehrere
 Termine
-★ Puppentheater
-★ [Puppentheater: Bluey](https://familienhopper.de/events/puppentheater-bluey-koeln-2026-11-29)
-So, 29. Nov. | 15 Uhr · weitere Termine Köln · Gertrudenhof Bauernmarktgelände | Strohtenne
-★ ab 3 Jahren Tickets
-★ Markt/Flohmarkt
-★ [Heinzels Wintermärchen](https://familienhopper.de/events/heinzels-wintermaerchen-koeln-2026-11-23)
-So, 29. Nov. | 11 Uhr Ruhetage: Donnerstag, 24. Dezember 2026 und Freitag, 25. Dezember 2026 · weitere Termine Köln · Heumarkt / Alter Markt
+Show/Zirkus
+★ [Winterland am Blackfoot Beach am Fühlinger See](https://familienhopper.de/events/winterland-am-blackfoot-beach-am-fuehlinger-see-koeln-2026-12-04)
+Ein illuminiertes Winterland mit Zauberwald und Feuershow wird erkundet.
+Fr, 4. Dez. | 15 Uhr · weitere Termine Köln · Blackfoot Beach am Fühlinger See
 Outdoor
-★ [Kleine Schoko-Schule öffentliche Familien-Führung](https://familienhopper.de/events/kleine-schoko-schule-oeffentliche-familien-fuehrung-koeln-2026-11-29)
-★ Familien probieren Vorprodukte, schälen eine Kakaobohne und sehen die Fabrik.
-So, 29. Nov. | 10:30 Uhr · weitere Termine Köln · Schokoladenmuseum
-★ ab 4 Jahren Anmeldung
-★ [Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme)](https://familienhopper.de/events/familienfuehrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilnahme-kostenlos-koeln-2026-11-29)
-So, 29. Nov. | 15 Uhr Köln · Museum Ludwig
+Führung
+★ [Lass uns feiern!](https://familienhopper.de/events/lass-uns-feiern-koeln-2026-12-06)
+So, 6. Dez. | 11 Uhr Köln · Rautenstrauch-Joest-Museum - Kulturen der Welt
+★ ab 8 Jahren Anmeldung
+5 DEZ
+Workshop
+★ [Spielen wie die Römer](https://familienhopper.de/events/spielen-wie-die-roemer-koeln-2026-12-05)
+Sa, 5. Dez. | 14 Uhr Köln · Römisch-Germanisches Museum
+★ Kinder 6 bis 10 Anmeldung
+3 DEZ
+★ [„Donnerfee und Blitzfee“](https://familienhopper.de/events/donnerfee-und-blitzfee-koeln-2026-12-03)
+Do, 3. Dez. | 16 Uhr Köln · Museum für Ostasiatische Kunst
 ★ ab 5 Jahren Anmeldung
+★ [Rallye durch das Design](https://familienhopper.de/events/rallye-durch-das-design-koeln-2026-12-06)
+So, 6. Dez. | 11 Uhr Köln · MAKK – Museum für Angewandte Kunst
+★ ab 6 Jahren Indoor
+Museum/Ausstellung
+★ [Offene Druckwerkstatt „Druck mich mal!“ im Kollwitz Museum](https://familienhopper.de/events/offene-druckwerkstatt-druck-mich-mal-im-kollwitz-museum-koeln-2026-12-05)
+Sa, 5. Dez. | 14 Uhr · weitere Termine Köln · Kollwitz Museum Köln, Kollwitz-Werkstatt im Kollwitz Forum (EG)
+Für alle Altersgruppen Ohne Anmeldung
+★ Markt/Flohmarkt
+★ [Nikolaustag auf dem Markt der Engel](https://familienhopper.de/events/nikolaustag-auf-dem-markt-der-engel-koeln-2026-12-06)
+So, 6. Dez. | 13 Uhr Köln · Markt der Engel, Neumarkt
 Bild: Winterzauber Event GmbH / Weihnachtscircus Düsseldorf
 1 Gutschein über 66 € gewinnen
 Weihnachtscircus Düsseldorf
@@ -41,62 +53,53 @@ Weihnachtszauber
 10 ausgewählte Veranstaltungen
 ★ [Alle Weihnachtsmärkte in Köln →](https://familienhopper.de/koeln/weihnachtsmarkt/)
 Laufend
-Fest
 ★ [Familien-Weihnachtspark 2026/2027](https://familienhopper.de/events/familien-weihnachtspark-2026-2027-koeln-2026-11-19)
 Besucher streicheln auf dem Hof Tiere, dazu leuchten viele Lichter.
 ★ Laufend | [Uhrzeit beim Veranstalter](https://erlebnisbauernhof-gertrudenhof.de/event/familien-weihnachtspark-2026-uebersicht/) Köln · Gertrudenhof
 Tickets
 Musik/Konzert
-★ [Das kleine Zottel Mottel feiert Weihnachten](https://familienhopper.de/events/das-kleine-zottel-mottel-feiert-weihnachten-koeln-2026-11-29)
-So, 29. Nov. | 15 Uhr · weitere Termine Köln · KKT. Kölner Künstler:innen Theater
+★ [Das kleine Zottel Mottel feiert Weihnachten](https://familienhopper.de/events/das-kleine-zottel-mottel-feiert-weihnachten-koeln-2026-12-01)
+Di, 1. Dez. | 10 Uhr · weitere Termine Köln · KKT. Kölner Künstler:innen Theater
 ★ ab 3 Jahren Anmeldung
-Theater
-★ [Tanztheater-Clowneske „Peppa feiert Weihnachten“ vom disdance project in der Alten Wursterei](https://familienhopper.de/events/tanztheater-clowneske-peppa-feiert-weihnachten-vom-disdance-project-in-der-alten-wursterei-koeln-2026-11-29)
-Im Studiotheater erleben Zuschauer eine weihnachtliche Tanztheateraufführung.
-So, 29. Nov. | 12 Uhr · weitere Termine Köln · Studiotheater der Alten Wursterei
-★ ab 3 Jahren Indoor
 ★ [Lindenthaler Adventstreff](https://familienhopper.de/events/lindenthaler-adventstreff-koeln-2026-11-19)
 ★ Auf dem Platz dreht das Kinderkarussell fröhlich seine Runden.
-So, 29. Nov. | 12 Uhr Ruhetag: Sonntag, 22. November 2026 · weitere Termine Köln
+Di, 1. Dez. | 12 Uhr Ruhetag: Sonntag, 22. November 2026 · weitere Termine Köln
 Kostenlos Outdoor
+1 DEZ
+★ [KinderHausMusik „Singen im Advent“ im Bürgerhaus Kalk](https://familienhopper.de/events/kinderhausmusik-singen-im-advent-im-buergerhaus-kalk-koeln-2026-12-01)
+Di, 1. Dez. | 15:30 Uhr Köln · Bürgerhaus Kalk, Glashaus (Eingang über den Hof)
+★ 4–8 Jahre Kostenlos
 ★ [Ehrenfelder Weihnachtsmarkt im Bumann & Sohn](https://familienhopper.de/events/ehrenfelder-weihnachtsmarkt-im-bumann-sohn-koeln-2026-11-12)
 Besucher entdecken handgefertigte Produkte und genießen Glühwein am Stand.
-So, 29. Nov. | 14 Uhr · weitere Termine Köln · Bumann & Sohn
+Di, 1. Dez. | 17 Uhr · weitere Termine Köln · Bumann & Sohn
 ★ [Weihnachtsmarkt im Stadtgarten](https://familienhopper.de/events/weihnachtsmarkt-im-stadtgarten-koeln-2026-11-13)
 ★ Besucher stöbern in Hütten nach Handwerk und Design, Kinder haben ein Programm.
-So, 29. Nov. | 12 Uhr · weitere Termine Köln · Stadtgarten
+Di, 1. Dez. | 16 Uhr · weitere Termine Köln · Stadtgarten
 ★ [Santas Weihnachtsmarkt im MediaPark](https://familienhopper.de/events/santas-weihnachtsmarkt-im-mediapark-koeln-2026-11-19)
 Am See vor dem KölnTower gibt es ein Programm im Elfenhaus zu entdecken.
-So, 29. Nov. | 12 Uhr · weitere Termine Köln · MediaPark, Platz am KölnTower
+Di, 1. Dez. | 14 Uhr · weitere Termine Köln · MediaPark, Platz am KölnTower
 ★ [Weihnachtsmarkt an St. Aposteln](https://familienhopper.de/events/weihnachtsmarkt-an-st-aposteln-koeln-2026-11-16)
 Besucher entdecken Gastronomie, Verkaufsstände und ein Musikprogramm.
-So, 29. Nov. | 11 Uhr Ruhetage: Sonntag, 22. November 2026, Donnerstag, 24. Dezember 2026 und Freitag, 25. Dezember 2026 · weitere Termine Köln · an der Kirche St. Aposteln
+Di, 1. Dez. | 11 Uhr Ruhetage: Sonntag, 22. November 2026, Donnerstag, 24. Dezember 2026 und Freitag, 25. Dezember 2026 · weitere Termine Köln · an der Kirche St. Aposteln
 ★ [Weihnachtsmarkt Advent am Geisselmarkt](https://familienhopper.de/events/weihnachtsmarkt-advent-am-geisselmarkt-koeln-2026-11-29)
 ★ Das Bühnenprogramm bietet Live-Musik, Chöre und den Nikolaus zum Zuschauen.
-So, 29. Nov. | 14 Uhr · weitere Termine Köln · Geisselmarkt, Köln-Ehrenfeld
-Museum/Ausstellung
+Di, 1. Dez. | 16 Uhr · weitere Termine Köln · Geisselmarkt, Köln-Ehrenfeld
 ★ [Hafen-Weihnachtsmarkt am Schokoladenmuseum](https://familienhopper.de/events/hafen-weihnachtsmarkt-am-schokoladenmuseum-koeln-2026-11-13)
 Am Rheinauhafen schlendern Besucher zwischen Buden mit Blick aufs Wasser.
-So, 29. Nov. | 11 Uhr · weitere Termine Köln · Rheinauhafen am Schokoladenmuseum
+Di, 1. Dez. | 11 Uhr · weitere Termine Köln · Rheinauhafen am Schokoladenmuseum
 Hier entsteht etwas zum Mitnehmen
-8 ausgewählte Veranstaltungen
-★ [Figuren-Werkstatt](https://familienhopper.de/events/figuren-werkstatt-koeln-2026-11-29)
-So, 29. Nov. | 10:15 Uhr · 26 weitere bis 14.03. Köln · Schokoladenmuseum
+7 ausgewählte Veranstaltungen
+★ [Deine Schokoladentafel](https://familienhopper.de/events/deine-schokoladentafel-koeln-2026-12-04)
+Sa, 5. Dez. | 15:45 Uhr · 38 weitere bis 14.03. Köln · Schokoladenmuseum
 8–10 Jahre Tickets
-5 DEZ
-★ [Deine Schokoladentafel](https://familienhopper.de/events/deine-schokoladentafel-koeln-2026-11-29)
-Sa, 5. Dez. | 15:45 Uhr · 39 weitere bis 14.03. Köln · Schokoladenmuseum
-★ [Schokoladig, bunt und lecker](https://familienhopper.de/events/schokoladig-bunt-und-lecker-koeln-2026-11-29)
-Sa, 5. Dez. | 13:15 Uhr · 70 weitere bis 23.05. Köln · Schokoladenmuseum
-Workshop
-★ [Spielen wie die Römer](https://familienhopper.de/events/spielen-wie-die-roemer-koeln-2026-12-05)
-Sa, 5. Dez. | 14 Uhr Köln · Römisch-Germanisches Museum
-★ Kinder 6 bis 10 Anmeldung
-6 DEZ
+★ [Schokoladig, bunt und lecker](https://familienhopper.de/events/schokoladig-bunt-und-lecker-koeln-2026-12-05)
+Sa, 5. Dez. | 13:15 Uhr · 69 weitere bis 23.05. Köln · Schokoladenmuseum
+12 DEZ
+★ [Figuren-Werkstatt](https://familienhopper.de/events/figuren-werkstatt-koeln-2026-12-05)
+Sa, 12. Dez. | 10:15 Uhr · 25 weitere bis 14.03. Köln · Schokoladenmuseum
 ★ [Workshop: Seifen-Werkstatt für Kinder](https://familienhopper.de/events/workshop-seifen-werkstatt-fuer-kinder-koeln-2026-12-06)
 So, 6. Dez. | 10 Uhr Köln · Gut Leidenhausen
 ★ ab 8 Jahren Kostenlos
-12 DEZ
 ★ [Vogelfutterhäuschen bauen für den Winter](https://familienhopper.de/events/vogelfutterhaeuschen-bauen-fuer-den-winter-koeln-2026-12-12)
 Sa, 12. Dez. | 14 Uhr Köln · MAKK – Museum für Angewandte Kunst
 ★ Kinder 9 bis 13 Anmeldung
@@ -108,18 +111,21 @@ Fr, 18. Dez. | 16 Uhr Köln · Stadtteilbibliothek Chorweiler
 ★ [Weihnachtsengel](https://familienhopper.de/events/weihnachtsengel-koeln-2026-12-19)
 Sa, 19. Dez. | 14 Uhr Köln · Museum Schnütgen
 Kleine Forscher
-1 DEZ
+9 ausgewählte Veranstaltungen
 Spielen/Entdecken
 ★ [Spieletester*innen](https://familienhopper.de/events/spieletester-innen-koeln-2026-12-01)
 Di, 1. Dez. | 15 Uhr · 7 weitere bis 22.12. Köln · Stadtteilbibliothek Kalk
 Kostenlos Ohne Anmeldung
 ★ [Wir spielen Schach](https://familienhopper.de/events/wir-spielen-schach-koeln-2026-12-01)
 Di, 1. Dez. | 16 Uhr · 1 weitere bis 05.01. Köln · Stadtteilbibliothek Mülheim
-★ ab 8 Jahren Anmeldung
 2 DEZ
 ★ [MINT-Vorlesen](https://familienhopper.de/events/mint-vorlesen-koeln-2026-12-02)
 Mi, 2. Dez. | 16:45 Uhr Köln · Stadtteilbibliothek Bocklemünd/Mengenich
 ★ 4–8 Jahre Anmeldung
+★ [Kleine Schoko-Schule öffentliche Familien-Führung](https://familienhopper.de/events/kleine-schoko-schule-oeffentliche-familien-fuehrung-koeln-2026-12-05)
+★ Familien probieren Vorprodukte, schälen eine Kakaobohne und sehen die Fabrik.
+Sa, 5. Dez. | 10:30 Uhr · weitere Termine Köln · Schokoladenmuseum
+★ ab 4 Jahren Anmeldung
 ★ [MINT-Workshop am Sonntag](https://familienhopper.de/events/mint-workshop-am-sonntag-koeln-2026-12-06)
 So, 6. Dez. | 14 Uhr · 3 weitere bis 24.01. Köln · Interim Zentralbibliothek
 10–18 Jahre Anmeldung
@@ -151,49 +157,48 @@ Eine Zoo-Führung erklärt, wie sich Tiere mit Lauten und Zeichen verständigen.
 So, 20. Dez. | 11 Uhr · weitere Termine Köln · Kölner Zoo
 ★ ab 6 Jahren Anmeldung
 Zauber & Bühne — das erste Mal
-★ [Märchen-Mash-Up](https://familienhopper.de/events/maerchen-mash-up-koeln-2026-11-29)
-So, 29. Nov. | 15 Uhr Köln · Interim der Zentralbibliothek
-★ ab 5 Jahren Kostenlos
-★ [»Jauchzet, frohlocket!«](https://familienhopper.de/events/jauchzet-frohlocket-koeln-2026-11-29)
-So, 29. Nov. | 11 Uhr Köln · Kölner Philharmonie
-6–10 Jahre Tickets
-★ [Moby Dünn](https://familienhopper.de/events/moby-duenn-koeln-2026-11-29)
-So, 29. Nov. | 10 Uhr · weitere Termine Köln · Horizont Theater
-★ ab 2 Jahren Anmeldung
-★ [Blubberblasen SeifenZauber](https://familienhopper.de/events/blubberblasen-seifenzauber-koeln-2026-11-29)
-So, 29. Nov. | 11:30 Uhr · weitere Termine Köln · Horizont Theater
-★ [Oh, wie schön ist Panama (n. Janosch)](https://familienhopper.de/events/oh-wie-schoen-ist-panama-n-janosch-koeln-2026-11-29)
-Bär und Tiger suchen auf der Bühne das Land ihrer Träume.
-So, 29. Nov. | 16 Uhr · weitere Termine Köln · Horizont Theater
-★ [Bilder-Buch-Theater „Zu Besuch in meinem Buch“ vom Wolkenstein-Theater im Bürgerzentrum Deutz](https://familienhopper.de/events/bilder-buch-theater-zu-besuch-in-meinem-buch-vom-wolkenstein-theater-im-buergerzentrum-deutz-koeln-2026-11-29)
-Eine Giraffe erzählt vom Sternenhimmel und das Publikum tanzt mit.
-So, 29. Nov. | 16 Uhr Köln · Bürgerzentrum Deutz
-★ ab 2 Jahren Indoor
-★ [Kurzfilm-Kinderprogramm 4+ und 6+ beim Kurzfilmfestival Köln im Filmhaus](https://familienhopper.de/events/kurzfilm-kinderprogramm-4-und-6-beim-kurzfilmfestival-koeln-im-filmhaus-koeln-2026-11-29)
-Zuerst werden Kurzfilme für die Kleinen gezeigt, anschließend wird gebastelt.
-So, 29. Nov. | 10:30 Uhr Köln · Filmhaus Kino
-4+ und 6+ Indoor
-★ [Kleiner Drache, wünsch dir was!](https://familienhopper.de/events/kleiner-drache-wuensch-dir-was-koeln-2026-11-29)
-★ Das Puppenspiel thematisiert Freundschaft und Entscheidungsfindung durch Musik.
-So, 29. Nov. | 15 Uhr · 4 weitere bis 13.12. Köln · Cassiopeia Bühne
-★ [Der Zauberlehrling](https://familienhopper.de/events/der-zauberlehrling-koeln-2026-11-29)
-Nach Goethe zeigt das Stück, wie die Magie eines Lehrlings ausufert.
-So, 29. Nov. | 14 Uhr · weitere Termine Köln · Horizont Theater
-★ ab 4 Jahren Indoor
-Show/Zirkus
-★ [Kinderprogramm im Dinger’s Winterdörfchen in Vogelsang](https://familienhopper.de/events/kinderprogramm-im-dingers-winterdoerfchen-in-vogelsang-koeln-2026-11-29)
-★ Im Winterdörfchen erleben Familien Zauberei und treffen den Nikolaus.
-So, 29. Nov. | 14 Uhr · weitere Termine Köln · Dinger’s Gartencenter, Winterdörfchen
+Theater
+★ [Kindertheater Cassiopeia](https://familienhopper.de/events/kindertheater-cassiopeia-koeln-2026-12-01)
+Di, 1. Dez. | 10:30 Uhr Köln · Cassiopeia Bühne
+★ [Der König verschenkt was](https://familienhopper.de/events/der-koenig-verschenkt-was-koeln-2026-12-01)
+★ Di, 1. Dez. | 11:30 Uhr · 15 weitere bis 02.01. Köln · Kinderoper
+★ ab 6 Jahren Tickets
+★ [Pinocchio – 1. Dezember 2026](https://familienhopper.de/events/pinocchio-1-dezember-2026-koeln-2026-12-01)
+Di, 1. Dez. | 10:30 Uhr Köln · Schauspielhaus
+★ ab 8 Jahren Indoor
+★ Puppentheater
+★ [Ein Weihnachtsmärchen (nach Charles Dickens)](https://familienhopper.de/events/ein-weihnachtsmaerchen-nach-charles-dickens-koeln-2026-12-02)
+Mi, 2. Dez. | 10 Uhr · weitere Termine Köln · KKT. Kölner Künstler:innen Theater
+★ [BabyBühne](https://familienhopper.de/events/babybuehne-koeln-2026-12-02)
+Mi, 2. Dez. | 11 Uhr · 2 weitere bis 03.12. Köln · Freies Werkstatt Theater
+0–14 Monate Anmeldung
+★ [E Leech zom Chressfess](https://familienhopper.de/events/e-leech-zom-chressfess-koeln-2026-12-02)
+Mi, 2. Dez. | 15 Uhr · 13 weitere bis 20.12. Köln · Hänneschen Theater
+Anmeldung Indoor
+★ [Vorlesen mit dem Kamishibai – Erzähltheater](https://familienhopper.de/events/vorlesen-mit-dem-kamishibai-erzaehltheater-koeln-2026-12-03)
+Do, 3. Dez. | 16:30 Uhr · 1 weitere bis 07.01. Köln · Stadtteilbibliothek Ehrenfeld
+★ 3–6 Jahre Kostenlos
+★ [WDR Familienkonzert „Das Konzert mit dem Elefanten“ im Funkhaus Wallrafplatz](https://familienhopper.de/events/wdr-familienkonzert-das-konzert-mit-dem-elefanten-im-funkhaus-wallrafplatz-koeln-2026-12-04)
+Das Orchester spielt Weihnachtsmusik, während die Kleinen aktiv mitgestalten.
+Fr, 4. Dez. | 15 Uhr · weitere Termine Köln · WDR Funkhaus Wallrafplatz
+★ 3–7 Jahre Indoor
+4 DEZ
+★ [PhilharmonieVeedel Baby „Funkelzeit“ im Bürgerzentrum Nippes](https://familienhopper.de/events/philharmonieveedel-baby-funkelzeit-im-buergerzentrum-nippes-koeln-2026-12-04)
+Im Bürgerzentrum Nippes werden Winterlieder gemeinsam gesungen und mitgemacht.
+Fr, 4. Dez. | 11 Uhr Köln · Bürgerzentrum Nippes (Altenberger Hof), Scheune
+Indoor
+★ [Der kleine Weihnachtsbaum](https://familienhopper.de/events/der-kleine-weihnachtsbaum-koeln-2026-12-05)
+Sa, 5. Dez. | 16 Uhr · weitere Termine Köln · Horizont Theater
 ★ [Alle Familien-Events in Köln →](https://familienhopper.de/alle-events/)
-★ [Alle 321 Familien-Events in Köln als Liste](https://familienhopper.de/koeln/alle/)
+★ [Alle 309 Familien-Events in Köln als Liste](https://familienhopper.de/koeln/alle/)
 Keine passenden Veranstaltungen gefunden
 Ändere deine Auswahl oder setze einzelne Filter zurück.
 Diese Woche besonders interessant
-★ [29. Nov. Die Schöne und das Biest – Kinderstück im Metropol Theater](https://familienhopper.de/events/die-schoene-und-das-biest-kinderstueck-im-metropol-theater-koeln-2026-11-29)
-★ [29. Nov. Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme kostenlos)](https://familienhopper.de/events/familienfuehrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilnahme-kostenlos-koeln-2026-11-29)
-★ [29. Nov. Dom für Spürnasen - Führungen für kleine Entdecker](https://familienhopper.de/events/dom-fuer-spuernasen-fuehrungen-fuer-kleine-entdecker-koeln-2026-11-29)
+★ [1. Dez. Kindertheater Cassiopeia](https://familienhopper.de/events/kindertheater-cassiopeia-koeln-2026-12-01)
+★ [1. Dez. Spieletester*innen](https://familienhopper.de/events/spieletester-innen-koeln-2026-12-01)
+★ [2. Dez. KUNST+KIND Madonnen, Engel, Christkind – Advent Special](https://familienhopper.de/events/kunst-kind-madonnen-engel-christkind-advent-special-koeln-2026-12-02)
 ★ Köln mit Kindern: der Guide
-Stand November 2026
+Stand Dezember 2026
 Top-Ziele in Köln
 Zoo & Tierpark [Kölner Zoo](https://koelnerzoo.de/besuch/)
 Zoo & Tierpark [Wildpark Dünnwald](https://www.wildpark-duennwald.de/haeufig-gestellte-fragen)
@@ -205,13 +210,13 @@ Indoorspielplatz [Jackelino Safari Godorf](https://www.jackelino-safari.de/preis
 Indoorspielplatz [Silly Billy's Indoor-Spielpark](https://www.silly-billy.de/preise)
 Häufige Fragen
 ★ Wo gibt es Kindertheater oder Weihnachtstheater für Kinder in Köln?
-★ Auf unserer Seite „Kindertheater in Köln“ stehen aktuell 88 Vorstellungen, der nächste am 29.11.. Alle Angaben mit Link zur Originalquelle. [Kindertheater in Köln ansehen](https://familienhopper.de/koeln/kindertheater/)
+★ Auf unserer Seite „Kindertheater in Köln“ stehen aktuell 86 Vorstellungen, der nächste am 01.12.. Alle Angaben mit Link zur Originalquelle. [Kindertheater in Köln ansehen](https://familienhopper.de/koeln/kindertheater/)
 ★ Was kann man in Köln mit Kindern unternehmen?
-★ Aktuell stehen 321 Familien-Events in Köln im Kalender, von Theater und Festen bis zu Workshops. Alle Termine verlinken auf die Originalquelle. [Ideen fürs Wochenende](https://familienhopper.de/koeln/wochenende/)
+★ Aktuell stehen 309 Familien-Events in Köln im Kalender, von Theater und Festen bis zu Workshops. Alle Termine verlinken auf die Originalquelle. [Ideen fürs Wochenende](https://familienhopper.de/koeln/wochenende/)
 ★ Gibt es kostenlose Angebote für Kinder in Köln?
-★ Ja, 77 der aktuellen Termine sind laut Quelle kostenlos. [Kostenlose Familien-Events](https://familienhopper.de/koeln/kostenlos/)
+★ Ja, 76 der aktuellen Termine sind laut Quelle kostenlos. [Kostenlose Familien-Events](https://familienhopper.de/koeln/kostenlos/)
 ★ Was tun mit Kindern in Köln bei Regen?
-★ 240 aktuelle Termine finden drinnen statt. [Drinnen-Ideen](https://familienhopper.de/koeln/indoor/)
+★ 233 aktuelle Termine finden drinnen statt. [Drinnen-Ideen](https://familienhopper.de/koeln/indoor/)
 Über diese Seite
 ★ Für Köln bündelt Familienhopper Familien-Events aus städtischen und kulturellen Quellen: Museumstage, Mitmachaktionen, Kinderkultur, Stadtteilfeste und Ferienangebote. Familienhopper zeigt nur belegte Termine – ohne erfundene Empfehlungen und ohne Versprechen, die die Originalseite nicht trägt. Der Kalender ist unabhängig und nicht kommerziell.
 ★ Die Filter oben grenzen die Liste nach Tag, Alter oder Thema ein. So bleibt die Übersicht nutzbar, auch wenn viel im Kalender steht. Wer das Wochenende vorbereiten will, nutzt das [Wochenendprogramm in Köln](https://familienhopper.de/koeln/wochenende/). Kostenlose Termine mit freiem Eintritt sind unter [kostenlosen Familien-Events in Köln](https://familienhopper.de/koeln/kostenlos/) gesammelt.

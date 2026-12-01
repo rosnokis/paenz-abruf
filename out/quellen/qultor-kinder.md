@@ -6,9 +6,6 @@ Der Kulturkalender bietet gleichzeitig Vielfalt und Nische! Das geballte Angebot
 Aber was bietet gerade eine spezielle Sparte? Was findet genau heute, morgen oder am Wochenende statt?
 Finde es heraus und filtere das breite Angebot genau nach deinen Interessen!
 Schnellauswahl:
-Montag, 30. November 2026
-★ [Wolkenstein Theater 2+ Kinder Theater ZU BESUCH IN MEINEM BUCH für Kinder ab 2 Jahren Bilder-Buch-Theater mit Riesen-Wimmelbuch – Ein Theaterstück wie ein Bilderbuch: auf jeder Seite gibt es eine ganze Welt zu entdecken. 10:00 Uhr Bürgerzentrum Deutz | Köln](https://www.qultor.de/veranstaltungen/zu-besuch-in-meinem-buch)
-[Ticketlink](https://wolkenstein-theater.de/kontakt/)
 Dienstag, 1. Dezember 2026
 ★ [KKT Kölner Künstler:innen Theater 3+ Kinder Theater Das kleine Zottel Mottel feiert Weihnachten Das kleine Zottel Mottel erlebt sein erstes Weihnachtsfest – Gemeinsam mit den Rüsselbohnen entdeckt das kleine Zottel Mottel, was Weihnachten bedeuten kann mit Weihnachtsliedern zum Mitsingen und viel Spaß beim Mitmachen. 10:00 Uhr KKT Kölner Künstler:innen Theater | Köln](https://www.qultor.de/veranstaltungen/das-kleine-zottel-mottel-feiert-weihnachten)
 [Ticketlink](https://k-k-t.de/tickets-preise)
@@ -38,6 +35,7 @@ Eintritt frei
 [Theater im Bauturm Theater · Premiere You need an Angel, Darling! Koproduktion Eva-Maria Baumeister, studiobühneköln Oder Wie finde ich eine:n Milliardär:in? – Das Geld ist da. Es ist nur nicht optimal verteilt. - Eine selbstironische Untersuchung von Marktwert und Selbstvermarktung, von Prekarität und Autonomie im Kunstbetrieb. 20:00 Uhr ab 7,00 € Theater im Bauturm | Köln](https://www.qultor.de/veranstaltungen/you-need-an-angel-darling)
 [Horizont Theater Schauspiel Wunschlos glücklich?! Komödie von Silke Natho – „Ein Abend voller Ehe, Macken und Erkenntnis.“ 20:00 Uhr ab 17,00 € Horizont Theater | Köln](https://www.qultor.de/veranstaltungen/wunschlos-gluecklich)
 Freitag, 4. Dezember 2026
+[ifs Internationale Filmschule Köln Workshop Inclusive Motion: Film.Montage.Tanz – Vielfalt im Dialog Inclusive Motion wird von Edimotion – Festival für Filmschnitt und Montagekunst und der ifs Internationale Filmschule Köln veranstaltet. Das Projekt wird fachlich von mittendrin e. V. begleitet, findet in Kooperation mit der DIN A 13 tanzcompany statt und wird durch KUBIK gefördert. 14:00 Uhr Filmhaus Köln | Köln](https://www.qultor.de/veranstaltungen/inclusive-motion-film-montage-tanz-vielfalt-im-dialog)
 [John Doyle Comedy und Kabarett John Doyle: MEET THE GERMANS The show is in english · Standup Comedy in englisch In this funny one-hour comedy special, we explore the delightful quirks, amusing conundrums, and fascinating cultural nuances of our favorite beer-loving, bratwurst-grilling friends from Germany—featuring the sharp-witted American comedian, John Doyle. Don’t miss this hilarious journey into the hear… 15:00 Uhr Senftöpfchen Theater | Köln](https://www.qultor.de/veranstaltungen/meet-the-germans)
 [Ticketlink](https://senftoepfchen-theater.reservix.de/p/reservix/event/2584083)
 ★ [Horizont Theater 6+ Kinder Schauspiel Opa Bär und die Menz von Paul Maar – Opa Bär ist nicht mehr der Alte! 16:00 Uhr ab 11,50 € Horizont Theater | Köln](https://www.qultor.de/veranstaltungen/opa-baer-und-die-menz)

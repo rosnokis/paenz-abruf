@@ -16,7 +16,6 @@ St. Clemens in Porz-Langel.
 An diesen vier Kirchorten sind wir gemeinsam Kirche. Dazu gehören Gottesdienste, Sakramente, caritatives Engagement und Mitverantwortung aller Gemeindemitglieder in den Gruppen und Gremien. Die vielfältigen Aktivitäten werden in Zusammenarbeit von ehren- und hauptamtlichen Mitarbeiterinnen und Mitarbeitern koordiniert und getragen. An erster Stelle steht dabei für uns alle immer die Ausrichtung auf Christus, der in unserer Mitte lebendig ist.
 [Über uns](https://www.porzer-rheinkirchen.de/ueber-uns/)
 Filter:
-[Events Krimiabend in der Pfarrbücherei Zündorf](https://www.porzer-rheinkirchen.de/nervenkitzel-pur-krimiabend-in-der-pfarrbuecherei-zuendorf-am-29-11-2026/)
 [Pfarrbrief Himmel un Äd Winter 2026](https://www.porzer-rheinkirchen.de/himmel-un-aed-winter-2026/)
 [Events 50. Gospelnacht 18.12.](https://www.porzer-rheinkirchen.de/50-gospelnacht-18-12/)
 [Events Gospelkonzert 28.11. ausverkauft](https://www.porzer-rheinkirchen.de/gospelkonzert-28-11-ausverkauft/)

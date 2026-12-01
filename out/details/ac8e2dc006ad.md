@@ -1,6 +1,6 @@
 URL: https://in-gl.de/events/nikolaus-turnen-und-parkour/
-ABGERUFEN: 2026-11-26T05:26
-VON: buergerportal-bergisch-gladbach-kinder-familie
+ABGERUFEN: 2026-12-01T04:39
+VON: tickets.yml
 
 TS 79 Langemarckweg 24, Bergisch Gladbach
 ★ 06 Dez 10:00 12:45 Nikolaus-Turnen und Parkour

@@ -1,23 +1,5 @@
 [
  {
-  "name": "„Offener Treff“ – Das SeniorenNetzwerk Nippes lädt ein",
-  "startDate": "2026-11-26",
-  "endDate": "2026-11-26",
-  "location": {
-   "name": "Herrenhaus"
-  },
-  "offers": [
-   {
-    "price": "Eintritt frei!",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-504/?occurrence=2026-11-26&",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
   "name": "Kölner Geschichten Haus &#8211; Systemisch",
   "startDate": "2026-11-30",
   "endDate": "2026-11-30",
@@ -87,6 +69,24 @@
   "url": "https://buergerzentrum-nippes.de/events/de-knippschaff-hinger-de-staeaene/?occurrence=2026-12-02",
   "eventStatus": "EventScheduled",
   "kinder": false,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "PhilharmonieVeedel Baby &#8211; »Funkelzeit «",
+  "startDate": "2026-12-04",
+  "endDate": "2026-12-04",
+  "location": {
+   "name": "Scheune"
+  },
+  "offers": [
+   {
+    "price": "ab 4€",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit/?occurrence=2026-12-04&",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
   "quelle": "https://www.buergerzentrum-nippes.de"
  }
 ]

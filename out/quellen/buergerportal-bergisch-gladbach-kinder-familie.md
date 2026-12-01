@@ -886,93 +886,19 @@ Zweitzeugen e.V.
 Zytologieschule Bensberg
 „Bergisch Gladbach für Demokratie und Vielfalt e.V."
 „Pflege-Infos to go“
-November
-06 Nov 10:00 17:00 Eintrittsfreier Museums-Tag für Alle!
+Dezember
+04 Dez 10:00 17:00 Eintrittsfreier Museums-Tag für Alle!
 Termindetails
 Jeden ersten Freitag im Monat gibt es einen besonderen Tag im Museum – der Eintritt ist frei. Die Dauerausstellung lädt dazu ein, die Geschichte und Herstellung des Papiers zu entdecken.
 Dabei
 Dabei können Besuchende auch selbst Papier schöpfen, die große Papiermaschine PM4 erkunden und den Betrieb einer Laborpapiermaschine in einer Vorführung kennenlernen.
 Dieses Angebot gilt nicht für Wechselausstellungen und Veranstaltungen.
 Zeit
-6. November 2026 10:00 - 17:00 (GMT+00:00)
+4. Dezember 2026 10:00 - 17:00 (GMT+00:00)
 ★ [Ort](https://in-gl.de/event-location/kindergartenmuseum/)
 ★ [Papiermuseum Alte Dombach](https://in-gl.de/event-location/kindergartenmuseum/)
 [LVR Industriemuseum](https://in-gl.de/event-organizer/lvr-industriemuseum/)
 www.industriemuseum.lvr.de
-[Kalender](https://in-gl.de/export-events/380808_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Eintrittsfreier+Museums-Tag+f%C3%BCr+Alle%21&dates=20261106T100000Z/20261106T170000Z&ctz=Africa/Abidjan&details=Eintrittsfreier+Museums-Tag+f%C3%BCr+Alle%21&location=Papiermuseum+Alte+Dombach)
-★ Gemeindesaal Zum Frieden Gottes Martin-Luther-Str. 11, Heidkamp
-★ 07 Nov 10:00 Kindersachen Flohmarkt im Gemeindesaal zum Frieden Gottes
-★ Die evangelische Kita zum Frieden Gottes (der evangelischen Kirchengemeinde in Heidkamp) veranstaltet am 07.11.2026 von 10.00 bis 13.00 Uhr einen Kindersachenflohmarkt. Es gibt Spielzeug, Kinderkleidung, Umstands- und Stillmode
-★ Die evangelische Kita zum Frieden Gottes (der evangelischen Kirchengemeinde in Heidkamp) veranstaltet am 07.11.2026 von 10.00 bis 13.00 Uhr einen Kindersachenflohmarkt. Es gibt Spielzeug, Kinderkleidung, Umstands- und Stillmode und vieles mehr. Fürs leibliche Wohl ist ebenfalls gesorgt (Kaffee, Kuchen & Gebäck)
-★ Der Flohmarkt findet im Gemeindesaal unter der Kita statt:
-★ Martin-Luther-Str 11
-51469 Bergisch Gladbach
-Anmeldungen für einen eigenen Verkaufsstand an [E-Mail]
-7. November 2026 10:00 (GMT+01:00)
-★ Martin-Luther-Str. 11, Heidkamp
-★ [KiTa Zum Frieden Gottes](https://in-gl.de/event-organizer/kita-zum-frieden-gottes/)
-★ [Kalender](https://in-gl.de/export-events/379867_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Kindersachen+Flohmarkt&dates=20261107T090000Z/20261107T225000Z&ctz=Europe/Berlin&details=Kindersachen+Flohmarkt&location=Gemeindesaal+Zum+Frieden+GottesMartin-Luther-Str.+11%2C+Heidkamp)
-★ [08 Nov 10:00 12:50 Familiengottesdienst: Franz und die Tiere Kulturtage der Kirchengemeinde](https://in-gl.de/?p=381129)
-Eissporthalle Saaler Mühle, Bergisch Gladbach
-08 Nov 11:00 Frozen on Ice! Für Frozen-Fans und angehende Eishockey-Stars
-★ Magischer Frozen Eis-Spaß für die ganze Familie!
-Egal, ob kleine Frozen-Fans oder angehende Eishockey-Stars, am Sonntag 8.11 bringen wir in der Eissportarena ein XXL-Programm aufs
-Egal, ob kleine Frozen-Fans oder angehende Eishockey-Stars, am Sonntag 8.11 bringen wir in der Eissportarena ein XXL-Programm aufs Eis.
-Das Programm im Überblick:
-★ 11:30 – 14:45 Uhr: Meet Elsa und Anna! Kinderschminken, erste Schritte auf dem Eis, tolle Spiele und Animationen.
-Danach geht’s sportlich weiter!
-15:00- 17:00: Hockey vs. Kunstlauf- Eishockey ausprobieren und mitspielen!
-Eintritt: 10 Euro
-Sonntag, 08.11.26
-11:00- 17:00 Uhr
-Eissportarena Bergisch Gladbach, Saaler Strasse 100
-8. November 2026 11:00 (GMT+01:00)
-[Ort](https://in-gl.de/event-location/eissporthalle/)
-[Eissporthalle](https://in-gl.de/event-location/eissporthalle/)
-[Saaler Mühle, Bergisch Gladbach](https://in-gl.de/event-location/eissporthalle/)
-[Eissportverein RealStars](https://in-gl.de/event-organizer/eissportverein-realstars/)
-[Kalender](https://in-gl.de/export-events/381285_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Frozen+on+Ice%21&dates=20261108T100000Z/20261108T225000Z&ctz=Europe/Berlin&details=Frozen+on+Ice%21&location=EissporthalleSaaler+M%C3%BChle%2C+Bergisch+Gladbach)
-★ 08 Nov 11:00 14:00 Offenes Angebot: Experimentelles Papierschöpfen für Familien
-★ Zum Abschluss der gelungenen Wechselausstellung PAPIER! könnt ihr in unserer offenen Werkstatt als Einzelperson oder gemeinsam als Familie Papier schöpfen und gestalten.
-Wie wird eigentlich
-Wie wird eigentlich Papier gemacht – und was lässt sich alles daraus erschaffen? Hier könnt ihr schöpfen und kreativ experimentieren. Am Ende nehmt ihr euer ganz persönliches, selbst geschöpftes Kunstwerk mit nach Hause.
-★ Das Angebot ist kostenlos für Kinder und Jugendliche. Erwachsene ab 18 Jahren zahlen den regulären Museumseintritt. Keine Anmeldung nötig.
-8. November 2026 11:00 - 14:00 (GMT+00:00)
-★ [Kalender](https://in-gl.de/export-events/380810_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Offenes+Angebot%3A+Experimentelles+Papiersch%C3%B6pfen+f%C3%BCr+Familien&dates=20261108T110000Z/20261108T140000Z&ctz=Africa/Abidjan&details=Offenes+Angebot%3A+Experimentelles+Papiersch%C3%B6pfen+f%C3%BCr+Familien&location=Papiermuseum+Alte+Dombach)
-Stadtbücherei Hauptstraße 250, 51465 Bergisch Gladbach
-★ 12 Nov 16:00 "Die schönste Laterne der Welt" Bilderbuchkino
-★ Laternenumzug mit Hindernissen.Anton freut sich schon seit Tagen auf den Laternenumzug im Kindergarten. Aber dann läuft gar nichts so, wie es soll: Erst bastelt Anton versehentlich eine Monsterfanten-Laterne,
-★ Laternenumzug mit Hindernissen.
-★ Anton freut sich schon seit Tagen auf den Laternenumzug im Kindergarten. Aber dann läuft gar nichts so, wie es soll: Erst bastelt Anton versehentlich eine Monsterfanten-Laterne, dann klemmt Papa sie in der Autotür ein und beim Laternenumzug fällt sie in eine Pfütze und wird zu einem traurigen Klumpen Papier.
-★ Gemeinsam lesen wir das Buch “Die schönste Laterne der Welt“ von Johanna Lindemann und Stephan Pricken. Die Bilder werden im Großformat auf eine Leinwand projiziert. Im Anschluss basteln wir passend zur Geschichte.
-★ Alter: ab 4 Jahren
-Für die kostenlose Teilnahme bitte [online](https://www.bergischgladbach.de/veranstaltungen_stb.aspx) anmelden.
-Der Zugang zum Veranstaltungsraum ist rollstuhlgerecht.
-12. November 2026 16:00 (GMT+00:00)
-[Ort](https://in-gl.de/event-location/stadtbuecherei/)
-[Stadtbücherei](https://in-gl.de/event-location/stadtbuecherei/)
-[Hauptstraße 250, 51465 Bergisch Gladbach](https://in-gl.de/event-location/stadtbuecherei/)
-[Stadtbücherei](https://in-gl.de/event-organizer/stadtbuecherei/)
-Hauptstr. 250, Bergisch Gladbach
-★ [Kalender](https://in-gl.de/export-events/381741_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=%22Die+sch%C3%B6nste+Laterne+der+Welt%22&dates=20261112T160000Z/20261112T235000Z&ctz=UTC&details=%22Die+sch%C3%B6nste+Laterne+der+Welt%22&location=Stadtb%C3%BCchereiHauptstra%C3%9Fe+250%2C+51465+Bergisch+Gladbach)
-Bürgerhaus Bergischer Löwe Konrad-Adenauer-Platz, 51465 Bergisch Gladbach
-★ [14 Nov 11:00 Terre des Hommes Kunstbasar Bürgerhaus Bergischer Löwe](https://in-gl.de/?p=380491)
-★ [15 Nov 11:00 Terre des Hommes Kunstbasar Bürgerhaus Bergischer Löwe](https://in-gl.de/?p=380491)
-[21 Nov ganztägig Kreativ Kwartier Kreativ werden auf der Laurentiusstraße](https://in-gl.de/?p=381247)
-★ Kita Heilige Drei Könige Hebborner Kirchweg 1, Bergisch Gladbach
-21 Nov 16:00 19:00 Spielzeugbörse
-Vorsortierte Spielzeugbörse.
-★ Verkauf von Spielzeugwaren und Bücher für große und kleine Kinder in vorweihnachtlicher Atmosphäre.
-21. November 2026 16:00 - 19:00 (GMT+01:00)
-★ [Ort](https://in-gl.de/event-location/kita-heilige-drei-koenige/)
-★ [Kita Heilige Drei Könige](https://in-gl.de/event-location/kita-heilige-drei-koenige/)
-★ [Hebborner Kirchweg 1, Bergisch Gladbach](https://in-gl.de/event-location/kita-heilige-drei-koenige/)
-★ [Kita Heilige Drei Könige](https://in-gl.de/event-organizer/kita-heilige-drei-koenige/)
-★ [Kalender](https://in-gl.de/export-events/381860_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Spielzeugb%C3%B6rse&dates=20261121T150000Z/20261121T180000Z&ctz=Europe/Berlin&details=Spielzeugb%C3%B6rse&location=Kita+Heilige+Drei+K%C3%B6nigeHebborner+Kirchweg+1%2C+Bergisch+Gladbach)
-★ [24 Nov 19:00 Welche weiterführende Schule passt zu meinem Kind? Kostenfreier Online-Impulsvortrag](https://in-gl.de/?p=384026)
-Dezember
-04 Dez 10:00 17:00 Eintrittsfreier Museums-Tag für Alle!
-4. Dezember 2026 10:00 - 17:00 (GMT+00:00)
 [Kalender](https://in-gl.de/export-events/385355_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Eintrittsfreier+Museums-Tag+f%C3%BCr+Alle%21&dates=20261204T100000Z/20261204T170000Z&ctz=Africa/Abidjan&details=Eintrittsfreier+Museums-Tag+f%C3%BCr+Alle%21&location=Papiermuseum+Alte+Dombach)
 TS 79 Langemarckweg 24, Bergisch Gladbach
 ★ 06 Dez 10:00 12:45 Nikolaus-Turnen und Parkour
@@ -984,6 +910,24 @@ Unter folgendem Link läuft die Anmeldung für das Turnen: [https://www.ts79.de/
 [TS 79](https://in-gl.de/event-location/ts-79/)
 [Langemarckweg 24, Bergisch Gladbach](https://in-gl.de/event-location/ts-79/)
 ★ [Kalender](https://in-gl.de/export-events/384923_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Nikolaus-Turnen+und+Parkour&dates=20261206T090000Z/20261206T114500Z&ctz=Europe/Berlin&details=Nikolaus-Turnen+und+Parkour&location=TS+79Langemarckweg+24%2C+Bergisch+Gladbach)
+RheinBerg Galerie Hauptstr. 131, 51465 Bergisch Gladbach
+★ 12 Dez 14:00 Bürgermeister Marcel Kreutz liest Kindern vor
+★ Bürgermeister Marcel Kreutz lädt Kinder und ihre Familien zu einer Weihnachtslesung ein. Er liest aus „Die verschwundene Nuss – Eine Weihnachtsgeschichte mit Mimi, der kleinenRathaus-Maus aus Bergisch Gladbach“.
+★ Bürgermeister Marcel Kreutz lädt Kinder und ihre Familien zu einer Weihnachtslesung ein.
+Er liest aus „Die verschwundene Nuss – Eine Weihnachtsgeschichte mit Mimi, der kleinen
+Rathaus-Maus aus Bergisch Gladbach“.
+Der Eintritt ist frei.
+Eine Anmeldung ist nicht erforderlich.
+Jedes Jahr bringt Mimi mit ihrer goldenen Nuss den Weihnachtszauber nach Bergisch
+Gladbach. Doch kurz vor dem Fest ist die Nuss verschwunden. Ob Mimi sie rechtzeitig
+★ wiederfindet und das Weihnachtsfest rettet, erfahren die Kinder bei der Lesung.
+Das Marketing-Team der Stadt Bergisch Gladbach hat die Weihnachtsgeschichte gestaltet.
+★ Für jedes Kind bringt Bürgermeister Marcel Kreutz eine kleine Überraschung mit.
+12. Dezember 2026 14:00 (GMT+01:00)
+[Ort](https://in-gl.de/event-location/rheinberg-galerie/)
+[RheinBerg Galerie](https://in-gl.de/event-location/rheinberg-galerie/)
+[Hauptstr. 131, 51465 Bergisch Gladbach](https://in-gl.de/event-location/rheinberg-galerie/)
+★ [Kalender](https://in-gl.de/export-events/385696_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=B%C3%BCrgermeister+Marcel+Kreutz+liest+Kindern+vor&dates=20261212T130000Z/20261212T225000Z&ctz=Europe/Berlin&details=B%C3%BCrgermeister+Marcel+Kreutz+liest+Kindern+vor&location=RheinBerg+GalerieHauptstr.+131%2C+51465+Bergisch+Gladbach)
 ★ Theater im Puppenpavillon Kaule 21, Bergisch Gladbach
 ★ 12 Dez 15:00 Puppentheater: Jonas und die Weihnachtsuhr
 Weitere Vorstellungen: Sa. 19.12.2026 | 15 UhrDo. 24.12.2026 | 11 Uhr

@@ -16,6 +16,7 @@ Freitag, 04. Dezember
 ★ [17:30 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
 Samstag, 05. Dezember
 [8:00 Kölner Gebraucht-Fahrradmarkt Köln Innenstadt](https://www.kindaling.de/flohmaerkte/koelner-gebraucht-fahrradmarkt/koeln-innenstadt)
+★ [11:00 Großer Familientag: Weihnachts-Kreativwerkstatt & Nikolaus Köln Ehrenfeld](https://www.kindaling.de/sonstige-veranstaltungen/grosser-familientag-weihnachts-kreativwerkstatt-nikolaus/koeln-ehrenfeld)
 ★ [11:00 Paw Patrol Köln Ehrenfeld](https://www.kindaling.de/kindertheater-shows/paw-patrol-tante-astrid-e-v/koeln-ehrenfeld)
 [13:00 Regelmäßige Naturerlebnisse Köln Sülz](https://www.kindaling.de/natur/regelmaessige-naturerlebnisse/koeln-suelz)
 [14:30 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-e9ce5941-3c95-4059-bbf0-cba60c91455e/koeln-innenstadt)
@@ -25,26 +26,24 @@ Samstag, 05. Dezember
 Sonntag, 06. Dezember
 ★ [11:00 Der große Kinderflohmarkt in Köln Köln Ehrenfeld](https://www.kindaling.de/flohmaerkte/der-grosse-kinderflohmarkt-in-koeln/koeln-ehrenfeld)
 [11:00 Fahrtage Dampfbahn Leverkusen Leverkusen](https://www.kindaling.de/sonstige-veranstaltungen/fahrtage-dampfbahn-leverkusen/leverkusen)
+★ [13:00 Familien-Führung Playmobil Mettmann](https://www.kindaling.de/sonstige-veranstaltungen/familien-fuehrung-playmobil/mettmann)
 ★ [14:00 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
 [14:30 Advent-Mittelalterkrimi: Das magische Schwert des Ritters Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/advent-mittelalterkrimi-das-magische-schwert-des-ritters/koeln-innenstadt)
 Montag, 07. Dezember
 [18:00 Beatbox Schnupperkurs online](https://www.kindaling.de/musik/beatbox-schnupperkurs/online)
 Mittwoch, 09. Dezember
 ★ [9:30 Der kleinste Engel und sein größter Wunsch - Mimikry Theater Köln Kalk](https://www.kindaling.de/kindertheater-shows/der-kleinste-engel-und-sein-groesster-wunsch-mimikry-theater/koeln-kalk)
-Donnerstag, 10. Dezember
-★ [9:30 Kasperle und der Weihnachtsroboter - LUK-Puppentheater Köln Kalk](https://www.kindaling.de/kindertheater-shows/kasperle-und-der-weihnachtsroboter-luk-puppentheater-buergerhaus-kalk/koeln-kalk)
-★ [16:30 Der kleine Drache Kokosnuss feiert Weihnachten Köln Lindenthal](https://www.kindaling.de/kindertheater-shows/der-kleine-drache-kokosnuss-feiert-weihnachten-brunosaal/koeln-lindenthal)
 [Die Schlittschuhzeit ist da - die schönsten Eisbahnen auf einen Blick](https://www.kindaling.de/magazin/eislaufen-koeln-die-tollsten-eisbahnen-in-deiner-naehe)
 BELIEBTE KURSE & FERIENCAMPS
-★ [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/kreativcamps/winterferienwerkstatt-fuer-familien-im-atelier/frechen)
 [Jetzt buchen](https://www.kindaling.de/naturcamps/englisches-reitcamp-wiehl/wiehl)
 ★ [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/erste-hilfe-am-baby-kind/erste-hilfe-am-saeugling-und-kind-kurs/koeln-innenstadt)
+★ [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/kreativcamps/winterferienwerkstatt-fuer-familien-im-atelier/frechen)
 ★ [Jetzt buchen](https://www.kindaling.de/kreativcamps/cats-kindermusical-osterferienworkshop/koeln-lindenthal)
 [Jetzt buchen](https://www.kindaling.de/programmiercamps/code-camp-dein-eigenes-spiel-mit-python-alter-12-15-duesseldorf-lohhausen-flughafen/duesseldorf-lohhausen-flughafen)
 ★ [Jetzt buchen](https://www.kindaling.de/babyschwimmen-kinderschwimmen/kleinkindschwimmen-bad-muenstereifel-eifelbad/bad-muenstereifel)
 LASS DICH INSPIRIEREN
-[Adventskalender zum Kaufen im Überblick](https://www.kindaling.de/magazin/adventskalender-2026)
 ★ [Einfaches Upcycling-Projekt: Baut eure eigene Kinderküche](https://www.kindaling.de/magazin/diy-kinderkueche-upcycling)
+★ [Plätzchen backen mit Kindern](https://www.kindaling.de/magazin/plaetzchen-backen-mit-kindern)
 DURCHS MAGAZIN STÖBERN
 ★ [So lernen Kinder effektiv und mit Freude](https://www.kindaling.de/magazin/nachhilfe-fuer-kinder)
 [So macht ihr eure Kids stark fürs Leben](https://www.kindaling.de/magazin/stark-auch-ohne-muckis)
