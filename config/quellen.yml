@@ -316,12 +316,11 @@ quellen:
 - id: losgezogen-newsletter-und-blog-wirsindlosgezogen-d
   name: Losgezogen. – Newsletter und Blog (wirsindlosgezogen.de)
   group: Übersichten
-  url: https://www.wirsindlosgezogen.de/
-  note: Wöchentlicher Newsletter (donnerstags, zusätzlich Sonderausgaben am Wochenende) mit fünf bis sieben Ideen
+  url: https://www.wirsindlosgezogen.de/drinnen-mit-kindern-koeln/
+  note: Wöchentliche Ausgabe (donnerstags, zusätzlich Sonderausgaben am Wochenende) mit fünf bis sieben Ideen
     für Kinder in Köln und Umland, mit Anmelde- und Preishinweisen. Viele Tipps sind ab 4–6 Jahren oder im Umland;
-    nur passende Termine übernehmen und immer auf der Veranstalterseite bestätigen. Die Blogseite sperrt automatische
-    Abrufe (robots.txt); gelesen wird der Newsletter per Mail.
-  skip: robots.txt sperrt; Newsletter wird per Mail gelesen
+    nur passende Termine übernehmen und immer auf der Veranstalterseite bestätigen. Seit 12/2026 auch als Blogseite;
+    bis zur Bestätigung wird parallel weiter der Newsletter per Mail gelesen.
 - id: rodenkirchen-de-veranstaltungskalender-kinder-fami
   harvest: true
   name: Rodenkirchen.de – Veranstaltungskalender (Kinder & Familie)
