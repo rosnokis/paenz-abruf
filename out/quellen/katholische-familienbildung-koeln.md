@@ -4,16 +4,6 @@
 ★ Herzlich willkommen im FamilienForum Köln:
 Stöbern Sie auf unserer Website nach Ihren Lieblingskursen. Hier finden Sie ein buntes Angebot an Kursen, Workshops und Veranstaltungen für Teilnehmende jeden Alters. Wir freuen uns, wenn Sie uns in einem unserer vier Standorte im Agnesviertel, in Deutz Mülheim, in der Südstadt oder in Vogelsang besuchen.
 Schauen Sie gerne regelmäßig auf unsere Website, denn wir aktualisieren unser Programmangebot für Sie fortlaufend während des ganzen Jahres.
-★ © FamilienForum Köln
-Winternachmittag
-Herzliche Einladung zum Winternachmittag....
-★ ... und Handarbeitsmark im FamilienForum Vogelsang.
-Mi. 02.12.26
-von 15:00 - 19:00 Uhr
-★ Genieße einen entspannten Winternachmittag, mit der Enthüllung unseres Adventsfensters, einer Vorweihnachtsgeschichte für Kinder und frischem Gebäck.
-Außerdem erwartet euch ein Handarbeitsmarkt mit wunderschönen "selfmade" Produkten.
-Wir freuen uns auf Euch!
-Rotkehlchenweg 49 - 50829 Köln Vogelsang
 Bildung_a_la_Carte
 Neu! Bildung à la Carte!
 Ihr Workshop. Ihre Gruppe. Ihre Zeit.

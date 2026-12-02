@@ -19,8 +19,6 @@ Eine Forschungsreise für alle Neugierigen und sich Sicheren
 Ein Klimakrise-Recherche-Dokustück für Menschen mit Zukunft
 [Zum gesamten Spielplan](https://www.casamax-theater.de/spielplan/) [Spielplanflyer zum Herunterladen: September - November 2026](https://www.casamax-theater.de/wp-content/uploads/2026/07/casamax_99x210_Ultimo2026_V2.pdf)
 Aktuelles
-[Wer? Wie? Was? Wo? Wal! Warum? am 29.11. um 14.30 Uhr im Depot 3](https://www.casamax-theater.de/lunis-und-das-mondwesen-premiere-am-18-april-um-16-uhr/)
-★ Der Wal wird noch einmal gerettet! Kommt zum Familientag im Depot vorbei!
 ★ [Hallenflohmarkt im CASAMAX Theater](https://www.casamax-theater.de/kawumm-faellt-wegen-geringer-nachfrage-heute-aus/)
 Am Samstag, 05. Dezember von 12 Uhr - 16 Uhr!
 [Große Freude: Hille Marks ausgezeichnet mit dem Kölner Ehrentheaterpreis 2026](https://www.casamax-theater.de/66476-2/)
@@ -28,10 +26,6 @@ Am Samstag, 05. Dezember von 12 Uhr - 16 Uhr!
 Aber es gibt noch Möglichkeiten, einige unserer Stücke einzuladen und zu schauen.
 [Reingehört!](https://www.casamax-theater.de/reingehoert/)
 Ein neuer Podcast über "Mein Freund, der Baum, sieht rot" im CASAMAX Theater
-★ [Mein Freund, der Baum, sieht rot – nominiert für den Kölner Kindertheaterpreis 2025!](https://www.casamax-theater.de/fighters-for-future-premiere-am-07-september-16-00-uhr/)
-Große Freude über die Nominierung des neuen Stücks!
-[HEUREKA! gewinnt den goldenen Pinguin 2025!](https://www.casamax-theater.de/nominierung-theaterpreis/)
-"HEUREKA!" ausgezeichnet mit dem Goldenen Pinguin auf dem Penguin's Days Festival 2025
 Veranstaltungen
 Hinweis
 Es sind keine anstehenden Veranstaltungen vorhanden.

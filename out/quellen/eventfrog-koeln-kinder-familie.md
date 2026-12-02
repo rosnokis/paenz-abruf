@@ -2,7 +2,7 @@
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 291 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 290 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
 ★ [Eventgruppe bis Okt 14 Workshop: Offener Kreativraum für Kinder ab 1 Jahr 46 Events Tante Astrid, Köln (DE)](https://eventfrog.de/de/p/gruppen/offener-kreativraum-7517243338380019529.html)
 ★ [Eventgruppe bis Dez 5 Puppenspiel „Paw Patrol“ 2 Events Tante Astrid, Köln (DE)](https://eventfrog.de/de/p/gruppen/puppenspiel-paw-patrol-7404487302666273576.html)
 ★ [Eventgruppe bis Dez 23 „Peppa feiert Weihnachten“ – Tanztheater Clowneske ab 3 Jahr 16 Events Alte Wursterei, Köln (DE)](https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html)
@@ -26,7 +26,7 @@
 ★ [Wenige Tickets Dez 20 Kölsche Tön för Pänz -,,LUPO" in der Zirkusfabrik Sonntag, 20. Dezember, 15:00 Zirkusfabrik Köln Dellbrück, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/konzert/koelsche-toen-foer-paenz-lupo-in-der-zirkusfabrik-koeln-7511733614435939131.html)
 ★ [Dez 31 Silvester-Krimilichtertour 2026/2027: Der Fluch des Untoten Donnerstag, 31. Dezember, 16:15 Köln Rodenkirchen Maternusplatz / Mitte des Platzes, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/silvester-krimilichtertour-2026-2027-der-fluch-des-untoten-koeln-7528014481219141436.html)
 ★ [Dez 31 Silvester-Krimilichtertour 2026/2027: Der Fluch des Untoten Donnerstag, 31. Dezember, 19:15 Köln Rodenkirchen Maternusplatz / Mitte des Platzes, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/silvester-krimilichtertour-2026-2027-der-fluch-des-untoten-koeln-7528025769961871457.html)
-★ [Tickets Jan 30 Tages-Workshop Luftakrobatik in der Zirkusfabrik Samstag, 30. Januar, 10:00 Zirkusfabrik Köln Dellbrück, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/konzert/tages-workshop-luftakrobatik-in-der-zirkusfabrik-koeln-7530643462154132679.html)
+★ [Wenige Tickets Jan 30 Tages-Workshop Luftakrobatik in der Zirkusfabrik Samstag, 30. Januar, 10:00 Zirkusfabrik Köln Dellbrück, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/konzert/tages-workshop-luftakrobatik-in-der-zirkusfabrik-koeln-7530643462154132679.html)
 ★ [Tickets Feb 27 Tages-Workshop Luftakrobatik in der Zirkusfabrik Samstag, 27. Februar, 10:00 Zirkusfabrik Köln Dellbrück, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/konzert/tages-workshop-luftakrobatik-in-der-zirkusfabrik-koeln-7530643688789175119.html)
 ★ [Tickets Mär 20 Tages-Workshop Luftakrobatik in der Zirkusfabrik Samstag, 20. März, 10:00 Zirkusfabrik Köln Dellbrück, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/konzert/tages-workshop-luftakrobatik-in-der-zirkusfabrik-koeln-7530643900555337313.html)
 ★ [Tickets Apr 24 Tages-Workshop Luftakrobatik in der Zirkusfabrik Samstag, 24. April, 10:00 Zirkusfabrik Köln Dellbrück, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/konzert/tages-workshop-luftakrobatik-in-der-zirkusfabrik-koeln-7530644037474206639.html)
@@ -43,21 +43,22 @@ Erfasse deinen Event mit wenigen Klicks hier und profitiere von zusätzlichen Ve
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/heute.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 291 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 290 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
 Fehlt dein Event?
 Erfasse deinen Event mit wenigen Klicks hier und profitiere von zusätzlichen Vermarktungsmöglichkeiten.
 [Event eintragen](https://eventfrog.de/de/cockpitv3/create-event-step1)
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/morgen.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 291 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 290 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+★ [Eventgruppe bis Okt 14 Workshop: Offener Kreativraum für Kinder ab 1 Jahr 46 Events Tante Astrid, Köln (DE)](https://eventfrog.de/de/p/gruppen/offener-kreativraum-7517243338380019529.html)
 Fehlt dein Event?
 Erfasse deinen Event mit wenigen Klicks hier und profitiere von zusätzlichen Vermarktungsmöglichkeiten.
 [Event eintragen](https://eventfrog.de/de/cockpitv3/create-event-step1)
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/wochenende.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 291 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 290 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
 ★ [Eventgruppe bis Dez 5 Puppenspiel „Paw Patrol“ 2 Events Tante Astrid, Köln (DE)](https://eventfrog.de/de/p/gruppen/puppenspiel-paw-patrol-7404487302666273576.html)
 ★ [Eventgruppe bis Dez 23 „Peppa feiert Weihnachten“ – Tanztheater Clowneske ab 3 Jahr 16 Events Alte Wursterei, Köln (DE)](https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html)
 ★ [Dez 5 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Samstag, 05. Dezember, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-koeln-7532017260979817828.html)

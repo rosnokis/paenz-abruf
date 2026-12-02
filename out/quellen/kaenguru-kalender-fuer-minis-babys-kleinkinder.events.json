@@ -27,12 +27,12 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "Bilderbuchkino",
+  "name": "Bastelwerkstatt",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/bilderbuchkino/2026-12-01",
-  "kinder": true,
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/bastelwerkstatt/2026-12-08",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
@@ -63,11 +63,29 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
+  "name": "Mit Baby ins Museum",
+  "location": {
+   "name": "Bergisch Gladbach"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/mit-baby-ins-museum-2/2026-12-08",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
   "name": "Museumsflöhe",
   "location": {
    "name": "Leverkusen"
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-02",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
+  "name": "Museumsflöhe",
+  "location": {
+   "name": "Leverkusen"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-09",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
@@ -86,15 +104,6 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/nikolaus-spezial-kleiner-drache-wuensch-dir-was/2026-12-06",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
-  "name": "PhilharmonieVeedel Baby „Funkelzeit\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/philharmonieveedel-baby-funkelzeit-1/2026-12-01",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
@@ -135,15 +144,6 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "„Das kleine Zottel Mottel feiert Weihnachten\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-01",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
   "name": "„Die kleine Eidechse\"",
   "location": {
    "name": "Köln"
@@ -166,7 +166,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-01",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-08",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },

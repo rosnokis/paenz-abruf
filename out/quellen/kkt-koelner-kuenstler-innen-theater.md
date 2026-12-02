@@ -27,11 +27,11 @@ Unsere nächsten Aufführungen
 ★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
 Mr. Scrooge und eine Weihnachtsnacht voller Geister
 Nächste Termine
-Mittwoch, 02. Dezember 2026
+Donnerstag, 03. Dezember 2026
 10:00 Uhr
 Bitte vorab reservieren
-Donnerstag, 03. Dezember 2026
 Freitag, 04. Dezember 2026
+Donnerstag, 10. Dezember 2026
 Erwachsenentheater
 [Wortcafé](https://www.k-k-t.de/stuecke/wortcafe)
 Beim Wortcafé geht es um die Kunst und um die Menschen dahinter.
@@ -43,3 +43,4 @@ Samstag, 05. Dezember 2026
 Sonntag, 06. Dezember 2026
 15:00 Uhr
 Montag, 07. Dezember 2026
+Fällt leider aus, nächste Vorstellung am 8.12., 10 Uhr

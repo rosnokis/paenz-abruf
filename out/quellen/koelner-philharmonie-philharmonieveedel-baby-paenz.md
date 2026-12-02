@@ -67,21 +67,15 @@ Bürgerzentrum Engelshof e. V.
 
 ## Quelle: https://www.koelner-philharmonie.de/en/events?tags=26
 Concerts
-Tue
-01.12.2026
+Wed
+02.12.2026
 11:00
 [0-2 years](https://www.koelner-philharmonie.de/en/events?tags=46)
 [Family](https://www.koelner-philharmonie.de/en/events?tags=26)
 [Im Veedel](https://www.koelner-philharmonie.de/en/events?tags=29)
-COMEDIA Theater
-★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9530)
-»Funkelzeit«
-14:00
-★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9531)
-Wed
-02.12.2026
 Bürgerzentrum Ehrenfeld (BüzE)
 ★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9532)
+»Funkelzeit«
 Thu
 03.12.2026
 Bürgerzentrum Chorweiler
@@ -90,6 +84,7 @@ Fri
 04.12.2026
 Bürgerzentrum Nippes – Altenberger Hof
 ★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9534)
+14:00
 ★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9535)
 Sun
 13.12.2026
@@ -112,3 +107,12 @@ Heiligabend
 [Three Wishes for Cinderella](https://www.koelner-philharmonie.de/en/events/three-wishes-for-cinderella/9190)
 The original film with live orchestra
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=7793&language=en)
+19:00
+[Three Wishes for Cinderella](https://www.koelner-philharmonie.de/en/events/three-wishes-for-cinderella/9189)
+[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=7794&language=en)
+11.02.2027
+10:30
+[2-6 years](https://www.koelner-philharmonie.de/en/events?tags=45)
+★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9536)
+»So bin ich«
+[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8140&language=en)

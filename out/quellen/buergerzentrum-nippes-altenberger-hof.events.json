@@ -1,41 +1,5 @@
 [
  {
-  "name": "Kölner Geschichten Haus &#8211; Systemisch",
-  "startDate": "2026-12-01",
-  "endDate": "2026-12-01",
-  "location": {
-   "name": "Scheune"
-  },
-  "offers": [
-   {
-    "price": "10€/ erm.5€",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/premiere-koelner-geschichten-haus-systemisch-277/?occurrence=2026-12-01&",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
-  "name": "Offene Worte- Die offene Bühne für Texte, Töne und Zwischentöne",
-  "startDate": "2026-12-01",
-  "endDate": "2026-12-01",
-  "location": {
-   "name": "Clubraum"
-  },
-  "offers": [
-   {
-    "price": "Eintritt frei - Hut geht rum!",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/offene-worte-die-offene-buehne-fuer-texte-toene-und-zwischentoene/?occurrence=2026-12-01&",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
   "name": "De Knippschaff &#8211; Hinger de Stääne",
   "startDate": "2026-12-02",
   "endDate": "2026-12-02",
@@ -87,6 +51,42 @@
   "url": "https://buergerzentrum-nippes.de/events/nippes-tanzt-663/?occurrence=2026-12-05",
   "eventStatus": "EventScheduled",
   "kinder": false,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "Kölner Geschichten Haus &#8211; Systemisch",
+  "startDate": "2026-12-07",
+  "endDate": "2026-12-07",
+  "location": {
+   "name": "Scheune"
+  },
+  "offers": [
+   {
+    "price": "10€/ erm.5€",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/premiere-koelner-geschichten-haus-systemisch-277/?occurrence=2026-12-07&",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "Kindertheater &#8211; Die Weihnachtsgeschichte",
+  "startDate": "2026-12-09",
+  "endDate": "2026-12-09",
+  "location": {
+   "name": "Scheune"
+  },
+  "offers": [
+   {
+    "price": "8€/ erm. 6€",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/kindertheater-die-weihnachtsgeschichte/?occurrence=2026-12-09&",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
   "quelle": "https://www.buergerzentrum-nippes.de"
  }
 ]

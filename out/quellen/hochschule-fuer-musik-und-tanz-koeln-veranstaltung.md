@@ -2,24 +2,12 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/01-12-2026-lunchtime-konzerte-in-st-kunibert/)
-01.12.2026
-13:30
-Uhr
-St. Kunibert
-Köln
-Lunchtime-Konzerte in St. Kunibert
-[Violinenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/01-12-2026-violinenabend/)
-19:00
-Konzertsaal
-Aachen
-Violinenabend
-[Big Band Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/01-12-2026-big-band-konzert/)
-19:30
-Big Band Konzert
 [Hochschulinterner Wettbewerb für Holzblasinstrumente und Saxophon](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-12-2026-hochschulinterner-wettbewerb-fuer-holzblasinstrumente-und-saxophon/)
 02.12.2026
 10:00
+Uhr
+Konzertsaal
+Köln
 Hochschulinterner Wettbewerb für Holzblasinstrumente und Saxophon
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-12-2026-ringvorlesung-kanons-in-der-krise/)
 18:00
@@ -31,6 +19,7 @@ Loft
 WDR 3 Campus Jazz
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2023-gitarrenabend-1-1-1-1-1-1/)
 03.12.2026
+19:30
 Konzertsaal Wuppertal
 Wuppertal
 Gitarrenabend
@@ -58,6 +47,8 @@ Winterfest
 LA BOHÈME
 [Gesangsabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2026-gesangsabend/)
 07.12.2026
+19:00
+Aachen
 Gesangsabend
 [Flötenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2026-floetenabend/)
 Orchesterprobensaal (R. 410)
@@ -67,6 +58,9 @@ King Georg
 Combo-Doppelkonzert
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-lunchtime-konzerte-in-st-kunibert/)
 08.12.2026
+13:30
+St. Kunibert
+Lunchtime-Konzerte in St. Kunibert
 [Kammer­musik­abend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-kammermusikabend/)
 Kammer­musik­abend
 [Klassenabend Historische Violine und Viola](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-klassenabend-historische-violine-und-viola/)
@@ -75,10 +69,13 @@ Klassenabend Historische Violine und Viola
 Klassenabend der Posaunenklasse
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-12-2026-ringvorlesung-kanons-in-der-krise/)
 09.12.2026
+[tanz.tausch: The Container](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-tanztausch-the-container/)
+Tanzfaktur Köln
+tanz.tausch: The Container
 [Zwischen den Fronten: Hugo Wolf und die Kunst der Originalität](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-12-2026-zwischen-den-fronten-hugo-wolf-und-die-kunst-der-originalitaet/)
 Zwischen den Fronten: Hugo Wolf und die Kunst der Originalität
-[ZWEI KLANGWELTEN EINES GEDANKENS](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-12-2026-brahms-projekt/)
-ZWEI KLANGWELTEN EINES GEDANKENS
+[Zwei Klangwelten eines Gedankens](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-12-2026-brahms-projekt/)
+Zwei Klangwelten eines Gedankens
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-12-2026-klavierabend/)
 10.12.2026
 Klavierabend
@@ -93,9 +90,9 @@ Die Zauberflöte - W. A. Mozart
 12.12.2026
 11:00
 Cello Matinée
-[Kontrabassabend der Klasse Róbert Grondžel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-kontrabassabend-der-klasse-robert-grondzel/)
+[Kontrabasskonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-kontrabassabend-der-klasse-robert-grondzel/)
 15:00
-Kontrabassabend der Klasse Róbert Grondžel
+Kontrabasskonzert
 [Bodies / Between / Beyond](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-bodies-/-between-/-beyond/)
 Studiotheater ZZT
 Bodies / Between / Beyond
@@ -105,20 +102,21 @@ Violinabend
 [Klangwelten](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-05-2026-carte-de-tendre-1/)
 Klangwelten
 [Violinenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-violinenabend/)
+Violinenabend
 [Vorweihnachtliche Lesung mit Esther Schweins](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-vorweihnachtliche-lesung-mit-esther-schweins/)
 13.12.2026
 Vorweihnachtliche Lesung mit Esther Schweins
-[Klassenabend der Tubaklasse von Prof. Frederik Bauersfeld](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-klassenabend-der-tubaklasse-von-prof-frederik-bauersfeld/)
-Klassenabend der Tubaklasse von Prof. Frederik Bauersfeld
+[Tubakonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-klassenabend-der-tubaklasse-von-prof-frederik-bauersfeld/)
+Tubakonzert
 [Musikalische Kaffeetafel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-01-2024-musikalische-kaffeetafel-1-1-1-2-2-1/)
 15:30
 Mendelssohn-Saal, Historische Stadthalle
 Musikalische Kaffeetafel
 [Konzert der Rheinischen Musikschule Köln](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-konzert-des-jugendsinfonieorchesters-der-rheinischen-musikschule-koeln/)
 Konzert der Rheinischen Musikschule Köln
-[Gesangsabend zum 3. Advent der Klasse von Prof. Viktor Rud](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-gesangsabend-zum-3-advent-der-klasse-von-prof-viktor-rud/)
+[Gesangsabend zum 3. Advent](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-gesangsabend-zum-3-advent-der-klasse-von-prof-viktor-rud/)
 18:30
-Gesangsabend zum 3. Advent der Klasse von Prof. Viktor Rud
+Gesangsabend zum 3. Advent
 [Violaabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-bratschenabend/)
 Violaabend
 [Abschlusskonzert Master Lied­gestaltung Klavier und Master Gesang Lied/Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-abschlusskonzert-master-liedgestaltung-klavier-und-master-gesang-lied/konzert/)
@@ -154,11 +152,8 @@ Offenes Weihnachtssingen mit dem Vorchor
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/23-01-2024-klavierabend-4-1-2-1-2-1/)
 [Björk Revisited](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-bjoerk-revisited/)
 Björk Revisited
-[tanz.tausch: The Container](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-tanztausch-the-container/)
-17.12.2026
-Tanzfaktur Köln
-tanz.tausch: The Container
 [High-D Big Band Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-big-band-konzert/)
+17.12.2026
 High-D Big Band Konzert
 [Heimspiel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-heimspiel/)
 Heimspiel
@@ -174,8 +169,9 @@ Weihnachtliches Blechbläserkonzert
 Kammermusikkonzert
 [Adventure #17 - Neue Musik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-adventure-17-neue-musik/)
 Adventure #17 - Neue Musik
-[Violinenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-violinenabend/)
+[Violinen Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-violinenabend/)
 19.12.2026
+Violinen Konzert
 [Domstädter](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-domstaedter/)
 Domstädter
 [Neue-Musik-Abend 1/2](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-neue-musik-abend-1/2/)
@@ -212,6 +208,8 @@ JOIN US
 10.01.2027
 [Neujahrskonzert des Fördervereins](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-01-2027-neujahrskonzert-des-foerdervereins/)
 Neujahrskonzert des Fördervereins
+[Cologne String Big Band feat. Gregor Huebner (D/USA)](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-01-2027-cologne-string-big-band-feat-gregor-huebner-d/usa/)
+Cologne String Big Band feat. Gregor Huebner (D/USA)
 [Violaabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-01-2027-bratschenabend/)
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-01-2027-klavierabend/)
 11.01.2027
@@ -331,6 +329,9 @@ Jazzabend
 Februar 2027
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-02-2027-lunchtime-konzerte-in-st-kunibert/)
 02.02.2027
+[IHRE STIMME - ein Liederabend zwischen Himmel und Erde](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-02-2027-ihre-stimme-ein-liederabend-zwischen-himmel-und-erde/)
+03.02.2027
+IHRE STIMME - ein Liederabend zwischen Himmel und Erde
 [Violinabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-02-2027-violinabend/)
 06.02.2027
 [Violinenmatinee](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-02-2027-violinenmatinee/)
@@ -345,6 +346,9 @@ Saxophonabend
 [Internationale Tagung: „Figurations and Fantasies of Freedom in the Performing Arts“](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-02-2027-internationale-tagung-figurations-and-fantasies-of-freedom-in-the-performing-arts/)
 18.02.2027
 Internationale Tagung: „Figurations and Fantasies of Freedom in the Performing Arts“
+[Co-Creating Urban Spaces — Embodied Practices of Participation](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/27-02-2027-co-creating-urban-spaces-embodied-practices-of-participation/)
+27.02.2027
+Co-Creating Urban Spaces — Embodied Practices of Participation
 [Lions-Musikpreis 2027: Preisträgerkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-02-2027-lions-musikpreis-2027-preistraegerkonzert/)
 28.02.2027
 Lions-Musikpreis 2027: Preisträgerkonzert

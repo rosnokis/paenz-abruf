@@ -1,5 +1,5 @@
 URL: https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9534
-ABGERUFEN: 2026-12-01T18:33
+ABGERUFEN: 2026-12-02T23:49
 VON: tickets.yml
 
 Fri 11:00
@@ -53,10 +53,6 @@ Mauenheimer Str. 92
 [Google Maps](https://www.google.com/maps/search/?api=1&query=B%C3%BCrgerzentrum%20Nippes%20%E2%80%93%20Altenberger%20Hof%2C%20Mauenheimer%20Str.%2092%2C%2050733%20K%C3%B6ln)
 [More about your visit](https://www.koelner-philharmonie.de/en/visit)
 Print
-Wed
-02.12.2026
-Bürgerzentrum Ehrenfeld (BüzE)
-★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9532)
 Thu
 03.12.2026
 Bürgerzentrum Chorweiler
@@ -65,6 +61,10 @@ Fri
 04.12.2026
 14:00
 ★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9535)
+Wed
+02.12.2026
+Bürgerzentrum Ehrenfeld (BüzE)
+★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9532)
 Tue
 01.12.2026
 COMEDIA Theater

@@ -1,41 +1,13 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 1 5:00 PM 17:00](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
-[Sport](https://www.bumannundsohn.de/programm?category=Sport)
-[Kiel - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
-Tuesday, December 1, 2026
-5:00 PM
-8:00 PM
-17:00
-20:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Kiel%20-%201.%20FC%20K%C3%B6ln&dates=20261201T160000Z/20261201T190000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln?format=ical)
-DIENSTAG / 01.12.26 / 17:00 - 20:00
-DFB Pokal, Achtelfinale
-Kiel - 1. FC Köln (Anstoß: 18:00 Uhr)
-LIVE im BACKYARD
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/dfb-pokal-kiel-1-fc-koln)
-Auch ohne Reservierung könnt ihr das Spiel bei uns gucken.
-Eintritt ist frei
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
-[Dec 1 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
-[Event](https://www.bumannundsohn.de/programm?category=Event)
-[Love at first slide - Queer Edition](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
-7:00 PM
-11:30 PM
-19:00
-23:30
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Love%20at%20first%20slide%20-%20Queer%20Edition&dates=20261201T180000Z/20261201T223000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition?format=ical)
-DIENSTAG / 01.12.26 / 19:00 - 23:30
-Power Point Dating by Rausgegangen
-[TICKETS](https://rausgegangen.de/events/queer-love-at-first-slide-koln-power-point-dating-by-rausgeg-0/)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
 [Dec 2 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
+[Event](https://www.bumannundsohn.de/programm?category=Event)
 [Concert: COILGUNS](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
 Wednesday, December 2, 2026
+7:00 PM
 10:00 PM
+19:00
 22:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20COILGUNS&dates=20261202T180000Z/20261202T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/02/coliguns?format=ical)
@@ -68,6 +40,7 @@ Sat, Dec 5, 2026
 [ICS](https://www.bumannundsohn.de/programm/2026/12/04/crush?format=ical)
 FREITAG / 04.12.26 / 22:00 - 05:00
 CRUSH
+DJ: da.mian
 MUSIC: HIPHOP x RnB x CLASSICS
 FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/04/crush)
@@ -85,6 +58,7 @@ SAMSTAG / 05.12.26 / 14:00 - 18:00
 [TICKETS](https://ticket2go.de/tickets-kaufen/xmas-day-raves-k%C3%B6ln-k%C3%B6ln-ehrenfeld-05-12-2026-6036)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
 [Dec 5 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
+[Sport](https://www.bumannundsohn.de/programm?category=Sport)
 [Augsburg - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
 3:30 PM
 5:30 PM
@@ -96,6 +70,7 @@ SAMSTAG / 05.12.26 / 15:30 - 17:30
 1. Bundesliga
 Augsburg - 1. FC Köln
 LIVE auf dem Ehrenfelder Weihnachtsmarkt
+Eintritt ist frei
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
 [Dec 5 to Dec 6](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
 [PARTY // BOOGIE NIGHTS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
@@ -348,6 +323,32 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 1 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
+[Love at first slide - Queer Edition](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
+Tuesday, December 1, 2026
+11:30 PM
+23:30
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Love%20at%20first%20slide%20-%20Queer%20Edition&dates=20261201T180000Z/20261201T223000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition?format=ical)
+DIENSTAG / 01.12.26 / 19:00 - 23:30
+Power Point Dating by Rausgegangen
+[TICKETS](https://rausgegangen.de/events/queer-love-at-first-slide-koln-power-point-dating-by-rausgeg-0/)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
+[Dec 1 5:00 PM 17:00](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
+[Kiel - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
+5:00 PM
+8:00 PM
+17:00
+20:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Kiel%20-%201.%20FC%20K%C3%B6ln&dates=20261201T160000Z/20261201T190000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln?format=ical)
+DIENSTAG / 01.12.26 / 17:00 - 20:00
+DFB Pokal, Achtelfinale
+Kiel - 1. FC Köln (Anstoß: 18:00 Uhr)
+LIVE im BACKYARD
+[RESERVIERUNG](https://t.rausgegangen.de/tickets/dfb-pokal-kiel-1-fc-koln)
+Auch ohne Reservierung könnt ihr das Spiel bei uns gucken.
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
 ★ [Nov 29 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
 ★ [VORLESENACHMITTAG FÜR KINDER](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
 Sunday, November 29, 2026
@@ -612,21 +613,3 @@ Ein mexikanisches Kulturfestival von Papalotl Kollektiv in Kooperation
 mit Bumann & Sohn
 [TICKETS](https://t.rausgegangen.de/tickets/dia-de-muertos-die-route-der-seelen-2026)
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/8/dia-de-muertos-die-route-der-seelen-2026)
-[Nov 7 to Nov 8](https://www.bumannundsohn.de/programm/2026/11/7/boogienights)
-[PARTY // BOOGIE NIGHTS](https://www.bumannundsohn.de/programm/2026/11/7/boogienights)
-Sat, Nov 7, 2026
-Sun, Nov 8, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BOOGIE%20NIGHTS&dates=20261107T210000Z/20261108T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/7/boogienights?format=ical)
-SAMSTAG / 07.11.26 / 22:00 - 05:00
-Boogie Nights 🪩
-HOUSE MUSIC
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/7/boogienights)
-[Nov 6 to Nov 7](https://www.bumannundsohn.de/programm/2026/11/06/crush)
-[PARTY // CRUSH](https://www.bumannundsohn.de/programm/2026/11/06/crush)
-Fri, Nov 6, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20CRUSH&dates=20261106T210000Z/20261107T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/06/crush?format=ical)
-FREITAG / 06.11.26 / 22:00 - 05:00
-DJ: FINCHI x NORA
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/06/crush)

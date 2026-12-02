@@ -1,6 +1,6 @@
 URL: https://www.kaenguru-online.de/kalender/fuer-minis/kunstkind-mit-baby-unterwegs-ins-museum-schnuetgen/2026-12-02
-ABGERUFEN: 2026-11-26T05:26
-VON: kaenguru-kalender-fuer-minis-babys-kleinkinder
+ABGERUFEN: 2026-12-02T23:49
+VON: kaenguru-familienmagazin-koeln-bonn
 
 ★ Für Minis
 ★ KUNST+KIND: Mit Baby unterwegs ins Museum Schnütgen
@@ -36,5 +36,4 @@ Freunde des Wallraf-Richartz-Museum und des Museum Ludwig
 ★ [Auf Google Maps anzeigen](https://www.google.de/maps?q=Martinstr. 39+50667+Köln)
 [kunstfreunde.koeln](http://kunstfreunde.koeln)
 [Auf Google Maps anzeigen](https://www.google.de/maps?q=Cäcilienstr. 29-33+50667+Köln)
-★ [vorherige Veranstaltung Jugend, Substanzen & Konsum](https://www.kaenguru-online.de/kalender/fuer-eltern/jugend-substanzen-konsum/2026-12-01)
 ★ [nächste Veranstaltung Digitaler Infoabend zum Thema Medienkonsum Jugendlicher](https://www.kaenguru-online.de/kalender/fuer-eltern/digitaler-infoabend-zum-thema-medienkonsum-jugendlicher/2026-12-03)

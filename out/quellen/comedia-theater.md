@@ -11,10 +11,6 @@ ab jetzt für euch geöffnet
 Bauchgefühl 2026, Bittertropfen Series
 Ausstellung: Kamalanetra Hung
 [Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/ausstellung-bauchgefuehl-2026-bittertropfen-series/)
-Philharmonie
-★ Veedel Baby
-Funkelzeit
-★ [Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/philharmonieveedel-baby-funkelzeit/)
 6+
 Emil und die Detektive
 Die Kölner Fassung für drei Spieler nach Erich Kästner
@@ -29,13 +25,19 @@ Quichotte: Guter Dinge
 Kölner Stadt-Anzeiger:
 Fantastische Frauen aus 150 Jahren Kölner Stadtgeschichte
 [Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/koelner-stadt-anzeiger-fantastische-frauen-aus-150-jahren-koelner-stadtgeschichte/)
+Berni Wagner: Monster
+[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/berni-wagner-monster/)
+4+
+Die Schnetts und die Schmoos
+★ Theaterlesung für Kinder ab 4 Jahren
+[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/die-schnetts-und-die-schmoos/)
 Willkommen
 Willkommen in der HALLE
 Ausstellung
-★ PhilharmonieVeedel Baby
 FUN FACTS
 Quichotte
 KStA
+Berni Wagner
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/barrierefreiheit/)
 COMEDIA
 Theater
@@ -43,18 +45,10 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-1.12.
-Di 11:00 Uhr
-★ [PhilharmonieVeedel Baby Funkelzeit »](https://comedia-koeln.de/programm/unsere-gaeste/philharmonieveedel-baby-funkelzeit/)
-Ausverkauft
-Di 14:00 Uhr
-2.12.
-Mi 11:00 Uhr
-[Emil und die Detektive »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/emil-und-die-detektive/)
-Comedia Theater (Roter Saal)
-[Tickets »](https://comedia-koeln.de/schulvorstellungen/)
 3.12.
 Do 09:00 Uhr
+[Emil und die Detektive »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/emil-und-die-detektive/)
+Comedia Theater (Roter Saal)
 [Hinweis](https://qultor.de/veranstaltungshinweis)
 Do 11:00 Uhr
 [Was für ein Chaos »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/was-fuer-ein-chaos/)
@@ -66,6 +60,7 @@ Do 19:00 Uhr
 [Tickets](https://api.qultor.de/netzlehrer-bob-blume-fun-facts/netzlehrer-bob-blume-fun-facts-2026-10-08-1900/tickets)
 4.12.
 Fr 09:00 Uhr
+[Tickets »](https://comedia-koeln.de/schulvorstellungen/)
 Fr 11:00 Uhr
 Fr 17:00 Uhr
 [Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
@@ -80,6 +75,7 @@ Fr 20:00 Uhr
 [Tickets](https://api.qultor.de/quichotte-guter-dinge/quichotte-guter-dinge-2026-12-04-2000/tickets)
 5.12.
 Sa 14:00 Uhr
+Ausverkauft
 Sa 15:00 Uhr
 Sa 19:30 Uhr
 [Fantastische Frauen aus 150 Jahren Kölner Stadtgeschichte »](https://comedia-koeln.de/programm/unsere-gaeste/koelner-stadt-anzeiger-fantastische-frauen-aus-150-jahren-koelner-stadtgeschichte/)
@@ -93,10 +89,16 @@ So 14:30 Uhr
 [Die Schnetts und die Schmoos | Eintritt frei »](https://comedia-koeln.de/programm/unsere-gaeste/die-schnetts-und-die-schmoos/)
 ★ Lesung für Kinder
 Comedia Theater (Halle/Garten)
-4+
 So 15:30 Uhr
 So 19:00 Uhr
 [Tino Bomelino: Alles wird super gut »](https://comedia-koeln.de/programm/unsere-gaeste/tino-bomelino-alles-wird-super-gut/)
 [Tickets](https://api.qultor.de/tino-bomelino-alles-wird-super-gut/tino-bomelino-alles-wird-super-2026-12-06-1900/tickets)
+7.12.
+Mo 10:00 Uhr
+[Riesen Probleme »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/riesen-probleme/)
+von Fayer Koch
+Mo 12:00 Uhr
+8.12.
+Di 10:00 Uhr
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

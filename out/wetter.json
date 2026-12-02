@@ -1,77 +1,77 @@
 {
  "quelle": "MET Norway (yr.no)",
  "url": "https://www.yr.no/en/forecast/daily-table/2-2886242/Germany/North%20Rhine-Westphalia/Cologne%20District/Cologne",
- "stand": "2026-12-01",
+ "stand": "2026-12-02",
  "tage": {
-  "2026-12-01": {
-   "w": "Teilweise bewölkt",
-   "i": "teils",
-   "max": 3,
-   "min": 2,
-   "mm": 0.0
-  },
   "2026-12-02": {
    "w": "Bewölkt",
    "i": "wolke",
-   "max": 6,
-   "min": 2,
-   "mm": 0.1
+   "max": 5,
+   "min": 5,
+   "mm": 0.0
   },
   "2026-12-03": {
    "w": "Leichter Regen",
    "i": "regen",
-   "max": 6,
+   "max": 7,
    "min": 4,
-   "mm": 2.3
+   "mm": 2.8
   },
   "2026-12-04": {
    "w": "Bewölkt",
    "i": "wolke",
-   "max": 6,
-   "min": 2,
-   "mm": 0.0
+   "max": 8,
+   "min": 4,
+   "mm": 0.1
   },
   "2026-12-05": {
    "w": "Überwiegend sonnig",
    "i": "teils",
-   "max": 3,
-   "min": -1,
+   "max": 6,
+   "min": 1,
    "mm": 0.0
   },
   "2026-12-06": {
-   "w": "Bewölkt",
-   "i": "wolke",
-   "max": 2,
+   "w": "Sonnig",
+   "i": "sonne",
+   "max": 3,
    "min": -2,
    "mm": 0.0
   },
   "2026-12-07": {
    "w": "Bewölkt",
    "i": "wolke",
-   "max": 4,
-   "min": 1,
+   "max": 0,
+   "min": -2,
    "mm": 0.0
   },
   "2026-12-08": {
    "w": "Bewölkt",
    "i": "wolke",
-   "max": 3,
-   "min": 0,
+   "max": 2,
+   "min": -2,
    "mm": 0.0
   },
   "2026-12-09": {
+   "w": "Regen",
+   "i": "regen",
+   "max": 6,
+   "min": 1,
+   "mm": 11.6
+  },
+  "2026-12-10": {
+   "w": "Regenschauer",
+   "i": "regen",
+   "max": 5,
+   "min": 4,
+   "mm": 12.7
+  },
+  "2026-12-11": {
    "w": "Bewölkt",
    "i": "wolke",
    "max": 4,
-   "min": 1,
-   "mm": 0.0
-  },
-  "2026-12-10": {
-   "w": "Bewölkt",
-   "i": "wolke",
-   "max": 5,
-   "min": 1,
-   "mm": 0.3
+   "min": 2,
+   "mm": 0.2
   }
  }
 }

@@ -2,7 +2,7 @@
 
 ## Quelle: https://maxernstmuseum.lvr.de
 Kreativ geht's weiter!
-Entdecken Sie unsere Workshops und Veranstaltungen im Fantasie Labor/Max-Ernst-Geburtshaus.
+Entdecken Sie unsere Workshops und Veranstaltungen im Fantasie Labor / Max-Ernst-Geburtshaus.
 [Zum Programm](https://www.lvr.de/max-ernst-museum/programm/)
 Museum vorübergehend geschlossen
 Aktuelle Veranstaltungen

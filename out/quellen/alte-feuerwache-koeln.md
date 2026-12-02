@@ -2,23 +2,13 @@
 
 ## Quelle: https://altefeuerwachekoeln.de/gesamtprogramm
 Dezember 2026
+DI
 25
 FR
 26
 SA
 28
 MO
-DI 01.12.
-[Jugend, Kreatives Graffiti-Angebot 16:30 · JugendTreff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/graffiti-angebot-3/)
-[DI 01.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-59/)
-★ [DI 01.12. Lernförderung 15:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/lernfoerderung-8/)
-★ [DI 01.12. Töpfer-Werkstatt 16:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/toepfer-werkstatt-4/)
-[DI 01.12. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-13/)
-[DI 01.12. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-19/)
-[DI 01.12. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-9/)
-[DI 01.12. Singen1 19:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/singen1-223/)
-[DI 01.12. AG LICHTVERSCHMUTZUNG 19:00 Alte Feuerwache Köln](https://altefeuerwachekoeln.de/programm/ag-lichverschmutzung-3/)
-[DI 01.12. Anonyme Alkoholiker 19:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-2/)
 MI 02.12.
 [Politik & Gesellschaft sprechen & zuhören: Wie geht es dir mit der erstarkten AfD? 18:00 · Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/sprechen-zuhoeren-wie-geht-es-dir-mit-der-erstarkten-afd/)
 [MI 02.12. DAKO | Yoga für Frauen 08:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/yoga-fuer-frauen-dako-e-v-220/)

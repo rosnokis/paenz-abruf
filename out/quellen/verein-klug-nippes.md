@@ -74,13 +74,13 @@ Team Turbo will be on hand with expertise to show you how it's done. Tools are a
 ★ Naturtag für Kinder und Familien: Nachtwanderung "Glühwürmchen"
 10. Dezember 2026 15:30 - 18:00
 ★ Ihr möchtet als Familie gemeinsam etwas Schönes unternehmen und etwas über Natur und Umwelt lernen? Mit der Naturtrainerin Necibe Dumanoğlu (Muslimisches Familienbildungswerk Köln) geht es auf die Entdeckungstour "Glühwürmchen Nachtwanderung" in unsere direkte Nachbarschaft. Seid dabei!
-Treffpunkt ist das Liebig257, Liebigstraße 257, 50739 Köln
+Treffpunkt ist das Stöckchen, Escher Straße 160, 50739 Köln
 15:30 Uhr: Kennenlernen und Kakao
 ★ 16:00 Uhr: Start der Entdeckungstour für Familien
-18:00 Uhr: Zurück am Liebig257
+18:00 Uhr: Zurück am Stöckchen
 Teilnahme: kostenfrei - begrenzte Plätze
 ★ ideal für Kinder zwischen 4 und 8 Jahren
-★ Anmeldung unter Angabe des Alters der Kinder persönlich im Liebig257, unter 0157-30040165 oder per E-Mail an [E-Mail]
+★ Anmeldung unter Angabe des Alters der Kinder unter 0157-30040165, per E-Mail an julia @klugev.de oder per Formular: [https://forms.gle/UdNjnNrwLC22GaN9A](https://forms.gle/UdNjnNrwLC22GaN9A)
 Gefördert von:
 ★ Rheinenergie Stiftung Familie
 [Weitere Details anzeigen](https://www.google.com/calendar/event?eid=M2hzZzNzbWZmMHVoamFtOG9oMGY4YmRuYmEgZ2JtbTgxdTA2dmE1MjlvbWJkZDh0a2sxZ2dAZw&ctz=Europe/Berlin)
@@ -120,7 +120,6 @@ Weihnachtsferien - Stöckchen geschlossen
 29
 30
 31
-1. Dezember 2026
 2. Dezember 2026
 3. Dezember 2026
 4. Dezember 2026
@@ -151,6 +150,7 @@ Weihnachtsferien - Stöckchen geschlossen
 29. Dezember 2026
 30. Dezember 2026
 31. Dezember 2026
+1. Januar 2027
 Mehr anzeigen
 Liebigquartier
 Das Liebigquartier ist eines der wohl spannendsten Stadtentwicklungsgebiete in Köln. Die ca. 300.000m² Entwicklungsfläche zwischen Ehrenfeld und Nippes bieten viel Raum, um Projekte und Ideen umzusetzen, damit Köln 2035 klimaneutral versorgt werden kann, die 15 Minuten Stadt Realität wird und Kultur und Soziales Raum in der Stadt findet.

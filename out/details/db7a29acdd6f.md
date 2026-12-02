@@ -1,5 +1,5 @@
 URL: https://www.qultor.de/veranstaltungen/die-schoene-und-das-biest
-ABGERUFEN: 2026-12-01T18:33
+ABGERUFEN: 2026-12-02T23:49
 VON: tickets.yml
 
 Die Schöne und das Biest
@@ -9,7 +9,7 @@ Beschreibung Spieltermine Barriereinformationen Themen und Schlagwörter Credits
 Nächster Termin
 Dienstag 15.12.2026, 11:00 Uhr
 Metropol Theater
-Alle 6 Termine & Tickets
+Alle 12 Termine & Tickets
 Beschreibung
 Ohne Pause
 Es war einmal ein schöner Prinz, der in einem riesigen Schloss lebte. Obwohl das Leben es gut mit ihm meinte, war er eitel, selbstbezogen und gemein. Bis zu jenem Tag, als eine Zauberin ins Schloss kam und ihn in ein schreckliches Biest verwandelte. Von nun an war er gezwungen zurückgezogen und in Einsamkeit zu leben.
@@ -31,6 +31,12 @@ Sonntag 27.12.2026 14:00 Uhr
 Montag 28.12.2026 14:00 Uhr
 Dienstag 29.12.2026 14:00 Uhr
 Mittwoch 30.12.2026 14:00 Uhr
+Sonntag 10.01.2027 16:00 Uhr
+Sonntag 24.01.2027 14:00 Uhr
+Sonntag 31.01.2027 14:00 Uhr
+Sonntag 14.02.2027 14:00 Uhr
+Samstag 27.02.2027 16:00 Uhr
+Sonntag 28.02.2027 14:00 Uhr
 Barriereinformationen
 Personal vor Ort für Menschen mit Unterstützungsbedarf.
 Anmeldung für Hilfe/Assistenz notwendig.
@@ -59,7 +65,7 @@ Credits
 Schaltfläche: Abschnitte dieser Seite
 Schaltfläche: Termin teilen
 Schaltfläche: Mit Freund:innen gehen
-Schaltfläche: Alle 6 Termine anzeigen
+Schaltfläche: Alle 12 Termine anzeigen
 Schaltfläche: Alle Angaben aufklappen
 Schaltfläche: Assistenz | Hilfe vor Ort | Kontakt
 Schaltfläche: Raumorientierung
@@ -77,3 +83,9 @@ Termin (strukturiert): 2026-12-27T14:00:00+01:00 | Die Schöne und das Biest | M
 Termin (strukturiert): 2026-12-28T14:00:00+01:00 | Die Schöne und das Biest | Metropol Theater | Eifelstraße 33, 50677 Köln | EventScheduled
 Termin (strukturiert): 2026-12-29T14:00:00+01:00 | Die Schöne und das Biest | Metropol Theater | Eifelstraße 33, 50677 Köln | EventScheduled
 Termin (strukturiert): 2026-12-30T14:00:00+01:00 | Die Schöne und das Biest | Metropol Theater | Eifelstraße 33, 50677 Köln | EventScheduled
+Termin (strukturiert): 2027-01-10T16:00:00+01:00 | Die Schöne und das Biest | Metropol Theater | Eifelstraße 33, 50677 Köln | EventScheduled
+Termin (strukturiert): 2027-01-24T14:00:00+01:00 | Die Schöne und das Biest | Metropol Theater | Eifelstraße 33, 50677 Köln | EventScheduled
+Termin (strukturiert): 2027-01-31T14:00:00+01:00 | Die Schöne und das Biest | Metropol Theater | Eifelstraße 33, 50677 Köln | EventScheduled
+Termin (strukturiert): 2027-02-14T14:00:00+01:00 | Die Schöne und das Biest | Metropol Theater | Eifelstraße 33, 50677 Köln | EventScheduled
+Termin (strukturiert): 2027-02-27T16:00:00+01:00 | Die Schöne und das Biest | Metropol Theater | Eifelstraße 33, 50677 Köln | EventScheduled
+Termin (strukturiert): 2027-02-28T14:00:00+01:00 | Die Schöne und das Biest | Metropol Theater | Eifelstraße 33, 50677 Köln | EventScheduled

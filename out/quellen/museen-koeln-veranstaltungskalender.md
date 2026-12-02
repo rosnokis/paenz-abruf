@@ -34,6 +34,7 @@ Rautenstrauch-Joest-Museum - Kulturen der Welt
 Römisch-Germanisches Museum
 Skulpturenpark Köln
 Tanzmuseum des Deutschen Tanzarchivs Köln
+Camp
 Eröffnung
 Event
 Exkursion
@@ -42,6 +43,7 @@ Führung
 Gespräch
 Kurator*innenführung
 Kurs
+Kurzvortrag
 Lesung
 ★ Mitmachen
 ★ Mitmachführung
