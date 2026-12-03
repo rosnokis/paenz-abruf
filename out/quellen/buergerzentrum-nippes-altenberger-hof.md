@@ -25,18 +25,16 @@ Veranstaltungen
 ★ So bunt & divers das Veedel, so unterschiedlich sind auch unsere Veranstaltungen. Einiges organisiert das Team des Bürgerzentrums, anderes wird von externen Veranstaltern angeboten… Von Kabarett, Lesungen, Podiumsdiskussionen, Kindertheater, (Open-Air-) Konzerten über Tischtennis-Rundlauf-Turnieren bis hin zu den mitreißenden Sinfonie-Konzerten des Flora Sinfonie Orchesters…
 Alle zwei Monate erscheint hier auch der Veranstaltungskalender als PDF zum Download.
 [Mehr erfahren](https://buergerzentrum-nippes.de/veranstaltungen/)
-Mi. 02
-Dezember
-19:30 - 21:00
-Scheune
-[De Knippschaff – Hinger de Stääne](https://buergerzentrum-nippes.de/events/de-knippschaff-hinger-de-staeaene/?occurrence=2026-12-02)
-Winter- und Weihnachtslieder zum Mitsingen Die „Knippsche Weihnachtszeit“ beschert uns nicht nur adventliche Musik, die uns in urige Nostalgie versetzt, sondern die Lieder verbinden uns auch. Hans Knipps einzigartig beschriebenen Szenerien lassen einen unmittelbaren Teil dieser Welt werden und vermitteln Wärme und Geborgenheit. Auch seine Lieder für die Winter- und Vorweihnachtszeit speisen sich zumeist aus Beobachtungen […]...
-[Details anzeigen](https://buergerzentrum-nippes.de/events/de-knippschaff-hinger-de-staeaene/?occurrence=2026-12-02)
 Fr. 04
+Dezember
 11:00 - 11:45
+Scheune
 ★ [PhilharmonieVeedel Baby – »Funkelzeit «](https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit/?occurrence=2026-12-04&time=1796382000)
 Wenn es draußen kälter wird und der Winter die Welt in leise Töne hüllt, wird es drinnen umso gemütlicher. In dieser magischen Zeit laden wir dazu ein, gemeinsam bekannten und unbekannten Winterliedern zu lauschen. Melodien werden zu Sonnenstrahlen und bunten Farben. Hier darf mitgesummt, mitgebrummt, mitgewippt und mitgesungen werden!...
 ★ [Details anzeigen](https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit/?occurrence=2026-12-04&time=1796382000)
+14:00 - 15:00
+★ [PhilharmonieVeedel Baby – »Funkelzeit «](https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit-630/?occurrence=2026-12-04&time=1796392800)
+★ [Details anzeigen](https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit-630/?occurrence=2026-12-04&time=1796392800)
 Sa. 05
 18:00 - 22:00
 [NIPPES TANZT](https://buergerzentrum-nippes.de/events/nippes-tanzt-663/?occurrence=2026-12-05)

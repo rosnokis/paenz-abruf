@@ -67,19 +67,15 @@ Bürgerzentrum Engelshof e. V.
 
 ## Quelle: https://www.koelner-philharmonie.de/en/events?tags=26
 Concerts
-Wed
-02.12.2026
+Thu
+03.12.2026
 11:00
 [0-2 years](https://www.koelner-philharmonie.de/en/events?tags=46)
 [Family](https://www.koelner-philharmonie.de/en/events?tags=26)
 [Im Veedel](https://www.koelner-philharmonie.de/en/events?tags=29)
-Bürgerzentrum Ehrenfeld (BüzE)
-★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9532)
-»Funkelzeit«
-Thu
-03.12.2026
 Bürgerzentrum Chorweiler
 ★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9533)
+»Funkelzeit«
 Fri
 04.12.2026
 Bürgerzentrum Nippes – Altenberger Hof
@@ -91,11 +87,11 @@ Sun
 3. Advent
 [6-10 years](https://www.koelner-philharmonie.de/en/events?tags=58)
 [Christmas](https://www.koelner-philharmonie.de/en/events?tags=52)
-★ [Das Geheimnis der Weihnachtswichtel – Familienkonzert](https://www.koelner-philharmonie.de/en/events/das-geheimnis-der-weihnachtswichtel-familienkonzert/9372)
+[The Secret of the Christmas Elves – Family concert](https://www.koelner-philharmonie.de/en/events/the-secret-of-the-christmas-elves-family-concert/9372)
 Gürzenich-Orchester Köln
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=260&event=26343&language=en)
 [#comecloser](https://www.koelner-philharmonie.de/en/events?tags=38)
-★ [Das Geheimnis der Weihnachtswichtel – Familienkonzert](https://www.koelner-philharmonie.de/en/events/das-geheimnis-der-weihnachtswichtel-familienkonzert/9432)
+[The Secret of the Christmas Elves – Family concert](https://www.koelner-philharmonie.de/en/events/the-secret-of-the-christmas-elves-family-concert/9432)
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=260&event=26350&language=en)
 24.12.2026
 Heiligabend
@@ -116,3 +112,6 @@ The original film with live orchestra
 ★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9536)
 »So bin ich«
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8140&language=en)
+12.02.2027
+★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9537)
+[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8141&language=en)

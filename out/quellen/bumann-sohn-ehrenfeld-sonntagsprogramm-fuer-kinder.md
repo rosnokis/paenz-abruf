@@ -1,26 +1,14 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 2 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
-[Event](https://www.bumannundsohn.de/programm?category=Event)
-[Concert: COILGUNS](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
-Wednesday, December 2, 2026
-7:00 PM
-10:00 PM
-19:00
-22:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20COILGUNS&dates=20261202T180000Z/20261202T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/02/coliguns?format=ical)
-MITTWOCH / 02.12.26 / 19:00 - 22:00
-COILGUNS
-[TICKETS](https://www.eventim.de/event/coilguns-bumann-sohn-21774651/)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
 [Dec 3 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
 Thursday, December 3, 2026
 6:30 PM
+10:00 PM
 18:30
+22:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261203T173000Z/20261203T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo?format=ical)
 DONNERSTAG / 03.12.26 / 18:30 - 22:00
@@ -107,8 +95,11 @@ SAMSTAG / 06.12.26 / 16:30 - 21:00
 [TICKETS](https://event.taptic.de/event/NO-FI-no-filter-needed-GmbH_HLknmxjMJP/X-MAS-DAYDRINKING-BUMANN-SOHN_Eii0ZQk1q1oU3rRy)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
 [Dec 7 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
+[Event](https://www.bumannundsohn.de/programm?category=Event)
 [Concert: EBBB](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
 Monday, December 7, 2026
+7:00 PM
+19:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20EBBB&dates=20261207T180000Z/20261207T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/07/ebbb?format=ical)
 MONTAG / 07.12.26 / 19:00 - 22:00
@@ -323,6 +314,15 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 2 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
+[Concert: COILGUNS](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
+Wednesday, December 2, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20COILGUNS&dates=20261202T180000Z/20261202T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/02/coliguns?format=ical)
+MITTWOCH / 02.12.26 / 19:00 - 22:00
+COILGUNS
+[TICKETS](https://www.eventim.de/event/coilguns-bumann-sohn-21774651/)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
 [Dec 1 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
 [Love at first slide - Queer Edition](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
 Tuesday, December 1, 2026
@@ -603,13 +603,3 @@ Sunday, November 8, 2026
 SONNTAG / 08.11.26 / 15:30 - 17:30
 1. FC Köln - Leverkusen
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/08/koelnleverkusen)
-[Nov 8 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/11/8/dia-de-muertos-die-route-der-seelen-2026)
-[Dia de Muertos: Die Route der Seelen 2026](https://www.bumannundsohn.de/programm/2026/11/8/dia-de-muertos-die-route-der-seelen-2026)
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Dia%20de%20Muertos%3A%20Die%20Route%20der%20Seelen%202026&dates=20261108T130000Z/20261108T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/8/dia-de-muertos-die-route-der-seelen-2026?format=ical)
-SONNTAG / 08.11.26 / 14:00 - 22:00
-Día de Muertos – Die Route der Seelen 2026
-Ein mexikanisches Kulturfestival von Papalotl Kollektiv in Kooperation
-mit Bumann & Sohn
-[TICKETS](https://t.rausgegangen.de/tickets/dia-de-muertos-die-route-der-seelen-2026)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/8/dia-de-muertos-die-route-der-seelen-2026)

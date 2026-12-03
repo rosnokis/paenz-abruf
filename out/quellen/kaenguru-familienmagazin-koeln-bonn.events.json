@@ -4,7 +4,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/babybuehne/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/babybuehne/2026-12-03",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -13,26 +13,17 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/einmal-nordpol-und-zurueck/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/einmal-nordpol-und-zurueck/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "KUNST+KIND: Mit Baby unterwegs ins Museum Schnütgen",
+  "name": "KölnTag",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kunstkind-mit-baby-unterwegs-ins-museum-schnuetgen/2026-12-02",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Kinder-Mitmach-Programm im Lichthof",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/kinder-mitmach-programm-im-lichthof/2026-12-02",
-  "kinder": true,
+  "url": "https://www.kaenguru-online.de/kalender/museum/koelntag/2026-12-03",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -40,16 +31,7 @@
   "location": {
    "name": "Siegburg"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-02",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Museumsflöhe",
-  "location": {
-   "name": "Leverkusen"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -58,25 +40,43 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/philharmonieveedel-baby-funkelzeit-2/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/philharmonieveedel-baby-funkelzeit-3/2026-12-03",
   "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Stockpuppen Hänneschen und Bärbelchen",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/stockpuppen-haenneschen-und-baerbelchen/2026-12-03",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Asterix und das Reich der Nubier“",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/kino/asterix-und-das-reich-der-nubier/2026-12-03",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Asterix und das Reich der Nubier“",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/kino/asterix-und-das-reich-der-nubier-1/2026-12-03",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
   "name": "„Der Regenbogenfisch“",
   "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-1/2026-12-02",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Der satanarchäolügenialkohöllische Wunschpunsch“",
-  "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/der-satanarchaeoluegenialkohoellische-wunschpunsch/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-4/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -85,7 +85,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/der-zerbrochne-krug/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/der-zerbrochne-krug/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -94,7 +94,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/e-leech-zom-chressfess/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/theater/e-leech-zom-chressfess/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -103,7 +103,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/ein-weihnachtsmaerchen/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/theater/ein-weihnachtsmaerchen/2026-12-03",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -112,7 +112,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/2-emil-und-die-detektive/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/theater/2-emil-und-die-detektive/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -121,7 +121,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -130,7 +130,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/pinocchio-1/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/theater/pinocchio-1/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -139,7 +139,7 @@
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/rico-oskar-und-die-tieferschatten/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/theater/rico-oskar-und-die-tieferschatten/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -148,25 +148,16 @@
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/splash/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/theater/splash/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Sterntaler\"",
-  "location": {
-   "name": "Rheinbach"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/sterntaler-4/2026-12-02",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Wie verhext“",
+  "name": "„Was für ein Chaos\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/theater/was-fuer-ein-chaos/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -175,7 +166,16 @@
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext-1/2026-12-02",
+  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext-1/2026-12-03",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Wie verhext“",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext/2026-12-03",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  }

@@ -6,27 +6,15 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [Museumsflöhe](https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-02)
-★ Mit Kleinkindern ins Museum Morsbroich
-02.12.2026
-09:30 - 11:00 Uhr
-Museum Schloss Morsbroich
-Leverkusen
-★ [BabyBühne](https://www.kaenguru-online.de/kalender/fuer-minis/babybuehne/2026-12-02)
+★ [BabyBühne](https://www.kaenguru-online.de/kalender/fuer-minis/babybuehne/2026-12-03)
 ★ Theater für die Allerkleinsten, eine Staunstunde für Babys von 1 bis 14 Monaten und ihre Eltern
+03.12.2026
 11:00 Uhr
+15:00 Uhr
 Freies Werkstatt Theater
 Köln
-★ [KUNST+KIND: Mit Baby unterwegs ins Museum Schnütgen](https://www.kaenguru-online.de/kalender/fuer-minis/kunstkind-mit-baby-unterwegs-ins-museum-schnuetgen/2026-12-02)
-★ Junge Eltern haben die Gelegenheit, den Babyalltag hinter sich zu lassen
-Freunde des Wallraf-Richartz-Museum und des Museum Ludwig
-★ [PhilharmonieVeedel Baby „Funkelzeit"](https://www.kaenguru-online.de/kalender/fuer-minis/philharmonieveedel-baby-funkelzeit-2/2026-12-02)
-Hier erleben die allerkleinsten Besucher:innen von 0 bis 2 Jahren ihr erstes Konzert
-Bürgerzentrum Ehrenfeld / BÜZE
-★ [BabyBühne](https://www.kaenguru-online.de/kalender/fuer-minis/babybuehne/2026-12-03)
-03.12.2026
-15:00 Uhr
 ★ [PhilharmonieVeedel Baby „Funkelzeit"](https://www.kaenguru-online.de/kalender/fuer-minis/philharmonieveedel-baby-funkelzeit-3/2026-12-03)
+Hier erleben die allerkleinsten Besucher:innen von 0 bis 2 Jahren ihr erstes Konzert
 Bürgerzentrum Chorweiler
 ★ [Frühstückstreff für Schwangere und frisch gebackene Eltern](https://www.kaenguru-online.de/kalender/fuer-minis/fruehstueckstreff-fuer-schwangere-und-frisch-gebackene-eltern/2026-12-04)
 ★ Kostenfreier Austausch für Schwangere und frisch gebackene Eltern
@@ -78,4 +66,23 @@ Bergisch Gladbach
 15:30 - 17:00 Uhr
 ★ Kindernöte e.V.
 ★ [Museumsflöhe](https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-09)
+★ Mit Kleinkindern ins Museum Morsbroich
 09.12.2026
+09:30 - 11:00 Uhr
+Museum Schloss Morsbroich
+Leverkusen
+★ [„Kasperle und der Weihnachtsroboter"](https://www.kaenguru-online.de/kalender/fuer-minis/kasperle-und-der-weihnachtsroboter/2026-12-10)
+★ Ein lustiges Puppentheaterstück für Kinder ab 2 Jahren zum Mitmachen, mit einem tanzenden Roboter und einem Kasperle der viel Hilfe braucht vom LUK-Puppentheater
+10.12.2026
+09:30 Uhr
+Bürgerhaus Kalk
+★ [Frühstückstreff für Schwangere und frisch gebackene Eltern](https://www.kaenguru-online.de/kalender/fuer-minis/fruehstueckstreff-fuer-schwangere-und-frisch-gebackene-eltern-1/2026-12-11)
+11.12.2026
+Generationenhaus Hennef
+★ [„BlubberBlasen SeifenZauber"](https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-12-12)
+★ Krabbeltheater für die Kleinsten ab 2 Jahren
+12.12.2026
+★ [„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel"](https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-1/2026-12-12)
+★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
+16:00 Uhr
+Haus der Springmaus

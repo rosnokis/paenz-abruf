@@ -20,6 +20,10 @@ Modelleisenbahnen, Modellautos, Zubehör und altes Blechspielzeug
 Adler-Märkte
 Troisdorf
 ★ [Familienflohmarkt](https://www.kaenguru-online.de/kalender/maerkte/familienflohmarkt-4/2026-12-13)
+★ [Adventsflohmarkt](https://www.kaenguru-online.de/kalender/maerkte/adventsflohmarkt-1/2026-12-19)
+★ Weihnachtsflohmarkt mit gemeinsamer Adventsaktion für die ganze Familie
+19.12.2026
+KGS Mainzer Straße
 [Trödelmarkt](https://www.kaenguru-online.de/kalender/maerkte/troedelmarkt/2026-12-20)
 innen und außen!
 20.12.2026

@@ -11,17 +11,6 @@
   "quelle": "https://klugev.de"
  },
  {
-  "name": "KLuG e.V. intern im Quartiersbüro",
-  "startDate": "2026-12-02T18:00:00+01:00",
-  "endDate": "2026-12-02T20:00:00+01:00",
-  "location": {
-   "name": "KLuG e.V. intern im Quartiersbüro",
-   "address": "KLuG e.V. intern im Quartiersbüro"
-  },
-  "kinder": false,
-  "quelle": "https://klugev.de"
- },
- {
   "name": "Pop-Up-Café im Stöckchen",
   "startDate": "2026-12-03T14:00:00+01:00",
   "endDate": "2026-12-03T17:00:00+01:00",
@@ -160,6 +149,17 @@
   "location": {
    "name": "Weihnachtsferien - Stöckchen geschlossen",
    "address": "Weihnachtsferien - Stöckchen geschlossen"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de"
+ },
+ {
+  "name": "Offene Fahrradwerkstatt",
+  "startDate": "2027-01-02T12:00:00+01:00",
+  "endDate": "2027-01-02T17:00:00+01:00",
+  "location": {
+   "name": "Offene Fahrradwerkstatt",
+   "address": "Offene Fahrradwerkstatt"
   },
   "kinder": false,
   "quelle": "https://klugev.de"

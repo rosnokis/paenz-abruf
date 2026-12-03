@@ -32,24 +32,16 @@ Hier erhalten Sie Zugang zum Hauptmenü.
 [Ausschuss](https://kunstfreunde.koeln/ausschuss/)
 [Leitungsteam](https://kunstfreunde.koeln/leistungsteam/)
 Suche
-★ [Kunst+Kind Führung](https://kunstfreunde.koeln/events/madonnen-engel-christkind-advent-special/)
-★ [Mit Baby unterwegs ins Museum Schnütgen](https://kunstfreunde.koeln/events/madonnen-engel-christkind-advent-special/)
+[Mitgliedschaft verschenken](https://kunstfreunde.koeln/events/mitgliedschaft-verschenken-2/)
+[Eine Mitgliedschaft zu Weihnachten](https://kunstfreunde.koeln/events/mitgliedschaft-verschenken-2/)
 ★ [Gutschein für Kunst+Kind](https://kunstfreunde.koeln/events/gutschein-fuer-kunstkind/)
 [schöne Kunsterlebnisse verschenken](https://kunstfreunde.koeln/events/gutschein-fuer-kunstkind/)
 ★ Kunst+Kind Führung
 ★ Mit Baby ins Museum Ludwig
 ★ familie&kunstfreunde
 ★ Wir machen es jungen Eltern und Familien möglich, auch mit Babys und kleinen Kindern ins Museum zu gehen. Man trifft Gleichgesinnte, kann Spannendes über Kunst und Kultur erfahren und sich zugleich mit anderen darüber austauschen. So bieten wir ein gemeinsames Eintauchen in einen besonders schönen Kontext.
-02.12.
-Mi 11:00
-Unterwegs
-[Madonnen, Engel, Christkind – Advent Special](https://kunstfreunde.koeln/events/madonnen-engel-christkind-advent-special/)
-★ [Kunst+Kind. Mit Baby unterwegs ins Museum Schnütgen](https://kunstfreunde.koeln/events/madonnen-engel-christkind-advent-special/)
-Führung, Kooperationen, kunstfreunde besuchen
-Anbetung der Heiligen Drei Könige, Skulpturen vom Hochaltar des Kölner Doms, um 1310, ca. 38-42 x 34-41 x 9 cm, Inv.-Nr. K210a, 2102. 210m, © Rheinisches Bildarchiv
-★ Zwischen Engeln, Königen und kostbaren Kunstwerken entdecken wir die Ursprünge unserer Weihnachtsbilder. Eine stimmungsvolle Führung für Erwachsene mit Baby durch die weihnachtliche Sammlung des Museums Schnütgen.
-[→ Weitere Informationen](https://kunstfreunde.koeln/events/madonnen-engel-christkind-advent-special/)
 16.12.
+Mi 11:00
 Museum Ludwig
 [Surrealismus – Traumhaft verrückt](https://kunstfreunde.koeln/events/surrealismus-traumhaft-verrueckt/)
 ★ [Kunst+Kind. Mit Baby ins Museum Ludwig](https://kunstfreunde.koeln/events/surrealismus-traumhaft-verrueckt/)
@@ -64,6 +56,14 @@ Wallraf, Unterwegs, Museum Ludwig
 ★ Du kennst bereits unsere Kunst+Kind-Führungen? Möchtest diese aber Deinen Freund*innen oder Bekannten mit Babys schmackhaft machen?
 Dafür haben wir schön gestaltete Geschenkgutscheine im Angebot.
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/gutschein-fuer-kunstkind/)
+20.01.27
+[Material Matters! Picasso & Giacometti experimentieren](https://kunstfreunde.koeln/events/material-matters-picasso-giacometti-experimentieren/)
+★ [Kunst+Kind. Mit Baby ins Museum Ludwig](https://kunstfreunde.koeln/events/material-matters-picasso-giacometti-experimentieren/)
+Alberto Giacometti, Le nez, (Die Nase), 1947, Bronze, Stahl, Draht und Hanf, 82 x 73 x 39 cm, Köln, Museum Ludwig, Inv.-Nr. ML 01311, Bildnachweis: Historisches Archiv mit Rheinischem Bildarchiv, rba_d001033,© VG Bild-Kunst, 2026
+★ Pablo Picasso, Frau mit Kinderwagen, 1950, Gips, Ton und andere Materialien, 203 x 145 x 61 cm, Köln, Museum Ludwig, Inv.-Nr. ML 01454, Bildnachweis: Historisches Archiv mit Rheinischem, rba_d067044_04, © VG Bild-Kunst, Bonn 2026
+Beide Werke sind Bestandteil der Führung.
+Draht, Gips, Ton und jede Menge Fantasie! Wir entdecken, wie Picasso und Giacometti mit Materialien experimentierten und daraus außergewöhnliche Kunstwerke schufen.
+[→ Weitere Informationen](https://kunstfreunde.koeln/events/material-matters-picasso-giacometti-experimentieren/)
 [→ alle Veranstaltungen](https://kunstfreunde.koeln/alle-termine/)
 → Bildcredits
 ★ Die Reihenfolge der Bilder kann variieren: Foyer im Wallraf-Richartz-Museum, Köln, 2022, Foto: Alexandra Peter, Kunst+Kind im Museum Ludwig, Köln 2021, Foto: Katja Zakharova, Familientag im Wallraf, Köln 2022, Foto: Anika Lecomte

@@ -2,38 +2,29 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Hochschulinterner Wettbewerb für Holzblasinstrumente und Saxophon](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-12-2026-hochschulinterner-wettbewerb-fuer-holzblasinstrumente-und-saxophon/)
-02.12.2026
-10:00
-Uhr
-Konzertsaal
-Köln
-Hochschulinterner Wettbewerb für Holzblasinstrumente und Saxophon
-[Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-12-2026-ringvorlesung-kanons-in-der-krise/)
-18:00
-Kammermusiksaal
-Ringvorlesung - KANONS IN DER KRISE
-[WDR 3 Campus Jazz](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-12-2026-wdr-3-campus-jazz/)
-20:00
-Loft
-WDR 3 Campus Jazz
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2023-gitarrenabend-1-1-1-1-1-1/)
 03.12.2026
 19:30
+Uhr
 Konzertsaal Wuppertal
 Wuppertal
 Gitarrenabend
 [Kurtág 100](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-12-2026-kurtag-100/)
+Kammermusiksaal
+Köln
 Kurtág 100
 [Adventsmusik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-12-2026-adventsmusik/)
 Ursulinenkirche St. Corpus Christi
 Adventsmusik
 ★ [„Das Rosenmärchen ist erzählt“](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-12-2026-das-rosenmaerchen-ist-erzaehlt/)
+Konzertsaal
 ★ „Das Rosenmärchen ist erzählt“
-[Arte Mandoline - Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/04-12-2026-arte-mandoline-konzert/)
+[Arte Mandoline - Konzert - Fällt leider aus.](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/04-12-2026-arte-mandoline-konzert/)
 04.12.2026
 Arte Mandoline - Konzert
+Fällt leider aus.
 [Klassenabend Gratowski](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/04-12-2026-klassenabend-gratkowski/)
+20:00
 JAKI – Klub im Stadtgarten Köln
 Klassenabend Gratowski
 [Winterfest](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/05-12-2026-neue-raeume-fuer-musik-und-tanz/)
@@ -44,6 +35,7 @@ Winterfest
 [Winterfest](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2026-winterfest/)
 06.12.2026
 [LA BOHÈME](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2026-la-boheme/)
+18:00
 LA BOHÈME
 [Gesangsabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2026-gesangsabend/)
 07.12.2026
@@ -69,6 +61,7 @@ Klassenabend Historische Violine und Viola
 Klassenabend der Posaunenklasse
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-12-2026-ringvorlesung-kanons-in-der-krise/)
 09.12.2026
+Ringvorlesung - KANONS IN DER KRISE
 [tanz.tausch: The Container](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-tanztausch-the-container/)
 Tanzfaktur Köln
 tanz.tausch: The Container
@@ -209,6 +202,7 @@ JOIN US
 [Neujahrskonzert des Fördervereins](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-01-2027-neujahrskonzert-des-foerdervereins/)
 Neujahrskonzert des Fördervereins
 [Cologne String Big Band feat. Gregor Huebner (D/USA)](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-01-2027-cologne-string-big-band-feat-gregor-huebner-d/usa/)
+Loft
 Cologne String Big Band feat. Gregor Huebner (D/USA)
 [Violaabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-01-2027-bratschenabend/)
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-01-2027-klavierabend/)
@@ -345,6 +339,7 @@ Violinenmatinee
 Saxophonabend
 [Internationale Tagung: „Figurations and Fantasies of Freedom in the Performing Arts“](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-02-2027-internationale-tagung-figurations-and-fantasies-of-freedom-in-the-performing-arts/)
 18.02.2027
+10:00
 Internationale Tagung: „Figurations and Fantasies of Freedom in the Performing Arts“
 [Co-Creating Urban Spaces — Embodied Practices of Participation](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/27-02-2027-co-creating-urban-spaces-embodied-practices-of-participation/)
 27.02.2027
@@ -360,6 +355,7 @@ Veranstaltungen
 [Alle Veranstaltungen in Köln als PDF](https://www.hfmt-koeln.de/media/redaktion/Medien/Flyer/Veranstaltungen/Programme/programm_hfmt_koeln_dez_2026.pdf)
 [Highlightveranstaltungen WiSe 2026/27 in Köln](https://epaper-ksta.weekli.de/prospekt/a3-b1-c7703-d5332764-fDE-g50667?page=1)
 [Veranstaltungen Spitzentöne 2026 in Köln als PDF](https://www.hfmt-koeln.de/media/redaktion/Medien/Flyer/Veranstaltungen/Programme/2026_programm_spitzentoene.pdf)
+[Veranstaltungen Zentrum für Zeitgenössischen Tanz WiSe 2026/27 in Köln als PDF](https://www.hfmt-koeln.de/media/redaktion/Medien/Flyer/Veranstaltungen/Programme/programm_tanz_wise_2026_27.pdf)
 [Alle Veranstaltungen in Wuppertal als PDF](https://www.hfmt-koeln.de/media/redaktion/Medien/Flyer/Veranstaltungen/Programme/programm_hfmt_wuppertal_wise_2026_27.pdf)
 Garderobenpflicht im Konzertsaal Akkordeon-Inhalt anzeigen Akkordeon-Inhalt ausblenden
 Aus Gründen des Brandschutzes und der Sicherheit bitten wir Sie, Mäntel, Jacken, Rucksäcke, Instrumente und ähnliche Gegenstände bei Veranstaltungen im Konzertsaal der Hochschule kostenfrei an der bewachten Garderobe abzugeben.

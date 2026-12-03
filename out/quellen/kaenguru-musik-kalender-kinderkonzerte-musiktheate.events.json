@@ -9,15 +9,6 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
-  "name": "Bilderbuchkonzert „Im Winterschlaf\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/bilderbuchkonzert-im-winterschlaf/2026-12-02",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
   "name": "Das Konzert mit dem Elefanten",
   "location": {
    "name": "Köln"
@@ -41,6 +32,15 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/familientag-beim-winterfest-der-hfmt-koeln/2026-12-06",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "Weihnachtliches Familienkonzert",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/weihnachtliches-familienkonzert/2026-12-06",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
@@ -108,6 +108,15 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
+  "name": "„Der König verschenkt was\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-15",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
   "name": "„Der Nussknacker\"",
   "location": {
    "name": "Köln"
@@ -140,15 +149,6 @@
    "name": "Hürth"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/die-chinesische-nachtigall-3/2026-12-06",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Marla, die Maifliege\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },

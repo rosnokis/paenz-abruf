@@ -54,48 +54,42 @@ Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Dein Kartenauschnitt wurde verändert. Aktualisiere für neue Ergebnisse
-★ [PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre - Bürgerzentrum Ehrenfeld (Büze)](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-buergerzentrum-ehrenfeld-bueze/)
+★ [PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre - Bürgerzentrum Chorweiler](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-funkelzeit-buergerzentrum-chorweiler/)
 ★ Kinderfreundliches Event
-Bürgerzentrum Ehrenfeld (Büze), KÖLN
-★ Mittwoch, 2. Dezember 2026 - Bürgerzentrum Ehrenfeld (Büze) - KÖLN - PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre
-02.12.2026
+Bürgerzentrum Chorweiler, KÖLN
+★ Donnerstag, 3. Dezember 2026 - Bürgerzentrum Chorweiler - KÖLN - PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre
+03.12.2026
 (heute)
 ab
-4 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-buergerzentrum-ehrenfeld-bueze/)
-[Tickets kaufen](https://www.eventim.de/noapp/event/22057655/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+3 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-funkelzeit-buergerzentrum-chorweiler/)
+[Tickets kaufen](https://www.eventim.de/noapp/event/22057657/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 ★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
 ★ Puppenspiele der Stadt Köln, KÖLN
 ★ Mittwoch, 2. Dezember 2026 bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech...
-02.12. bis 20.12.26
+03.12. bis 20.12.26
 17,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-03&checkout=2026-12-07&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-04&checkout=2026-12-08&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
 Deine Reisedaten:
-03.12. bis 07.12.26
+04.12. bis 08.12.26
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-03&checkout=2026-12-07&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-04&checkout=2026-12-08&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
 Anzeigen zu einer Pause.
 [Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
 Anzeigen finanzieren dieses Portal.
-★ [PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre - Bürgerzentrum Chorweiler](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-funkelzeit-buergerzentrum-chorweiler/)
-Bürgerzentrum Chorweiler, KÖLN
-★ Donnerstag, 3. Dezember 2026 - Bürgerzentrum Chorweiler - KÖLN - PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre
-03.12.2026
-(morgen)
-3 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-funkelzeit-buergerzentrum-chorweiler/)
-[Tickets kaufen](https://www.eventim.de/noapp/event/22057657/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 ★ [PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre - Bürgerzentrum Nippes- Altenberger Hof](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-buergerzentrum-nippes-altenberger-hof/)
 Bürgerzentrum Nippes- Altenberger Hof, KÖLN
 ★ Freitag, 4. Dezember 2026 und Freitag, 4. Dezember 2026 - Bürgerzentrum Nippes- Altenberger Hof - KÖLN - PhilharmonieVeedel: Baby »Funkelzeit« - für Kinder bis 2 Jahre
 04.12.2026
+(morgen)
+4 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-buergerzentrum-nippes-altenberger-hof/)
 ★ [Planschemalöörs Kinderweihnachtsplansch - KÖLN-NIPPES](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/planschemaloeoers-kinderweihnachtsplansch-kulturkirche-koeln-koeln-nippes/)
 Kulturkirche Köln, KÖLN-NIPPES
@@ -103,10 +97,6 @@ Kulturkirche Köln, KÖLN-NIPPES
 21,42 €
 ★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/planschemaloeoers-kinderweihnachtsplansch-kulturkirche-koeln-koeln-nippes/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21154133/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Die chinesische Nachtigall - Familienoper](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-familienoper-koeln-huerth/)
 KAMMEROPER KÖLN, KÖLN-HÜRTH
 ★ Samstag, 5. Dezember 2026 - KAMMEROPER KÖLN - KÖLN-HÜRTH - Die chinesische Nachtigall - Familienoper - Die chinesische Nachtigall - Kammeroper Köln
@@ -114,6 +104,10 @@ KAMMEROPER KÖLN, KÖLN-HÜRTH
 20,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-familienoper-koeln-huerth/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/22091042/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Familienkonzert - Rubin Quartett -Das Schäfchen und der Stern - Rubin Quartett -Das Schäfchen und der Stern](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienkonzert-rubin-quartett-das-schaefchen-und-der-stern-pulheim/)
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event
 Theater im Walzwerk, Pulheim
@@ -247,6 +241,11 @@ Sonntag, 17. Januar 2027 - Theater im Walzwerk - Pulheim - Ein Koffer voll Dornr
 17.01.2027
 [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/ein-koffer-voll-dornroeschen-pulheim/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2631688)
+★ [Fridolino Al(l)aaf - geeignet für Kinder ab 5 Jahren](https://www.mvp.de/koeln/veranstaltungen/fridolino-al-l-aaf-geeignet-fuer-kinder-ab-5-jahren/)
+★ Mittwoch, 20. Januar 2027 und Mittwoch, 20. Januar 2027 - Bürgerzentrum Nippes- Altenberger Hof - KÖLN - Fridolino Al(l)aaf - geeignet für Kinder ab 5 Jahren - Engel...
+20.01.2027
+8 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/fridolino-al-l-aaf-geeignet-fuer-kinder-ab-5-jahren/)
 [14. Pfannekuchensitzung - Krickel Krakel Kreideback - Rita + der kleine SCHOSCH](https://www.mvp.de/koeln/veranstaltungen/14-pfannekuchensitzung-krickel-krakel-kreideback-rita-der/)
 Samstag, 23. Januar 2027 bis Sonntag, 24. Januar 2027 - Bürgerzentrum Nippes- Altenberger Hof - KÖLN - 14. Pfannekuchensitzung - Krickel Krakel Kreideback - Rita +...
 23.01. bis 24.01.27
@@ -304,6 +303,7 @@ Comedia - Roter Saal, KÖLN
 ★ Sonntag, 14. Februar 2027 und Sonntag, 14. Februar 2027 - Comedia - Roter Saal - KÖLN - PhilharmonieVeedel: Pänz »So bin ich« - für Kinder ab 2 Jahren
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren/)
 ★ [PhilharmonieVeedel: Pänz »So bin ich« - für Kinder ab 2 Jahren - Bürgerzentrum Ehrenfeld (Büze)](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren-15-02-2027/)
+Bürgerzentrum Ehrenfeld (Büze), KÖLN
 ★ Montag, 15. Februar 2027 und Montag, 15. Februar 2027 - Bürgerzentrum Ehrenfeld (Büze) - KÖLN - PhilharmonieVeedel: Pänz »So bin ich« - für Kinder ab 2 Jahren
 15.02.2027
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren-15-02-2027/)

@@ -6,18 +6,12 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Marla, die Maifliege"](https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-02)
+[„Marla, die Maifliege"](https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-03)
 ★ Eine Insektenoper als mobile Produktion für KiTas
-02.12.2026
+03.12.2026
 10:30 Uhr
 ★ Kinderoper Köln
 Köln
-★ [Bilderbuchkonzert „Im Winterschlaf"](https://www.kaenguru-online.de/kalender/musik/bilderbuchkonzert-im-winterschlaf/2026-12-02)
-★ Bilderbuchkonzert für Kinder von 3 bis 6 Jahren
-16:00 - 16:45 Uhr
-★ Kindernöte e.V.
-[„Marla, die Maifliege"](https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-03)
-03.12.2026
 [„Marla, die Maifliege"](https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-04)
 04.12.2026
 [Das Konzert mit dem Elefanten](https://www.kaenguru-online.de/kalender/musik/das-konzert-mit-dem-elefanten-1/2026-12-04)
@@ -34,8 +28,8 @@ Hürth
 [Adventssingen](https://www.kaenguru-online.de/kalender/musik/adventssingen-1/2026-12-06)
 ★ Singen für die ganze Familie
 06.12.2026
-11:00 Uhr
 13:00 Uhr
+11:00 Uhr
 Stiftung Schloss und Park Benrath
 Düsseldorf
 [„Ox und Esel"](https://www.kaenguru-online.de/kalender/musik/ox-und-esel/2026-12-06)
@@ -47,6 +41,11 @@ Düsseldorf
 11:00 - 18:00 Uhr
 Hochschule für Musik und Tanz
 [„Die chinesische Nachtigall"](https://www.kaenguru-online.de/kalender/musik/die-chinesische-nachtigall-3/2026-12-06)
+★ [Weihnachtliches Familienkonzert](https://www.kaenguru-online.de/kalender/musik/weihnachtliches-familienkonzert/2026-12-06)
+★ Weihnachtliches Familienkonzert mit Auszügen aus der Märchenoper „Hänsel und Gretel“
+17:00 Uhr
+Rüngsdorfer Kulturbad
+Bonn
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-09)
 ★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
 09.12.2026
@@ -75,3 +74,5 @@ Offene Jazz Haus Schule e.V.
 Gürzenich-Orchester Köln
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-14)
 14.12.2026
+[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-15)
+15.12.2026

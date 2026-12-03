@@ -1,20 +1,20 @@
 [
  {
-  "name": "De Knippschaff &#8211; Hinger de Stääne",
-  "startDate": "2026-12-02",
-  "endDate": "2026-12-02",
+  "name": "PhilharmonieVeedel Baby &#8211; »Funkelzeit «",
+  "startDate": "2026-12-04",
+  "endDate": "2026-12-04",
   "location": {
    "name": "Scheune"
   },
   "offers": [
    {
-    "price": "25€",
+    "price": "ab 4€",
     "priceCurrency": "EUR"
    }
   ],
-  "url": "https://buergerzentrum-nippes.de/events/de-knippschaff-hinger-de-staeaene/?occurrence=2026-12-02",
+  "url": "https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit/?occurrence=2026-12-04&",
   "eventStatus": "EventScheduled",
-  "kinder": false,
+  "kinder": true,
   "quelle": "https://www.buergerzentrum-nippes.de"
  },
  {
@@ -30,7 +30,7 @@
     "priceCurrency": "EUR"
    }
   ],
-  "url": "https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit/?occurrence=2026-12-04&",
+  "url": "https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit-630/?occurrence=2026-12-04&",
   "eventStatus": "EventScheduled",
   "kinder": true,
   "quelle": "https://www.buergerzentrum-nippes.de"

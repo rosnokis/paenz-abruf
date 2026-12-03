@@ -45,21 +45,10 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-3.12.
-Do 09:00 Uhr
-[Emil und die Detektive »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/emil-und-die-detektive/)
-Comedia Theater (Roter Saal)
-[Hinweis](https://qultor.de/veranstaltungshinweis)
-Do 11:00 Uhr
-[Was für ein Chaos »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/was-fuer-ein-chaos/)
-eine Stückentwicklung von Manuel Moser und Ensemble, eine Produktion des theaterkohlenpott, Herne
-Comedia Theater (Grüner Saal)
-[Tickets](https://comedia-koeln.de/schulvorstellungen/)
-Do 19:00 Uhr
-[Netzlehrer Bob Blume: FUN FACTS »](https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-mit-netzlehrer-bob-blume/)
-[Tickets](https://api.qultor.de/netzlehrer-bob-blume-fun-facts/netzlehrer-bob-blume-fun-facts-2026-10-08-1900/tickets)
 4.12.
 Fr 09:00 Uhr
+[Emil und die Detektive »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/emil-und-die-detektive/)
+Comedia Theater (Roter Saal)
 [Tickets »](https://comedia-koeln.de/schulvorstellungen/)
 Fr 11:00 Uhr
 Fr 17:00 Uhr
@@ -67,6 +56,9 @@ Fr 17:00 Uhr
 Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
 bis 22:00 Uhr
 Fr 18:00 Uhr
+[Was für ein Chaos »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/was-fuer-ein-chaos/)
+eine Stückentwicklung von Manuel Moser und Ensemble, eine Produktion des theaterkohlenpott, Herne
+Comedia Theater (Grüner Saal)
 [Tickets](https://api.qultor.de/was-fuer-ein-chaos/was-fuer-ein-chaos-2026-12-04-1800/tickets)
 [Floor-Dance-Technik für Beginners mit Elin Tezel »](https://comedia-koeln.de/ueber-uns/510-comedia-in-koeln-muelheim/lab-freitag-in-der-510-comedia/)
 In der 510 Comedia in Köln- Mühlheim
@@ -97,8 +89,20 @@ So 19:00 Uhr
 Mo 10:00 Uhr
 [Riesen Probleme »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/riesen-probleme/)
 von Fayer Koch
+[Tickets](https://comedia-koeln.de/schulvorstellungen/)
 Mo 12:00 Uhr
 8.12.
 Di 10:00 Uhr
+Di 20:00 Uhr
+Werwolf - Das Live-Spiel
+In der Halle des COMEDIA THEATERS Köln!
+Eintritt frei!
+[Tickets](https://halle.comedia-koeln.de/)
+9.12.
+Mi 09:00 Uhr
+[Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
+★ von Sergej Gößner, für alle ab 5 Jahren
+5+
+Mi 11:00 Uhr
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

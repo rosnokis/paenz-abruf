@@ -1,5 +1,14 @@
 [
  {
+  "name": "Adventsflohmarkt",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/maerkte/adventsflohmarkt-1/2026-12-19",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
+ },
+ {
   "name": "Familienflohmarkt",
   "location": {
    "name": "Köln"

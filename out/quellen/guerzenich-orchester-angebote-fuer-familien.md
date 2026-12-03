@@ -75,7 +75,8 @@ ab 8,00 €
 10.01.2027
 10.01.
 So., 20:00
-[Mysterium](https://www.guerzenich-orchester.de/de/event-detail/mysterium)
+[Mysterium – Mozarts Meisterwerke](https://www.guerzenich-orchester.de/de/event-detail/mysterium)
+Requiem und Sinfonie Nr. 40
 ab 14,00 €
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26337&language=de)
 15.01.2027
@@ -263,16 +264,14 @@ Werke von Carl Maria von Weber, Johannes Brahms, Sergej Prokofjew und Nikolai Ka
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=374&language=de)
 03.07.2027
 03.07.
+Sa., 17:00
+[JSO meets GO](https://www.guerzenich-orchester.de/de/event-detail/jso-meets-go)
+[Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26345&language=de)
 Sa., 18:00
 Singen mit Klasse!
 [ELLEN oder ES WIRD GUT](https://www.guerzenich-orchester.de/de/event-detail/ellen-oder-es-wird-gut)
 ★ Für Familien mit Kindern ab 6 Jahren
 05.03.2027
-04.07.2027
-04.07.
-So., 17:00
-[JSO meets GO](https://www.guerzenich-orchester.de/de/event-detail/jso-meets-go)
-[Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26345&language=de)
 08.07.2027
 08.07.
 10.06.2027
