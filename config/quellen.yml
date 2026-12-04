@@ -317,10 +317,12 @@ quellen:
   name: Losgezogen. – Newsletter und Blog (wirsindlosgezogen.de)
   group: Übersichten
   url: https://www.wirsindlosgezogen.de/drinnen-mit-kindern-koeln/
+  urls:
+  - https://www.wirsindlosgezogen.de/
   note: Wöchentliche Ausgabe (donnerstags, zusätzlich Sonderausgaben am Wochenende) mit fünf bis sieben Ideen
     für Kinder in Köln und Umland, mit Anmelde- und Preishinweisen. Viele Tipps sind ab 4–6 Jahren oder im Umland;
-    nur passende Termine übernehmen und immer auf der Veranstalterseite bestätigen. Seit 12/2026 auch als Blogseite;
-    bis zur Bestätigung wird parallel weiter der Newsletter per Mail gelesen.
+    nur passende Termine übernehmen und immer auf der Veranstalterseite bestätigen. Seit 12/2026 auch als Blog. Die Startseite verlinkt die neueste Ausgabe,
+    die Drinnen-Seite ist der feste Winter-Guide; bis zur Bestätigung wird parallel weiter der Newsletter per Mail gelesen.
 - id: rodenkirchen-de-veranstaltungskalender-kinder-fami
   harvest: true
   name: Rodenkirchen.de – Veranstaltungskalender (Kinder & Familie)
