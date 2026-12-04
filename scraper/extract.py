@@ -418,6 +418,21 @@ def links_matching(html: bytes, base_url: str, pattern: re.Pattern) -> list[str]
     return out
 
 
+def links_with_text(html: bytes, base_url: str, url_pattern: re.Pattern,
+                    text_pattern: re.Pattern | None = None) -> list[str]:
+    """Links in page order whose address (and optionally link text) match."""
+    soup = BeautifulSoup(html, "lxml")
+    out = []
+    for a in soup.find_all("a", href=True):
+        u = _absolute(a["href"], base_url)
+        if not u or not url_pattern.search(u) or u in out:
+            continue
+        if text_pattern and not text_pattern.search(a.get_text(" ", strip=True)):
+            continue
+        out.append(u)
+    return out
+
+
 def button_texts(html: bytes, limit: int = 15) -> list[str]:
     """Texts of buttons (dropped from the normal text) for the ticket keyword scan."""
     soup = BeautifulSoup(html, "lxml")

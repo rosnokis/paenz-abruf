@@ -103,6 +103,7 @@ class Section:
         self.empty = False  # e.g. weekly PDF not (yet) published -> not an error
         self.hints: list[str] = []
         self.pdf_links: list[str] = []
+        self.follow_links: list[str] = []  # e.g. newest blog post linked from a homepage
 
     def info(self) -> dict:
         d = {"url": self.url, "http_status": self.status, "bytes": self.bytes, "zeilen": len(self.lines),
@@ -148,6 +149,13 @@ def fetch_one(f: Fetcher, url: str, opts: dict, ignore) -> Section:
             pat = re.compile(opts["folge_pdf"], re.IGNORECASE)
             sec.pdf_links = [u for u in extract.links_matching(r.content, r.final_url, pat)
                              if u.lower().split("?")[0].endswith(".pdf")][:2]
+        fl = opts.get("folge_link")
+        if fl and r.ctype.startswith("text/html"):
+            same_site = [u for u in extract.links_with_text(
+                r.content, r.final_url, re.compile(fl["muster"], re.IGNORECASE),
+                re.compile(fl["text"], re.IGNORECASE) if fl.get("text") else None)
+                if urlsplit(u).netloc == urlsplit(r.final_url).netloc and u.rstrip("/") != r.final_url.rstrip("/")]
+            sec.follow_links = same_site[:int(fl.get("max", 1))]
     except Exception as exc:  # parser trouble on hostile/broken input: report, don't crash
         sec.error = f"Parserfehler: {type(exc).__name__}"
     if not sec.error and not sec.lines and not sec.events:
@@ -203,8 +211,8 @@ def process(f: Fetcher, src: dict, today: date, old_md: str) -> tuple[list[Secti
     """Return sections (in order) and an optional source-level hint."""
     ignore = compile_ignore(src)
     base_opts = {k: src[k] for k in ("selector", "js", "js_klick", "js_klick_max", "typ", "ab", "bis", "doppelt",
-                                     "folge_pdf") if k in src}
-    per_url = ("selector", "ab", "bis", "folge_pdf")
+                                     "folge_pdf", "folge_link") if k in src}
+    per_url = ("selector", "ab", "bis", "folge_pdf", "folge_link")
     hint = None
 
     if src.get("typ") == "nippes_pdf":
@@ -235,6 +243,9 @@ def process(f: Fetcher, src: dict, today: date, old_md: str) -> tuple[list[Secti
         for pdf in s.pdf_links:
             if pdf not in [x.url for x in secs]:
                 secs.append(fetch_one(f, pdf, {"typ": "pdf"}, ignore))
+        for link in s.follow_links:
+            if link not in [x.url for x in secs] and link not in [e[0] for e in entries]:
+                secs.append(fetch_one(f, link, {}, ignore))
     return secs, hint
 
 

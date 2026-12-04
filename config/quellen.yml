@@ -318,7 +318,11 @@ quellen:
   group: Übersichten
   url: https://www.wirsindlosgezogen.de/drinnen-mit-kindern-koeln/
   urls:
-  - https://www.wirsindlosgezogen.de/
+  - url: https://www.wirsindlosgezogen.de/
+    folge_link:
+      muster: ^https://www\.wirsindlosgezogen\.de/[a-z0-9-]+/$
+      text: Von .+ \d{1,2} \w+\.? 20\d\d$
+      max: 2
   note: Wöchentliche Ausgabe (donnerstags, zusätzlich Sonderausgaben am Wochenende) mit fünf bis sieben Ideen
     für Kinder in Köln und Umland, mit Anmelde- und Preishinweisen. Viele Tipps sind ab 4–6 Jahren oder im Umland;
     nur passende Termine übernehmen und immer auf der Veranstalterseite bestätigen. Seit 12/2026 auch als Blog. Die Startseite verlinkt die neueste Ausgabe,

@@ -128,6 +128,26 @@ class Ablauf(unittest.TestCase):
         self.assertNotIn("## Dauerfehler", heute)
 
 
+    def test_folge_link_neueste_ausgabe(self):
+        start = "https://blog-attrappe.koeln/"
+        neu, alt = start + "raetselweg-und-druckwerkstatt/", start + "eislaufen-und-goldwaschen/"
+        self.write_config([{"id": "blog", "name": "Blog", "url": LISTE, "urls": [
+            {"url": start, "folge_link": {"muster": r"^https://blog-attrappe\.koeln/[a-z0-9-]+/$",
+                                          "text": r"20\d\d$", "max": 1}}]}], [])
+        pages = {LISTE: html("Programm"), start + "robots.txt": b"",
+                 start: html(f'<a href="{start}anmelden/">Kostenlos anmelden</a>',
+                             f'<a href="{neu}">Rätselweg und Druckwerkstatt 03 Dez. 2026</a>',
+                             f'<a href="{alt}">Eislaufen und Goldwaschen 26 Nov. 2026</a>'),
+                 neu: html("Sa 14 bis 17 Uhr: Selbst drucken im Museum")}
+        f, _ = self.run_day(pages)
+        self.assertIn(neu, f.asked)
+        self.assertNotIn(alt, f.asked)
+        self.assertNotIn(start + "anmelden/", f.asked)
+        md = (self.root / "out" / "quellen" / "blog.md").read_text()
+        self.assertIn("## Quelle: " + neu, md)
+        self.assertIn("Selbst drucken im Museum", md)
+
+
 class Pflege(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()

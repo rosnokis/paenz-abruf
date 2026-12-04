@@ -54,6 +54,7 @@ Optionale Felder:
 | `js_klick`, `js_klick_max` | bei `js: true`: Selektor für „Mehr laden“ und wie oft geklickt wird, z. B. `"text=Mehr laden"`, `3` |
 | `ab`, `bis` | regulärer Ausdruck: Text erst ab der ersten passenden Zeile behalten bzw. vor der nächsten passenden Zeile abschneiden (z. B. `ab: "^November 2026$"`-artige Monatsüberschriften); wirkt nur auf die Haupt-URL, Unterseiten eigene Werte |
 | `folge_pdf` | regulärer Ausdruck für PDF-Links auf der Seite; bis zu 2 passende PDFs werden mitgelesen (z. B. Halbjahres-Programmhefte mit wechselndem Dateinamen) |
+| `folge_link` | folgt Links auf derselben Website, in Seitenreihenfolge: `muster` (regulärer Ausdruck für die Adresse), optional `text` (regulärer Ausdruck für den Linktext), `max` (Anzahl, Standard 1). Für Blogs, deren Startseite die neueste Ausgabe verlinkt |
 | `ignoriere` | Liste regulärer Ausdrücke; passende Zeilen werden verworfen (gegen tägliches Rauschen wie Uhrzeiten, Zähler, Zufalls-Teaser) |
 | `skip` | Grund als Text; Quelle wird nicht abgerufen und als `skip` gemeldet |
 
