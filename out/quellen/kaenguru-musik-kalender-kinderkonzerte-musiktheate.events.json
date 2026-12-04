@@ -157,15 +157,6 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-03",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Marla, die Maifliege\"",
-  "location": {
-   "name": "Köln"
-  },
   "url": "https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-04",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
@@ -176,6 +167,15 @@
    "name": "Düsseldorf"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/ox-und-esel/2026-12-06",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "„Schwanensee\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/schwanensee/2026-12-15",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  }

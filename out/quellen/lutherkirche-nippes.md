@@ -4,12 +4,9 @@
 Previous
 Next
 Aktuelle Termine
-3. Dez. 2026
-Do.., 19:00 Uhr | [Gruppenstart: Zeit für Trauer](https://www.lutherkirche-nippes.de/termin/zeitfuertrauer26/)
-Gemeindehaus
-Dialog
 4. Dez. 2026
 ★ Fr.., 16:00 Uhr | [Playday – Inklusiver Spielenachmittag für Jugendliche](https://www.lutherkirche-nippes.de/termin/zeitfuerkinder-playday-261204/)
+Gemeindehaus
 Jugend | Spaß | Spiele
 6. Dez. 2026
 So.., 11:00 Uhr | [Gottesdienst](https://www.lutherkirche-nippes.de/termin/gottesdienst-261206/)
@@ -19,6 +16,8 @@ Gottesdienst
 Mi.., 09:45 Uhr | [DiakoniePunkt: Gemeinsames Frühstück für Senior*innen](https://www.lutherkirche-nippes.de/termin/seniorenfruehstueck-2612/)
 DiakoniePunkt Nippes
 Café | Senior*innen
+11. Dez. 2026
+★ Fr.., 16:00 Uhr | [Playday – Inklusiver Spielenachmittag für Jugendliche](https://www.lutherkirche-nippes.de/termin/zeitfuerkinder-playday-261211/)
 [Alle Termine](https://www.lutherkirche-nippes.de/termine/)
 [Gottes­dienste](https://www.lutherkirche-nippes.de/lutherkirche/gottesdienste/)
 Podcasts unserer Gemeinde

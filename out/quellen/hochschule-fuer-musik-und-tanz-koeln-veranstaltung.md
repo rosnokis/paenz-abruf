@@ -2,30 +2,18 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2023-gitarrenabend-1-1-1-1-1-1/)
-03.12.2026
+[Arte Mandoline - Konzert - Fällt leider aus.](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/04-12-2026-arte-mandoline-konzert/)
+04.12.2026
 19:30
 Uhr
 Konzertsaal Wuppertal
 Wuppertal
-Gitarrenabend
-[Kurtág 100](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-12-2026-kurtag-100/)
-Kammermusiksaal
-Köln
-Kurtág 100
-[Adventsmusik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-12-2026-adventsmusik/)
-Ursulinenkirche St. Corpus Christi
-Adventsmusik
-★ [„Das Rosenmärchen ist erzählt“](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-12-2026-das-rosenmaerchen-ist-erzaehlt/)
-Konzertsaal
-★ „Das Rosenmärchen ist erzählt“
-[Arte Mandoline - Konzert - Fällt leider aus.](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/04-12-2026-arte-mandoline-konzert/)
-04.12.2026
 Arte Mandoline - Konzert
 Fällt leider aus.
 [Klassenabend Gratowski](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/04-12-2026-klassenabend-gratkowski/)
 20:00
 JAKI – Klub im Stadtgarten Köln
+Köln
 Klassenabend Gratowski
 [Winterfest](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/05-12-2026-neue-raeume-fuer-musik-und-tanz/)
 05.12.2026
@@ -34,12 +22,14 @@ Konzertsaal Neubau
 Winterfest
 [Winterfest](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2026-winterfest/)
 06.12.2026
+11:00
 [LA BOHÈME](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2026-la-boheme/)
 18:00
 LA BOHÈME
 [Gesangsabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2026-gesangsabend/)
 07.12.2026
 19:00
+Konzertsaal
 Aachen
 Gesangsabend
 [Flötenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2026-floetenabend/)
@@ -56,6 +46,7 @@ Lunchtime-Konzerte in St. Kunibert
 [Kammer­musik­abend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-kammermusikabend/)
 Kammer­musik­abend
 [Klassenabend Historische Violine und Viola](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-klassenabend-historische-violine-und-viola/)
+Kammermusiksaal
 Klassenabend Historische Violine und Viola
 [Klassenabend der Posaunenklasse](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-klassenabend-der-posaunenklasse/)
 Klassenabend der Posaunenklasse
@@ -81,7 +72,6 @@ Die Zauberflöte - W. A. Mozart
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-12-2026-klavierabend-1/)
 [Cello Matinée](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-cello-matinee/)
 12.12.2026
-11:00
 Cello Matinée
 [Kontrabasskonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-kontrabassabend-der-klasse-robert-grondzel/)
 15:00
@@ -142,6 +132,7 @@ Offenes Weihnachtssingen mit dem Vorchor
 ★ Offenes Weihnachtssingen mit dem Kinderchor
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-ringvorlesung-kanons-in-der-krise/)
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-gitarrenabend/)
+Gitarrenabend
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/23-01-2024-klavierabend-4-1-2-1-2-1/)
 [Björk Revisited](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-bjoerk-revisited/)
 Björk Revisited

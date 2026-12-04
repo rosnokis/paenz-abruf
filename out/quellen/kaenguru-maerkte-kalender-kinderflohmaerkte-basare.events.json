@@ -27,6 +27,15 @@
   "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
  },
  {
+  "name": "Hallenflohmarkt im CASAMAX Theater",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/maerkte/hallenflohmarkt-im-casamax-theater/2026-12-05",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
+ },
+ {
   "name": "Modellspielzeug-Markt",
   "location": {
    "name": "Troisdorf"

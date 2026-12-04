@@ -6,14 +6,12 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Marla, die Maifliege"](https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-03)
+[„Marla, die Maifliege"](https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-04)
 ★ Eine Insektenoper als mobile Produktion für KiTas
-03.12.2026
+04.12.2026
 10:30 Uhr
 ★ Kinderoper Köln
 Köln
-[„Marla, die Maifliege"](https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-04)
-04.12.2026
 [Das Konzert mit dem Elefanten](https://www.kaenguru-online.de/kalender/musik/das-konzert-mit-dem-elefanten-1/2026-12-04)
 ★ WDR Familienkonzert für Kinder von 3 bis 7 Jahren
 15:00 Uhr
@@ -28,8 +26,8 @@ Hürth
 [Adventssingen](https://www.kaenguru-online.de/kalender/musik/adventssingen-1/2026-12-06)
 ★ Singen für die ganze Familie
 06.12.2026
-13:00 Uhr
 11:00 Uhr
+13:00 Uhr
 Stiftung Schloss und Park Benrath
 Düsseldorf
 [„Ox und Esel"](https://www.kaenguru-online.de/kalender/musik/ox-und-esel/2026-12-06)
@@ -76,3 +74,7 @@ Gürzenich-Orchester Köln
 14.12.2026
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-15)
 15.12.2026
+[„Schwanensee"](https://www.kaenguru-online.de/kalender/musik/schwanensee/2026-12-15)
+★ Klassisches Weihnachtsballett mit Tschaikowskis Musik für die ganze Familie
+19:00 Uhr
+Maritim Hotel Köln

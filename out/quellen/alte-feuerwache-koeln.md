@@ -4,33 +4,13 @@
 Dezember 2026
 DI
 MI
+DO
 25
 FR
 26
 SA
 28
 MO
-DO 03.12.
-[Politik & Gesellschaft Clean Up bei der Alten Feuerwache 13:00 · Hof](https://altefeuerwachekoeln.de/programm/clean-up-bei-der-alten-feuerwache-2/)
-[Jugend, Kreatives Siebdruck Angebot 16:30 · JugendTreff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/siebdruck-angebot/)
-[Politik & Gesellschaft, Kreatives Funkraum meets Café Konekti 18:00 · Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/funkraum-meets-cafe-konekti-2/)
-[DO 03.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-61/)
-★ [DO 03.12. Sprachförderung 14:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/sprachfoerderung-9/)
-★ [DO 03.12. Offener Kindertreff 15:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/offener-kindertreff-5/)
-[DO 03.12. Lernförderung 15:00 Konferenzraum | Steigeturm](https://altefeuerwachekoeln.de/programm/lernfoerderung-18/)
-[DO 03.12. Spiel- und SprachCafé Konekti 16:00 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/spiel-und-sprachcafe-konekti-3/)
-[DO 03.12. Saz spielen lernen 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/saz-spielen-lernen-6/)
-[DO 03.12. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-20/)
-[DO 03.12. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-10/)
-[DO 03.12. Good Vibes | Chor 17:40 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-good-vibes-13/)
-[DO 03.12. SHGD Hansaring | Selbsthilfe Depressionen 18:00 Alte Feuerwache Köln](https://altefeuerwachekoeln.de/programm/shgd-hansaring-selbsthilfe-depressionen-13/)
-[DO 03.12. DJ-Angebot 18:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/dj-angebot-5/)
-[DO 03.12. QUEER BIPOC SPACE 18:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/queer-bipoc-space-14/)
-[DO 03.12. Brasilianische Tänze | Samba de Gafieira 19:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/brasilianische-tanze-samba-de-gafieira/)
-[DO 03.12. Der Chor der Donnerstags probt 19:15 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/der-chor-der-donnerstags-probt-14/)
-[DO 03.12. Antons Erben | Improvisationstheater 19:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/antons-erben-improvisationstheater-13/)
-[DO 03.12. Anonyme Alkoholiker | lesbisch/schwul 19:30 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-lesbisch-schwul-13/)
-[DO 03.12. Folklore Balkan-Tänze 20:15 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/folklore-balkan-taenze-10/)
 FR 04.12.
 [Kultur Carte Blanche Cologne 20:00 · Halle](https://altefeuerwachekoeln.de/programm/carte-blanche-cologne/)
 [FR 04.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-62/)

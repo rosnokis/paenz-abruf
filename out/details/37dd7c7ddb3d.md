@@ -1,6 +1,6 @@
 URL: https://www.kaenguru-online.de/kalender/fuer-minis/fruehstueckstreff-fuer-schwangere-und-frisch-gebackene-eltern/2026-12-04
-ABGERUFEN: 2026-11-28T05:26
-VON: kaenguru-kalender-fuer-minis-babys-kleinkinder
+ABGERUFEN: 2026-12-04T08:29
+VON: kaenguru-familienmagazin-koeln-bonn
 
 ★ Für Minis
 ★ Frühstückstreff für Schwangere und frisch gebackene Eltern
@@ -25,5 +25,4 @@ Deichstr. 30
 Veranstalter Info
 Veranstalter Informationen
 [Auf Google Maps anzeigen](https://www.google.de/maps?q=Deichstr. 30+53773+Hennef)
-★ [vorherige Veranstaltung Digitaler Infoabend zum Thema Medienkonsum Jugendlicher](https://www.kaenguru-online.de/kalender/fuer-eltern/digitaler-infoabend-zum-thema-medienkonsum-jugendlicher/2026-12-03)
 [nächste Veranstaltung Tag der offenen Tür](https://www.kaenguru-online.de/kalender/dies-und-das/49-tag-der-offenen-tuer/2026-12-05)

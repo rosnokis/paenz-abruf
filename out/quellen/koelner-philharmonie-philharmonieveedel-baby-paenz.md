@@ -67,19 +67,15 @@ Bürgerzentrum Engelshof e. V.
 
 ## Quelle: https://www.koelner-philharmonie.de/en/events?tags=26
 Concerts
-Thu
-03.12.2026
+Fri
+04.12.2026
 11:00
 [0-2 years](https://www.koelner-philharmonie.de/en/events?tags=46)
 [Family](https://www.koelner-philharmonie.de/en/events?tags=26)
 [Im Veedel](https://www.koelner-philharmonie.de/en/events?tags=29)
-Bürgerzentrum Chorweiler
-★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9533)
-»Funkelzeit«
-Fri
-04.12.2026
 Bürgerzentrum Nippes – Altenberger Hof
 ★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9534)
+»Funkelzeit«
 14:00
 ★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9535)
 Sun
@@ -93,6 +89,7 @@ Gürzenich-Orchester Köln
 [#comecloser](https://www.koelner-philharmonie.de/en/events?tags=38)
 [The Secret of the Christmas Elves – Family concert](https://www.koelner-philharmonie.de/en/events/the-secret-of-the-christmas-elves-family-concert/9432)
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=260&event=26350&language=en)
+Thu
 24.12.2026
 Heiligabend
 15:00
@@ -109,9 +106,12 @@ The original film with live orchestra
 11.02.2027
 10:30
 [2-6 years](https://www.koelner-philharmonie.de/en/events?tags=45)
+Bürgerzentrum Chorweiler
 ★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9536)
 »So bin ich«
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8140&language=en)
 12.02.2027
 ★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9537)
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8141&language=en)
+16:00
+★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9538)

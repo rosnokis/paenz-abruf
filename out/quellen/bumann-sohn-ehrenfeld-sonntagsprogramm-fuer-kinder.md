@@ -1,26 +1,12 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 3 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
-[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
-Thursday, December 3, 2026
-6:30 PM
-10:00 PM
-18:30
-22:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261203T173000Z/20261203T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo?format=ical)
-DONNERSTAG / 03.12.26 / 18:30 - 22:00
-★ Bringt gerne eure eigenen Tassen & Stifte mit – so seid ihr bestens vorbereitet. Für Tassen von uns verlangen wir 2,50€ Pfand pro Tasse. Teilnahme ab 18 Jahren.
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-7)
-Auch ohne Reservierung dürft ihr mitspielen.
-Eintritt ist frei.
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
 [Dec 4 to Dec 5](https://www.bumannundsohn.de/programm/2026/12/04/crush)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // CRUSH](https://www.bumannundsohn.de/programm/2026/12/04/crush)
 Fri, Dec 4, 2026
+10:00 PM
+22:00
 Sat, Dec 5, 2026
 5:00 AM
 05:00
@@ -118,12 +104,18 @@ IEDEREEN
 [TICKETS](https://popanz.ticket.io/J22vMs6m/)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
 [Dec 10 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
 Thursday, December 10, 2026
+6:30 PM
+18:30
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261210T173000Z/20261210T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo?format=ical)
 DONNERSTAG / 10.12.26 / 18:30 - 22:00
+★ Bringt gerne eure eigenen Tassen & Stifte mit – so seid ihr bestens vorbereitet. Für Tassen von uns verlangen wir 2,50€ Pfand pro Tasse. Teilnahme ab 18 Jahren.
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-8)
+Auch ohne Reservierung dürft ihr mitspielen.
+Eintritt ist frei.
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
 [Dec 11 to Dec 12](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
 [PARTY // HITS DON'T LIE](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
@@ -314,6 +306,14 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 3 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
+[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
+Thursday, December 3, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261203T173000Z/20261203T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo?format=ical)
+DONNERSTAG / 03.12.26 / 18:30 - 22:00
+[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-7)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
 [Dec 2 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
 [Concert: COILGUNS](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
 Wednesday, December 2, 2026
@@ -595,11 +595,3 @@ w/ MAD KITTEN (Strasbourg FR)
 [GOOD TIX](https://www.getgoodtix.com/event/bureau-de-change)
 [TICKET i/O](https://popanz.ticket.io/FNvNuGSL/)
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/09/bureaudechange)
-[Nov 8 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/11/08/koelnleverkusen)
-[1. FC Köln - Leverkusen](https://www.bumannundsohn.de/programm/2026/11/08/koelnleverkusen)
-Sunday, November 8, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=1.%20FC%20K%C3%B6ln%20-%20Leverkusen&dates=20261108T143000Z/20261108T163000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/08/koelnleverkusen?format=ical)
-SONNTAG / 08.11.26 / 15:30 - 17:30
-1. FC Köln - Leverkusen
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/08/koelnleverkusen)

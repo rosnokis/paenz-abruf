@@ -3,26 +3,30 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
+[Kölsche Sudoku am Freitag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/sudoku-koeln/)
+Willkommen beim kölschen Sudoku am Freitag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder direkt auf dem Smartphone spielen. Kölsches Sudoku: Das Ziel Hinweise zum Suduko Bei Bedarf Notizen Viel Spaß beim Rätseln…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 04.12.2026 • 3 Min. Lesedauer
+[34 Kölner-Weihnachtskonzerte und Mitsing-Veranstaltungen im Advent](https://verliebtinkoeln.com/weihnachtskonzerte-koeln/)
+04.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
+[40 Millionen Euro: Diese 11 Kölner Sportplätze sollen saniert werden](https://verliebtinkoeln.com/koeln-11-sportplaetze-sanierung/)
+04.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
 [Welchen gefährlichen kölschen Gangster-Namen hast du? Mach den Test!](https://verliebtinkoeln.com/wie-lautet-dein-koelscher-milieu-name-dieser-test-verraet-es-dir/)
-Wenn du im kölschen Miljö das Sagen hättest, wie würde man dich nennen? Ein guter Spitzname muss schließlich am Tresen funktionieren: kölsch genug fürs Veedel und so einprägsam, dass ihn nach dem ersten Abend niemand mehr vergisst. Hier bekommst du einen erfundenen…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 03.12.2026 • 2 Min. Lesedauer
-[Weißt du, welches Kölsch es in diesen 7 bekannten Kölner Brauhäusern gibt?](https://verliebtinkoeln.com/koelsch-test-welches-koelsch-gibt-es-in-diesen-7-koelner-brauhaeusern/)
 03.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+[Weißt du, welches Kölsch es in diesen 7 bekannten Kölner Brauhäusern gibt?](https://verliebtinkoeln.com/koelsch-test-welches-koelsch-gibt-es-in-diesen-7-koelner-brauhaeusern/)
 [Jammerthal bis Schmutzige Mutter: Das sind Kölns vergessene Kneipennamen](https://verliebtinkoeln.com/koeln-vergessene-kneipennamen/)
 03.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
 [Als die Lufthansa Linienflüge auf dem Rhein am Kölner Dom startete](https://verliebtinkoeln.com/wasserflughafen-koeln-als-die-luft-hansa-auf-dem-rhein-landete/)
 02.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
-[So sah der Winter in den 1950er-Jahren am Kölner Rheinufer aus](https://verliebtinkoeln.com/rhein-koeln-zugefroren/)
-[5 Tipps für Schmuck und Design in der Kölner Südstadt](https://verliebtinkoeln.com/schmuck-design-koeln-suedstadt/)
-01.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/)
-[Kölsche Sudoku am Mittwoch: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-mittwoch-hier-kostenlos-am-handy-oder-computer-spielen/)
-01.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-Wir wissen ja alle: Kölsch ist die einzige Sprache, die man auch trinken kann. Und es schmeckt. In diesem Test kannst du herausfinden, ob du…
+Gemeinsam Weihnachtslieder singen, einem Chor in einer der historischen Kölner Kirchen lauschen oder bei einem Orgelkonzert eine kleine Auszeit vom vorweihnachtlichen Trubel nehmen: In Köln…
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 04.12.2026 • 9 Min. Lesedauer
+Elf Kölner Sportanlagen sollen in den kommenden Jahren umfassend saniert und modernisiert werden. Die Stadt Köln möchte dafür Fördermittel des Bundes beantragen. Insgesamt belaufen sich…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 04.12.2026 • 4 Min. Lesedauer
+[Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
 Vom Söckchen über die Schmutzige Mutter bis zum Muckefuck: 24 ungewöhnliche Kölner Kneipennamen und die Erinnerungen unserer Leser.
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 03.12.2026 • 6 Min. Lesedauer
-[Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
 Man kann es sich heute gar nicht mehr vorstellen, aber früher war das tatsächlich für einige Zeit die Regel: In Köln gab es…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 02.12.2026 • 2 Min. Lesedauer
+[So sah der Winter in den 1950er-Jahren am Kölner Rheinufer aus](https://verliebtinkoeln.com/rhein-koeln-zugefroren/)
 Winter 1953/54: Dampflokomotiven fahren über die Hohenzollernbrücke, die gerade wiederaufgebaut wurde. Die alten Türme an der Brücke stehen noch, werden kurze Zeit später…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 02.12.2026 • 3 Min. Lesedauer
 [18 Spezialitäten von Schlechtrimen, an die sich Kölner bis heute erinnern](https://verliebtinkoeln.com/schlechtrimen-koeln-kalk-spezialitaeten/)
@@ -42,6 +46,7 @@ Die kölsche Sprache ist weit mehr als nur ein Dialekt – sie ist Ausdruck eine
 Wenn die Tage kälter werden, kommt auch wieder die Zeit der Frostbeulen. Kalte Füße, kalte Ohren, kalte Hände, sprich: Mir ist kalt. Doch…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 28.10.2026 • 2 Min. Lesedauer
 [Ausflugstipps Köln](https://stage.verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/)
+Gemeinsam Weihnachtslieder singen, einem Chor in einer der historischen Kölner Kirchen lauschen oder bei einem Orgelkonzert eine kleine Auszeit vom vorweihnachtlichen Trubel nehmen:…
 [Der versteckte Weihnachtsmarkt am Kölner Dom](https://verliebtinkoeln.com/weihnachtsmarkt-im-lichte-des-doms-koeln/)
 Wer in der Adventszeit über den Roncalliplatz am Kölner Dom schlendert, ahnt möglicherweise gar nicht, dass sich nur wenige Meter entfernt noch ein…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 30.11.2026 • 3 Min. Lesedauer
@@ -51,17 +56,14 @@ Nicht nur rund um den Dom, auf dem Neumarkt oder am Heumarkt gibt es in Köln We
 [Neuer Weihnachtsmarkt im Mediapark kommt laut Umfrage sehr unterschiedlich an](https://verliebtinkoeln.com/weihnachtsmarkt-mediapark-koeln-stimmen/)
 Seit dem 19. November gibt es in Köln einen neuen Weihnachtsmarkt. Auf dem Platz vor dem KölnTower findet zum ersten Mal „Santas Weihnachtsmarkt“…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 25.11.2026 • 3 Min. Lesedauer
-[Das ist neu beim Markt der Heinzel in der Kölner Altstadt](https://verliebtinkoeln.com/weihnachtsmarkt-heumarkt-alter-markt-koeln/)
-★ Seit Montag, 23. November, ist Heinzels Wintermärchen auf dem Alter Markt und dem Heumarkt geöffnet. Auf dem Heumarkt könnt ihr bis zum 10.…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 23.11.2026 • 3 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+Willkommen beim kölschen Sudoku am Freitag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
 Wenn du im kölschen Miljö das Sagen hättest, wie würde man dich nennen? Ein guter Spitzname muss schließlich am Tresen funktionieren: kölsch genug…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 03.12.2026 • 2 Min. Lesedauer
 Wir wissen ja alle: Kölsch ist die einzige Sprache, die man auch trinken kann. Und es schmeckt. In diesem Test kannst du herausfinden,…
+[Kölsche Sudoku am Mittwoch: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-mittwoch-hier-kostenlos-am-handy-oder-computer-spielen/)
 Willkommen beim kölschen Sudoku am Mittwoch und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 01.12.2026 • 2, 2, 2 Min. Lesedauer
-[Dat kölsche Sudoku am Dienstag – hier kostenlos Rätseln](https://verliebtinkoeln.com/sudoku-koeln-dienstag/)
-Herzlich Wlilkommen beim kölschen Sudoku am Dienstag. Hier kannst du kostenlos und ohne werbung zwischen den Artikeln testen, ob du das heutige Zahlenrätsel…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 01.12.2026 • 2, 2 Min. Lesedauer
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/)
 [1. FC Köln nach Elversberg: Jetzt funktioniert, was lange ein Problem war](https://verliebtinkoeln.com/1-fc-koeln-elversberg-kiel-dreierkette/)
 Ein 1:1 beim FC Bayern, ein 5:0 gegen Elversberg und die Aussicht, im DFB-Pokal zu überwintern: Beim 1. FC Köln hat sich die…

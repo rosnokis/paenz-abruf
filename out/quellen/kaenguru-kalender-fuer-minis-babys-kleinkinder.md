@@ -6,16 +6,6 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [BabyBühne](https://www.kaenguru-online.de/kalender/fuer-minis/babybuehne/2026-12-03)
-★ Theater für die Allerkleinsten, eine Staunstunde für Babys von 1 bis 14 Monaten und ihre Eltern
-03.12.2026
-11:00 Uhr
-15:00 Uhr
-Freies Werkstatt Theater
-Köln
-★ [PhilharmonieVeedel Baby „Funkelzeit"](https://www.kaenguru-online.de/kalender/fuer-minis/philharmonieveedel-baby-funkelzeit-3/2026-12-03)
-Hier erleben die allerkleinsten Besucher:innen von 0 bis 2 Jahren ihr erstes Konzert
-Bürgerzentrum Chorweiler
 ★ [Frühstückstreff für Schwangere und frisch gebackene Eltern](https://www.kaenguru-online.de/kalender/fuer-minis/fruehstueckstreff-fuer-schwangere-und-frisch-gebackene-eltern/2026-12-04)
 ★ Kostenfreier Austausch für Schwangere und frisch gebackene Eltern
 04.12.2026
@@ -23,8 +13,11 @@ Bürgerzentrum Chorweiler
 Jugendzentrum klecks Hennef
 Hennef
 ★ [PhilharmonieVeedel Baby „Funkelzeit"](https://www.kaenguru-online.de/kalender/fuer-minis/philharmonieveedel-baby-funkelzeit-4/2026-12-04)
+Hier erleben die allerkleinsten Besucher:innen von 0 bis 2 Jahren ihr erstes Konzert
 14:00 Uhr
+11:00 Uhr
 Bürgerzentrum Nippes/Altenberger Hof
+Köln
 ★ [„Die kleine Eidechse"](https://www.kaenguru-online.de/kalender/fuer-minis/die-kleine-eidechse/2026-12-05)
 Auf einer griechischen Insel verirrt sich eine kleine Eidechse in einen Transporter
 05.12.2026
@@ -36,6 +29,7 @@ Geburtsvorbereitung für werdende Väter
 AOK Rheinland/Hamburg
 ★ [„Paw Patrol“](https://www.kaenguru-online.de/kalender/fuer-minis/paw-patrol/2026-12-05)
 ★ Puppenspiel für Kinder ab 2 Jahren – Die Helfer auf vier Pfoten kommen auf die Bühne
+15:00 Uhr
 Tante Astrid e.V.
 ★ [Nikolaus Spezial „Kleiner Drache, wünsch dir was"](https://www.kaenguru-online.de/kalender/fuer-minis/nikolaus-spezial-kleiner-drache-wuensch-dir-was/2026-12-05)
 ★ Lustiges Abenteuer für Theaterstarter ab 3 Jahren und ihre Eltern
@@ -86,3 +80,7 @@ Generationenhaus Hennef
 ★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
 16:00 Uhr
 Haus der Springmaus
+★ [„Kleiner Drache, wünsch dir was"](https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-12)
+★ [„Das kleine Zottel Mottel feiert Weihnachten"](https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-12)
+★ Ein Stück zum Mitfiebern und Mitsingen für Kinder ab 3 Jahren
+KKT Kölner Künstler:innen Theater
