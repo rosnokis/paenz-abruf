@@ -790,7 +790,6 @@ Rheinische Bläserphilharmonie Bensberg
 ★ Rheinischer Märchenkreis
 RKP-Beratungsbüro für das Bergische Land
 Roland Vossebrecker
-Rommerscheider ChoryFeen e. V.
 Rotary Club Bergisch Gladbach
 ★ Runder Tisch für Inklusion in der Kinder- und Jugendarbeit im Rheinisch- Bergischen Kreis
 Runder Tisch Heidkamp

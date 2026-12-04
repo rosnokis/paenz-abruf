@@ -617,7 +617,7 @@
   "zeilen": 42
  },
  "https://erlebnisbauernhof-gertrudenhof.de/event/family-night-2026-12-12/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/67bf10c585f9.md",
   "von": "tickets.yml",
   "zeilen": 30
@@ -629,7 +629,7 @@
   "zeilen": 63
  },
  "https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/27509426e0cd.md",
   "von": "tickets.yml",
   "zeilen": 122
@@ -653,13 +653,13 @@
   "zeilen": 91
  },
  "https://eventfrog.de/de/p/gruppen/warten-auf-das-christkind-kindertheater-zauberfloeckchen-7512528862162468940.html": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/a056597bf3a8.md",
   "von": "tickets.yml",
   "zeilen": 45
  },
  "https://eventfrog.de/de/p/gruppen/warten-auf-das-christkind-kindertheater-zauberfloeckchen-7512530867866044697.html": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/1ce992b9dc84.md",
   "von": "tickets.yml",
   "zeilen": 45
@@ -671,7 +671,7 @@
   "zeilen": 31
  },
  "https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-koeln-7532017260979817828.html": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/412f996b010f.md",
   "von": "tickets.yml",
   "zeilen": 37
@@ -683,7 +683,7 @@
   "zeilen": 37
  },
  "https://eventfrog.de/de/p/kinderveranstaltungen/kinderzirkus/klamauk-kinder-und-jugendzirkus-koeln-7435670043994649978.html": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/cced4b253c32.md",
   "von": "tickets.yml",
   "zeilen": 43
@@ -779,7 +779,7 @@
   "zeilen": 43
  },
  "https://eventfrog.de/de/p/kinderveranstaltungen/kurs/workshop-offener-kreativraum-fuer-kinder-ab-1-jahr-koeln-7517244742163237767.html": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/76b7ab8ebb92.md",
   "von": "tickets.yml",
   "zeilen": 359
@@ -791,7 +791,7 @@
   "zeilen": 33
  },
  "https://eventfrog.de/de/p/kinderveranstaltungen/puppentheater/warten-auf-das-christkind-kindertheater-zauberfloeckchen-koeln-7512532382420854205.html": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/b9aee4aba328.md",
   "von": "tickets.yml",
   "zeilen": 45
@@ -1930,7 +1930,7 @@
   "zeilen": 42
  },
  "https://in-gl.de/events/nikolaus-turnen-und-parkour/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/ac8e2dc006ad.md",
   "von": "tickets.yml",
   "zeilen": 34
@@ -2258,6 +2258,18 @@
   "von": "familienhopper-koeln",
   "zeilen": 400
  },
+ "https://kollwitz.de/besuch?ref=wirsindlosgezogen.de": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/d35f9a7fc5ef.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
+  "zeilen": 94
+ },
+ "https://kollwitz.de/kalender/termin?vt_id=215&ref=wirsindlosgezogen.de": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/ef12007c4484.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
+  "zeilen": 37
+ },
  "https://krewelshof.de/author/entwickler/": {
   "abgerufen": "2026-11-18T05:35",
   "datei": "out/details/f767385bb66c.md",
@@ -2294,7 +2306,7 @@
   "von": "muelheimer-freiheit-termine"
  },
  "https://kunstfreunde.koeln/events/surrealismus-traumhaft-verrueckt/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/338df557c138.md",
   "von": "tickets.yml",
   "zeilen": 56
@@ -2911,7 +2923,7 @@
   "von": "muelheimer-freiheit-termine"
  },
  "https://vbnlev.de/maerchen": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/c24d7e0ae883.md",
   "von": "tickets.yml",
   "zeilen": 26
@@ -3469,7 +3481,7 @@
   "zeilen": 14
  },
  "https://volksbuehne-rudolfplatz.de/programm/alles-wird-weiss-das-adventskonzert-mit-johannes-stankowski-2026-12-06/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/b5bf5fa40dcc.md",
   "von": "tickets.yml",
   "zeilen": 16
@@ -3589,7 +3601,7 @@
   "zeilen": 48
  },
  "https://www.blackfoot.de/termine/winterland/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "fehler": "gesperrt (HTTP 403)",
   "von": "tickets.yml"
  },
@@ -3612,7 +3624,7 @@
   "zeilen": 39
  },
  "https://www.bumannundsohn.de/programm/2026/12/13/clownmarco": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/51769924a35b.md",
   "von": "tickets.yml",
   "zeilen": 32
@@ -3721,7 +3733,7 @@
   "zeilen": 31
  },
  "https://www.erzbistum-koeln.de/thema/adventmitspielkonzert/start/index.html": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/c88ff38ce713.md",
   "von": "tickets.yml",
   "zeilen": 67
@@ -4175,7 +4187,7 @@
   "zeilen": 38
  },
  "https://www.fwt-koeln.de/veranstaltung/open-end-babybuehne-20261202": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/a1f00c9088ed.md",
   "von": "tickets.yml",
   "zeilen": 30
@@ -4192,6 +4204,12 @@
   "von": "freies-werkstatt-theater-babybuehne",
   "zeilen": 37
  },
+ "https://www.grevenbroich.de/detail/news/4371-wichtelwanderweg-waldemar-fiona-und-das-geheimnis-des-alten-parks/?ref=wirsindlosgezogen.de": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/8c8b1e1e8bf7.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
+  "zeilen": 4
+ },
  "https://www.grote-hiller.de/": {
   "abgerufen": "2026-11-21T06:52",
   "datei": "out/details/07cb88f635c9.md",
@@ -4205,7 +4223,7 @@
   "zeilen": 47
  },
  "https://www.guerzenich-orchester.de/en/event-detail/das-geheimnis-der-weihnachtswichtel": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/9b6478364708.md",
   "fehler": "HTTP 404",
   "von": "tickets.yml",
@@ -4272,7 +4290,7 @@
   "zeilen": 9
  },
  "https://www.gut-leidenhausen.de/aktuelles/kreativkurs-malen-auf-holzscheiten-12/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/820eb2df650b.md",
   "von": "tickets.yml",
   "zeilen": 10
@@ -4746,13 +4764,13 @@
   "zeilen": 15
  },
  "https://www.horizont-theater.de/produktionen/kuhswantje.html": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/bc9b1ca4dd28.md",
   "von": "tickets.yml",
   "zeilen": 12
  },
  "https://www.horizont-theater.de/produktionen/maryhappy.html": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/f84b1ef39a62.md",
   "von": "tickets.yml",
   "zeilen": 19
@@ -4818,7 +4836,7 @@
   "zeilen": 26
  },
  "https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/4e0dbaa288aa.md",
   "von": "tickets.yml",
   "zeilen": 44
@@ -7247,13 +7265,13 @@
   "von": "lust-auf-leverkusen-familie-kinder"
  },
  "https://www.kindertheater-zauberfloeckchen.de/produkt/warten-auf-das-christkind-2026-koeln-nippes/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/1c90ff876f49.md",
   "von": "tickets.yml",
   "zeilen": 41
  },
  "https://www.kindertheater-zauberfloeckchen.de/produkt/warten-auf-das-christkind-2026-koeln-suelz/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/ec7b9561915d.md",
   "von": "tickets.yml",
   "zeilen": 41
@@ -7325,7 +7343,7 @@
   "zeilen": 80
  },
  "https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9534": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/dfc1cdde3b97.md",
   "von": "tickets.yml",
   "zeilen": 86
@@ -7349,7 +7367,7 @@
   "zeilen": 88
  },
  "https://www.koelner-philharmonie.de/en/events/philharmonieveedel-panz/9540": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/428ea72eb1f8.md",
   "von": "tickets.yml",
   "zeilen": 99
@@ -7418,12 +7436,12 @@
   "von": "haenneschen-puppenspiele-der-stadt-koeln"
  },
  "https://www.koelnticket.de/eventseries/die-weihnachtsgeschichte-mitmachtheater-im-altenberger-hof-4270824/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "fehler": "robots.txt nicht erreichbar (Timeout)",
   "von": "tickets.yml"
  },
  "https://www.kollwitz.de/default.aspx?s=6309&vt_id=224": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/121ed01fe610.md",
   "von": "tickets.yml",
   "zeilen": 51
@@ -7487,6 +7505,12 @@
   "datei": "out/details/5c5f61acada9.md",
   "von": "lutherkirche-nippes",
   "zeilen": 29
+ },
+ "https://www.lvr.de/industriemuseum/de/die_museen/bergisch_gladbach/besucherinfos_4/Ihr_Besuch_10.html?ref=wirsindlosgezogen.de": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/071011cb2610.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
+  "zeilen": 185
  },
  "https://www.matchboxtheater.de/programm": {
   "abgerufen": "2026-11-27T05:26",
@@ -7623,7 +7647,7 @@
   "zeilen": 85
  },
  "https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/c2f4c8f3bebe.md",
   "von": "tickets.yml",
   "zeilen": 91
@@ -7635,7 +7659,7 @@
   "zeilen": 75
  },
  "https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/53112fc2f14a.md",
   "von": "tickets.yml",
   "zeilen": 85
@@ -7731,13 +7755,13 @@
   "zeilen": 67
  },
  "https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-familienoper-koeln-huerth/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/57524ed85b50.md",
   "von": "tickets.yml",
   "zeilen": 153
  },
  "https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/9ee270a84e30.md",
   "von": "tickets.yml",
   "zeilen": 114
@@ -7755,7 +7779,7 @@
   "zeilen": 54
  },
  "https://www.mvp.de/nordrhein-westfalen/veranstaltungen/planschemaloeoers-kinderweihnachtsplansch-kulturkirche-koeln-koeln-nippes/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/aeac26dda427.md",
   "von": "tickets.yml",
   "zeilen": 78
@@ -7767,10 +7791,16 @@
   "zeilen": 27
  },
  "https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/06ef5a5afa3a.md",
   "von": "tickets.yml",
   "zeilen": 270
+ },
+ "https://www.oper.koeln/produktion/der-koenig-verschenkt-was?ref=wirsindlosgezogen.de": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/13b99d9b7ede.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
+  "zeilen": 266
  },
  "https://www.qultor.de/gutscheine?haus=freies-werkstatt-theater&typ=default": {
   "abgerufen": "2026-12-03T21:10",
@@ -7797,7 +7827,7 @@
   "zeilen": 39
  },
  "https://www.qultor.de/veranstaltungen/das-kleine-zottel-mottel-feiert-weihnachten": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/6df33a96000d.md",
   "von": "tickets.yml",
   "zeilen": 82
@@ -7809,7 +7839,7 @@
   "zeilen": 64
  },
  "https://www.qultor.de/veranstaltungen/das-schneemaedchen": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/dd8103b9f79b.md",
   "von": "tickets.yml",
   "zeilen": 87
@@ -7833,7 +7863,7 @@
   "zeilen": 104
  },
  "https://www.qultor.de/veranstaltungen/die-froschkoenigin-1": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/13aa45ba2806.md",
   "von": "tickets.yml",
   "zeilen": 83
@@ -7845,7 +7875,7 @@
   "zeilen": 37
  },
  "https://www.qultor.de/veranstaltungen/die-schoene-und-das-biest": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/db7a29acdd6f.md",
   "von": "tickets.yml",
   "zeilen": 87
@@ -7857,7 +7887,7 @@
   "zeilen": 48
  },
  "https://www.qultor.de/veranstaltungen/ein-weihnachtsmaerchen": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-04T08:44",
   "datei": "out/details/3eb518d191fc.md",
   "von": "tickets.yml",
   "zeilen": 91
@@ -8316,6 +8346,12 @@
   "abgerufen": "2026-11-27T05:26",
   "datei": "out/details/add6cddc6f4f.md",
   "von": "muelheimer-freiheit-termine",
+  "zeilen": 89
+ },
+ "https://www.schloss-eulenbroich.de/weihnachtsmarkt?ref=wirsindlosgezogen.de": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/c7bb6084dc30.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
   "zeilen": 89
  },
  "https://www.schokoladenmuseum.de/besuch-planen/": {
@@ -8809,6 +8845,12 @@
   "von": "muelheimer-freiheit-termine",
   "zeilen": 38
  },
+ "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41670/index.html?ref=wirsindlosgezogen.de": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/3cb7b39e6cf2.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
+  "zeilen": 36
+ },
  "https://www.stadt-koeln.de/politik-und-verwaltung/feuerwehr/probealarm-der-sirenen": {
   "abgerufen": "2026-11-25T05:26",
   "datei": "out/details/fc1cf008fd69.md",
@@ -9218,6 +9260,12 @@
   "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
   "zeilen": 59
  },
+ "https://www.wirsindlosgezogen.de/?utm_source=kaffeekasse&utm_campaign=2026-12-03": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/0770c119bfb8.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
+  "zeilen": 14
+ },
  "https://www.wirsindlosgezogen.de/am-samstag-bauen-kinder-in-koeln-autos-mit-luftballonantrieb/": {
   "abgerufen": "2026-12-04T08:29",
   "datei": "out/details/48853502dba4.md",
@@ -9235,6 +9283,18 @@
   "datei": "out/details/54109940c674.md",
   "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
   "zeilen": 39
+ },
+ "https://www.wirsindlosgezogen.de/anmelden/?utm_source=weiterleiten&utm_campaign=2026-12-03": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/f301de8bee8b.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
+  "zeilen": 20
+ },
+ "https://www.wirsindlosgezogen.de/drinnen-mit-kindern-koeln/?utm_source=newsletter&utm_campaign=winterguide-2026-11-29": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/bb620f0692dd.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
+  "zeilen": 146
  },
  "https://www.wirsindlosgezogen.de/eichhoernchen-versorgen-im-pyjama-lesen-und-einen-schlosspark-probieren/": {
   "abgerufen": "2026-12-04T08:29",
@@ -9278,11 +9338,23 @@
   "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
   "zeilen": 42
  },
+ "https://www.wirsindlosgezogen.de/teilnahmebedingungen-harmonia/": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/8643aa603d5d.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
+  "zeilen": 12
+ },
  "https://www.wirsindlosgezogen.de/winter-guide-drinnen-mit-kindern-koeln/": {
   "abgerufen": "2026-12-04T08:29",
   "datei": "out/details/bb15b3c61b6e.md",
   "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
   "zeilen": 148
+ },
+ "https://www.wirsindlosgezogen.de/wochenend-finder/?utm_source=newsletter&utm_campaign=2026-12-03": {
+  "abgerufen": "2026-12-04T08:44",
+  "datei": "out/details/ffc7c91ea833.md",
+  "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
+  "zeilen": 16
  },
  "https://www.zu-frueh-gestorben.de/": {
   "abgerufen": "2026-11-14T05:26",
