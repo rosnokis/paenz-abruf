@@ -147,6 +147,19 @@ class Ablauf(unittest.TestCase):
         self.assertIn("## Quelle: " + neu, md)
         self.assertIn("Selbst drucken im Museum", md)
 
+    def test_folge_link_ohne_textmuster_ignoriert_menue(self):
+        start = "https://blog-attrappe.koeln/"
+        neu, alt = start + "raetselweg-und-druckwerkstatt/", start + "eislaufen-und-goldwaschen/"
+        self.write_config([{"id": "blog", "name": "Blog", "url": start,
+                            "folge_link": {"muster": r"^https://blog-attrappe\.koeln/[a-z0-9-]+/$", "max": 1}}], [])
+        seite = (f'<html><body><nav><a href="{start}anmelden/">Anmelden</a></nav><main>'
+                 f'<article><h2><a href="{neu}">Rätselweg und Druckwerkstatt</a></h2><p>3. Dez. 2026</p></article>'
+                 f'<article><h2><a href="{alt}">Eislaufen und Goldwaschen</a></h2><p>26. Nov. 2026</p></article>'
+                 f'<p><a href="{start}page/2/">Alle anzeigen</a></p></main></body></html>').encode()
+        pages = {start + "robots.txt": b"", start: seite, neu: html("Sa 14 bis 17 Uhr: Selbst drucken")}
+        f, _ = self.run_day(pages)
+        self.assertEqual([u for u in f.asked if u.startswith(start) and u not in (start, start + "robots.txt")], [neu])
+
 
 class Pflege(unittest.TestCase):
     def setUp(self):

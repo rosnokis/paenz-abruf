@@ -123,6 +123,9 @@ def compile_ignore(src: dict) -> list[re.Pattern]:
     return GLOBAL_IGNORE + [re.compile(p, re.IGNORECASE) for p in src.get("ignoriere", []) or []]
 
 
+MD_LINK = re.compile(r"\[([^\]]*)\]\((https?://[^)\s]+)\)")
+
+
 def fetch_one(f: Fetcher, url: str, opts: dict, ignore) -> Section:
     sec = Section(url)
     typ = opts.get("typ", "html")
@@ -150,12 +153,19 @@ def fetch_one(f: Fetcher, url: str, opts: dict, ignore) -> Section:
             sec.pdf_links = [u for u in extract.links_matching(r.content, r.final_url, pat)
                              if u.lower().split("?")[0].endswith(".pdf")][:2]
         fl = opts.get("folge_link")
-        if fl and r.ctype.startswith("text/html"):
-            same_site = [u for u in extract.links_with_text(
-                r.content, r.final_url, re.compile(fl["muster"], re.IGNORECASE),
-                re.compile(fl["text"], re.IGNORECASE) if fl.get("text") else None)
-                if urlsplit(u).netloc == urlsplit(r.final_url).netloc and u.rstrip("/") != r.final_url.rstrip("/")]
-            sec.follow_links = same_site[:int(fl.get("max", 1))]
+        if fl:
+            # Links from the cleaned page text (menus, header and footer are already gone), in page order.
+            url_pat = re.compile(fl["muster"], re.IGNORECASE)
+            text_pat = re.compile(fl["text"], re.IGNORECASE) if fl.get("text") else None
+            host = urlsplit(r.final_url).netloc
+            found: list[str] = []
+            for line in sec.lines:
+                for text, u in MD_LINK.findall(line):
+                    if (u in found or urlsplit(u).netloc != host or u.rstrip("/") == r.final_url.rstrip("/")
+                            or not url_pat.search(u) or (text_pat and not text_pat.search(text))):
+                        continue
+                    found.append(u)
+            sec.follow_links = found[:int(fl.get("max", 1))]
     except Exception as exc:  # parser trouble on hostile/broken input: report, don't crash
         sec.error = f"Parserfehler: {type(exc).__name__}"
     if not sec.error and not sec.lines and not sec.events:

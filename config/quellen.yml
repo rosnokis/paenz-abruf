@@ -319,7 +319,6 @@ quellen:
   url: https://www.wirsindlosgezogen.de/
   folge_link:
     muster: ^https://www\.wirsindlosgezogen\.de/[a-z0-9-]+/$
-    text: Von .+ \d{1,2} \w+\.? 20\d\d$
     max: 2
   note: Wöchentliche Ausgabe (donnerstags, zusätzlich Sonderausgaben) mit fünf bis sieben Ideen für Kinder in Köln
     und Umland, mit Anmelde- und Preishinweisen. Die Startseite verlinkt die neuesten Beiträge, die beiden neuesten
