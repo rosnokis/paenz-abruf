@@ -14,239 +14,356 @@ PEKiP-Gruppenleiterin
 Lamina, Katherine
 PEKiP-Gruppenleiterin
 Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – April/Mai'26 Babys
-130,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19400)
-Mülheim, Lädchen
-Lädchen
-Buchheimer Str. 12
-51063 Köln
-Kursstart: 21.08.2026
-21.08., 28.08., 04.09., 11.09., 18.09., 25.09., 02.10., 09.10., 30.10., 06.11., 20.11., 27.11., 04.12.
-Fr. 09:00 – 10:30 Uhr
-Katherine Lamina
-PK-41-K
-Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Okt/Nov'25 Babys
-70,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19401)
-Mülheim, Lädchen
-Lädchen
-Buchheimer Str.12/Formesstr.70
-51063 Köln − Mülheim
-Kursstart: 21.08.2026
-21.08., 28.08., 04.09., 11.09., 18.09., 25.09., 02.10.
-Fr. 10:45 – 12:15 Uhr
-Katherine Lamina
-PK-42-K
-Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – März/April'26 Babys
-140,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19397)
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Okt./Nov.'26 Babys
+100,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19876)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 02.09.2026
-02.09., 09.09., 16.09., 23.09., 30.09., 07.10., 14.10., 04.11., 11.11., 18.11., 25.11., 02.12., 09.12., 16.12.
-Mi. 09:00 – 10:30 Uhr
-Vanessa Ludwig
-PK-39-K
-Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Apr/Mai'26 Babys
-140,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19399)
-Dellbrück, Leskanpark
-Leskanpark
-Waltherstr. 49-59, Haus 31
-51069 Köln
-Kursstart: 02.09.2026
-02.09., 09.09., 16.09., 23.09., 30.09., 07.10., 14.10., 04.11., 11.11., 18.11., 25.11., 02.12., 09.12., 16.12.
-Mi. 10:45 – 12:15 Uhr
-Vanessa Ludwig
-PK-40-K
-Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Jan/Feb'26 Babys
-130,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19390)
-Dellbrück, Leskanpark
-Leskanpark
-Waltherstr. 49-59, Haus 31
-51069 Köln
-Kursstart: 07.09.2026
-07.09., 14.09., 21.09., 28.09., 05.10., 12.10., 02.11., 09.11., 16.11., 23.11., 30.11., 07.12., 14.12.
+Kursstart: 11.01.2027
+11.01., 18.01., 25.01., 01.02., 15.02., 22.02., 01.03., 08.03., 15.03., 22.03.
 Mo. 09:00 – 10:30 Uhr
 Cordelia Remmert
-PK-33-K
+PK-04-K
 Ausgebucht
 ★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – April/Mai'26 Babys
-130,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19391)
+100,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19877)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 07.09.2026
-07.09., 14.09., 21.09., 28.09., 05.10., 12.10., 02.11., 09.11., 16.11., 23.11., 30.11., 07.12., 14.12.
+Kursstart: 11.01.2027
+11.01., 18.01., 25.01., 01.02., 15.02., 22.02., 01.03., 08.03., 15.03., 22.03.
 Mo. 10:30 – 12:00 Uhr
 Cordelia Remmert
-PK-34-K
+PK-05-K
 Ausgebucht
 ★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Juni/Juli'26 Babys
-130,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19393)
+100,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19878)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 07.09.2026
-07.09., 14.09., 21.09., 28.09., 05.10., 12.10., 02.11., 09.11., 16.11., 23.11., 30.11., 07.12., 14.12.
+Kursstart: 11.01.2027
+11.01., 18.01., 25.01., 01.02., 15.02., 22.02., 01.03., 08.03., 15.03., 22.03.
 Mo. 15:30 – 17:00 Uhr
 Cordelia Remmert
-PK-35-K
+PK-06-K
 Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Jun/Juli'26 Babys
-60,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19386)
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Juni/Juli'26 Babys
+90,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19872)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 08.09.2026
-08.09., 15.09., 22.09., 29.09., 06.10., 13.10.
+Kursstart: 12.01.2027
+12.01., 19.01., 26.01., 02.02., 16.02., 23.02., 02.03., 09.03., 16.03.
 Di. 09:00 – 10:30 Uhr
 Vanessa Ludwig
-PK-30-B
+PK-01-B
 Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Okt/Nov'25 Babys
-80,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19387)
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – August/September'26 Babys
+90,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19873)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 08.09.2026
-08.09., 15.09., 22.09., 29.09., 06.10., 13.10., 03.11., 10.11.
+Kursstart: 12.01.2027
+12.01., 19.01., 26.01., 02.02., 16.02., 23.02., 02.03., 09.03., 16.03.
 Di. 10:45 – 12:15 Uhr
 Vanessa Ludwig
-PK-31-B
-Bereits begonnen
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Dez'25/Jan'26 Babys
-130,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19394)
+PK-02-B
+Ausgebucht
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Aug./Sep.'26 Babys
+100,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19880)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 08.09.2026
-08.09., 15.09., 22.09., 29.09., 06.10., 13.10., 03.11., 10.11., 17.11., 24.11., 01.12., 08.12., 15.12.
+Kursstart: 12.01.2027
+12.01., 19.01., 26.01., 02.02., 16.02., 23.02., 02.03., 09.03., 16.03., 23.03.
 Di. 12:15 – 13:45 Uhr
 Cordelia Remmert
-PK-36-K
-Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Jan/Feb'26 Babys
-130,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19388)
+PK-07-K
+Wenige Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Okt./Nov.'26 Babys
+90,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19875)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 08.09.2026
-08.09., 15.09., 22.09., 29.09., 06.10., 13.10., 03.11., 10.11., 17.11., 24.11., 01.12., 08.12., 15.12.
-Di. 13:30 – 15:00 Uhr
+Kursstart: 12.01.2027
+12.01., 19.01., 26.01., 02.02., 16.02., 23.02., 02.03., 09.03., 16.03.
+Di. 13:00 – 14:30 Uhr
 Vanessa Ludwig
-PK-32-B
+PK-03-B
 Ausgebucht
 ★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – März/April'26 Babys
-130,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19395)
+100,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19881)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 08.09.2026
-08.09., 15.09., 22.09., 29.09., 06.10., 13.10., 03.11., 10.11., 17.11., 24.11., 01.12., 08.12., 15.12.
+Kursstart: 12.01.2027
+12.01., 19.01., 26.01., 02.02., 16.02., 23.02., 02.03., 09.03., 16.03., 23.03.
 Di. 14:00 – 15:30 Uhr
 Cordelia Remmert
-PK-37-K
-Bereits begonnen
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Okt/Nov'25 Babys
-60,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19396)
+PK-08-K
+Ausgebucht
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Juli/August'26 Babys
+100,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19882)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 08.09.2026
-08.09., 15.09., 22.09., 29.09., 06.10., 13.10.
+Kursstart: 12.01.2027
+12.01., 19.01., 26.01., 02.02., 16.02., 23.02., 02.03., 09.03., 16.03., 23.03.
 Di. 15:30 – 17:00 Uhr
 Cordelia Remmert
-PK-38-K
+PK-09-K
 Ausgebucht
 ★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – April/Mail'26 Babys
 110,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19720)
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19885)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 23.09.2026
-23.09., 30.09., 07.10., 14.10., 04.11., 11.11., 18.11., 25.11., 02.12., 09.12., 16.12.
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03., 24.03.
 Mi. 09:00 – 10:30 Uhr
 Cordelia Remmert
-PK-47-K
+PK-12-K
 Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – August/September'26 Babys
-50,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19406)
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – März/April'26 Babys
+100,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19883)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03.
+Mi. 09:00 – 10:30 Uhr
+Vanessa Ludwig
+PK-10-K
+Ausgebucht
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Apr/Mai'26 Babys
+100,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19884)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03.
+Mi. 10:45 – 12:15 Uhr
+Vanessa Ludwig
+PK-11-K
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – April/Mai'26 Babys
+100,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19888)
 Mülheim, Lädchen
 Lädchen
 Buchheimer Str.12/Formesstr.70
 51063 Köln − Mülheim
-Kursstart: 30.10.2026
-30.10., 06.11., 20.11., 27.11., 04.12.
+Kursstart: 05.02.2027
+05.02., 19.02., 26.02., 05.03., 12.03., 19.03., 09.04., 16.04., 23.04., 30.04.
+Fr. 09:00 – 10:30 Uhr
+Katherine Lamina
+PK-13-K
+Ausgebucht
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – August/September'26 Babys
+60,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19889)
+Mülheim, Lädchen
+Lädchen
+Buchheimer Str.12/Formesstr.70
+51063 Köln − Mülheim
+Kursstart: 05.02.2027
+05.02., 19.02., 26.02., 05.03., 12.03., 19.03.
 Fr. 10:45 – 12:15 Uhr
 Katherine Lamina
-PK-46-K
-Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Juni/Juli'26 Babys
-70,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19402)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 03.11.2026
-03.11., 10.11., 17.11., 24.11., 01.12., 08.12., 15.12.
-Di. 09:00 – 10:30 Uhr
-Vanessa Ludwig
-PK-43-B
-Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Juli/August'26 Babys
-70,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19405)
+PK-14-K
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Okt./Nov.'26 Babys
+140,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19969)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 03.11.2026
-03.11., 10.11., 17.11., 24.11., 01.12., 08.12., 15.12.
-Di. 15:30 – 17:00 Uhr
+Kursstart: 05.04.2027
+05.04., 12.04., 19.04., 26.04., 03.05., 10.05., 24.05., 31.05., 07.06., 14.06., 21.06., 28.06., 05.07., 12.07.
+Mo. 09:00 – 10:30 Uhr
 Cordelia Remmert
-PK-45-K
-Ausgebucht
-★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – August/September'26 Babys
-50,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19404)
+PK-18-K
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Dez.'26/Jan.'27 Babys
+140,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19970)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 05.04.2027
+05.04., 12.04., 19.04., 26.04., 03.05., 10.05., 24.05., 31.05., 07.06., 14.06., 21.06., 28.06., 05.07., 12.07.
+Mo. 10:30 – 12:00 Uhr
+Cordelia Remmert
+PK-19-K
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Juni/Juli'26 Babys
+140,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19971)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 05.04.2027
+05.04., 12.04., 19.04., 26.04., 03.05., 10.05., 24.05., 31.05., 07.06., 14.06., 21.06., 28.06., 05.07., 12.07.
+Mo. 15:30 – 17:00 Uhr
+Cordelia Remmert
+PK-20-K
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Juni/Juli'26 Babys
+130,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19966)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 17.11.2026
-17.11., 24.11., 01.12., 08.12., 15.12.
+Kursstart: 06.04.2027
+06.04., 13.04., 20.04., 27.04., 04.05., 11.05., 25.05., 01.06., 08.06., 15.06., 22.06., 29.06., 06.07.
+Di. 09:00 – 10:30 Uhr
+Vanessa Ludwig
+PK-15-B
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – August/September'26 Babys
+130,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19967)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 06.04.2027
+06.04., 13.04., 20.04., 27.04., 04.05., 11.05., 25.05., 01.06., 08.06., 15.06., 22.06., 29.06., 06.07.
 Di. 10:45 – 12:15 Uhr
 Vanessa Ludwig
-PK-44-B
+PK-16-B
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Aug./Sep.'26 Babys
+140,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19972)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 06.04.2027
+06.04., 13.04., 20.04., 27.04., 04.05., 11.05., 25.05., 01.06., 08.06., 15.06., 22.06., 29.06., 06.07., 13.07.
+Di. 12:15 – 13:45 Uhr
+Cordelia Remmert
+PK-21-K
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Okt./Nov.'26 Babys
+130,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19968)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 06.04.2027
+06.04., 13.04., 20.04., 27.04., 04.05., 11.05., 25.05., 01.06., 08.06., 15.06., 22.06., 29.06., 06.07.
+Di. 13:00 – 14:30 Uhr
+Vanessa Ludwig
+PK-17-B
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Jan./Feb.'27 Babys
+140,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19973)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 06.04.2027
+06.04., 13.04., 20.04., 27.04., 04.05., 11.05., 25.05., 01.06., 08.06., 15.06., 22.06., 29.06., 06.07., 13.07.
+Di. 14:00 – 15:30 Uhr
+Cordelia Remmert
+PK-22-K
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Juli/August'26 Babys
+140,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19974)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 06.04.2027
+06.04., 13.04., 20.04., 27.04., 04.05., 11.05., 25.05., 01.06., 08.06., 15.06., 22.06., 29.06., 06.07., 13.07.
+Di. 15:30 – 17:00 Uhr
+Cordelia Remmert
+PK-23-K
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Dez.'26/Jan.'27 Babys
+140,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19975)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06., 30.06., 07.07.
+Mi. 09:00 – 10:30 Uhr
+Vanessa Ludwig
+PK-24-K
+Wenige Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Jan./Feb.'27 Babys
+140,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19976)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06., 30.06., 07.07.
+Mi. 10:45 – 12:15 Uhr
+Vanessa Ludwig
+PK-25-K
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – August/September'26 Babys
+130,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19978)
+Mülheim, Lädchen
+Lädchen
+Buchheimer Str.12/Formesstr.70
+51063 Köln − Mülheim
+Kursstart: 09.04.2027
+09.04., 16.04., 23.04., 30.04., 07.05., 14.05., 21.05., 28.05., 04.06., 11.06., 18.06., 25.06., 02.07.
+Fr. 10:45 – 12:15 Uhr
+Katherine Lamina
+PK-27-K
+Plätze frei
+★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Feb./Mär.'27 Babys
+90,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19977)
+Mülheim, Lädchen
+Lädchen
+Buchheimer Str.12/Formesstr.70
+51063 Köln − Mülheim
+Kursstart: 14.05.2027
+14.05., 21.05., 28.05., 04.06., 11.06., 18.06., 25.06., 02.07., 09.07.
+Fr. 09:00 – 10:30 Uhr
+Katherine Lamina
+PK-26-K
 Legende
 Genügend Plätze frei
 Nur noch wenige Plätze frei
@@ -272,7 +389,7 @@ Stillzeit
 Du suchst den Austausch mit stillenden Müttern und wünschst dir eine kompetente Ansprechpartnerin für Fragen rund ums Stillen?In unserem offenen...
 [Zum Kurs](https://www.fibev.de/kurse-und-angebote/willkommen-von-anfang-an/nach-der-geburt/offener-stilltreff.php)
 ★ FB Angebot der FiB Familienbildung
-Müller-Mohaupt, Gisela, Albiez, Cornelia,
+Müller-Mohaupt, Gisela
 ★ Offener Eltern-Kind-Treff
 ★ Für Eltern mit Kindern von 1 - 2 Jahren
 ★ Suchst du einen Ort, an dem du ganz unkompliziert mit deinem Kind Zeit verbringen und gleichzeitig andere...
@@ -290,136 +407,110 @@ Remmert, Cordelia
 PEKiP® Gruppenleiterin
 Albiez, Cornelia
 ★ Kursleiterin für Musikgarten, QEKK Eltern-Kind-Kursleiterin
-Bereits begonnen
+Plätze frei
 ★ Musikspielmäuse – ab 1 Jahr
-49,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19422)
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19844)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 02.09.2026
-02.09., 09.09., 16.09., 23.09., 30.09., 07.10., 14.10.
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03.
 Mi. 09:15 – 10:15 Uhr
 Cornelia Albiez
-MK-16-B
-Bereits begonnen
+MK-02-B
+Plätze frei
 ★ Musikspielmäuse – ab 1 Jahr
-49,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19425)
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19845)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 02.09.2026
-02.09., 09.09., 16.09., 23.09., 30.09., 07.10., 14.10.
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03.
 Mi. 10:15 – 11:15 Uhr
 Cornelia Albiez
-MK-17-B
-Bereits begonnen
-★ Musikspielmäuse – ab 1 Jahr
-49,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19421)
-Dellbrück, Leskanpark
-Leskanpark
-Waltherstr. 49-59, Haus 31
-51069 Köln
-Kursstart: 02.09.2026
-02.09., 09.09., 16.09., 23.09., 30.09., 07.10., 14.10.
-Mi. 14:00 – 15:00 Uhr
-Cordelia Remmert
-MK-15-K
-Storniert
-★ Musikspielmäuse – ab 1 Jahr
-77,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19419)
-Dellbrück, Leskanpark
-Leskanpark
-Waltherstr. 49-59, Haus 31
-51069 Köln
-Kursstart: 23.09.2026
-Mi., –16.12. 09:00 – 10:00 Uhr
-Cordelia Remmert
-storniert
-MK-13-K
-Storniert
-★ Musikspielmäuse – ab 1 Jahr
-77,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19420)
-Dellbrück, Leskanpark
-Leskanpark
-Waltherstr. 49-59, Haus 31
-51069 Köln
-Kursstart: 23.09.2026
-Mi., –16.12. 10:00 – 11:00 Uhr
-Cordelia Remmert
-storniert
-MK-14-K
-Storniert
-★ Musikspielmäuse – ab 1 Jahr
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19426)
-Dellbrück, Leskanpark
-Leskanpark
-Waltherstr. 49-59, Haus 31
-51069 Köln
-Kursstart: 04.11.2026
-Mi., –09.12. 09:00 – 10:00 Uhr
-Cordelia Remmert
-storniert
-MK-18-K
-Bereits begonnen
-★ Musikspielmäuse – ab 1 Jahr
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19436)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 04.11.2026
-04.11., 11.11., 18.11., 25.11., 02.12., 09.12.
-Mi. 09:15 – 10:15 Uhr
-Cornelia Albiez
-MK-21-B
-Storniert
-★ Musikspielmäuse – ab 1 Jahr
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19429)
-Dellbrück, Leskanpark
-Leskanpark
-Waltherstr. 49-59, Haus 31
-51069 Köln
-Kursstart: 04.11.2026
-Mi., –09.12. 10:00 – 11:00 Uhr
-Cordelia Remmert
-storniert
-MK-19-K
-Bereits begonnen
-★ Musikspielmäuse – ab 1 Jahr
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19438)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 04.11.2026
-04.11., 11.11., 18.11., 25.11., 02.12., 09.12.
-Mi. 10:15 – 11:15 Uhr
-Cornelia Albiez
-MK-22-B
+MK-03-B
 Ausgebucht
 ★ Musikspielmäuse – ab 1 Jahr
-49,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19432)
+77,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19843)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 04.11.2026
-04.11., 11.11., 18.11., 25.11., 02.12., 09.12., 16.12.
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03., 24.03.
 Mi. 14:00 – 15:00 Uhr
 Cordelia Remmert
-MK-20-K
+MK-01-K
+Plätze frei
+★ Musikspielmäuse – ab 1 Jahr
+105,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20135)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06., 30.06., 07.07., 14.07.
+Mi. 09:00 – 10:00 Uhr
+Cordelia Remmert
+MK-04-K
+Plätze frei
+★ Musikspielmäuse – ab 1 Jahr
+84,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20138)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06.
+Mi. 09:15 – 10:15 Uhr
+Cornelia Albiez
+MK-07-B
+Plätze frei
+★ Musikspielmäuse – ab 1 Jahr
+105,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20136)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06., 30.06., 07.07., 14.07.
+Mi. 10:00 – 11:00 Uhr
+Cordelia Remmert
+MK-05-K
+Plätze frei
+★ Musikspielmäuse – ab 1 Jahr
+84,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20139)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06.
+Mi. 10:15 – 11:15 Uhr
+Cornelia Albiez
+MK-08-B
+Plätze frei
+★ Musikspielmäuse – ab 1 Jahr
+105,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20137)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06., 30.06., 07.07., 14.07.
+Mi. 14:00 – 15:00 Uhr
+Cordelia Remmert
+MK-06-K
 Legende
 Genügend Plätze frei
 Nur noch wenige Plätze frei
@@ -443,8 +534,6 @@ FB
 ★ "Musikzwerge" ist ein Angebot von FiB Familienbildung
 Augusiak, Eva
 Musikpädagogin
-★ Wingold, Martina
-Musikpädagogin, Gesangsdozentin
 Ebtehaj, Yalda
 Lehrkraft für musikalische Erziehung
 Schüller-Standt, Verena
@@ -452,396 +541,362 @@ Musikwissenschaftlerin
 Barbara Ruthmann
 Musikpädagogin
 alle anzeigen
-Bereits begonnen
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-49,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19434)
-Dellbrück, Leskanpark
-Leskanpark
-Waltherstr. 49-59, Haus 31
-51069 Köln
-Kursstart: 02.09.2026
-02.09., 09.09., 16.09., 23.09., 30.09., 07.10., 14.10.
-Mi. 15:15 – 16:00 Uhr
-Yalda Ebtehaj
-MZ-37-B
-Ausgebucht
-★ Musikzwerge – 1 - 3 Jahre
-49,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19435)
-Dellbrück, Leskanpark
-Leskanpark
-Waltherstr. 49-59, Haus 31
-51069 Köln
-Kursstart: 02.09.2026
-02.09., 09.09., 16.09., 23.09., 30.09., 07.10., 14.10.
-Mi. 16:00 – 16:45 Uhr
-Yalda Ebtehaj
-MZ-38-K
-Bereits begonnen
-★ Musikzwerge – 1 - 3 Jahre
-49,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19430)
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19848)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 03.09.2026
-03.09., 10.09., 17.09., 24.09., 01.10., 08.10., 15.10.
+Kursstart: 07.01.2027
+07.01., 14.01., 21.01., 28.01., 11.02., 18.02., 25.02., 04.03., 11.03., 18.03.
 Do. 15:15 – 16:00 Uhr
 Eva Augusiak
-MZ-34-B
-Bereits begonnen
+MZ-03-B
+Wenige Plätze frei
+★ Musikzwerge – 1-3 Jahre
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20142)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 07.01.2027
+07.01., 14.01., 21.01., 28.01., 11.02., 18.02., 25.02., 04.03., 11.03., 18.03.
+Do. 15:15 – 16:00 Uhr
+MZ-12-K
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-49,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19431)
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19849)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 03.09.2026
-03.09., 10.09., 17.09., 24.09., 01.10., 08.10., 15.10.
+Kursstart: 07.01.2027
+07.01., 14.01., 21.01., 28.01., 11.02., 18.02., 25.02., 04.03., 11.03., 18.03.
 Do. 16:00 – 16:45 Uhr
 Eva Augusiak
-MZ-35-B
+MZ-04-B
 Ausgebucht
-★ Musikzwerge – 1 - 3 Jahre
-49,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19439)
+★ Musikzwerge – 1-3 Jahre
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20144)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 03.09.2026
-03.09., 10.09., 17.09., 24.09., 01.10., 08.10., 15.10.
+Kursstart: 07.01.2027
+07.01., 14.01., 21.01., 28.01., 11.02., 18.02., 25.02., 04.03., 11.03., 18.03.
 Do. 16:05 – 16:50 Uhr
-★ Martina Wingold
-MZ-40-K
-Ausgebucht
+MZ-13-K
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-49,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19433)
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19850)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 03.09.2026
-03.09., 10.09., 17.09., 24.09., 01.10., 08.10., 15.10.
+Kursstart: 07.01.2027
+07.01., 14.01., 21.01., 28.01., 11.02., 18.02., 25.02., 04.03., 11.03., 18.03.
 Do. 16:45 – 17:30 Uhr
 Eva Augusiak
-MZ-36-B
-Bereits begonnen
-★ Musikzwerge – 1 - 3 Jahre
-49,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19440)
+MZ-05-B
+Ausgebucht
+★ Musikzwerge – 1-3 Jahre
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20145)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 03.09.2026
-03.09., 10.09., 17.09., 24.09., 01.10., 08.10., 15.10.
+Kursstart: 07.01.2027
+07.01., 14.01., 21.01., 28.01., 11.02., 18.02., 25.02., 04.03., 11.03., 18.03.
 Do. 16:55 – 17:40 Uhr
-★ Martina Wingold
-MZ-41-K
-Bereits begonnen
+MZ-14-K
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19447)
+63,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19853)
 Mülheim, Lädchen
 Lädchen
 Buchheimer Str. 12
 51063 Köln
-Kursstart: 08.09.2026
-08.09., 15.09., 22.09., 29.09., 06.10., 13.10.
+Kursstart: 12.01.2027
+12.01., 19.01., 26.01., 02.02., 16.02., 23.02., 02.03., 09.03., 16.03.
 Di. 09:30 – 10:15 Uhr
 Verena Schüller-Standt
-MZ-44-K
-Bereits begonnen
+MZ-08-K
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19448)
+63,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19854)
 Mülheim, Lädchen
 Lädchen
 Buchheimer Str. 12
 51063 Köln
-Kursstart: 08.09.2026
-08.09., 15.09., 22.09., 29.09., 06.10., 13.10.
+Kursstart: 12.01.2027
+12.01., 19.01., 26.01., 02.02., 16.02., 23.02., 02.03., 09.03., 16.03.
 Di. 10:20 – 11:05 Uhr
 Verena Schüller-Standt
-MZ-45-K
-Storniert
+MZ-09-K
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19443)
-Brück, kugelrund
-kugelrund
-Olpener Str. 978
-51109 Köln − Brück
-Kursstart: 09.09.2026
-Mi., –14.10. 09:30 – 10:15 Uhr
-Verena Schüller-Standt
-storniert
-MZ-42-K
-Storniert
-★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19445)
-Brück, kugelrund
-kugelrund
-Olpener Str. 978
-51109 Köln − Brück
-Kursstart: 09.09.2026
-Mi., –14.10. 10:20 – 11:05 Uhr
-Verena Schüller-Standt
-storniert
-MZ-43-K
-Storniert
-★ Musikzwerge – 1 - 3 Jahre
-35,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19437)
-Dellbrück, Leskanpark
-Leskanpark
-Waltherstr. 49-59, Haus 31
-51069 Köln
-Kursstart: 17.09.2026
-Do., –15.10. 15:15 – 16:00 Uhr
-★ Martina Wingold
-storniert
-MZ-39-K
-Storniert
-★ Musikzwerge – 1 - 3 Jahre
-77,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19423)
+63,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19846)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 22.09.2026
-Di., –15.12. 15:30 – 16:15 Uhr
-★ Martina Wingold
-storniert
-MZ-30-B
-Storniert
-★ Musikzwerge – 1 - 3 Jahre
-77,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19424)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 22.09.2026
-Di., –15.12. 16:20 – 17:05 Uhr
-★ Martina Wingold
-storniert
-MZ-31-B
-Storniert
-★ Musikzwerge – 1 - 3 Jahre
-56,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19427)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 07.10.2026
-Mi., –09.12. 15:15 – 16:00 Uhr
-Barbara Ruthmann
-storniert
-MZ-32-B
-Storniert
-★ Musikzwerge – 1 - 3 Jahre
-56,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19428)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 07.10.2026
-Mi., –09.12. 16:00 – 16:45 Uhr
-Barbara Ruthmann
-storniert
-MZ-33-B
-Bereits begonnen
-★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19461)
-Mülheim, Lädchen
-Lädchen
-Buchheimer Str. 12
-51063 Köln
-Kursstart: 03.11.2026
-03.11., 10.11., 17.11., 24.11., 01.12., 08.12.
-Di. 09:30 – 10:15 Uhr
-Verena Schüller-Standt
-MZ-58-K
-Bereits begonnen
-★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19462)
-Mülheim, Lädchen
-Lädchen
-Buchheimer Str. 12
-51063 Köln
-Kursstart: 03.11.2026
-03.11., 10.11., 17.11., 24.11., 01.12., 08.12.
-Di. 10:20 – 11:05 Uhr
-Verena Schüller-Standt
-MZ-59-K
-Ausgebucht
-★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19449)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 03.11.2026
-03.11., 10.11., 17.11., 24.11., 01.12., 08.12., 15.12.
+Kursstart: 12.01.2027
+12.01., 19.01., 26.01., 02.02., 16.02., 23.02., 02.03., 09.03., 16.03.
 Di. 15:30 – 16:15 Uhr
-★ Martina Wingold
-MZ-46-B
-Bereits begonnen
+Barbara Ruthmann
+MZ-01-B
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19450)
+63,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19847)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 03.11.2026
-03.11., 10.11., 17.11., 24.11., 01.12., 08.12., 15.12.
-Di. 16:20 – 17:05 Uhr
-★ Martina Wingold
-MZ-47-B
-Storniert
+Kursstart: 12.01.2027
+12.01., 19.01., 26.01., 02.02., 16.02., 23.02., 02.03., 09.03., 16.03.
+Di. 16:15 – 17:00 Uhr
+Barbara Ruthmann
+MZ-02-B
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19459)
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19851)
 Brück, kugelrund
 kugelrund
 Olpener Str. 978
 51109 Köln − Brück
-Kursstart: 04.11.2026
-Mi., –09.12. 09:30 – 10:15 Uhr
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03.
+Mi. 09:30 – 10:15 Uhr
 Verena Schüller-Standt
-storniert
-MZ-56-K
+MZ-06-K
 Ausgebucht
 ★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19460)
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19852)
 Brück, kugelrund
 kugelrund
 Olpener Str. 978
 51109 Köln − Brück
-Kursstart: 04.11.2026
-04.11., 11.11., 18.11., 25.11., 02.12., 09.12.
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03.
 Mi. 10:20 – 11:05 Uhr
 Verena Schüller-Standt
-MZ-57-K
-Ausgebucht
+MZ-07-K
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19454)
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20140)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 04.11.2026
-04.11., 11.11., 18.11., 25.11., 02.12., 09.12.
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03.
 Mi. 15:15 – 16:00 Uhr
 Yalda Ebtehaj
-MZ-51-K
-Ausgebucht
-★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19455)
+MZ-10-K
+Wenige Plätze frei
+★ Musikzwerge – 1-3 Jahre
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20141)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 04.11.2026
-04.11., 11.11., 18.11., 25.11., 02.12., 09.12.
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03.
 Mi. 16:00 – 16:45 Uhr
 Yalda Ebtehaj
-MZ-52-K
-Storniert
+MZ-11-K
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19456)
+98,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20162)
+Mülheim, Lädchen
+Lädchen
+Buchheimer Str. 12
+51063 Köln
+Kursstart: 06.04.2027
+06.04., 13.04., 20.04., 27.04., 04.05., 11.05., 25.05., 01.06., 08.06., 15.06., 22.06., 29.06., 06.07., 13.07.
+Di. 09:30 – 10:15 Uhr
+Verena Schüller-Standt
+MZ-27-K
+Plätze frei
+★ Musikzwerge – 1 - 3 Jahre
+98,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20163)
+Mülheim, Lädchen
+Lädchen
+Buchheimer Str. 12
+51063 Köln
+Kursstart: 06.04.2027
+06.04., 13.04., 20.04., 27.04., 04.05., 11.05., 25.05., 01.06., 08.06., 15.06., 22.06., 29.06., 06.07., 13.07.
+Di. 10:20 – 11:05 Uhr
+Verena Schüller-Standt
+MZ-28-K
+Plätze frei
+★ Musikzwerge – 1 - 3 Jahre
+98,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20148)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 06.04.2027
+06.04., 13.04., 20.04., 27.04., 04.05., 11.05., 25.05., 01.06., 08.06., 15.06., 22.06., 29.06., 06.07., 13.07.
+Di. 15:30 – 16:15 Uhr
+MZ-15-B
+Plätze frei
+★ Musikzwerge – 1 - 3 Jahre
+98,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20149)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 06.04.2027
+06.04., 13.04., 20.04., 27.04., 04.05., 11.05., 25.05., 01.06., 08.06., 15.06., 22.06., 29.06., 06.07., 13.07.
+Di. 16:15 – 17:00 Uhr
+MZ-16-B
+Plätze frei
+★ Musikzwerge – 1 - 3 Jahre
+105,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20158)
+Brück, kugelrund
+kugelrund
+Olpener Str. 978
+51109 Köln − Brück
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06., 30.06., 07.07., 14.07.
+Mi. 09:30 – 10:15 Uhr
+Verena Schüller-Standt
+MZ-25-K
+Plätze frei
+★ Musikzwerge – 1 - 3 Jahre
+105,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20159)
+Brück, kugelrund
+kugelrund
+Olpener Str. 978
+51109 Köln − Brück
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06., 30.06., 07.07., 14.07.
+Mi. 10:20 – 11:05 Uhr
+Verena Schüller-Standt
+MZ-26-K
+Plätze frei
+★ Musikzwerge – 1 - 3 Jahre
+105,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20153)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 05.11.2026
-Do., –10.12. 15:15 – 16:00 Uhr
-★ Martina Wingold
-storniert
-MZ-53-K
-Storniert
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06., 30.06., 07.07., 14.07.
+Mi. 15:15 – 16:00 Uhr
+Yalda Ebtehaj
+MZ-20-K
+Plätze frei
+★ Musikzwerge – 1-3 Jahre
+105,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20154)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06., 30.06., 07.07., 14.07.
+Mi. 16:00 – 16:45 Uhr
+Yalda Ebtehaj
+MZ-21-K
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19451)
+91,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20150)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 05.11.2026
-Do., –10.12. 15:15 – 16:00 Uhr
+Kursstart: 08.04.2027
+08.04., 15.04., 22.04., 29.04., 13.05., 20.05., 03.06., 10.06., 17.06., 24.06., 01.07., 08.07., 15.07.
+Do. 15:15 – 16:00 Uhr
 Eva Augusiak
-storniert
-MZ-48-B
-Ausgebucht
+MZ-17-B
+Plätze frei
+★ Musikzwerge – 1-3 Jahre
+91,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20155)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 08.04.2027
+08.04., 15.04., 22.04., 29.04., 13.05., 20.05., 03.06., 10.06., 17.06., 24.06., 01.07., 08.07., 15.07.
+Do. 15:15 – 16:00 Uhr
+MZ-22-K
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19452)
+91,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20151)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 05.11.2026
-05.11., 12.11., 19.11., 26.11., 03.12., 10.12.
+Kursstart: 08.04.2027
+08.04., 15.04., 22.04., 29.04., 13.05., 20.05., 03.06., 10.06., 17.06., 24.06., 01.07., 08.07., 15.07.
 Do. 16:00 – 16:45 Uhr
 Eva Augusiak
-MZ-49-B
-Ausgebucht
-★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19457)
+MZ-18-B
+Plätze frei
+★ Musikzwerge – 1-3 Jahre
+91,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20156)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 05.11.2026
-05.11., 12.11., 19.11., 26.11., 03.12., 10.12.
+Kursstart: 08.04.2027
+08.04., 15.04., 22.04., 29.04., 13.05., 20.05., 03.06., 10.06., 17.06., 24.06., 01.07., 08.07., 15.07.
 Do. 16:05 – 16:50 Uhr
-★ Martina Wingold
-MZ-54-K
-Bereits begonnen
+MZ-23-K
+Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19453)
+91,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20152)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 05.11.2026
-05.11., 12.11., 19.11., 26.11., 03.12., 10.12.
+Kursstart: 08.04.2027
+08.04., 15.04., 22.04., 29.04., 13.05., 20.05., 03.06., 10.06., 17.06., 24.06., 01.07., 08.07., 15.07.
 Do. 16:45 – 17:30 Uhr
 Eva Augusiak
-MZ-50-B
-Ausgebucht
-★ Musikzwerge – 1 - 3 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19458)
+MZ-19-B
+Plätze frei
+★ Musikzwerge – 1-3 Jahre
+91,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20157)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 05.11.2026
-05.11., 12.11., 19.11., 26.11., 03.12., 10.12.
+Kursstart: 08.04.2027
+08.04., 15.04., 22.04., 29.04., 13.05., 20.05., 03.06., 10.06., 17.06., 24.06., 01.07., 08.07., 15.07.
 Do. 16:55 – 17:40 Uhr
-★ Martina Wingold
-MZ-55-K
+MZ-24-K
 Legende
 Genügend Plätze frei
 Nur noch wenige Plätze frei
@@ -864,32 +919,32 @@ FB
 ★ "Musik-Riesen" ist ein Angebot von FiB Familienbildung
 Ebtehaj, Yalda
 Lehrkraft für musikalische Erziehung
-Storniert
+Plätze frei
 ★ Musik-Riesen – 4 - 5 Jahre
-28,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19463)
+70,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20165)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 23.09.2026
-Mi., –14.10. 16:45 – 17:30 Uhr
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03.
+Mi. 16:45 – 17:30 Uhr
 Yalda Ebtehaj
-storniert
-MZ-60-K
-Storniert
+MZ-29-K
+Plätze frei
 ★ Musik-Riesen – 4 - 5 Jahre
-42,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19464)
+105,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20166)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 04.11.2026
-Mi., –09.12. 16:45 – 17:30 Uhr
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06., 30.06., 07.07., 14.07.
+Mi. 16:45 – 17:30 Uhr
 Yalda Ebtehaj
-storniert
-MZ-61-K
+MZ-30-K
 Legende
 Genügend Plätze frei
 Nur noch wenige Plätze frei
@@ -915,123 +970,110 @@ Remmert, Cordelia
 PEKiP® Gruppenleiterin
 Speck, Christine
 Erzieherin
-Bereits begonnen
+Ausgebucht
 ★ Spiel & Spaß für junge Familien – ab 1 Jahr
-56,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19408)
+88,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19841)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 03.09.2026
-03.09., 10.09., 17.09., 24.09., 01.10., 08.10., 15.10.
+Kursstart: 07.01.2027
+07.01., 14.01., 21.01., 28.01., 11.02., 18.02., 25.02., 04.03., 11.03., 18.03., 25.03.
 Do. 09:15 – 10:45 Uhr
 Cordelia Remmert
-KK-16-B
-Bereits begonnen
+KK-06-B
+Ausgebucht
 ★ Spiel & Spaß für junge Familien – 1-2 Jahre
-48,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19389)
+72,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19838)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 07.09.2026
-07.09., 14.09., 21.09., 28.09., 05.10., 12.10.
+Kursstart: 11.01.2027
+11.01., 18.01., 25.01., 01.02., 15.02., 22.02., 01.03., 08.03., 15.03.
 Mo. 10:30 – 12:00 Uhr
 Katrin Neumann
-KK-12-B
-Storniert
-★ Spiel & Spaß für junge Familien – 1-3 Jahre
-48,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19413)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 07.09.2026
-Mo., –12.10. 15:00 – 16:30 Uhr
-Christine Speck
-storniert
-KK-17-B
-Bereits begonnen
+KK-01-B
+Ausgebucht
 ★ Spiel & Spaß für junge Familien – 1-2 Jahre
-48,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19392)
+72,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19839)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 08.09.2026
-08.09., 15.09., 22.09., 29.09., 06.10., 13.10.
+Kursstart: 12.01.2027
+12.01., 19.01., 26.01., 02.02., 16.02., 23.02., 02.03., 09.03., 16.03.
 Di. 09:00 – 10:30 Uhr
 Katrin Neumann
-KK-13-K
-Bereits begonnen
-★ Spiel & Spaß für junge Familien – 1-2 Jahre
-56,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19398)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 02.11.2026
-02.11., 09.11., 16.11., 23.11., 30.11., 07.12., 14.12.
-Mo. 10:30 – 12:00 Uhr
-Katrin Neumann
-KK-14-B
-Storniert
+KK-02-K
+Plätze frei
 ★ Spiel & Spaß für junge Familien – 1-3 Jahre
-56,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19417)
+80,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19840)
 Bensberg, Sattlerweg
 Sattlerweg
 Sattlerweg 8
 51429 Bergisch Gladbach
-Kursstart: 02.11.2026
-Mo., –14.12. 15:00 – 16:30 Uhr
-Christine Speck
-storniert
-KK-19-B
-Ausgebucht
-★ Spiel & Spaß für junge Familien – 1-2 Jahre
-56,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19403)
-Dellbrück, Leskanpark
-Leskanpark
-Waltherstr. 49-59, Haus 31
-51069 Köln
-Kursstart: 03.11.2026
-03.11., 10.11., 17.11., 24.11., 01.12., 08.12., 15.12.
-Di. 09:00 – 10:30 Uhr
-Katrin Neumann
-KK-15-K
-Ausgebucht
-★ Spiel & Spaß für junge Familien – ab 1 Jahr
-56,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19415)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 05.11.2026
-05.11., 12.11., 19.11., 26.11., 03.12., 10.12., 17.12.
-Do. 09:15 – 10:45 Uhr
-Cordelia Remmert
-KK-18-B
-Bereits begonnen
-★ Spiel & Spaß für junge Familien – 1-3 Jahre
-40,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19731)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 11.11.2026
-11.11., 18.11., 25.11., 02.12., 09.12.
+Kursstart: 13.01.2027
+13.01., 20.01., 27.01., 03.02., 10.02., 17.02., 24.02., 03.03., 10.03., 17.03.
 Mi. 11:20 – 12:50 Uhr
 Cornelia Albiez
-KK-23-B
+KK-05-B
+Plätze frei
+★ Spiel & Spaß für junge Familien – 1-2 Jahre
+112,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19983)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 05.04.2027
+05.04., 12.04., 19.04., 26.04., 03.05., 10.05., 24.05., 31.05., 07.06., 14.06., 21.06., 28.06., 05.07., 12.07.
+Mo. 10:30 – 12:00 Uhr
+Katrin Neumann
+KK-03-B
+Plätze frei
+★ Spiel & Spaß für junge Familien – 1-2 Jahre
+112,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19984)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 06.04.2027
+06.04., 13.04., 20.04., 27.04., 04.05., 11.05., 25.05., 01.06., 08.06., 15.06., 22.06., 29.06., 06.07., 13.07.
+Di. 09:00 – 10:30 Uhr
+Katrin Neumann
+KK-04-K
+Plätze frei
+★ Spiel & Spaß für junge Familien – 1-3 Jahre
+96,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19985)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 07.04.2027
+07.04., 14.04., 21.04., 28.04., 05.05., 12.05., 19.05., 26.05., 02.06., 09.06., 16.06., 23.06.
+Mi. 11:20 – 12:50 Uhr
+Cornelia Albiez
+KK-07-B
+Plätze frei
+★ Spiel & Spaß für junge Familien – ab 1 Jahr
+104,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20133)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 08.04.2027
+08.04., 15.04., 22.04., 29.04., 13.05., 20.05., 03.06., 10.06., 17.06., 24.06., 01.07., 08.07., 15.07.
+Do. 09:15 – 10:45 Uhr
+Cordelia Remmert
+KK-08-B
 Legende
 Genügend Plätze frei
 Nur noch wenige Plätze frei
@@ -1046,13 +1088,7 @@ Neben Zuschüssen von Krankenkassen gibt es viele weitere Möglichkeiten eine [E
 Ähnliche und
 weiterführende Angebote
 ★ FB Angebot der FiB Familienbildung
-Rafi, Yvonne
-★ Berührung mit Respekt - Kindermassage
-★ Kurs für Eltern und Kinder von 3-4 Jahren
-★ Die Kindermassage bietet dir und deinem Kind eine wohltuende gemeinsame Auszeit vom Alltag. In den...
-★ [Zum Kurs](https://www.fibev.de/kurse-und-angebote/familie-und-co/kinder-von-1-bis-3-jahren/kindermassage.php)
-★ FB Angebot der FiB Familienbildung
-Müller-Mohaupt, Gisela, Albiez, Cornelia,
+Müller-Mohaupt, Gisela
 ★ Offener Eltern-Kind-Treff
 ★ Für Eltern mit Kindern von 1 - 2 Jahren
 ★ Suchst du einen Ort, an dem du ganz unkompliziert mit deinem Kind Zeit verbringen und gleichzeitig andere...
@@ -1070,72 +1106,123 @@ Krabbe, Valeska
 ★ Kursleiterin für Babymassage
 Wang, Hung-Sung
 ★ Kursleiter für Babymassage
-Storniert
-★ Babymassage – 2 - 5 Monate
-75,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19600)
-Refrath, Refrather Treff
-Refrather Treff
-Steinbrecher Weg 2
-51427 Bergisch Gladbach − Refrath
-Gruppenraum im Erdgeschoss
-Kursstart: 08.09.2026
-Di., –06.10. 09:00 – 10:30 Uhr
-Valeska Krabbe
-storniert
-BM-11-B
-Bereits begonnen
+Plätze frei
 ★ Babymassage – 2 - 5 Monate
 65,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19603)
-Mülheim, Lädchen
-Lädchen
-Buchheimer Str. 12
-51063 Köln
-Kursstart: 18.09.2026
-18.09., 25.09., 02.10., 09.10., 16.10.
-Fr. 14:45 – 16:15 Uhr
-Hung-Sung Wang
-BM-12-K
-Storniert
-★ Babymassage – 2 - 5 Monate
-65,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19594)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 21.09.2026
-Mo., –02.11. 14:45 – 16:15 Uhr
-Hung-Sung Wang
-storniert
-BM-09-B
-Storniert
-★ Babymassage – 2 - 5 Monate
-65,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19596)
-Bensberg, Sattlerweg
-Sattlerweg
-Sattlerweg 8
-51429 Bergisch Gladbach
-Kursstart: 09.11.2026
-Mo., –07.12. 14:45 – 16:15 Uhr
-Hung-Sung Wang
-storniert
-BM-10-B
-Storniert
-★ Babymassage – 2 - 5 Monate
-65,00 €
-[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19593)
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20122)
 Dellbrück, Leskanpark
 Leskanpark
 Waltherstr. 49-59, Haus 31
 51069 Köln
-Kursstart: 20.11.2026
-Fr., –18.12. 14:00 – 15:30 Uhr
+Kursstart: 08.01.2027
+08.01., 15.01., 22.01., 29.01., 05.02.
+Fr. 14:00 – 15:30 Uhr
 Hung-Sung Wang
-storniert
+BM-05-K
+Plätze frei
+★ Babymassage – 2 - 5 Monate
+65,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20118)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 11.01.2027
+11.01., 18.01., 25.01., 01.02., 15.02.
+Mo. 14:45 – 16:15 Uhr
+Hung-Sung Wang
+BM-01-B
+Plätze frei
+★ Babymassage – 2 - 5 Monate
+65,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20123)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 19.02.2027
+19.02., 26.02., 05.03., 12.03., 19.03.
+Fr. 14:00 – 15:30 Uhr
+Hung-Sung Wang
+BM-06-K
+Plätze frei
+★ Babymassage – 2 - 5 Monate
+65,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20119)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 22.02.2027
+22.02., 01.03., 08.03., 15.03., 22.03.
+Mo. 14:45 – 16:15 Uhr
+Hung-Sung Wang
+BM-02-B
+Plätze frei
+★ Babymassage – 2 - 5 Monate
+65,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20124)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 02.04.2027
+09.04., 16.04., 23.04., 30.04., 07.05.
+Fr. 14:00 – 15:30 Uhr
+Hung-Sung Wang
+BM-07-K
+Plätze frei
+★ Babymassage – 2 - 5 Monate
+65,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20120)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 05.04.2027
+05.04., 12.04., 19.04., 26.04., 03.05.
+Mo. 14:45 – 16:15 Uhr
+Hung-Sung Wang
+BM-03-B
+Plätze frei
+★ Babymassage – 2 - 5 Monate
+65,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20125)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 14.05.2027
+14.05., 21.05., 28.05., 04.06., 11.06.
+Fr. 14:00 – 15:30 Uhr
+Hung-Sung Wang
 BM-08-K
+Plätze frei
+★ Babymassage – 2 - 5 Monate
+65,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20121)
+Bensberg, Sattlerweg
+Sattlerweg
+Sattlerweg 8
+51429 Bergisch Gladbach
+Kursstart: 24.05.2027
+24.05., 31.05., 07.06., 14.06., 21.06.
+Mo. 14:45 – 16:15 Uhr
+Hung-Sung Wang
+BM-04-B
+Plätze frei
+★ Babymassage – 2 - 5 Monate
+65,00 €
+[Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20126)
+Dellbrück, Leskanpark
+Leskanpark
+Waltherstr. 49-59, Haus 31
+51069 Köln
+Kursstart: 18.06.2027
+18.06., 25.06., 02.07., 09.07., 16.07.
+Fr. 14:00 – 15:30 Uhr
+Hung-Sung Wang
+BM-09-K
 Legende
 Genügend Plätze frei
 Nur noch wenige Plätze frei
@@ -1155,14 +1242,8 @@ Hardt, Johanna, Remmert, Cordelia, Müller-Mohaupt, Gisela, Holz-Schöttler, Bri
 ★ Offener Treff für Eltern und Babys In unseren offenen Treffs für Eltern mit Babys im ersten Lebensjahr hast du die Möglichkeit, in gemütlicher...
 ★ [Zum Kurs](https://www.fibev.de/kurse-und-angebote/familie-und-co/elternstart/elterncafe-die-fibys.php)
 ★ FB Angebot der FiB Familienbildung
-Wang, Hung-Sung
+Rafi, Yvonne
 ★ Väter-Babymassage
 ★ Für Väter und Babys von 3-5 Monaten
 Unter der Woche bist du oft bei der Arbeit und hast nur wenig Zeit für innige Kuschelmomente. Nimm dir bewusst...
 ★ [Zum Kurs](https://www.fibev.de/kurse-und-angebote/familie-und-co/vaeterangebote/vaeter-babymassage.php)
-★ FB Angebot der FiB Familienbildung
-Rafi, Yvonne
-★ Berührung mit Respekt - Kindermassage
-★ Kurs für Eltern und Kinder von 3-4 Jahren
-★ Die Kindermassage bietet dir und deinem Kind eine wohltuende gemeinsame Auszeit vom Alltag. In den...
-★ [Zum Kurs](https://www.fibev.de/kurse-und-angebote/familie-und-co/kinder-von-1-bis-3-jahren/kindermassage.php)

@@ -4,25 +4,12 @@
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Eltern-Kind-Kurse
 ★ Eltern-Kind-Kurse
-1 bis 20 von 32
+1 bis 20 von 25
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2744620009&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2744620009&browse=forward)
+★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2743621006&browse=forward)
+★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2743621006&browse=forward)
 ★ Eltern-Kind-Kurse
-★ Babys erstes Jahr
-Kurse in Anlehnung an E. Pikler (Vormerkliste Agnesviertel)
-, - Uhr
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-gebührenfrei
-Kursnummer
-2641000000
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2641000000)
-★ Eltern-Kind-Kurse
-★ Babys erstes Jahr
+★ Babys erstes (& zweites) Jahr
 Kurse in Anlehnung an E.Pikler (Vormerkliste Südstadt)
 , - Uhr
 Ort
@@ -35,88 +22,9 @@ Kursnummer
 2643000000
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2643000000)
 ★ Eltern-Kind-Kurse
-09.09.2026
-Bewegungsbaustelle für die Kleinsten
-★ Spielen und Bewegen für Eltern mit ihren 1 - 2 jährigen Kindern
-Mi. 09.09.2026 - Mi. 09.12.2026
-12 Termine | 15.30 - 16.30 Uhr | 12 Unterrichtsstunden
-Referent/in
-Stephanie Hoffmann
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-80,40 €
-Kursnummer
-2643620001
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2643620001)
-★ Eltern-Kind-Kurse
-05.12.2026
-★ Eltern-Kind-Yoga Workshop: Besuch in der Weihnachtswichtel Werkstatt, 4-6 Jahre
-Sa. 05.12.2026, 10.00 - 11.30 Uhr
-Referent/in
-Elke Schwuchow
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-16,00 €
-Kursnummer
-2643620020
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2643620020)
-★ Eltern-Kind-Kurse
-05.12.2026
-★ Eltern-Kind-Yoga Workshop: Besuch in der Weihnachtswichtel Werkstatt, 6-9 Jahre
-Sa. 05.12.2026, 12.00 - 14.15 Uhr
-Referent/in
-Elke Schwuchow
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-23,00 €
-Kursnummer
-2643620021
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2643620021)
-★ Eltern-Kind-Kurse
-05.12.2026
-★ Eltern-Kind Massage - Nähe spüren, Vertrauen stärken, für Eltern mit Kindern von 7-10
-Sa. 05.12.2026, 12.15 - 13.45 Uhr
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-17,00 €
-Kursnummer
-2643620201
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2643620201)
-★ Eltern-Kind-Kurse
-05.12.2026
-★ Eltern-Kind Massage - Nähe spüren, Vertrauen stärken, 3-5
-Sa. 05.12.2026, 15.45 - 17.15 Uhr
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-17,00 €
-Kursnummer
-2643620200
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2643620200)
-★ Eltern-Kind-Kurse
-30.12.2026
-★ "Babys erstes Jahr"
-Vormerkliste (Agnesviertel)
-Mi. 30.12.2026 - Do. 30.12.2027
-45x | - Uhr | 0 Unterrichtsstunden
+★ Babys erstes (& zweites) Jahr
+Kurse in Anlehnung an E. Pikler (Vormerkliste Agnesviertel)
+, - Uhr
 Ort
 ★ FamilienForum Köln Agnesviertel,
 Weißenburgstr. 14,
@@ -126,6 +34,23 @@ gebührenfrei
 Kursnummer
 2741000000
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2741000000)
+★ Eltern-Kind-Kurse
+11.01.2027
+★ Babys erstes Jahr
+★ für Kinder geboren 08-10/2026
+Mo. 11.01.2027 - Mo. 22.03.2027
+10x | 9.30 - 11.00 Uhr | 20 Unterrichtsstunden
+Referent/in
+Sabine Lohr
+Ort
+★ FamilienForum Köln Agnesviertel,
+Weißenburgstr. 14,
+50670 Köln
+Gebühr
+90,00 €
+Kursnummer
+2741620029
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2741620029)
 ★ Eltern-Kind-Kurse
 11.01.2027
 ★ Babys erstes Jahr
@@ -145,7 +70,7 @@ Kursnummer
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2741620030)
 ★ Eltern-Kind-Kurse
 11.01.2027
-★ Babys erstes Jahr
+★ Babys zweites Jahr
 ★ für Kinder geboren 11/2025-01/2026
 Mo. 11.01.2027 - Mo. 22.03.2027
 10x | 13.30 - 15.00 Uhr | 20 Unterrichtsstunden
@@ -179,23 +104,6 @@ Kursnummer
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2744620004)
 ★ Eltern-Kind-Kurse
 12.01.2027
-★ Babys erstes Jahr
-★ für Kinder geboren 04-05/2026
-Di. 12.01.2027 - Di. 06.07.2027
-23x | 9.30 - 11.00 Uhr | 46 Unterrichtsstunden
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-207,00 €
-Kursnummer
-2741620032
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2741620032)
-★ Eltern-Kind-Kurse
-12.01.2027
 ★ Inklusive Mutter-Kind-Gruppe im Familienhaus Chorweiler-Nord
 Di. 12.01.2027 - Di. 07.12.2027
 35x | 9.30 - 11.00 Uhr | 70 Unterrichtsstunden
@@ -219,7 +127,7 @@ Havelstraße 26
 ★ Babys erstes Jahr
 ★ für Kinder geboren 09-12/26
 Di. 12.01.2027 - Di. 06.07.2027
-23x | 10.00 - 11.30 Uhr | 46 Unterrichtsstunden
+22x | 10.00 - 11.30 Uhr | 44 Unterrichtsstunden
 Referent/in
 Maria Mester
 Ort
@@ -227,14 +135,14 @@ Ort
 Arnold-von Siegen-Str. 7,
 50678 Köln
 Gebühr
-207,00 €
+198,00 €
 Kursnummer
 2743621001
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743621001)
 ★ Eltern-Kind-Kurse
 12.01.2027
 ★ Babys erstes Jahr
-★ für Kinder im ersten Lebensjahr
+★ für Kinder im ersten Lebensjahr - (im 1. Halbjahr 2026 geb. Kinder)
 Di. 12.01.2027 - Di. 06.07.2027
 23 Termine | 11.00 - 12.30 Uhr | 46 Unterrichtsstunden
 Referent/in
@@ -252,7 +160,7 @@ Kursnummer
 12.01.2027
 ★ Babys erstes Jahr, für Kinder geboren 05 -07/26
 Di. 12.01.2027 - Di. 06.07.2027
-23x | 11.45 - 13.15 Uhr | 46 Unterrichtsstunden
+22x | 11.45 - 13.15 Uhr | 44 Unterrichtsstunden
 Referent/in
 Maria Mester
 Ort
@@ -260,27 +168,10 @@ Ort
 Arnold-von Siegen-Str. 7,
 50678 Köln
 Gebühr
-207,00 €
+198,00 €
 Kursnummer
 2743621002
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743621002)
-★ Eltern-Kind-Kurse
-12.01.2027
-★ Babys erstes Jahr
-★ für Kinder geboren 07-08/2026
-Di. 12.01.2027 - Di. 06.07.2027
-23x | 13.00 - 14.30 Uhr | 46 Unterrichtsstunden
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-207,00 €
-Kursnummer
-2741620034
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2741620034)
 ★ Eltern-Kind-Kurse
 13.01.2027
 ★ Babys erstes Jahr
@@ -301,24 +192,7 @@ Kursnummer
 ★ Eltern-Kind-Kurse
 13.01.2027
 ★ Babys erstes Jahr
-★ für Kinder geboren 08-10/2026
-Mi. 13.01.2027 - Mi. 07.07.2027
-24x | 11.15 - 12.45 Uhr | 48 Unterrichtsstunden
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-216,00 €
-Kursnummer
-2741620036
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2741620036)
-★ Eltern-Kind-Kurse
-13.01.2027
-★ Babys erstes Jahr
-★ für Kinder im ersten Lebensjahr
+★ für Kinder im ersten Lebensjahr - (im 2. Halbjahr 2026 geb. Kinder)
 Mi. 13.01.2027 - Mi. 07.07.2027
 24 Termine | 11.15 - 12.45 Uhr | 48 Unterrichtsstunden
 Referent/in
@@ -332,35 +206,156 @@ Gebühr
 Kursnummer
 2744620009
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2744620009)
-1 bis 20 von 32
+★ Eltern-Kind-Kurse
+13.01.2027
+★ Babys erstes Jahr
+★ für Kinder geboren 1 - 03/26
+Mi. 13.01.2027 - Mi. 07.07.2027
+24x | 11.45 - 13.15 Uhr | 48 Unterrichtsstunden
+Referent/in
+Maria Mester
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+216,00 €
+Kursnummer
+2743621004
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743621004)
+★ Eltern-Kind-Kurse
+13.01.2027
+Bewegungsbaustelle
+von 1 - 2,5 Jahren
+Mi. 13.01.2027 - Mi. 07.07.2027
+23 Termine | 15.30 - 16.30 Uhr | 23 Unterrichtsstunden
+Referent/in
+Stephanie Hoffmann
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+154,10 €
+Kursnummer
+2743624066
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743624066)
+★ Eltern-Kind-Kurse
+14.01.2027
+Bewegungsbaustelle
+★ Eltern-Kind Kurs von 1-2 Jahren
+Do. 14.01.2027 - Do. 08.07.2027
+21 Termine | 15.30 - 16.30 Uhr | 21 Unterrichtsstunden
+Referent/in
+Bettina Wolvers
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+140,70 €
+Kursnummer
+2743624062
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743624062)
+★ Eltern-Kind-Kurse
+14.01.2027
+Bewegungsbaustelle, von 1,5 - 2,5 Jahren
+Do. 14.01.2027 - Do. 08.07.2027
+21 Termine | 16.00 - 17.00 Uhr | 21 Unterrichtsstunden
+Referent/in
+Bettina Wolvers
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+140,70 €
+Kursnummer
+2743624064
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743624064)
+★ Eltern-Kind-Kurse
+15.01.2027
+★ Babys erstes Jahr
+★ für Kinder geboren 03 - 08/25
+Fr. 15.01.2027 - Fr. 09.07.2027
+23x | 10.00 - 11.30 Uhr | 46 Unterrichtsstunden
+Referent/in
+Maria Mester
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+207,00 €
+Kursnummer
+2743621005
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743621005)
+★ Eltern-Kind-Kurse
+15.01.2027
+★ Babys erstes Jahr
+★ für Kinder geboren 04-07/2026
+Fr. 15.01.2027 - Fr. 09.07.2027
+23x | 11.00 - 12.30 Uhr | 46 Unterrichtsstunden
+Referent/in
+Julia Brinkmann
+Ort
+★ FamilienForum Köln Agnesviertel,
+Weißenburgstr. 14,
+50670 Köln
+Gebühr
+207,00 €
+Kursnummer
+2741620062
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2741620062)
+★ Eltern-Kind-Kurse
+11.02.2027
+Bewegungsbaustelle
+★ Eltern-Kind Kurs von 1-2 Jahren
+Do. 11.02.2027 - Do. 01.07.2027
+13 Termine | 15.30 - 16.30 Uhr | 13 Unterrichtsstunden
+Referent/in
+Vorname N.N.
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+140,70 €
+Kursnummer
+2743624083
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743624083)
+★ Eltern-Kind-Kurse
+17.02.2027
+Große Töne - Kleine Schritte
+★ Musik, Entwicklung und Austausch für Eltern mit Kindern von 9 bis 18 Monate
+Mi. 17.02.2027 - Mi. 05.05.2027
+10x | 11.45 - 12.45 Uhr | 10 Unterrichtsstunden
+Referent/in
+Carola Meiger
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+100,00 €
+Kursnummer
+2743621006
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743621006)
+1 bis 20 von 25
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2744620009&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2744620009&browse=forward)
+★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2743621006&browse=forward)
+★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2743621006&browse=forward)
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
 
 ## Quelle: https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Babys 1. Jahr
 ★ Babys 1. Jahr
-1 bis 20 von 21
+1 bis 19 von 19
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knr=2743621006&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knr=2743621006&browse=forward)
+Nächste Seite
 ★ Babys 1. Jahr
-★ Babys erstes Jahr
-Kurse in Anlehnung an E. Pikler (Vormerkliste Agnesviertel)
-, - Uhr
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-gebührenfrei
-Kursnummer
-2641000000
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2641000000)
-★ Babys 1. Jahr
-★ Babys erstes Jahr
+★ Babys erstes (& zweites) Jahr
 Kurse in Anlehnung an E.Pikler (Vormerkliste Südstadt)
 , - Uhr
 Ort
@@ -372,6 +367,36 @@ gebührenfrei
 Kursnummer
 2643000000
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2643000000)
+★ Babys 1. Jahr
+★ Babys erstes (& zweites) Jahr
+Kurse in Anlehnung an E. Pikler (Vormerkliste Agnesviertel)
+, - Uhr
+Ort
+★ FamilienForum Köln Agnesviertel,
+Weißenburgstr. 14,
+50670 Köln
+Gebühr
+gebührenfrei
+Kursnummer
+2741000000
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2741000000)
+★ Babys 1. Jahr
+11.01.2027
+★ Babys erstes Jahr
+★ für Kinder geboren 08-10/2026
+Mo. 11.01.2027 - Mo. 22.03.2027
+10x | 9.30 - 11.00 Uhr | 20 Unterrichtsstunden
+Referent/in
+Sabine Lohr
+Ort
+★ FamilienForum Köln Agnesviertel,
+Weißenburgstr. 14,
+50670 Köln
+Gebühr
+90,00 €
+Kursnummer
+2741620029
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2741620029)
 ★ Babys 1. Jahr
 11.01.2027
 ★ Babys erstes Jahr
@@ -391,7 +416,7 @@ Kursnummer
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2741620030)
 ★ Babys 1. Jahr
 11.01.2027
-★ Babys erstes Jahr
+★ Babys zweites Jahr
 ★ für Kinder geboren 11/2025-01/2026
 Mo. 11.01.2027 - Mo. 22.03.2027
 10x | 13.30 - 15.00 Uhr | 20 Unterrichtsstunden
@@ -406,23 +431,6 @@ Gebühr
 Kursnummer
 2741620031
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2741620031)
-★ Babys 1. Jahr
-12.01.2027
-★ Babys erstes Jahr
-★ für Kinder geboren 04-05/2026
-Di. 12.01.2027 - Di. 06.07.2027
-23x | 9.30 - 11.00 Uhr | 46 Unterrichtsstunden
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-207,00 €
-Kursnummer
-2741620032
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2741620032)
 ★ Babys 1. Jahr
 12.01.2027
 ★ Eltern-Kind-Kurs, für Eltern, deren Kinder 1 bis 2 Jahre alt sind
@@ -446,7 +454,7 @@ Anmeldungen bitte per Mail an [E-Mail] senden.
 ★ Babys erstes Jahr
 ★ für Kinder geboren 09-12/26
 Di. 12.01.2027 - Di. 06.07.2027
-23x | 10.00 - 11.30 Uhr | 46 Unterrichtsstunden
+22x | 10.00 - 11.30 Uhr | 44 Unterrichtsstunden
 Referent/in
 Maria Mester
 Ort
@@ -454,14 +462,14 @@ Ort
 Arnold-von Siegen-Str. 7,
 50678 Köln
 Gebühr
-207,00 €
+198,00 €
 Kursnummer
 2743621001
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2743621001)
 ★ Babys 1. Jahr
 12.01.2027
 ★ Babys erstes Jahr
-★ für Kinder im ersten Lebensjahr
+★ für Kinder im ersten Lebensjahr - (im 1. Halbjahr 2026 geb. Kinder)
 Di. 12.01.2027 - Di. 06.07.2027
 23 Termine | 11.00 - 12.30 Uhr | 46 Unterrichtsstunden
 Referent/in
@@ -497,7 +505,7 @@ Anmeldungen bitte per Mail an [E-Mail] senden.
 12.01.2027
 ★ Babys erstes Jahr, für Kinder geboren 05 -07/26
 Di. 12.01.2027 - Di. 06.07.2027
-23x | 11.45 - 13.15 Uhr | 46 Unterrichtsstunden
+22x | 11.45 - 13.15 Uhr | 44 Unterrichtsstunden
 Referent/in
 Maria Mester
 Ort
@@ -505,27 +513,10 @@ Ort
 Arnold-von Siegen-Str. 7,
 50678 Köln
 Gebühr
-207,00 €
+198,00 €
 Kursnummer
 2743621002
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2743621002)
-★ Babys 1. Jahr
-12.01.2027
-★ Babys erstes Jahr
-★ für Kinder geboren 07-08/2026
-Di. 12.01.2027 - Di. 06.07.2027
-23x | 13.00 - 14.30 Uhr | 46 Unterrichtsstunden
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-207,00 €
-Kursnummer
-2741620034
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2741620034)
 ★ Babys 1. Jahr
 13.01.2027
 ★ Babys erstes Jahr
@@ -546,24 +537,7 @@ Kursnummer
 ★ Babys 1. Jahr
 13.01.2027
 ★ Babys erstes Jahr
-★ für Kinder geboren 08-10/2026
-Mi. 13.01.2027 - Mi. 07.07.2027
-24x | 11.15 - 12.45 Uhr | 48 Unterrichtsstunden
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-216,00 €
-Kursnummer
-2741620036
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2741620036)
-★ Babys 1. Jahr
-13.01.2027
-★ Babys erstes Jahr
-★ für Kinder im ersten Lebensjahr
+★ für Kinder im ersten Lebensjahr - (im 2. Halbjahr 2026 geb. Kinder)
 Mi. 13.01.2027 - Mi. 07.07.2027
 24 Termine | 11.15 - 12.45 Uhr | 48 Unterrichtsstunden
 Referent/in
@@ -597,6 +571,23 @@ Kursnummer
 ★ Babys 1. Jahr
 15.01.2027
 ★ Babys erstes Jahr
+★ für Kinder geboren 03 - 08/25
+Fr. 15.01.2027 - Fr. 09.07.2027
+23x | 10.00 - 11.30 Uhr | 46 Unterrichtsstunden
+Referent/in
+Maria Mester
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+207,00 €
+Kursnummer
+2743621005
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2743621005)
+★ Babys 1. Jahr
+15.01.2027
+★ Babys erstes Jahr
 ★ für Eltern mit Babys, geboren 07-10/26
 Fr. 15.01.2027 - Fr. 05.03.2027
 7 Termine | 10.30 - 12.00 Uhr | 14 Unterrichtsstunden
@@ -614,7 +605,7 @@ Kursnummer
 ★ Babys 1. Jahr
 15.01.2027
 ★ Babys erstes Jahr
-★ für Kinder geboren 03-06/2026
+★ für Kinder geboren 04-07/2026
 Fr. 15.01.2027 - Fr. 09.07.2027
 23x | 11.00 - 12.30 Uhr | 46 Unterrichtsstunden
 Referent/in
@@ -646,23 +637,6 @@ Kursnummer
 2742620020
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2742620020)
 ★ Babys 1. Jahr
-15.01.2027
-★ Babys erstes Jahr
-★ für Kinder geboren 03 - 08/25
-Fr. 15.01.2027 - Fr. 09.07.2027
-23x | 11.45 - 13.15 Uhr | 46 Unterrichtsstunden
-Referent/in
-Maria Mester
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-207,00 €
-Kursnummer
-2743621005
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2743621005)
-★ Babys 1. Jahr
 17.02.2027
 Große Töne - Kleine Schritte
 ★ Musik, Entwicklung und Austausch für Eltern mit Kindern von 9 bis 18 Monate
@@ -679,19 +653,65 @@ Gebühr
 Kursnummer
 2743621006
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2743621006)
-1 bis 20 von 21
+★ Babys 1. Jahr
+10.09.2027
+★ Babys erstes Jahr
+0 bis 1 Jahr
+Fr. 10.09.2027 - Fr. 10.12.2027
+12 Termine | 11.15 - 12.45 Uhr | 24 Unterrichtsstunden
+Referent/in
+Bettina Wolvers
+Ort
+★ FamilienForum Köln Deutz Mülheim,
+An St. Urban 2,
+51063 Köln
+Gebühr
+108,00 €
+Kursnummer
+2742620022
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2742620022)
+1 bis 19 von 19
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knr=2743621006&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knr=2743621006&browse=forward)
+Nächste Seite
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
 
 ## Quelle: https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Kleinkinder 2-3 Jahre
 ★ Kleinkinder 2-3 Jahre
-1 bis 12 von 12
+1 bis 16 von 16
 Vorherige Seite
 Nächste Seite
+★ Kleinkinder 2-3 Jahre
+★ Babys erstes (& zweites) Jahr
+Kurse in Anlehnung an E. Pikler (Vormerkliste Agnesviertel)
+, - Uhr
+Ort
+★ FamilienForum Köln Agnesviertel,
+Weißenburgstr. 14,
+50670 Köln
+Gebühr
+gebührenfrei
+Kursnummer
+2741000000
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2741000000)
+★ Kleinkinder 2-3 Jahre
+11.01.2027
+★ Babys zweites Jahr
+★ für Kinder geboren 11/2025-01/2026
+Mo. 11.01.2027 - Mo. 22.03.2027
+10x | 13.30 - 15.00 Uhr | 20 Unterrichtsstunden
+Referent/in
+Sabine Lohr
+Ort
+★ FamilienForum Köln Agnesviertel,
+Weißenburgstr. 14,
+50670 Köln
+Gebühr
+90,00 €
+Kursnummer
+2741620031
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2741620031)
 ★ Kleinkinder 2-3 Jahre
 11.01.2027
 ★ Eltern-Kind-Kurs, für Eltern, deren Kinder 2 bis 4 Jahre alt sind
@@ -850,6 +870,23 @@ Kursnummer
 2742620023
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2742620023)
 ★ Kleinkinder 2-3 Jahre
+15.01.2027
+★ Babys erstes Jahr
+★ für Kinder geboren 03 - 08/25
+Fr. 15.01.2027 - Fr. 09.07.2027
+23x | 10.00 - 11.30 Uhr | 46 Unterrichtsstunden
+Referent/in
+Maria Mester
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+207,00 €
+Kursnummer
+2743621005
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2743621005)
+★ Kleinkinder 2-3 Jahre
 18.01.2027
 Spielen und Bewegen
 ★ 2-4 Jahre
@@ -884,6 +921,23 @@ Kursnummer
 2743624095
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2743624095)
 ★ Kleinkinder 2-3 Jahre
+17.02.2027
+Große Töne - Kleine Schritte
+★ Musik, Entwicklung und Austausch für Eltern mit Kindern von 9 bis 18 Monate
+Mi. 17.02.2027 - Mi. 05.05.2027
+10x | 11.45 - 12.45 Uhr | 10 Unterrichtsstunden
+Referent/in
+Carola Meiger
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+100,00 €
+Kursnummer
+2743621006
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2743621006)
+★ Kleinkinder 2-3 Jahre
 06.09.2027
 Spielen und Bewegen
 ★ 2-4 Jahre
@@ -900,7 +954,7 @@ Gebühr
 Kursnummer
 2743624097
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2743624097)
-1 bis 12 von 12
+1 bis 16 von 16
 Vorherige Seite
 Nächste Seite
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
@@ -909,73 +963,10 @@ Nächste Seite
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Kita-Kinder
 ★ Kita-Kinder
-1 bis 20 von 33
+1 bis 20 von 31
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knr=2743624070&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knr=2743624070&browse=forward)
-★ Kita-Kinder
-09.09.2026
-Spielen und Bewegen
-★ für Eltern mit ihren Kindern von 2 - 4 Jahren
-Mi. 09.09.2026 - Mi. 09.12.2026
-12 Termine | 16.30 - 17.30 Uhr | 12 Unterrichtsstunden
-Referent/in
-Stephanie Hoffmann
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-80,40 €
-Kursnummer
-2643620004
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knradd=2643620004)
-★ Kita-Kinder
-05.12.2026
-★ Eltern-Kind-Yoga Workshop: Besuch in der Weihnachtswichtel Werkstatt, 4-6 Jahre
-Sa. 05.12.2026, 10.00 - 11.30 Uhr
-Referent/in
-Elke Schwuchow
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-16,00 €
-Kursnummer
-2643620020
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knradd=2643620020)
-★ Kita-Kinder
-05.12.2026
-★ Eltern-Kind Massage - Nähe spüren, Vertrauen stärken, 3-5
-Sa. 05.12.2026, 15.45 - 17.15 Uhr
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-17,00 €
-Kursnummer
-2643620200
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knradd=2643620200)
-★ Kita-Kinder
-07.12.2026
-Weihnachtskarten-Druckwerkstatt
-★ für Kinder von 3-6 Jahren mit Begleitperson
-Mo. 07.12.2026, 15.30 - 17.00 Uhr
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstraße 14,
-50670 Köln
-Gebühr
-17,00 €
-Kursnummer
-2641620158
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knradd=2641620158)
+★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knr=2743624082&browse=forward)
+★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knr=2743624082&browse=forward)
 ★ Kita-Kinder
 11.01.2027
 ★ Eltern-Kind-Kurs, für Eltern, deren Kinder 2 bis 4 Jahre alt sind
@@ -1047,8 +1038,8 @@ Kursnummer
 12.01.2027
 ★ Kreativer Kindertanz
 ab 2,5 Jahren
-Di. 12.01.2027 - Di. 06.07.2027
-23 Termine | 15.45 - 16.30 Uhr | 23 Unterrichtsstunden
+Di. 12.01.2027 - Di. 16.03.2027
+9 Termine | 15.45 - 16.30 Uhr | 9 Unterrichtsstunden
 Referent/in
 Erana-Vivian Mensah
 Ort
@@ -1056,7 +1047,7 @@ Ort
 Arnold-von Siegen-Str. 7,
 50678 Köln
 Gebühr
-115,00 €
+45,00 €
 Kursnummer
 2743624058
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knradd=2743624058)
@@ -1243,59 +1234,89 @@ Gebühr
 Kursnummer
 2743624070
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knradd=2743624070)
-1 bis 20 von 33
+★ Kita-Kinder
+11.02.2027
+Spielen und Bewegen
+★ von 2-4 Jahren
+Do. 11.02.2027 - Do. 01.07.2027
+13 Termine | 16.30 - 17.30 Uhr | 13 Unterrichtsstunden
+Referent/in
+Vorname N.N.
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+87,10 €
+Kursnummer
+2743624098
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knradd=2743624098)
+★ Kita-Kinder
+13.03.2027
+★ Eltern-Kind-Yoga mit Kindern von 4 bis 6 Jahren
+Sa. 13.03.2027, 9.30 - 11.00 Uhr
+Referent/in
+Lisa Werz
+Ort
+★ FamilienForum Köln Agnesviertel,
+Weißenburgstr. 14,
+50670 Köln
+Gebühr
+16,00 €
+Kursnummer
+2741620070
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knradd=2741620070)
+★ Kita-Kinder
+13.03.2027
+★ Eltern-Kind-Yoga Workshop: Karneval, 4-6 Jahre
+Sa. 13.03.2027, 10.00 - 11.30 Uhr
+Referent/in
+Elke Schwuchow
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+16,00 €
+Kursnummer
+2743624072
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knradd=2743624072)
+★ Kita-Kinder
+06.04.2027
+★ Kreativer Kindertanz
+ab 2,5 Jahren
+Di. 06.04.2027 - Di. 06.07.2027
+14 Termine | 15.45 - 16.30 Uhr | 14 Unterrichtsstunden
+Referent/in
+Erana-Vivian Mensah
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+70,00 €
+Kursnummer
+2743624082
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knradd=2743624082)
+1 bis 20 von 31
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knr=2743624070&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knr=2743624070&browse=forward)
+★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knr=2743624082&browse=forward)
+★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519&knr=2743624082&browse=forward)
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
 
 ## Quelle: https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Spiel und Bewegung
 Spiel und Bewegung
-1 bis 20 von 59
+1 bis 20 von 58
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2742620116&browse=forward)
-★ [3](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624072&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2742620116&browse=forward)
-Spiel und Bewegung
-09.09.2026
-Bewegungsbaustelle für die Kleinsten
-★ Spielen und Bewegen für Eltern mit ihren 1 - 2 jährigen Kindern
-Mi. 09.09.2026 - Mi. 09.12.2026
-12 Termine | 15.30 - 16.30 Uhr | 12 Unterrichtsstunden
-Referent/in
-Stephanie Hoffmann
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-80,40 €
-Kursnummer
-2643620001
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2643620001)
-Spiel und Bewegung
-09.09.2026
-Spielen und Bewegen
-★ für Eltern mit ihren Kindern von 2 - 4 Jahren
-Mi. 09.09.2026 - Mi. 09.12.2026
-12 Termine | 16.30 - 17.30 Uhr | 12 Unterrichtsstunden
-Referent/in
-Stephanie Hoffmann
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-80,40 €
-Kursnummer
-2643620004
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2643620004)
+★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2744620089&browse=forward)
+★ [3](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624082&browse=forward)
+★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2744620089&browse=forward)
 Spiel und Bewegung
 04.11.2026
 ★ Happy Moves - Tanzen für Eltern mit Kindern von 1,5 bis 5 Jahren
-Mi. 04.11.2026 - Mi. 09.12.2026
+Mi. 04.11.2026 - Mi. 16.12.2026
 6x | 16.00 - 16.45 Uhr | 6 Unterrichtsstunden
 Referent/in
 Erana-Vivian Mensah
@@ -1308,66 +1329,6 @@ Gebühr
 Kursnummer
 2642620124
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2642620124)
-Spiel und Bewegung
-05.12.2026
-★ Eltern-Kind-Yoga Workshop: Besuch in der Weihnachtswichtel Werkstatt, 4-6 Jahre
-Sa. 05.12.2026, 10.00 - 11.30 Uhr
-Referent/in
-Elke Schwuchow
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-16,00 €
-Kursnummer
-2643620020
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2643620020)
-Spiel und Bewegung
-05.12.2026
-★ Eltern-Kind-Yoga Workshop: Besuch in der Weihnachtswichtel Werkstatt, 6-9 Jahre
-Sa. 05.12.2026, 12.00 - 14.15 Uhr
-Referent/in
-Elke Schwuchow
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-23,00 €
-Kursnummer
-2643620021
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2643620021)
-Spiel und Bewegung
-05.12.2026
-★ Eltern-Kind Massage - Nähe spüren, Vertrauen stärken, für Eltern mit Kindern von 7-10
-Sa. 05.12.2026, 12.15 - 13.45 Uhr
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-17,00 €
-Kursnummer
-2643620201
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2643620201)
-Spiel und Bewegung
-05.12.2026
-★ Eltern-Kind Massage - Nähe spüren, Vertrauen stärken, 3-5
-Sa. 05.12.2026, 15.45 - 17.15 Uhr
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-17,00 €
-Kursnummer
-2643620200
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2643620200)
 Spiel und Bewegung
 11.01.2027
 ★ Spielen und Bewegen für Eltern mit ihren Kindern von 2 bis 3 Jahren
@@ -1488,8 +1449,8 @@ Spiel und Bewegung
 12.01.2027
 ★ Kreativer Kindertanz
 ab 2,5 Jahren
-Di. 12.01.2027 - Di. 06.07.2027
-23 Termine | 15.45 - 16.30 Uhr | 23 Unterrichtsstunden
+Di. 12.01.2027 - Di. 16.03.2027
+9 Termine | 15.45 - 16.30 Uhr | 9 Unterrichtsstunden
 Referent/in
 Erana-Vivian Mensah
 Ort
@@ -1497,7 +1458,7 @@ Ort
 Arnold-von Siegen-Str. 7,
 50678 Köln
 Gebühr
-115,00 €
+45,00 €
 Kursnummer
 2743624058
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2743624058)
@@ -1585,18 +1546,117 @@ Gebühr
 Kursnummer
 2742620116
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2742620116)
-1 bis 20 von 59
+Spiel und Bewegung
+13.01.2027
+★ Bewegungszeit - eine Stunde für dich und dein Kind!
+★ Eltern-Kind-Bewegungskurs für Kinder im Alter von 1,5-3 Jahren
+Mi. 13.01.2027 - Mi. 07.07.2027
+24 Termine | 15.00 - 16.00 Uhr | 24 Unterrichtsstunden
+Referent/in
+Matilda Merkel
+Ort
+★ FamilienForum Köln Vogelsang,
+Rotkehlchenweg 49,
+50829 Köln
+Gebühr
+120,00 €
+Kursnummer
+2744620088
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2744620088)
+Spiel und Bewegung
+13.01.2027
+★ Spielen und Bewegen für Eltern mit ihren Kindern von 1,5 bis 2,5 Jahren
+Mi. 13.01.2027 - Mi. 07.07.2027
+24 Termine | 15.15 - 16.00 Uhr | 24 Unterrichtsstunden
+Referent/in
+Giuseppe Scipione
+Ort
+★ FamilienForum Köln Agnesviertel,
+Weißenburgstr. 14,
+50670 Köln
+Gebühr
+120,00 €
+Kursnummer
+2741620022
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2741620022)
+Spiel und Bewegung
+13.01.2027
+Bewegungsbaustelle
+von 1 - 2,5 Jahren
+Mi. 13.01.2027 - Mi. 07.07.2027
+23 Termine | 15.30 - 16.30 Uhr | 23 Unterrichtsstunden
+Referent/in
+Stephanie Hoffmann
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+154,10 €
+Kursnummer
+2743624066
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2743624066)
+Spiel und Bewegung
+13.01.2027
+★ Happy Moves - Tanzen für Eltern mit Kindern von 1,5 bis 5 Jahren
+Mi. 13.01.2027 - Mi. 17.03.2027
+10x | 16.00 - 16.45 Uhr | 10 Unterrichtsstunden
+Referent/in
+Erana-Vivian Mensah
+Ort
+★ FamilienForum Köln Deutz Mülheim,
+An St. Urban 2,
+51063 Köln
+Gebühr
+50,00 €
+Kursnummer
+2742620124
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2742620124)
+Spiel und Bewegung
+13.01.2027
+★ Spielen und Bewegen für Eltern mit ihren Kindern von 2 bis 3 Jahren
+Mi. 13.01.2027 - Mi. 07.07.2027
+24 Termine | 16.05 - 16.50 Uhr | 24 Unterrichtsstunden
+Referent/in
+Giuseppe Scipione
+Ort
+★ FamilienForum Köln Agnesviertel,
+Weißenburgstr. 14,
+50670 Köln
+Gebühr
+120,00 €
+Kursnummer
+2741620024
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2741620024)
+Spiel und Bewegung
+13.01.2027
+★ Bewegungszeit - eine Stunde für dich und dein Kind!
+★ Eltern-Kind-Bewegungskurs für Kinder im Alter von 3-6 Jahren
+Mi. 13.01.2027 - Mi. 07.07.2027
+24 Termine | 16.15 - 17.15 Uhr | 24 Unterrichtsstunden
+Referent/in
+Matilda Merkel
+Ort
+★ FamilienForum Köln Vogelsang,
+Rotkehlchenweg 49,
+50829 Köln
+Gebühr
+120,00 €
+Kursnummer
+2744620089
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2744620089)
+1 bis 20 von 58
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2742620116&browse=forward)
-★ [3](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624072&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2742620116&browse=forward)
+★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2744620089&browse=forward)
+★ [3](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624082&browse=forward)
+★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2744620089&browse=forward)
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
 
 ## Quelle: https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Spiel und Musik
 Spiel und Musik
-1 bis 16 von 16
+1 bis 18 von 18
 Vorherige Seite
 Nächste Seite
 Spiel und Musik
@@ -1617,7 +1677,7 @@ Kursnummer
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2741620004)
 Spiel und Musik
 11.01.2027
-★ Musik und Rhythmik für Kinder ab 1,5 bis 2,5 Jahren
+★ Musik und Rhythmik für Kinder ab 2 bis 3 Jahren
 Mo. 11.01.2027 - Mo. 05.07.2027
 22 Termine | 15.50 - 16.35 Uhr | 22 Unterrichtsstunden
 Referent/in
@@ -1667,8 +1727,8 @@ Spiel und Musik
 12.01.2027
 ★ Kreativer Kindertanz
 ab 2,5 Jahren
-Di. 12.01.2027 - Di. 06.07.2027
-23 Termine | 15.45 - 16.30 Uhr | 23 Unterrichtsstunden
+Di. 12.01.2027 - Di. 16.03.2027
+9 Termine | 15.45 - 16.30 Uhr | 9 Unterrichtsstunden
 Referent/in
 Erana-Vivian Mensah
 Ort
@@ -1676,7 +1736,7 @@ Ort
 Arnold-von Siegen-Str. 7,
 50678 Köln
 Gebühr
-115,00 €
+45,00 €
 Kursnummer
 2743624058
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2743624058)
@@ -1818,7 +1878,7 @@ Rhythmuszwerge
 Fr. 22.01.2027 - Fr. 19.03.2027
 8 Termine | 15.30 - 16.15 Uhr | 8 Unterrichtsstunden
 Referent/in
-★ , Mercy Raquel Martinez
+★ Mercy Raquel Martinez
 Ort
 ★ FamilienForum Köln Deutz Mülheim,
 An St. Urban 2,
@@ -1827,7 +1887,7 @@ Gebühr
 52,00 €
 Kursnummer
 2742620105
-keine Online-Anmeldung
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2742620105)
 Spiel und Musik
 22.01.2027
 Rhythmus Riesen
@@ -1835,7 +1895,7 @@ Rhythmus Riesen
 Fr. 22.01.2027 - Fr. 19.03.2027
 8 Termine | 16.30 - 17.15 Uhr | 8 Unterrichtsstunden
 Referent/in
-★ , Mercy Raquel Martinez
+★ Mercy Raquel Martinez
 Ort
 ★ FamilienForum Köln Deutz Mülheim,
 An St. Urban 2,
@@ -1844,6 +1904,23 @@ Gebühr
 52,00 €
 Kursnummer
 2742620106
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2742620106)
+Spiel und Musik
+23.01.2027
+★ Geschichten werden lebendig - Mitmachtheater & Kamishibai
+★ Für Eltern mit ihren Kindern von 3 - 6 Jahren
+Sa. 23.01.2027 - Sa. 20.03.2027
+8 Termine | 16.30 - 17.15 Uhr | 8 Unterrichtsstunden
+Referent/in
+★ Mercy Raquel Martinez
+Ort
+★ FamilienForum Köln Deutz Mülheim,
+An St. Urban 2,
+51063 Köln
+Gebühr
+52,00 €
+Kursnummer
+2742620109
 keine Online-Anmeldung
 Spiel und Musik
 17.02.2027
@@ -1862,7 +1939,24 @@ Gebühr
 Kursnummer
 2743621006
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2743621006)
-1 bis 16 von 16
+Spiel und Musik
+06.04.2027
+★ Kreativer Kindertanz
+ab 2,5 Jahren
+Di. 06.04.2027 - Di. 06.07.2027
+14 Termine | 15.45 - 16.30 Uhr | 14 Unterrichtsstunden
+Referent/in
+Erana-Vivian Mensah
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+70,00 €
+Kursnummer
+2743624082
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2743624082)
+1 bis 18 von 18
 Vorherige Seite
 Nächste Seite
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
@@ -1890,7 +1984,8 @@ Gebühr
 132,00 €
 Kursnummer
 2743761101
-keine Online-Anmeldung
+Anmeldung
+Der Kurs ist leider schon ausgebucht.
 Kreativ und Praktisch
 14.01.2027
 Mit der Taschenlampe in St. Severin unterwegs

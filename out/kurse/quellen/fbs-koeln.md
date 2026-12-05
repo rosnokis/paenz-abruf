@@ -134,61 +134,6 @@ Di. 08.09.2026,
 16.00 Uhr
 fbs umsEck Spielzimmer
 262F2063
-★ [Babyzeit (Kinder geboren 04 - 06/26)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Babyzeit-Kinder-geboren-04-0626/262F20512)
-Fr. 20.11.2026,
-9.30 Uhr
-fbs umsEck Studio eins
-262F20512
-★ [Babyzeit (Kinder geboren 07 - Mitte 08/26)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Babyzeit-Kinder-geboren-07-Mitte-0826/262F20241)
-Di. 24.11.2026,
-11.15 Uhr
-fbs umsEck Studio eins
-262F20241
-★ [Eltern-Kind-Spielgruppe für Eltern mit Kindern von 1-3 Jahren - Schnupperkurs](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Eltern-Kind-Spielgruppe-fuer-Eltern-mit-Kindern-von-1-3-Jahren-Schnupperkurs/262F2066)
-Mi. 25.11.2026,
-9.30 Uhr
-fbs umsEck Spielzimmer
-262F2066
-★ [Babyzeit (Kinder geboren 06 - Mitte 07/26)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Babyzeit-Kinder-geboren-06-Mitte-0726/262F20441)
-Do. 26.11.2026,
-11.15 Uhr
-fbs umsEck Studio eins
-262F20441
-★ [KinderKochWerkstatt: Adventsbäckerei für Eltern und Kinder ab 3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/KinderKochWerkstatt-Adventsbaeckerei-fuer-Eltern-und-Kinder-ab-3-Jahren/262F2403)
-Sa. 28.11.2026,
-10.00 Uhr
-EKV Casino
-262F2403
-★ [Advent, Advent, ein Lichtlein brennt - Eltern-Kind-Adventskranzwerkstatt ab 5 J](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Advent-Advent-ein-Lichtlein-brennt-Eltern-Kind-Adventskranzwerkstatt-ab-5-J/262F2214)
-Sa. 28.11.2026,
-12.30 Uhr
-fbs umsEck Spielzimmer
-262F2214
-★ [KinderKochWerkstatt: Adventsbäckerei für Eltern und Kinder ab 3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/KinderKochWerkstatt-Adventsbaeckerei-fuer-Eltern-und-Kinder-ab-3-Jahren/262F2404)
-Sa. 28.11.2026,
-14.00 Uhr
-EKV Casino
-262F2404
-★ [Advent, Advent, ein Lichtlein brennt - Eltern-Kind-Adventskranzwerkstatt ab 3 J](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Advent-Advent-ein-Lichtlein-brennt-Eltern-Kind-Adventskranzwerkstatt-ab-3-J/262F2215)
-Sa. 28.11.2026,
-15.45 Uhr
-fbs umsEck Spielzimmer
-262F2215
-★ [Online: Achtsames Trockenwerden](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Online-Achtsames-Trockenwerden/262F91601)
-Di. 01.12.2026,
-19.00 Uhr
-Online3
-262F91601
-★ [Online: Advent, Advent, die Stimmung brennt!](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Online-Advent-Advent-die-Stimmung-brennt/262F91801)
-Do. 03.12.2026,
-19.00 Uhr
-Online3
-262F91801
-★ [Online: Babyschlaf](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Online-Babyschlaf/262F2603)
-Sa. 05.12.2026,
-10.00 Uhr
-Online3
-262F2603
 ★ [Morgen kommt der Nikolaus - Eltern-Kind-Nikolauswerkstatt ab 5 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Morgen-kommt-der-Nikolaus-Eltern-Kind-Nikolauswerkstatt-ab-5-Jahren/262F2216)
 Sa. 05.12.2026,
 12.30 Uhr
@@ -209,11 +154,6 @@ Do. 10.12.2026,
 9.30 Uhr
 fbs umsEck Studio drei
 262F20471
-★ [Babyzeit (Kinder geboren Ende 03-05/26)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Babyzeit-Kinder-geboren-Ende-03-0526/262F2056)
-Fr. 11.12.2026,
-9.30 Uhr
-fbs umsEck Studio drei
-262F2056
 ★ [Der kleine Kindergarten für Eltern mit Kindern ab 1,5 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Der-kleine-Kindergarten-fuer-Eltern-mit-Kindern-ab-15-Jahren/271F2073)
 Do. 07.01.2027,
 9.15 Uhr
@@ -249,6 +189,66 @@ Fr. 08.01.2027,
 9.30 Uhr
 fbs umsEck Spielzimmer
 271F2062
+★ [Kunstreisen durch die Welt - Eltern-Kind-Kreativkurs von 4-12 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Kunstreisen-durch-die-Welt-Eltern-Kind-Kreativkurs-von-4-12-Jahren/271F2221)
+Fr. 08.01.2027,
+15.45 Uhr
+fbs umsEck Spielzimmer
+271F2221
+★ [Große Kunst in kleine Hände - Eltern-Kind-Kreativkurs ab 7 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Grosse-Kunst-in-kleine-Haende-Eltern-Kind-Kreativkurs-ab-7-Jahren/271F2222)
+Sa. 09.01.2027,
+12.30 Uhr
+fbs umsEck Spielzimmer
+271F2222
+★ [Große Kunst in kleine Hände - Eltern-Kind-Kreativkurs ab 2,5 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Grosse-Kunst-in-kleine-Haende-Eltern-Kind-Kreativkurs-ab-25-Jahren/271F2223)
+Sa. 09.01.2027,
+15.45 Uhr
+fbs umsEck Spielzimmer
+271F2223
+★ [Online: Große Kunst in kleine Hände - Eltern-Kind-Kreativkurs ab 3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Online-Grosse-Kunst-in-kleine-Haende-Eltern-Kind-Kreativkurs-ab-3-Jahren/271F2224)
+So. 10.01.2027,
+11.00 Uhr
+Online1
+271F2224
+★ [Der kleine Kindergarten für Eltern mit Kindern ab 1,5 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Der-kleine-Kindergarten-fuer-Eltern-mit-Kindern-ab-15-Jahren/271F2071)
+Mo. 11.01.2027,
+9.15 Uhr
+fbs umsEck Spielzimmer
+271F2071
+★ [Eltern-Kind-Spielgruppe für Eltern mit Kindern von 1-3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Eltern-Kind-Spielgruppe-fuer-Eltern-mit-Kindern-von-1-3-Jahren/271F91521)
+Mo. 11.01.2027,
+9.15 Uhr
+CSH Großer Saal
+271F91521
+★ [Babyzeit (Kinder geboren 08 - 09/26)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Babyzeit-Kinder-geboren-08-0926/271F20101)
+Mo. 11.01.2027,
+9.30 Uhr
+fbs umsEck Studio eins
+271F20101
+★ [Babyzeit (Kinder geboren 04- 06/26)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Babyzeit-Kinder-geboren-04--0626/271F20111)
+Mo. 11.01.2027,
+9.30 Uhr
+fbs umsEck Studio drei
+271F20111
+★ [Baby-Musikgarten mit Kindern ab 6 Monaten](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Baby-Musikgarten-mit-Kindern-ab-6-Monaten/271F2111)
+Mo. 11.01.2027,
+9.30 Uhr
+fbs umsEck Saal
+271F2111
+★ [Eltern-Kind-Spielgruppe für Eltern mit Kindern von 1-3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Eltern-Kind-Spielgruppe-fuer-Eltern-mit-Kindern-von-1-3-Jahren/271F8051)
+Mo. 11.01.2027,
+10.00 Uhr
+★ Ökumenische Familienwerkstatt
+271F8051
+★ [Musikgarten für Eltern mit Kindern von 1,5 bis 3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Musikgarten-fuer-Eltern-mit-Kindern-von-15-bis-3-Jahren/271F2121)
+Mo. 11.01.2027,
+10.30 Uhr
+fbs umsEck Saal
+271F2121
+★ [Offener Treff für Väter mit Kindern im 1. Lebensjahr](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Offener-Treff-fuer-Vaeter-mit-Kindern-im-1-Lebensjahr/271F2001)
+Mo. 11.01.2027,
+11.15 Uhr
+fbs umsEck Studio eins
+271F2001
 
 ## Quelle: https://www.fbs-koeln.org/kurse/schwanger-baby
 ★ Schwanger Baby
@@ -374,36 +374,11 @@ Mo. 07.09.2026,
 11.15 Uhr
 fbs umsEck Studio eins
 262F2013
-★ [Babyzeit (Kinder geboren 04 - 06/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-04-0626/262F20512)
-Fr. 20.11.2026,
-9.30 Uhr
-fbs umsEck Studio eins
-262F20512
-★ [Babyzeit (Kinder geboren 07 - Mitte 08/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-07-Mitte-0826/262F20241)
-Di. 24.11.2026,
-11.15 Uhr
-fbs umsEck Studio eins
-262F20241
-★ [Babyzeit (Kinder geboren 06 - Mitte 07/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-06-Mitte-0726/262F20441)
-Do. 26.11.2026,
-11.15 Uhr
-fbs umsEck Studio eins
-262F20441
-★ [Online: Babyschlaf](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Online-Babyschlaf/262F2603)
-Sa. 05.12.2026,
-10.00 Uhr
-Online3
-262F2603
 ★ [Babyzeit (Kinder geboren 07- 08/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-07--0826/262F20471)
 Do. 10.12.2026,
 9.30 Uhr
 fbs umsEck Studio drei
 262F20471
-★ [Babyzeit (Kinder geboren Ende 03-05/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-Ende-03-0526/262F2056)
-Fr. 11.12.2026,
-9.30 Uhr
-fbs umsEck Studio drei
-262F2056
 ★ [Babyzeit (Kinder geboren 08 - 09/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-08-0926/271F20101)
 Mo. 11.01.2027,
 9.30 Uhr
@@ -454,6 +429,11 @@ Di. 12.01.2027,
 11.15 Uhr
 fbs umsEck Studio drei
 271F20205
+★ [Babyzeit (Kinder geboren 07 - Mitte 08/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-07-Mitte-0826/271F20215)
+Di. 12.01.2027,
+11.15 Uhr
+fbs umsEck Studio eins
+271F20215
 ★ [Babyzeit (Kinder geboren 03-04/2026)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-03-042026/271F20311)
 Mi. 13.01.2027,
 9.30 Uhr
@@ -484,6 +464,11 @@ Do. 14.01.2027,
 9.30 Uhr
 fbs umsEck Studio eins
 271F20401
+★ [Babyzeit (Kinder geboren 06-Mitte 07/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-06-Mitte-0726/271F20405)
+Do. 14.01.2027,
+11.15 Uhr
+fbs umsEck Studio eins
+271F20405
 ★ [Babyzeit (Kinder geboren 04-05/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-04-0526/271F20415)
 Do. 14.01.2027,
 11.15 Uhr
@@ -494,6 +479,21 @@ Do. 14.01.2027,
 14.00 Uhr
 "Wolke 14"
 271F8101
+★ [Elternstart NRW](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Elternstart-NRW/271F8102)
+Do. 14.01.2027,
+15.45 Uhr
+"Wolke 14"
+271F8102
+★ [Babyzeit (Kinder geboren 04 - 06/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-04-0626/271F20501)
+Fr. 15.01.2027,
+9.30 Uhr
+fbs umsEck Studio eins
+271F20501
+★ [Elternstart NRW (Kinder geboren 07 -08/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Elternstart-NRW-Kinder-geboren-07--0826/271F20511)
+Fr. 15.01.2027,
+9.30 Uhr
+fbs umsEck Studio drei
+271F20511
 
 ## Quelle: https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse
 ★ [Eltern Kinder Familien](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kategorie/Eltern+Kinder+Familien/457) Musik-, Tanz- und Turnkurse
@@ -646,7 +646,7 @@ Mo. 11.01.2027,
 16.30 Uhr
 EKV Bewegungsraum
 271F21604
-★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 09/25-1/26)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-0925-126/271F21605)
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 02-06/2026)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-02-062026/271F21605)
 Di. 12.01.2027,
 9.30 Uhr
 EKV Bewegungsraum
@@ -656,12 +656,12 @@ Di. 12.01.2027,
 10.30 Uhr
 EKV Bewegungsraum
 271F21606
-★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 06-10/25)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-06-1025/271F21607)
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 05-10/25)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-05-1025/271F21607)
 Di. 12.01.2027,
 15.45 Uhr
 EKV Bewegungsraum
 271F21607
-★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 02-06/25)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-02-0625/271F21608)
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 08/2025-01/2026)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-082025-012026/271F21608)
 Di. 12.01.2027,
 16.45 Uhr
 EKV Bewegungsraum
@@ -696,6 +696,11 @@ Do. 14.01.2027,
 15.15 Uhr
 EKV Bewegungsraum
 271F21613
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 10/2024 - 3/2025)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-102024-32025/271F21614)
+Do. 14.01.2027,
+16.15 Uhr
+EKV Bewegungsraum
+271F21614
 ★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 10/2025-02/2026)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-102025-022026/271F21615)
 Fr. 15.01.2027,
 9.30 Uhr
@@ -731,8 +736,3 @@ Mo. 18.01.2027,
 11.00 Uhr
 EKV Bewegungsraum
 271F21602
-★ ["Komm tanz mit mir" für Eltern mit ihren Kindern 5-7 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Komm-tanz-mit-mir-fuer-Eltern-mit-ihren-Kindern-5-7-Jahren/271F2141)
-Mo. 15.02.2027,
-15.30 Uhr
-fbs umsEck Saal
-271F2141

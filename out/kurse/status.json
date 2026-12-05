@@ -1,92 +1,92 @@
 {
- "stand": "2026-11-28T22:51",
+ "stand": "2026-12-05T22:59",
  "anfragen": 31,
  "wetter_fehler": null,
  "quellen": [
   {
    "id": "familienforum-koeln",
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
-   "abgerufen_um": "2026-11-28T22:51",
-   "letzter_erfolg": "2026-11-28T22:51",
-   "sha256": "02508a2e9b9d80073a1754e28db749522499dafd830c5cb7545f259baf0db784",
+   "abgerufen_um": "2026-12-05T22:59",
+   "letzter_erfolg": "2026-12-05T22:59",
+   "sha256": "724381e5ce3b14b19d787b8010bf85ec7b16452b1b745310880dfe99d09af420",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
      "http_status": 200,
-     "bytes": 96491,
-     "zeilen": 336,
+     "bytes": 97094,
+     "zeilen": 345,
      "termine": 0
     },
     {
      "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517",
      "http_status": 200,
-     "bytes": 97391,
-     "zeilen": 345,
+     "bytes": 94425,
+     "zeilen": 326,
      "termine": 0
     },
     {
      "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518",
      "http_status": 200,
-     "bytes": 76940,
-     "zeilen": 218,
+     "bytes": 86886,
+     "zeilen": 282,
      "termine": 0
     },
     {
      "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
      "http_status": 200,
-     "bytes": 97135,
-     "zeilen": 342,
+     "bytes": 97291,
+     "zeilen": 343,
      "termine": 0
     },
     {
      "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
      "http_status": 200,
-     "bytes": 97489,
-     "zeilen": 341,
+     "bytes": 98178,
+     "zeilen": 346,
      "termine": 0
     },
     {
      "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470",
      "http_status": 200,
-     "bytes": 86850,
-     "zeilen": 273,
+     "bytes": 91836,
+     "zeilen": 307,
      "termine": 0
     },
     {
      "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
      "http_status": 200,
-     "bytes": 93199,
-     "zeilen": 313,
+     "bytes": 92908,
+     "zeilen": 314,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 645495,
+   "bytes": 658618,
    "status": "ok",
-   "zeilen": 2168,
+   "zeilen": 2263,
    "termine": 0
   },
   {
    "id": "bildungswerk-erzdioezese-koeln",
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&katid=488",
-   "abgerufen_um": "2026-11-28T22:51",
-   "letzter_erfolg": "2026-11-28T22:51",
-   "sha256": "a1363c7c56c141e9ba0b6d445b3ab17b1c663c2060588c453c42237b60288776",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-05T22:59",
+   "letzter_erfolg": "2026-12-05T22:59",
+   "sha256": "f11b70b5ac814567c5df8dc4b0ae3f13690d8ae4707a6139372da263b3065bb6",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&katid=488",
      "http_status": 200,
-     "bytes": 95785,
+     "bytes": 95798,
      "zeilen": 364,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 95785,
+   "bytes": 95798,
    "status": "ok",
    "zeilen": 364,
    "termine": 0
@@ -94,36 +94,36 @@
   {
    "id": "fbs-koeln",
    "url": "https://www.fbs-koeln.org/kurse/eltern-kinder-familien",
-   "abgerufen_um": "2026-11-28T22:51",
-   "letzter_erfolg": "2026-11-28T22:51",
-   "sha256": "9e98284c8f18a7f1540f70057ad4c9044ffc469c47ba7f6e61f5d6e2e31fb3d1",
+   "abgerufen_um": "2026-12-05T22:59",
+   "letzter_erfolg": "2026-12-05T22:59",
+   "sha256": "df3cee030812d56fc31ee7e0b8fb31924006445818efe0a1e2a8fcf70b8fc147",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.fbs-koeln.org/kurse/eltern-kinder-familien",
      "http_status": 200,
-     "bytes": 114038,
+     "bytes": 114407,
      "zeilen": 248,
      "termine": 0
     },
     {
      "url": "https://www.fbs-koeln.org/kurse/schwanger-baby",
      "http_status": 200,
-     "bytes": 108124,
+     "bytes": 108324,
      "zeilen": 243,
      "termine": 0
     },
     {
      "url": "https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse",
      "http_status": 200,
-     "bytes": 110116,
+     "bytes": 111106,
      "zeilen": 240,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 332278,
+   "bytes": 333837,
    "status": "ok",
    "zeilen": 731,
    "termine": 0
@@ -131,66 +131,66 @@
   {
    "id": "fib-familienbildung",
    "url": "https://www.fibev.de/kurse-und-angebote/familie-und-co/erstes-lebensjahr/pekip.php",
-   "abgerufen_um": "2026-11-28T22:51",
-   "letzter_erfolg": "2026-11-28T22:51",
-   "sha256": "328aafa1943a8762df40028644bb3820eba12be85cecf731fc55f772a3c02ed9",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-05T22:59",
+   "letzter_erfolg": "2026-12-05T22:59",
+   "sha256": "4738a975a0f702c17c51b9f836ff799085b5abdef73e2d93a874e506b14ef380",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.fibev.de/kurse-und-angebote/familie-und-co/erstes-lebensjahr/pekip.php",
      "http_status": 200,
-     "bytes": 96780,
-     "zeilen": 276,
+     "bytes": 122513,
+     "zeilen": 393,
      "termine": 0
     },
     {
      "url": "https://www.fibev.de/kurse-und-angebote/familie-und-co/kinder-von-1-bis-3-jahren/musikspielmaeuse.php",
      "http_status": 200,
-     "bytes": 68716,
-     "zeilen": 152,
+     "bytes": 64430,
+     "zeilen": 126,
      "termine": 0
     },
     {
      "url": "https://www.fibev.de/kurse-und-angebote/familie-und-co/kinder-von-1-bis-3-jahren/musikzwerge.php",
      "http_status": 200,
-     "bytes": 123345,
-     "zeilen": 420,
+     "bytes": 120889,
+     "zeilen": 384,
      "termine": 0
     },
     {
      "url": "https://www.fibev.de/kurse-und-angebote/familie-und-co/kinder-von-1-bis-3-jahren/musik_riesen.php",
      "http_status": 200,
-     "bytes": 46532,
+     "bytes": 47097,
      "zeilen": 46,
      "termine": 0
     },
     {
      "url": "https://www.fibev.de/kurse-und-angebote/familie-und-co/kinder-von-1-bis-3-jahren/spiel-und-spass-fuer-junge-familien.php",
      "http_status": 200,
-     "bytes": 69263,
-     "zeilen": 154,
+     "bytes": 66048,
+     "zeilen": 135,
      "termine": 0
     },
     {
      "url": "https://www.fibev.de/kurse-und-angebote/familie-und-co/erstes-lebensjahr/babymassage.php",
      "http_status": 200,
-     "bytes": 59005,
-     "zeilen": 107,
+     "bytes": 69698,
+     "zeilen": 152,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 463641,
+   "bytes": 490675,
    "status": "ok",
-   "zeilen": 1155,
+   "zeilen": 1236,
    "termine": 0
   },
   {
    "id": "drk-familienbildungswerk",
    "url": "https://www.drk-koeln.de/fileadmin/Dokumente/fb4/FBW/Kursprogramm_Familienbildungswerk_2026.pdf",
-   "abgerufen_um": "2026-11-28T22:52",
-   "letzter_erfolg": "2026-11-28T22:52",
+   "abgerufen_um": "2026-12-05T22:59",
+   "letzter_erfolg": "2026-12-05T22:59",
    "sha256": "74a3ccccc0be74855e8e46ce56940f18a4211ca15abd3beee33cc199a0f7f845",
    "geaendert": false,
    "fehler": null,
@@ -212,7 +212,7 @@
   {
    "id": "fidelio-koeln",
    "url": "https://www.fidelio-koeln.de/kinderkurse/",
-   "abgerufen_um": "2026-11-28T22:52",
+   "abgerufen_um": "2026-12-05T22:59",
    "letzter_erfolg": null,
    "sha256": null,
    "geaendert": false,
@@ -231,12 +231,12 @@
    "bytes": 6090,
    "status": "fehler",
    "fehler_seit": "2026-11-26",
-   "fehler_tage": 3
+   "fehler_tage": 10
   },
   {
    "id": "familienbegleitung-koeln",
    "url": "https://www.familienbegleitung.com/kurse-vortr%C3%A4ge/",
-   "abgerufen_um": "2026-11-28T22:52",
+   "abgerufen_um": "2026-12-05T22:59",
    "letzter_erfolg": null,
    "sha256": null,
    "geaendert": false,
@@ -245,7 +245,7 @@
     {
      "url": "https://www.familienbegleitung.com/kurse-vortr%C3%A4ge/",
      "http_status": 403,
-     "bytes": 4548,
+     "bytes": 4549,
      "zeilen": 0,
      "termine": 0,
      "fehler": "gesperrt (HTTP 403)",
@@ -253,16 +253,16 @@
     }
    ],
    "http_status": 403,
-   "bytes": 4548,
+   "bytes": 4549,
    "status": "blocked",
    "fehler_seit": "2026-11-26",
-   "fehler_tage": 3
+   "fehler_tage": 10
   },
   {
    "id": "rheinische-musikschule",
    "url": "https://www.stadt-koeln.de/leben-in-koeln/rheinische-musikschule/unterricht-ensembles-choere",
-   "abgerufen_um": "2026-11-28T22:52",
-   "letzter_erfolg": "2026-11-28T22:52",
+   "abgerufen_um": "2026-12-05T22:59",
+   "letzter_erfolg": "2026-12-05T22:59",
    "sha256": "85700afac8a1cf83bfa13447fecfad1c5174896e0ea26d2aa213a2d98f57c494",
    "geaendert": false,
    "fehler": null,
@@ -270,13 +270,13 @@
     {
      "url": "https://www.stadt-koeln.de/leben-in-koeln/rheinische-musikschule/unterricht-ensembles-choere",
      "http_status": 200,
-     "bytes": 73966,
+     "bytes": 68040,
      "zeilen": 16,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 73966,
+   "bytes": 68040,
    "status": "ok",
    "zeilen": 16,
    "termine": 0
@@ -284,8 +284,8 @@
   {
    "id": "koelnbaeder-kurse",
    "url": "https://koelnbaeder.de/sicher-schwimmen",
-   "abgerufen_um": "2026-11-28T22:52",
-   "letzter_erfolg": "2026-11-28T22:52",
+   "abgerufen_um": "2026-12-05T22:59",
+   "letzter_erfolg": "2026-12-05T22:59",
    "sha256": "5f70d1733a8a88b0b37ea84f6354b690357ed396d608cd2d53c9b0ee5e8e9007",
    "geaendert": false,
    "fehler": null,
@@ -293,13 +293,13 @@
     {
      "url": "https://koelnbaeder.de/sicher-schwimmen",
      "http_status": 200,
-     "bytes": 298524,
+     "bytes": 298523,
      "zeilen": 30,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 298524,
+   "bytes": 298523,
    "status": "ok",
    "zeilen": 30,
    "termine": 0

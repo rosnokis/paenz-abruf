@@ -175,7 +175,7 @@ Kursnummer
 keine Online-Anmeldung
 ★ Eltern-Kind-Kurse
 12.01.2027
-★ Eltern-Kind-Kurs in Anlehnung an Emmi Pikler
+★ Eltern-Kind-Kurse in Orientierung an Emmi Pikler
 6-8 Monate
 Di. 12.01.2027 - Di. 13.07.2027
 23 Termine | 9.30 - 11.00 Uhr | 46 Unterrichtsstunden
@@ -212,7 +212,7 @@ Kursnummer
 keine Online-Anmeldung
 ★ Eltern-Kind-Kurse
 12.01.2027
-★ Eltern-Kind-Kurs in Anlehnung an Emmi Pikler
+★ Eltern-Kind-Kurse in Orientierung an Emmi Pikler
 6-8 Monate
 Di. 12.01.2027 - Di. 13.07.2027
 23 Termine | 11.15 - 12.45 Uhr | 46 Unterrichtsstunden
@@ -232,7 +232,7 @@ bei Nadine Dirscherl per Telefon
 keine Online-Anmeldung
 ★ Eltern-Kind-Kurse
 13.01.2027
-★ Eltern-Kind-Kurs in Anlehnung an Emmi Pikler
+★ Eltern-Kind-Kurse in Orientierung an Emmi Pikler
 9-11 Monate
 Mi. 13.01.2027 - Mi. 14.07.2027
 24 Termine | 9.30 - 11.00 Uhr | 48 Unterrichtsstunden
@@ -271,7 +271,7 @@ Bei Fragen wenden Sie sich gerne an die Pfarrei St. Amandus.
 keine Online-Anmeldung
 ★ Eltern-Kind-Kurse
 13.01.2027
-★ Eltern-Kind-Kurs in Anlehnung an Emmi Pikler
+★ Eltern-Kind-Kurse in Orientierung an Emmi Pikler
 9-11 Monate
 Mi. 13.01.2027 - Mi. 14.07.2027
 24 Termine | 11.15 - 12.45 Uhr | 48 Unterrichtsstunden
