@@ -6,8 +6,8 @@
 [Kontakt](https://www.buergerzentrum-chorweiler.de/index.php?id=110)
 [Barrierefreiheit](https://www.buergerzentrum-chorweiler.de/index.php?id=164)
 Veranstaltungen
-[Infos für die Abonnenten](https://www.buergerzentrum-chorweiler.de/index.php?id=156)
 [Kabarett/Musik](https://www.buergerzentrum-chorweiler.de/index.php?id=93)
+[Infos für die Abonnenten](https://www.buergerzentrum-chorweiler.de/index.php?id=156)
 ★ Kindertheater/-konzerte
 [Ausstellungen](https://www.buergerzentrum-chorweiler.de/index.php?id=90)
 [Märkte](https://www.buergerzentrum-chorweiler.de/index.php?id=89)

@@ -1,5 +1,5 @@
 URL: https://volksbuehne-rudolfplatz.de/programm/alles-wird-weiss-das-adventskonzert-mit-johannes-stankowski-2026-12-06/
-ABGERUFEN: 2026-12-04T08:44
+ABGERUFEN: 2026-12-05T02:46
 VON: tickets.yml
 
 ★ Kinder

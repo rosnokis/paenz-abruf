@@ -24,23 +24,24 @@ Wir werden gefördert von der Stadt Köln
 ★ sowie von weiteren [Förderern](https://www.k-k-t.de/mitmachen/foerderer).
 Unsere nächsten Aufführungen
 ★ Kindertheater
-★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
-Mr. Scrooge und eine Weihnachtsnacht voller Geister
-Nächste Termine
-Freitag, 04. Dezember 2026
-10:00 Uhr
-Bitte vorab reservieren
-Donnerstag, 10. Dezember 2026
-Freitag, 11. Dezember 2026
-Erwachsenentheater
-[Wortcafé](https://www.k-k-t.de/stuecke/wortcafe)
-Beim Wortcafé geht es um die Kunst und um die Menschen dahinter.
-19:00 Uhr
 [(Ein) Winternachtstraum](https://www.k-k-t.de/stuecke/winternachtstraum)
 Undine und Paul finden den verlorenen König
+Nächste Termine
 Samstag, 05. Dezember 2026
 16:00 Uhr
 Sonntag, 06. Dezember 2026
 15:00 Uhr
 Montag, 07. Dezember 2026
+10:00 Uhr
 Fällt leider aus, nächste Vorstellung am 8.12., 10 Uhr
+★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
+Mr. Scrooge und eine Weihnachtsnacht voller Geister
+Donnerstag, 10. Dezember 2026
+Bitte vorab reservieren
+Freitag, 11. Dezember 2026
+Mittwoch, 16. Dezember 2026
+Erwachsenentheater
+[Alina Manoukian - Na Mi Naz Ouni](https://www.k-k-t.de/stuecke/na-mi-naz-ouni)
+Alina Manoukian - Na Mi Naz Ouni - Mit dem Tonbandgerät nach Armenien
+20:00 Uhr
+Gesprächskonzert

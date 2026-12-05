@@ -170,6 +170,19 @@ Clown Marco - Zauberei & Clownerie 🎄☃️
 Eine Show der Freudentränen & Wunder✨
 ★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/clown-marco-zauberei-und-clownerie-fuer-kinder-und-familien-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
+[Dec 14 to Dec 15](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
+[Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
+[KARAOKE](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
+Mon, Dec 14, 2026
+Tue, Dec 15, 2026
+1:00 AM
+01:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261214T180000Z/20261215T000000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/14/karaoke?format=ical)
+MONTAG / 14.12.26 / 19:00
+KARAOKE
+BRING YOUR FAVOURITE SONGS & FRIENDS!
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
 [Dec 16 to Dec 17](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
 [Konzert](https://www.bumannundsohn.de/programm?category=Konzert), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [TIEL & FRIENDS](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
@@ -252,17 +265,12 @@ DIENSTAG / 22.12.26 / 18:30 - 22:00
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-10)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
 [Dec 23 to Dec 24](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
-[Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 Wed, Dec 23, 2026
 Thu, Dec 24, 2026
-1:00 AM
-01:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261223T180000Z/20261224T000000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/23/karaoke?format=ical)
 MITTWOCH / 23.12.26 / 19:00
-KARAOKE
-BRING YOUR FAVOURITE SONGS & FRIENDS!
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 [Dec 25 to Dec 26](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
 [PARTY // TOO HOT](https://www.bumannundsohn.de/programm/2026/12/25/toohot)

@@ -6,23 +6,12 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [Frühstückstreff für Schwangere und frisch gebackene Eltern](https://www.kaenguru-online.de/kalender/fuer-minis/fruehstueckstreff-fuer-schwangere-und-frisch-gebackene-eltern/2026-12-04)
-★ Kostenfreier Austausch für Schwangere und frisch gebackene Eltern
-04.12.2026
-10:00 - 11:30 Uhr
-Jugendzentrum klecks Hennef
-Hennef
-★ [PhilharmonieVeedel Baby „Funkelzeit"](https://www.kaenguru-online.de/kalender/fuer-minis/philharmonieveedel-baby-funkelzeit-4/2026-12-04)
-Hier erleben die allerkleinsten Besucher:innen von 0 bis 2 Jahren ihr erstes Konzert
-14:00 Uhr
-11:00 Uhr
-Bürgerzentrum Nippes/Altenberger Hof
-Köln
 ★ [„Die kleine Eidechse"](https://www.kaenguru-online.de/kalender/fuer-minis/die-kleine-eidechse/2026-12-05)
 Auf einer griechischen Insel verirrt sich eine kleine Eidechse in einen Transporter
 05.12.2026
 10:00 Uhr
 Horizont Theater
+Köln
 ★ [Ich werde Vater – bloß kein Stress](https://www.kaenguru-online.de/kalender/fuer-minis/ich-werde-vater-bloss-kein-stress-4/2026-12-05)
 Geburtsvorbereitung für werdende Väter
 10:00 - 14:00 Uhr
@@ -30,6 +19,7 @@ AOK Rheinland/Hamburg
 ★ [„Paw Patrol“](https://www.kaenguru-online.de/kalender/fuer-minis/paw-patrol/2026-12-05)
 ★ Puppenspiel für Kinder ab 2 Jahren – Die Helfer auf vier Pfoten kommen auf die Bühne
 15:00 Uhr
+11:00 Uhr
 Tante Astrid e.V.
 ★ [Nikolaus Spezial „Kleiner Drache, wünsch dir was"](https://www.kaenguru-online.de/kalender/fuer-minis/nikolaus-spezial-kleiner-drache-wuensch-dir-was/2026-12-05)
 ★ Lustiges Abenteuer für Theaterstarter ab 3 Jahren und ihre Eltern
@@ -46,7 +36,9 @@ Bonn
 ★ [Babys in Bewegung](https://www.kaenguru-online.de/kalender/fuer-minis/babys-in-bewegung/2026-12-07)
 ★ Kostenfreies Angebot mit der Familienhebamme der Stadt Hennef
 07.12.2026
+10:00 - 11:30 Uhr
 ★ Familienzentrum Waldwichtel Hennef-Lichtenberg
+Hennef
 ★ [„Kleiner Drache, wünsch dir was"](https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-08)
 08.12.2026
 10:30 Uhr
@@ -71,6 +63,7 @@ Leverkusen
 09:30 Uhr
 Bürgerhaus Kalk
 ★ [Frühstückstreff für Schwangere und frisch gebackene Eltern](https://www.kaenguru-online.de/kalender/fuer-minis/fruehstueckstreff-fuer-schwangere-und-frisch-gebackene-eltern-1/2026-12-11)
+★ Kostenfreier Austausch für Schwangere und frisch gebackene Eltern
 11.12.2026
 Generationenhaus Hennef
 ★ [„BlubberBlasen SeifenZauber"](https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-12-12)
@@ -78,9 +71,17 @@ Generationenhaus Hennef
 12.12.2026
 ★ [„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel"](https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-1/2026-12-12)
 ★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
+14:00 Uhr
 16:00 Uhr
 Haus der Springmaus
 ★ [„Kleiner Drache, wünsch dir was"](https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-12)
 ★ [„Das kleine Zottel Mottel feiert Weihnachten"](https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-12)
 ★ Ein Stück zum Mitfiebern und Mitsingen für Kinder ab 3 Jahren
 KKT Kölner Künstler:innen Theater
+★ [„Die Kuh Swantje"](https://www.kaenguru-online.de/kalender/fuer-minis/die-kuh-swantje/2026-12-13)
+★ Das Ensemble Nicopoulos zeigt ein Krabbeltheater für Kinder ab 2 Jahren
+13.12.2026
+★ [Kunstzwerge](https://www.kaenguru-online.de/kalender/fuer-minis/kunstzwerge/2026-12-13)
+★ Kunstworkshop für Kinder von 1 bis 2 Jahren
+10:30 - 11:30 Uhr
+Bundeskunsthalle Bonn

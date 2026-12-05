@@ -268,6 +268,7 @@ Sa., 17:00
 [JSO meets GO](https://www.guerzenich-orchester.de/de/event-detail/jso-meets-go)
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26345&language=de)
 Sa., 18:00
+Event-Kategorien,
 Singen mit Klasse!
 [ELLEN oder ES WIRD GUT](https://www.guerzenich-orchester.de/de/event-detail/ellen-oder-es-wird-gut)
 ★ Für Familien mit Kindern ab 6 Jahren

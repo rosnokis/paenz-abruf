@@ -1,28 +1,82 @@
 [
  {
-  "name": "Doggy Day",
-  "location": {
-   "name": "Mettmann"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/museum/doggy-day/2026-12-04",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Einmal Nordpol und zurück",
+  "name": "Adventsfahrten mit der Kölner Seilbahn",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/einmal-nordpol-und-zurueck/2026-12-04",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/adventsfahrten-mit-der-koelner-seilbahn/2026-12-05",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Frühstückstreff für Schwangere und frisch gebackene Eltern",
+  "name": "Der Super Weihnachts Markt",
   "location": {
-   "name": "Hennef"
+   "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/fruehstueckstreff-fuer-schwangere-und-frisch-gebackene-eltern/2026-12-04",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/der-super-weihnachts-markt-1/2026-12-05",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Die große Schoko-Schule",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/museum/die-grosse-schoko-schule/2026-12-05",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Die kleine Schoko-Schule",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/museum/die-kleine-schoko-schule-1/2026-12-05",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Fest verknüpft",
+  "location": {
+   "name": "Mechernich-Kommern"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/museum/fest-verknuepft/2026-12-05",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Figuren-Werkstatt",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/museum/figuren-werkstatt/2026-12-05",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Ich werde Vater – bloß kein Stress",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/ich-werde-vater-bloss-kein-stress-4/2026-12-05",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Kerzen-Workshop",
+  "location": {
+   "name": "Frechen"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/kerzen-workshop/2026-12-05",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Mitmach-Rallye für Familien",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-05",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -31,25 +85,43 @@
   "location": {
    "name": "Siegburg"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-04",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-05",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "PhilharmonieVeedel Baby „Funkelzeit\"",
+  "name": "Reitevent für Anfänger",
   "location": {
-   "name": "Köln"
+   "name": "Much"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/philharmonieveedel-baby-funkelzeit-4/2026-12-04",
-  "kinder": true,
+  "url": "https://www.kaenguru-online.de/kalender/sport/reitevent-f%C3%BCr-anf%C3%A4nger/2026-12-05",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Weihnachtsmarkt",
+  "name": "Romantischer Weihnachtsmarkt",
   "location": {
-   "name": "Düsseldorf"
+   "name": "Rösrath"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-2/2026-12-04",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/romantischer-weihnachtsmarkt-2/2026-12-05",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Tag der offenen Tür",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/49-tag-der-offenen-tuer/2026-12-05",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Tonies-Tauschbörse",
+  "location": {
+   "name": "Dortmund"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/museum/tonies-tauschboerse/2026-12-05",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -58,124 +130,52 @@
   "location": {
    "name": "Wuppertal"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-auf-schloss-luentenbeck/2026-12-04",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-auf-schloss-luentenbeck/2026-12-05",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Weihnachtsmarkt im Heidekönig",
-  "location": {
-   "name": "Troisdorf"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-im-heidekoenig/2026-12-04",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Asterix und das Reich der Nubier“",
+  "name": "Wortwechsel Kalk",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/asterix-und-das-reich-der-nubier-2/2026-12-04",
+  "url": "https://www.kaenguru-online.de/kalender/literatur/wortwechsel-kalk/2026-12-05",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Der satanarchäolügenialkohöllische Wunschpunsch“",
+  "name": "neander*Sternchen - Der aktuelle Sternenhimmel für Kinder",
   "location": {
-   "name": "Bonn"
+   "name": "Erkrath"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/der-satanarchaeoluegenialkohoellische-wunschpunsch/2026-12-04",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Der zerbrochne Krug\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/der-zerbrochne-krug/2026-12-04",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Ein Weihnachtsmärchen\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/ein-weihnachtsmaerchen/2026-12-04",
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/neandersternchen-der-aktuelle-sternenhimmel-fuer-kinder/2026-12-05",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Emil und die Detektive\"",
+  "name": "„Das NEINhorn\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/2-emil-und-die-detektive/2026-12-04",
+  "url": "https://www.kaenguru-online.de/kalender/literatur/das-neinhorn-6/2026-12-05",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Festtagsspaß mit Peppa\"",
+  "name": "„Die kleine Eidechse\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/festtagsspass-mit-peppa-1/2026-12-04",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-kleine-eidechse/2026-12-05",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Marla, die Maifliege\"",
+  "name": "„Paw Patrol“",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-04",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Percy Jackson - The Lightning Thief\"",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/percy-jackson-the-lightning-thief/2026-12-04",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Shaun das Schaf - Spuk im Kürbisfeld“",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/kino/shaun-das-schaf-spuk-im-kuerbisfeld-5/2026-12-04",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Shaun das Schaf - Spuk im Kürbisfeld“",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/kino/shaun-das-schaf-spuk-im-kuerbisfeld-6/2026-12-04",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Splash\"",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/splash/2026-12-04",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Wie verhext“",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext-3/2026-12-04",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/paw-patrol/2026-12-05",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  }

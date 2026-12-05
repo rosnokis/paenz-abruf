@@ -42,7 +42,6 @@ Führung
 Gespräch
 Kurator*innenführung
 Kurs
-Kurzvortrag
 Lesung
 ★ Mitmachen
 ★ Mitmachführung

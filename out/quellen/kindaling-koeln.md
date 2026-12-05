@@ -2,18 +2,16 @@
 
 ## Quelle: https://www.kindaling.de/koeln
 WAS IST LOS IN KÖLN?
-Freitag, 04. Dezember
-★ [17:30 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
 Samstag, 05. Dezember
 [8:00 Kölner Gebraucht-Fahrradmarkt Köln Innenstadt](https://www.kindaling.de/flohmaerkte/koelner-gebraucht-fahrradmarkt/koeln-innenstadt)
 ★ [11:00 Großer Familientag: Weihnachts-Kreativwerkstatt & Nikolaus Köln Ehrenfeld](https://www.kindaling.de/sonstige-veranstaltungen/grosser-familientag-weihnachts-kreativwerkstatt-nikolaus/koeln-ehrenfeld)
-★ [11:00 Paw Patrol Köln Ehrenfeld](https://www.kindaling.de/kindertheater-shows/paw-patrol-tante-astrid-e-v/koeln-ehrenfeld)
 ★ [12:00 Kinderworkshop - Surrealistische Hut-Welten Köln Innenstadt](https://www.kindaling.de/kreatives/kinderworkshop-surrealistische-hut-welten/koeln-innenstadt)
-[ALLE VERANSTALTUNGEN](https://www.kindaling.de/veranstaltungen/koeln)
 [13:00 Regelmäßige Naturerlebnisse Köln Sülz](https://www.kindaling.de/natur/regelmaessige-naturerlebnisse/koeln-suelz)
 [14:30 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-e9ce5941-3c95-4059-bbf0-cba60c91455e/koeln-innenstadt)
+[ALLE VERANSTALTUNGEN](https://www.kindaling.de/veranstaltungen/koeln)
 ★ [15:00 Lars - der kleine Eisbär Solingen](https://www.kindaling.de/kindertheater-shows/lars-der-kleine-eisbaer/solingen)
 ★ [15:00 Offene Kinderwerkstatt Brühl](https://www.kindaling.de/kreatives/offene-kinderwerkstatt/bruehl)
+★ [17:30 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
 ★ [18:00 KINDER-DISCO mit dem Nikolaus Troisdorf](https://www.kindaling.de/sonstige-veranstaltungen/kinder-disco-mit-dem-nikolaus-sprung-raum-koeln-bonn/troisdorf)
 Sonntag, 06. Dezember
 ★ [11:00 Der große Kinderflohmarkt in Köln Köln Ehrenfeld](https://www.kindaling.de/flohmaerkte/der-grosse-kinderflohmarkt-in-koeln/koeln-ehrenfeld)
@@ -33,6 +31,7 @@ Donnerstag, 10. Dezember
 ★ [16:30 Der kleine Drache Kokosnuss feiert Weihnachten Köln Lindenthal](https://www.kindaling.de/kindertheater-shows/der-kleine-drache-kokosnuss-feiert-weihnachten-brunosaal/koeln-lindenthal)
 Freitag, 11. Dezember
 ★ [15:30 Der kleine Drache Kokosnuss feiert Weihnachten Köln Lindenthal](https://www.kindaling.de/kindertheater-shows/der-kleine-drache-kokosnuss-feiert-weihnachten-brunosaal/koeln-lindenthal)
+Samstag, 12. Dezember
 [Die Schlittschuhzeit ist da - die schönsten Eisbahnen auf einen Blick](https://www.kindaling.de/magazin/eislaufen-koeln-die-tollsten-eisbahnen-in-deiner-naehe)
 BELIEBTE KURSE & FERIENCAMPS
 [Jetzt buchen](https://www.kindaling.de/naturcamps/englisches-reitcamp-wiehl/wiehl)

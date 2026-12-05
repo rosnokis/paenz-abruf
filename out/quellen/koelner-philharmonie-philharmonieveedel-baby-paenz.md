@@ -67,25 +67,17 @@ Bürgerzentrum Engelshof e. V.
 
 ## Quelle: https://www.koelner-philharmonie.de/en/events?tags=26
 Concerts
-Fri
-04.12.2026
-11:00
-[0-2 years](https://www.koelner-philharmonie.de/en/events?tags=46)
-[Family](https://www.koelner-philharmonie.de/en/events?tags=26)
-[Im Veedel](https://www.koelner-philharmonie.de/en/events?tags=29)
-Bürgerzentrum Nippes – Altenberger Hof
-★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9534)
-»Funkelzeit«
-14:00
-★ [PhilharmonieVeedel Baby](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9535)
 Sun
 13.12.2026
 3. Advent
+11:00
 [6-10 years](https://www.koelner-philharmonie.de/en/events?tags=58)
 [Christmas](https://www.koelner-philharmonie.de/en/events?tags=52)
+[Family](https://www.koelner-philharmonie.de/en/events?tags=26)
 [The Secret of the Christmas Elves – Family concert](https://www.koelner-philharmonie.de/en/events/the-secret-of-the-christmas-elves-family-concert/9372)
 Gürzenich-Orchester Köln
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=260&event=26343&language=en)
+14:00
 [#comecloser](https://www.koelner-philharmonie.de/en/events?tags=38)
 [The Secret of the Christmas Elves – Family concert](https://www.koelner-philharmonie.de/en/events/the-secret-of-the-christmas-elves-family-concert/9432)
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=260&event=26350&language=en)
@@ -106,12 +98,22 @@ The original film with live orchestra
 11.02.2027
 10:30
 [2-6 years](https://www.koelner-philharmonie.de/en/events?tags=45)
+[Im Veedel](https://www.koelner-philharmonie.de/en/events?tags=29)
 Bürgerzentrum Chorweiler
 ★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9536)
 »So bin ich«
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8140&language=en)
+Fri
 12.02.2027
+Bürgerzentrum Nippes – Altenberger Hof
 ★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9537)
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8141&language=en)
 16:00
 ★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9538)
+Sat
+13.02.2027
+Bürgerhaus Kalk
+★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9539)
+14.02.2027
+COMEDIA Theater
+★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9540)

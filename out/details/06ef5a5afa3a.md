@@ -1,5 +1,5 @@
 URL: https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623
-ABGERUFEN: 2026-12-04T08:44
+ABGERUFEN: 2026-12-05T02:46
 VON: tickets.yml
 
 Der König verschenkt was
@@ -96,7 +96,7 @@ Fri, 11.12.2026, 11:30
 Monday, 14 December 2026
 Mon
 14
-[buy ticket Der König verschenkt was December 14, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2234)
+sold out
 Mon, 14.12.2026, 11:30
 Tuesday, 15 December 2026
 Tue
@@ -111,7 +111,6 @@ Thursday, 17 December 2026
 Thu, 17.12.2026, 11:30
 Friday, 18 December 2026
 18
-sold out
 Fri, 18.12.2026, 11:30
 Saturday, 19 December 2026
 Sat

@@ -13,15 +13,6 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/das-konzert-mit-dem-elefanten-1/2026-12-04",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "Das Konzert mit dem Elefanten",
-  "location": {
-   "name": "Köln"
-  },
   "url": "https://www.kaenguru-online.de/kalender/musik/das-konzert-mit-dem-elefanten-1/2026-12-05",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
@@ -68,6 +59,15 @@
    "name": "Frechen"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern-2/2026-12-11",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "„Das Schäfchen und der Stern\"",
+  "location": {
+   "name": "Bergheim"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern/2026-12-16",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
@@ -135,6 +135,15 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
+  "name": "„Der Nussknacker\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/der-nussknacker-1/2026-12-16",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
   "name": "„Die chinesische Nachtigall\"",
   "location": {
    "name": "Hürth"
@@ -149,15 +158,6 @@
    "name": "Hürth"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/die-chinesische-nachtigall-3/2026-12-06",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Marla, die Maifliege\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/marla-die-maifliege/2026-12-04",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },

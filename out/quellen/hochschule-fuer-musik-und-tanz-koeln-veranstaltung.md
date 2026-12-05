@@ -2,23 +2,12 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Arte Mandoline - Konzert - Fällt leider aus.](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/04-12-2026-arte-mandoline-konzert/)
-04.12.2026
-19:30
-Uhr
-Konzertsaal Wuppertal
-Wuppertal
-Arte Mandoline - Konzert
-Fällt leider aus.
-[Klassenabend Gratowski](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/04-12-2026-klassenabend-gratkowski/)
-20:00
-JAKI – Klub im Stadtgarten Köln
-Köln
-Klassenabend Gratowski
 [Winterfest](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/05-12-2026-neue-raeume-fuer-musik-und-tanz/)
 05.12.2026
 14:00
+Uhr
 Konzertsaal Neubau
+Köln
 Winterfest
 [Winterfest](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2026-winterfest/)
 06.12.2026
@@ -36,6 +25,7 @@ Gesangsabend
 Orchesterprobensaal (R. 410)
 Flötenabend
 [Combo-Doppelkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2026-combo-doppelkonzert/)
+20:00
 King Georg
 Combo-Doppelkonzert
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-lunchtime-konzerte-in-st-kunibert/)
@@ -46,6 +36,7 @@ Lunchtime-Konzerte in St. Kunibert
 [Kammer­musik­abend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-kammermusikabend/)
 Kammer­musik­abend
 [Klassenabend Historische Violine und Viola](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-klassenabend-historische-violine-und-viola/)
+19:30
 Kammermusiksaal
 Klassenabend Historische Violine und Viola
 [Klassenabend der Posaunenklasse](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-klassenabend-der-posaunenklasse/)
@@ -83,6 +74,8 @@ Bodies / Between / Beyond
 Violinabend
 [Die Zauberflöte - W. A. Mozart](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-12-2026-die-zauberfloete-w-a-mozart/)
 [Klangwelten](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-05-2026-carte-de-tendre-1/)
+Konzertsaal Wuppertal
+Wuppertal
 Klangwelten
 [Violinenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-violinenabend/)
 Violinenabend
@@ -135,6 +128,7 @@ Offenes Weihnachtssingen mit dem Vorchor
 Gitarrenabend
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/23-01-2024-klavierabend-4-1-2-1-2-1/)
 [Björk Revisited](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-bjoerk-revisited/)
+JAKI – Klub im Stadtgarten Köln
 Björk Revisited
 [High-D Big Band Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-big-band-konzert/)
 17.12.2026

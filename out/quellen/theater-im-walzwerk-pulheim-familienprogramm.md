@@ -30,3 +30,9 @@ Jan.
 [Ein Koffer voll Dornröschen](https://www.eventbrite.de/e/ein-koffer-voll-dornroschen-tickets-2003790796212)
 ★ Ein alter Koffer öffnet sich – und mit ihm eine kleine Welt aus Märchen und Theater. Gespielt vom Seifenblasen…
 [Tickets](https://www.eventbrite.de/e/ein-koffer-voll-dornroschen-tickets-2003790796212)
+Oktober 2027
+Okt.
+03
+[Zauberlehrstunde auf Hogwarts](https://www.eventbrite.de/e/zauberlehrstunde-auf-hogwarts-tickets-2005995618896)
+★ Interaktive Kinderzaubershow auf Hogwarts: Kleine Zauberlehrlinge erleben mit dem Zauberlehrer magische Abenteuer.Bei…
+[Tickets](https://www.eventbrite.de/e/zauberlehrstunde-auf-hogwarts-tickets-2005995618896)
