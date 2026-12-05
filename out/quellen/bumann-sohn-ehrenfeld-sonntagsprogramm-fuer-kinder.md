@@ -1,23 +1,6 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 4 to Dec 5](https://www.bumannundsohn.de/programm/2026/12/04/crush)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[PARTY // CRUSH](https://www.bumannundsohn.de/programm/2026/12/04/crush)
-Fri, Dec 4, 2026
-10:00 PM
-22:00
-Sat, Dec 5, 2026
-5:00 AM
-05:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20CRUSH&dates=20261204T210000Z/20261205T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/04/crush?format=ical)
-FREITAG / 04.12.26 / 22:00 - 05:00
-CRUSH
-DJ: da.mian
-MUSIC: HIPHOP x RnB x CLASSICS
-FREE ENTRY
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/04/crush)
 [Dec 5 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [GIRLHOOD - XMAS TOUR](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
@@ -47,13 +30,20 @@ LIVE auf dem Ehrenfelder Weihnachtsmarkt
 Eintritt ist frei
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
 [Dec 5 to Dec 6](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // BOOGIE NIGHTS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
+Sat, Dec 5, 2026
+10:00 PM
+22:00
 Sun, Dec 6, 2026
+5:00 AM
+05:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BOOGIE%20NIGHTS&dates=20261205T210000Z/20261206T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights?format=ical)
 SAMSTAG / 05.12.26 / 22:00 - 05:00
 Boogie Nights
 MUSIC: HOUSE
+FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
 ★ [Dec 6 2:30 PM 14:30](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
 ★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
@@ -314,6 +304,16 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 4 to Dec 5](https://www.bumannundsohn.de/programm/2026/12/04/crush)
+[PARTY // CRUSH](https://www.bumannundsohn.de/programm/2026/12/04/crush)
+Fri, Dec 4, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20CRUSH&dates=20261204T210000Z/20261205T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/04/crush?format=ical)
+FREITAG / 04.12.26 / 22:00 - 05:00
+CRUSH
+DJ: da.mian
+MUSIC: HIPHOP x RnB x CLASSICS
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/04/crush)
 [Dec 3 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
 Thursday, December 3, 2026
@@ -592,14 +592,3 @@ TICKET VVK STARTET AM
 FREITAG, DEN 11.09.26, UM 11:11 UHR
 [TICKETS](https://t.rausgegangen.de/tickets/elfter-elfter-im-bumann-sohn-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/11/eflterelfterbumannundsohn)
-[Nov 9 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/11/09/bureaudechange)
-[Concert: BUREAU DE CHANGE](https://www.bumannundsohn.de/programm/2026/11/09/bureaudechange)
-Monday, November 9, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20BUREAU%20DE%20CHANGE&dates=20261109T180000Z/20261109T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/09/bureaudechange?format=ical)
-MONTAG / 09.11.26 / 19:00 - 22:00
-BUREAU DE CHANGE (Baths UK, Alcopop!)
-w/ MAD KITTEN (Strasbourg FR)
-[GOOD TIX](https://www.getgoodtix.com/event/bureau-de-change)
-[TICKET i/O](https://popanz.ticket.io/FNvNuGSL/)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/09/bureaudechange)

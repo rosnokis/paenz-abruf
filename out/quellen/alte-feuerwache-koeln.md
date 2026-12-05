@@ -5,19 +5,12 @@ Dezember 2026
 DI
 MI
 DO
-25
 FR
+25
 26
 SA
 28
 MO
-FR 04.12.
-[Kultur Carte Blanche Cologne 20:00 · Halle](https://altefeuerwachekoeln.de/programm/carte-blanche-cologne/)
-[FR 04.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-62/)
-[FR 04.12. Psychologische Beratung 09:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/psychologische-beratung-10/)
-[FR 04.12. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-14/)
-[FR 04.12. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-21/)
-[FR 04.12. Write & Sing Your Song 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/write-sing-your-song-7/)
 SA 05.12.
 [Frauen, TINAQ+ und Queers, Kreatives Mosaik-Kurs 10:00 · Mosaik-Werkstatt | Steigeturm](https://altefeuerwachekoeln.de/programm/mosaik-kurs/)
 [Kultur Carte Blanche Cologne 19:00 · Halle](https://altefeuerwachekoeln.de/programm/carte-blanche-cologne-2/)

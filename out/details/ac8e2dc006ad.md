@@ -1,5 +1,5 @@
 URL: https://in-gl.de/events/nikolaus-turnen-und-parkour/
-ABGERUFEN: 2026-12-05T02:46
+ABGERUFEN: 2026-12-05T06:52
 VON: tickets.yml
 
 TS 79 Langemarckweg 24, Bergisch Gladbach
