@@ -1,43 +1,5 @@
 [
  {
-  "name": "Was für ein Chaos",
-  "startDate": "2026-12-05T14:00:00+01:00",
-  "endDate": "2026-12-05T16:00:00+01:00",
-  "location": {
-   "name": "Comedia Theater (Grüner Saal)",
-   "address": "Vondelstraße 4–8, 50677 Köln"
-  },
-  "offers": [
-   {
-    "price": "5.00",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/was-fuer-ein-chaos/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.comedia-koeln.de/"
- },
- {
-  "name": "Berni Wagner: Monster",
-  "startDate": "2026-12-05T20:30:00+01:00",
-  "endDate": "2026-12-05T22:30:00+01:00",
-  "location": {
-   "name": "Comedia Theater (Grüner Saal)",
-   "address": "Vondelstraße 4–8, 50677 Köln"
-  },
-  "offers": [
-   {
-    "price": "17.00",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://comedia-koeln.de/programm/unsere-gaeste/berni-wagner-monster/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.comedia-koeln.de/"
- },
- {
   "name": "Tino Bomelino: Alles wird super gut",
   "startDate": "2026-12-06T19:00:00+01:00",
   "endDate": "2026-12-06T21:00:00+01:00",
@@ -212,6 +174,82 @@
   "name": "Der Zauber von Oz",
   "startDate": "2026-12-10T11:00:00+01:00",
   "endDate": "2026-12-10T13:00:00+01:00",
+  "location": {
+   "name": "Comedia Theater (Roter Saal)",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "5.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Titanic",
+  "startDate": "2026-12-10T20:00:00+01:00",
+  "endDate": "2026-12-10T21:05:00+01:00",
+  "location": {
+   "name": "Halle",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "5.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/titanic/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Der Zauber von Oz",
+  "startDate": "2026-12-11T09:00:00+01:00",
+  "endDate": "2026-12-11T11:00:00+01:00",
+  "location": {
+   "name": "Comedia Theater (Roter Saal)",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "5.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "33 Frauen",
+  "startDate": "2026-12-11T10:00:00+01:00",
+  "endDate": "2026-12-11T11:15:00+01:00",
+  "location": {
+   "name": "Comedia Theater (Roter Saal)",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "5.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/33-frauen/",
+  "eventStatus": "EventCancelled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Der Zauber von Oz",
+  "startDate": "2026-12-11T11:00:00+01:00",
+  "endDate": "2026-12-11T13:00:00+01:00",
   "location": {
    "name": "Comedia Theater (Roter Saal)",
    "address": "Vondelstraße 4–8, 50677 Köln"

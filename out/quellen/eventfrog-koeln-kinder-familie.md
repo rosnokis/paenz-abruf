@@ -2,12 +2,9 @@
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-★ [Eventgruppe bis Dez 5 Puppenspiel „Paw Patrol“ 2 Events Tante Astrid, Köln (DE)](https://eventfrog.de/de/p/gruppen/puppenspiel-paw-patrol-7404487302666273576.html)
-★ [Eventgruppe bis Dez 23 „Peppa feiert Weihnachten“ – Tanztheater Clowneske ab 3 Jahr 16 Events Alte Wursterei, Köln (DE)](https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html)
-★ [Dez 5 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Samstag, 05. Dezember, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-koeln-7532017260979817828.html)
-★ [Eventgruppe Dez - Dez 5 - 5 Warten auf das Christkind Kindertheater Zauberflöckchen 2 Events Spielewerkstatt Luftschiff, Köln (DE)](https://eventfrog.de/de/p/gruppen/warten-auf-das-christkind-kindertheater-zauberfloeckchen-7512525927928058105.html)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 287 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 286 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
 ★ [Dez 6 Mut, Resilienz & Stärke: Der Zukunfthelden-Workshop für Kids Sonntag, 06. Dezember, 10:00 Unsere Zukunftshelden Workshops, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/kurs/mut-resilienz-staerke-der-zukunfthelden-workshop-fuer-kids-koeln-7505297765498416120.html)
+★ [Eventgruppe bis Dez 23 „Peppa feiert Weihnachten“ – Tanztheater Clowneske ab 3 Jahr 14 Events Alte Wursterei, Köln (DE)](https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html)
 ★ [Dez 6 Advent-Mittelalter-Krimi: Das magische Schwert des Ritters Sonntag, 06. Dezember, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/advent-mittelalter-krimi-das-magische-schwert-des-ritters-koeln-7532015987987642680.html)
 ★ [Eventgruppe bis Okt 14 Workshop: Offener Kreativraum für Kinder ab 1 Jahr 45 Events Tante Astrid, Köln (DE)](https://eventfrog.de/de/p/gruppen/offener-kreativraum-7517243338380019529.html)
 ★ [Ausverkauft Dez 12 Tages-Workshop Luftakrobatik in der Zirkusfabrik Samstag, 12. Dezember, 10:00 Zirkusfabrik Köln Dellbrück, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/konzert/tages-workshop-luftakrobatik-in-der-zirkusfabrik-koeln-7530641525270681263.html)
@@ -43,33 +40,25 @@ Erfasse deinen Event mit wenigen Klicks hier und profitiere von zusätzlichen Ve
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/heute.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 287 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
-★ [Eventgruppe bis Dez 5 Puppenspiel „Paw Patrol“ 2 Events Tante Astrid, Köln (DE)](https://eventfrog.de/de/p/gruppen/puppenspiel-paw-patrol-7404487302666273576.html)
-★ [Eventgruppe bis Dez 23 „Peppa feiert Weihnachten“ – Tanztheater Clowneske ab 3 Jahr 16 Events Alte Wursterei, Köln (DE)](https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html)
-★ [Dez 5 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Samstag, 05. Dezember, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-koeln-7532017260979817828.html)
-★ [Eventgruppe Dez - Dez 5 - 5 Warten auf das Christkind Kindertheater Zauberflöckchen 2 Events Spielewerkstatt Luftschiff, Köln (DE)](https://eventfrog.de/de/p/gruppen/warten-auf-das-christkind-kindertheater-zauberfloeckchen-7512525927928058105.html)
+★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 286 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+★ [Dez 6 Mut, Resilienz & Stärke: Der Zukunfthelden-Workshop für Kids Sonntag, 06. Dezember, 10:00 Unsere Zukunftshelden Workshops, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/kurs/mut-resilienz-staerke-der-zukunfthelden-workshop-fuer-kids-koeln-7505297765498416120.html)
+★ [Eventgruppe bis Dez 23 „Peppa feiert Weihnachten“ – Tanztheater Clowneske ab 3 Jahr 14 Events Alte Wursterei, Köln (DE)](https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html)
+★ [Dez 6 Advent-Mittelalter-Krimi: Das magische Schwert des Ritters Sonntag, 06. Dezember, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/advent-mittelalter-krimi-das-magische-schwert-des-ritters-koeln-7532015987987642680.html)
 Fehlt dein Event?
 Erfasse deinen Event mit wenigen Klicks hier und profitiere von zusätzlichen Vermarktungsmöglichkeiten.
 [Event eintragen](https://eventfrog.de/de/cockpitv3/create-event-step1)
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/morgen.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 287 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
-★ [Dez 6 Mut, Resilienz & Stärke: Der Zukunfthelden-Workshop für Kids Sonntag, 06. Dezember, 10:00 Unsere Zukunftshelden Workshops, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/kurs/mut-resilienz-staerke-der-zukunfthelden-workshop-fuer-kids-koeln-7505297765498416120.html)
-★ [Eventgruppe bis Dez 23 „Peppa feiert Weihnachten“ – Tanztheater Clowneske ab 3 Jahr 16 Events Alte Wursterei, Köln (DE)](https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html)
-★ [Dez 6 Advent-Mittelalter-Krimi: Das magische Schwert des Ritters Sonntag, 06. Dezember, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/advent-mittelalter-krimi-das-magische-schwert-des-ritters-koeln-7532015987987642680.html)
+★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 286 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
 Fehlt dein Event?
 Erfasse deinen Event mit wenigen Klicks hier und profitiere von zusätzlichen Vermarktungsmöglichkeiten.
 [Event eintragen](https://eventfrog.de/de/cockpitv3/create-event-step1)
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/wochenende.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-★ [Eventgruppe bis Dez 5 Puppenspiel „Paw Patrol“ 2 Events Tante Astrid, Köln (DE)](https://eventfrog.de/de/p/gruppen/puppenspiel-paw-patrol-7404487302666273576.html)
-★ [Eventgruppe bis Dez 23 „Peppa feiert Weihnachten“ – Tanztheater Clowneske ab 3 Jahr 16 Events Alte Wursterei, Köln (DE)](https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html)
-★ [Dez 5 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Samstag, 05. Dezember, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-koeln-7532017260979817828.html)
-★ [Eventgruppe Dez - Dez 5 - 5 Warten auf das Christkind Kindertheater Zauberflöckchen 2 Events Spielewerkstatt Luftschiff, Köln (DE)](https://eventfrog.de/de/p/gruppen/warten-auf-das-christkind-kindertheater-zauberfloeckchen-7512525927928058105.html)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 287 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
 ★ [Dez 6 Mut, Resilienz & Stärke: Der Zukunfthelden-Workshop für Kids Sonntag, 06. Dezember, 10:00 Unsere Zukunftshelden Workshops, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/kurs/mut-resilienz-staerke-der-zukunfthelden-workshop-fuer-kids-koeln-7505297765498416120.html)
+★ [Eventgruppe bis Dez 23 „Peppa feiert Weihnachten“ – Tanztheater Clowneske ab 3 Jahr 14 Events Alte Wursterei, Köln (DE)](https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html)
 ★ [Dez 6 Advent-Mittelalter-Krimi: Das magische Schwert des Ritters Sonntag, 06. Dezember, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/advent-mittelalter-krimi-das-magische-schwert-des-ritters-koeln-7532015987987642680.html)
 Fehlt dein Event?
 Erfasse deinen Event mit wenigen Klicks hier und profitiere von zusätzlichen Vermarktungsmöglichkeiten.

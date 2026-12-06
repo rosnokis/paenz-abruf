@@ -14,8 +14,7 @@ Mai
 Juni
 Juli
 06.12.2026
-06.12.
-2026
+Heute
 So., 11:00
 Kölner Philharmonie
 Sinfoniekonzert
@@ -25,6 +24,7 @@ ab 12,00 €
 [Restkarten](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26302&language=de)
 07.12.2026
 07.12.
+2026
 Mo., 12:00
 Gesprächskonzert zur Mittagszeit
 [Kurz & Klassisch](https://www.guerzenich-orchester.de/de/event-detail/kurz-klassisch)

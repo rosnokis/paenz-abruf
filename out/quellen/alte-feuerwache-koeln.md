@@ -6,20 +6,11 @@ DI
 MI
 DO
 FR
+SA
 25
 26
-SA
 28
 MO
-SA 05.12.
-[Frauen, TINAQ+ und Queers, Kreatives Mosaik-Kurs 10:00 · Mosaik-Werkstatt | Steigeturm](https://altefeuerwachekoeln.de/programm/mosaik-kurs/)
-[Kultur Carte Blanche Cologne 19:00 · Halle](https://altefeuerwachekoeln.de/programm/carte-blanche-cologne-2/)
-[Kultur Ensemble consord: Utopie II 20:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/ensemble-consord-utopie-ii/)
-[SA 05.12. Griechische Folklore Tanzgruppe | Tanz und Kultur 15:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/griechische-folklore-tanzgruppe-tanz-und-kultur-2/)
-[SA 05.12. Parents for Future 15:00 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/parents-for-future-2/)
-★ [SA 05.12. Babykickers - Geboren für den Fußball 16:00 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/babykickers-geboren-fuer-den-fussball-2/)
-★ [SA 05.12. Babykickers - Geboren für den Fußball 16:45 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/babykickers-geboren-fuer-den-fussball-3/)
-[SA 05.12. Eritreischer Sozial- und Kulturverein - Offenes Treffen 19:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/offenes-treffes-des-eritreischen-sozial-und-kulturvereins-2/)
 SO 06.12.
 [Kultur Carte Blanche Cologne 19:00 · Halle](https://altefeuerwachekoeln.de/programm/carte-blanche-cologne-3/)
 [SO 06.12. Verein für deutsch-kurdische Freundschaft 14:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/verein-fuer-deutsch-kurdische-freundschaft-9/)

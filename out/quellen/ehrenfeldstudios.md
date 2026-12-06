@@ -2,13 +2,6 @@
 
 ## Quelle: https://www.ehrenfeldstudios.de
 [Hier findet ihr unser aktuelles Programm im PDF Format](https://www.ehrenfeldstudios.de/wp-content/uploads/2026/07/Broschuere_efs_SeptDez_26_DRUCK.pdf)
-[The Ageing Body – das Fest! | Performance Labor mit Silke Z. & Caroline Simon](https://www.ehrenfeldstudios.de/the-ageing-body-das-fest-performance-labor-mit-silke-z-caroline-simon/)
-Mo, 30.11.2026 – Fr, 04.12.2026 | 10 – 15 Uhr
-[mehr lesen](https://www.ehrenfeldstudios.de/the-ageing-body-das-fest-performance-labor-mit-silke-z-caroline-simon/)
-[Frágil | Compañía Nómada (ES)](https://www.ehrenfeldstudios.de/fragil-compania-nomada-es/)
-★ Für alle ab 16 Jahren
-Fr, 04.12.2026 | 20 Uhr
-[mehr lesen](https://www.ehrenfeldstudios.de/fragil-compania-nomada-es/)
 [The Ageing Body Pro Series #1 | von Silke Z. in Kooperation mit Liisa Pentti (FIN)](https://www.ehrenfeldstudios.de/the-ageing-body-on-stage-von-silke-z-in-kooperation-mit-liisa-pentti-fin/)
 Abgesagt wegen Krankheit
 [mehr lesen](https://www.ehrenfeldstudios.de/the-ageing-body-on-stage-von-silke-z-in-kooperation-mit-liisa-pentti-fin/)

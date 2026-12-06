@@ -13,26 +13,14 @@ Reihe
 Sonderausstellung
 Zeitraum
 DEZEMBER 2026
-Samstag
-05
-Dez
-DRUCKEN IM KOLLWITZ
-14:00 – 17:00
-Druck mich mal! Offene Druckwerkstatt für alle
-KÄTHE KOLLWITZ – Werkschau
-Drucken in der Kollwitz-Werkstatt
-★ Wir laden euch ein zu einem Nachmittag der Druckkunst! Erprobt mit uns die künstlerischen Hoch- und Tiefdruck-Techniken, in denen auch Käthe Kollwitz viele ihrer Meisterwerke geschaffen hat. Egal welches Alter, ob Kleinkind oder Uroma – ihr dürft euch nach Lust und Laune an unseren Druckstationen kreativ austoben!
-Treffpunkt: Kollwitz Werkstatt im Kollwitz Forum
-Zielgruppe: Alle
-Kosten: zzgl. 2,00 € Materialkosten
-Rahmenprogramm zu: KÄTHE KOLLWITZ – Werkschau
-[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=215) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
 Sonntag
 06
+Dez
 YOGA IM KOLLWITZ
 10:00 – 11:00
 Kunst, Körper, Atem
 Yoga & Kunst im Dialog
+KÄTHE KOLLWITZ – Werkschau
 Erleben Sie das Kollwitz Museum auf eine neue, achtsame Weise: Nach einer kurzen thematischen Einführung in die Werke der Künstlerin vertiefen Sie die Eindrücke in einer sanften Yogapraxis mit Atemübungen und Meditation. Eine Stunde, die Kunst und Körper verbindet und Raum für Ruhe, Präsenz und Inspiration schenkt.
 Das Angebot ist für alle geeignet – Vorkenntnisse sind nicht notwendig.
 Bitte mitbringen: Yogamatte sowie bequeme Kleidung.
@@ -41,6 +29,7 @@ Treffpunkt: Museumskasse
 Zielgruppe: Erwachsene
 Kosten: 10,00 € / erm. 7,00 €
 Anmeldeschluss: 02.12.2026
+Rahmenprogramm zu: KÄTHE KOLLWITZ – Werkschau
 Online-Tickets erhältlich bis 3 Werktage vorher
 [Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=167&vt=178) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=178) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
 Öffentliche Führung
@@ -50,6 +39,7 @@ Einblicke und Hintergründe
 Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 Unbequem, scharfsinnig und ihrer Zeit weit voraus: Mit spitzem Griffel entlarvt Hanna Nagel (1907–1975) Geschlechterrollen, Machtmissbrauch und gesellschaftliche Missstände. Ihre feministischen und antidiskriminierenden Positionen kommen erst nach ihrem Tod ans Licht, die politische Sprengkraft dieser Werke entfaltet sich heute in ihrer ganzen Aktualität. Kommen Sie mit unseren Kunstvermittler*innen auf eine Tour durch die Ausstellung!
 Dauer: 45 Minuten
+Zielgruppe: Alle
 Kosten: nur Eintritt
 Rahmenprogramm zu: Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 Ohne Anmeldung, Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
@@ -96,8 +86,10 @@ Anmeldung bis vier Tage vorher unter [E-Mail]
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=224) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 17
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=206) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+Samstag
 19
 ★ Druckworkshop für Kinder ab 7 Jahren
+14:00 – 17:00
 In der Weihnachtsdruckerei
 Willkommen in der Kollwitz-Werkstatt
 Brauchst du noch eine Weihnachtskarte zum Verschicken oder möchtest du deine Geschenke in diesem Jahr mit selbstgedruckten Karten verzieren? Dann komm zu uns in die Weihnachtsdruckerei und lass deiner künstlerischen Ader freien Lauf. Ob Sterne, Tannenbaum oder Glöckchen, bunt, einfarbig oder glitzernd, oder doch ein eigenes Kunstwerk zum Verschenken – gemeinsam machen wir es möglich!
@@ -112,6 +104,7 @@ In die Tiefe gehen mit Jutta Vollmer
 Hanna Nagel (1907–1975), Ohne Titel (Selbstbildnis mit Brille), 1928, Radierung, 13,9 x 11,9 cm, Kunsthalle Mannheim © VG Bildkunst, Bonn 2026
 Wir kratzen an der Oberfläche und zwar wortwörtlich. Bei diesem Workshop steht der Tiefdruck im Mittelpunkt: Eine Technik mit der sowohl Hanna Nagel als auch Käthe Kollwitz meisterhafte Kunstwerke geschaffen haben. In ihrer Tradition wollen wir uns an den Druck wagen und ausgehend von Werken in der Ausstellung eigene Motive entwerfen. Ausführlichen Vorzeichnungen, die in den Werkstatträumen des Museums entstehen, folgt die Umsetzung im Tiefdruck in der Grafikwerkstatt in der Kölner Südstadt am zweiten Workshoptag.
 Dauer: jeweils 4 Stunden
+Treffpunkt: Kollwitz Werkstatt im Kollwitz Forum
 Kosten: 95,00 € (zzgl. Materialkosten nach Verbrauch)
 In Kooperation mit der Kölner Grafikwerkstatt
 Anmeldung unter [E-Mail]
@@ -135,6 +128,8 @@ Kosten: 40,00 € (inkl. Material)
 Anmeldeschluss: 28.12.2026
 Leitung: Kerstin Schubert, Kollwitz Museum Köln
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=228) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+07
+[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=207) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Kontakt
 Kollwitz Museum Köln
 Kreissparkasse Köln

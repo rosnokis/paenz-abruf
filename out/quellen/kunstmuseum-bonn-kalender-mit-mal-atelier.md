@@ -63,9 +63,6 @@ März 2027
 April 2027
 Mai 2027
 [Zurücksetzen](https://www.kunstmuseum-bonn.de/de/besuch/kalender/)
-[Sa. 05.12.2026, 10:00 Uhr *** ENTFÄLLT *** FORTBILDUNG FARBEN IM KOPF](https://www.kunstmuseum-bonn.de/de/besuch/kalender/fortbildung-farben-im-kopf-3/)
-[Sa. 05.12.2026, 15:00 Uhr ***AUSGEBUCHT*** MAL-ATELIER Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/mal-atelier-46/)
-[Sa. 05.12.2026, 15:00 Uhr Kraftfelder Ehrenamtliche Arbeitskreisführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kraftfelder-17/)
 [So. 06.12.2026, 11:00 Uhr Museumssonntag Freier Eintritt](https://www.kunstmuseum-bonn.de/de/besuch/kalender/museumssonntag-32/)
 [So. 06.12.2026, 11:00 Uhr FREIRÄUME Intendantinnen-Führung, Kurator:innenführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/freiraeume/)
 [So. 06.12.2026, 11:15 Uhr Atelier am Sonntag Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/atelier-am-sonntag-159/)

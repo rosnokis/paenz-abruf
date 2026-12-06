@@ -2,16 +2,13 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Winterfest](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/05-12-2026-neue-raeume-fuer-musik-und-tanz/)
-05.12.2026
-14:00
+[Winterfest](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2026-winterfest/)
+06.12.2026
+11:00
 Uhr
 Konzertsaal Neubau
 Köln
 Winterfest
-[Winterfest](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2026-winterfest/)
-06.12.2026
-11:00
 [LA BOHÈME](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2026-la-boheme/)
 18:00
 LA BOHÈME
@@ -328,6 +325,7 @@ Saxophonabend
 Internationale Tagung: „Figurations and Fantasies of Freedom in the Performing Arts“
 [Co-Creating Urban Spaces — Embodied Practices of Participation](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/27-02-2027-co-creating-urban-spaces-embodied-practices-of-participation/)
 27.02.2027
+14:00
 Co-Creating Urban Spaces — Embodied Practices of Participation
 [Lions-Musikpreis 2027: Preisträgerkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-02-2027-lions-musikpreis-2027-preistraegerkonzert/)
 28.02.2027

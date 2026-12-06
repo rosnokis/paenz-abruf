@@ -6,33 +6,28 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[Das Konzert mit dem Elefanten](https://www.kaenguru-online.de/kalender/musik/das-konzert-mit-dem-elefanten-1/2026-12-05)
-★ WDR Familienkonzert für Kinder von 3 bis 7 Jahren
-05.12.2026
-11:30 Uhr
-15:00 Uhr
-WDR-Funkhaus
-Köln
-[„Die chinesische Nachtigall"](https://www.kaenguru-online.de/kalender/musik/die-chinesische-nachtigall-3/2026-12-05)
-★ Familienoper von Esther Hilsberg nach Hans Christian Andersen für Kinder von 5 bis 12 Jahren
-Kammeroper Köln
-Hürth
 [Adventssingen](https://www.kaenguru-online.de/kalender/musik/adventssingen-1/2026-12-06)
 ★ Singen für die ganze Familie
 06.12.2026
-13:00 Uhr
 11:00 Uhr
+13:00 Uhr
 Stiftung Schloss und Park Benrath
 Düsseldorf
 [„Ox und Esel"](https://www.kaenguru-online.de/kalender/musik/ox-und-esel/2026-12-06)
 ★ Weihnachtliches Krippenspiel mit Kinderorchester und gemeinsamem Singen für Familien
+15:00 Uhr
 Tonhalle Düsseldorf
 Düsseldorf
 ★ [Familientag beim Winterfest der HfMT Köln](https://www.kaenguru-online.de/kalender/musik/familientag-beim-winterfest-der-hfmt-koeln/2026-12-06)
 ★ Familientag mit Konzerten, Tanzaufführungen und musikalischen Mitmachangeboten
 11:00 - 18:00 Uhr
 Hochschule für Musik und Tanz
+Köln
 [„Die chinesische Nachtigall"](https://www.kaenguru-online.de/kalender/musik/die-chinesische-nachtigall-3/2026-12-06)
+★ Familienoper von Esther Hilsberg nach Hans Christian Andersen für Kinder von 5 bis 12 Jahren
+11:30 Uhr
+Kammeroper Köln
+Hürth
 ★ [Weihnachtliches Familienkonzert](https://www.kaenguru-online.de/kalender/musik/weihnachtliches-familienkonzert/2026-12-06)
 ★ Weihnachtliches Familienkonzert mit Auszügen aus der Märchenoper „Hänsel und Gretel“
 17:00 Uhr
@@ -79,3 +74,6 @@ Maritim Hotel Köln
 MEDIO.RHEIN.ERFT
 Bergheim
 [„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker-1/2026-12-16)
+[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-17)
+17.12.2026
+[„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker-1/2026-12-17)

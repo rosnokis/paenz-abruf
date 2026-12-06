@@ -4,7 +4,34 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/adventsfahrten-mit-der-koelner-seilbahn/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/adventsfahrten-mit-der-koelner-seilbahn/2026-12-06",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Adventssingen",
+  "location": {
+   "name": "Düsseldorf"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/adventssingen-1/2026-12-06",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Armstrong – Die abenteuerliche Reise einer Maus zum Mond",
+  "location": {
+   "name": "Erkrath"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/armstrong-die-abenteuerliche-reise-einer-maus-zum-mond/2026-12-06",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Bogenbaukurs",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/sport/bogenbaukurs/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -13,7 +40,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/der-super-weihnachts-markt-1/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/der-super-weihnachts-markt-1/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -22,7 +49,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/die-grosse-schoko-schule/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/museum/die-grosse-schoko-schule/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -31,8 +58,35 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/die-kleine-schoko-schule-1/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/museum/die-kleine-schoko-schule-1/2026-12-06",
   "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Familienbacktag an der Gymnicher Mühle",
+  "location": {
+   "name": "Erftstadt"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/familienbacktag-an-der-gymnicher-muehle/2026-12-06",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Familienflohmarkt",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/maerkte/familienflohmarkt-4/2026-12-06",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Familientag Höfen im Nationalpark Eifel",
+  "location": {
+   "name": "Monschau-Höfen"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/familientag-hoefen-im-nationalpark-eifel/2026-12-06",
+  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -40,7 +94,7 @@
   "location": {
    "name": "Mechernich-Kommern"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/fest-verknuepft/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/museum/fest-verknuepft/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -49,35 +103,8 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/figuren-werkstatt/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/museum/figuren-werkstatt/2026-12-06",
   "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Ich werde Vater – bloß kein Stress",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/ich-werde-vater-bloss-kein-stress-4/2026-12-05",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Kerzen-Workshop",
-  "location": {
-   "name": "Frechen"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/kerzen-workshop/2026-12-05",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Mitmach-Rallye für Familien",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-05",
-  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -85,16 +112,25 @@
   "location": {
    "name": "Siegburg"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Reitevent für Anfänger",
+  "name": "Offene Filzwerkstatt",
   "location": {
-   "name": "Much"
+   "name": "Euskirchen"
   },
-  "url": "https://www.kaenguru-online.de/kalender/sport/reitevent-f%C3%BCr-anf%C3%A4nger/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/museum/offene-filzwerkstatt/2026-12-06",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Rallye durchs Design",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/museum/rallye-durchs-design/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -103,25 +139,7 @@
   "location": {
    "name": "Rösrath"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/romantischer-weihnachtsmarkt-2/2026-12-05",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Tag der offenen Tür",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/49-tag-der-offenen-tuer/2026-12-05",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Tonies-Tauschbörse",
-  "location": {
-   "name": "Dortmund"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/museum/tonies-tauschboerse/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/romantischer-weihnachtsmarkt-2/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -130,7 +148,16 @@
   "location": {
    "name": "Wuppertal"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-auf-schloss-luentenbeck/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-auf-schloss-luentenbeck/2026-12-06",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Wir lesen vor",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/literatur/wir-lesen-vor/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -139,43 +166,16 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/literatur/wortwechsel-kalk/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/literatur/wortwechsel-kalk/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "neander*Sternchen - Der aktuelle Sternenhimmel für Kinder",
-  "location": {
-   "name": "Erkrath"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/neandersternchen-der-aktuelle-sternenhimmel-fuer-kinder/2026-12-05",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Das NEINhorn\"",
+  "name": "„Kalophonios Clown\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/literatur/das-neinhorn-6/2026-12-05",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Die kleine Eidechse\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-kleine-eidechse/2026-12-05",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Paw Patrol“",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/paw-patrol/2026-12-05",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kalophonios-clown/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  }

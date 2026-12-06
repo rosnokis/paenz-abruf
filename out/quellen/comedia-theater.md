@@ -49,28 +49,15 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-4.12.
-Fr 17:00 Uhr
+5.12.
+Sa 15:00 Uhr
 [Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
 Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
 bis 22:00 Uhr
-Fr 18:00 Uhr
-[Floor-Dance-Technik für Beginners mit Elin Tezel »](https://comedia-koeln.de/ueber-uns/510-comedia-in-koeln-muelheim/lab-freitag-in-der-510-comedia/)
-In der 510 Comedia in Köln- Mühlheim
-5.12.
-Sa 14:00 Uhr
-[Was für ein Chaos »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/was-fuer-ein-chaos/)
-eine Stückentwicklung von Manuel Moser und Ensemble, eine Produktion des theaterkohlenpott, Herne
-Comedia Theater (Grüner Saal)
-Ausverkauft
-Sa 15:00 Uhr
 Sa 19:30 Uhr
 [Fantastische Frauen aus 150 Jahren Kölner Stadtgeschichte »](https://comedia-koeln.de/programm/unsere-gaeste/koelner-stadt-anzeiger-fantastische-frauen-aus-150-jahren-koelner-stadtgeschichte/)
 Comedia Theater (Roter Saal)
 [Tickets](https://rausgegangen.de/events/die-150-groten-kolnerinnen-aus-150-jahren-1/)
-Sa 20:30 Uhr
-[Berni Wagner: Monster »](https://comedia-koeln.de/programm/unsere-gaeste/berni-wagner-monster/)
-[Tickets](https://api.qultor.de/berni-wagner-monster/berni-wagner-monster-2026-12-05-2030/tickets)
 6.12.
 So 14:00 Uhr
 So 14:30 Uhr
@@ -84,6 +71,7 @@ So 19:00 Uhr
 7.12.
 Mo 10:00 Uhr
 [Riesen Probleme »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/riesen-probleme/)
+Comedia Theater (Grüner Saal)
 [Tickets](https://comedia-koeln.de/schulvorstellungen/)
 Mo 12:00 Uhr
 8.12.
@@ -112,5 +100,12 @@ Fem-Fame Night
 UA
 14+
 Do 11:00 Uhr
+Do 20:00 Uhr
+[Tickets](https://api.qultor.de/titanic/titanic-2026-11-26-1900/tickets)
+11.12.
+Fr 09:00 Uhr
+Fr 10:00 Uhr
+Entfällt
+Fr 11:00 Uhr
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

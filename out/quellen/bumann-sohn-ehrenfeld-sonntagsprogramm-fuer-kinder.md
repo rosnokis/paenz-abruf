@@ -1,34 +1,6 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 5 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[GIRLHOOD - XMAS TOUR](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
-Saturday, December 5, 2026
-2:00 PM
-6:00 PM
-14:00
-18:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=GIRLHOOD%20-%20XMAS%20TOUR&dates=20261205T130000Z/20261205T170000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour?format=ical)
-SAMSTAG / 05.12.26 / 14:00 - 18:00
-[TICKETS](https://ticket2go.de/tickets-kaufen/xmas-day-raves-k%C3%B6ln-k%C3%B6ln-ehrenfeld-05-12-2026-6036)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
-[Dec 5 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
-[Sport](https://www.bumannundsohn.de/programm?category=Sport)
-[Augsburg - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
-3:30 PM
-5:30 PM
-15:30
-17:30
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Augsburg%20-%201.%20FC%20K%C3%B6ln&dates=20261205T143000Z/20261205T163000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln?format=ical)
-SAMSTAG / 05.12.26 / 15:30 - 17:30
-1. Bundesliga
-Augsburg - 1. FC Köln
-LIVE auf dem Ehrenfelder Weihnachtsmarkt
-Eintritt ist frei
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
 [Dec 5 to Dec 6](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // BOOGIE NIGHTS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
@@ -50,7 +22,9 @@ FREE ENTRY
 ★ [DER NIKOLAUS KOMMT](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
 Sunday, December 6, 2026
 2:30 PM
+3:30 PM
 14:30
+15:30
 ★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=DER%20NIKOLAUS%20KOMMT&dates=20261206T133000Z/20261206T143000Z)
 ★ [ICS](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt?format=ical)
 SONNTAG / 06.12.26 / 14:30 - 15:30
@@ -60,6 +34,7 @@ SONNTAG / 06.12.26 / 14:30 - 15:30
 14:30 Uhr - Eintritt frei
 ★ [View Event →](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
 [Dec 6 4:30 PM 16:30](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [XMAS DAYDRINKING - SINGLES ONLY](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
 4:30 PM
 9:00 PM
@@ -121,21 +96,30 @@ Music: Hits x Hits x Hits
 ★ [Charity-Winterflohmarkt](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
 Saturday, December 12, 2026
 12:00 PM
+6:00 PM
 12:00
+18:00
 ★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Charity-Winterflohmarkt&dates=20261212T110000Z/20261212T170000Z)
 ★ [ICS](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur?format=ical)
 pres. by Kramkultur
 [STANDANMELDUNG](https://kramkultur.de/stand-anmelden.php)
 ★ [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
 [Dec 12 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
+[Sport](https://www.bumannundsohn.de/programm?category=Sport)
 [1. FC Köln - Leipzig](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
+2:00 PM
+5:30 PM
+14:00
+17:30
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=1.%20FC%20K%C3%B6ln%20-%20Leipzig&dates=20261212T130000Z/20261212T163000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig?format=ical)
 SAMSTAG / 12.12.26 / 14:00 - 17:30
+1. Bundesliga
 1. FC Köln - Leipzig (Anstoß: 15:30 Uhr)
 LIVE im Backyard
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/1-bundesliga-1-fc-koln-leipzig-2)
 Auch ohne Reservierung dürft ihr das Spiel bei uns gucken.
+Eintritt ist frei
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
 [Dec 12 to Dec 13](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
 [PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
@@ -217,6 +201,7 @@ SAMSTAG / 19.12.26 / 14:00 - 22:00
 [ICS](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln?format=ical)
 SAMSTAG / 19.12.26 / 15:30 - 17:30
 Mainz - 1. FC Köln
+LIVE auf dem Ehrenfelder Weihnachtsmarkt
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
 [Dec 19 to Dec 20](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
 [PARTY // BEST FOOT FORWARD](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
@@ -289,6 +274,17 @@ Monday, December 28, 2026
 MONTAG / 28.12.26 / 18:30 - 22:00
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-11)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
+[Dec 29 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
+[Konzert](https://www.bumannundsohn.de/programm?category=Konzert)
+[OK KID Jahresabschluss-Konzert](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
+Tuesday, December 29, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=OK%20KID%20Jahresabschluss-Konzert&dates=20261229T173000Z/20261229T200000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert?format=ical)
+DIENSTAG / 29.12.26 / 18:30 - 21:00
+Einlass: 18:30 Uhr
+Beginn: 19:00 Uhr
+[TICKETS](https://www.okkidmusik.de)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
 [Dec 31 to Jan 1](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
 [SILVESTER PARTY // LIBERTÉ - Die schönste Party der Welt!](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
 Thu, Dec 31, 2026
@@ -304,6 +300,21 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 5 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
+[Augsburg - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
+Saturday, December 5, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Augsburg%20-%201.%20FC%20K%C3%B6ln&dates=20261205T143000Z/20261205T163000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln?format=ical)
+SAMSTAG / 05.12.26 / 15:30 - 17:30
+Augsburg - 1. FC Köln
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
+[Dec 5 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
+[GIRLHOOD - XMAS TOUR](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=GIRLHOOD%20-%20XMAS%20TOUR&dates=20261205T130000Z/20261205T170000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour?format=ical)
+SAMSTAG / 05.12.26 / 14:00 - 18:00
+[TICKETS](https://ticket2go.de/tickets-kaufen/xmas-day-raves-k%C3%B6ln-k%C3%B6ln-ehrenfeld-05-12-2026-6036)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
 [Dec 4 to Dec 5](https://www.bumannundsohn.de/programm/2026/12/04/crush)
 [PARTY // CRUSH](https://www.bumannundsohn.de/programm/2026/12/04/crush)
 Fri, Dec 4, 2026
@@ -570,25 +581,3 @@ Fri, Nov 13, 2026
 [ICS](https://www.bumannundsohn.de/programm/2026/11/13/toohot?format=ical)
 FREITAG / 13.11.26 / 22:00 - 05:00
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/13/toohot)
-[Nov 12 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/11/12/gluehweinbingo)
-[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/11/12/gluehweinbingo)
-Thursday, November 12, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261112T173000Z/20261112T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/12/gluehweinbingo?format=ical)
-DONNERSTAG / 12.11.26 / 18:30 - 22:00
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/bingo-181)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/12/gluehweinbingo)
-[Nov 11 to Nov 12](https://www.bumannundsohn.de/programm/2026/11/11/eflterelfterbumannundsohn)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [KARNEVAL](https://www.bumannundsohn.de/programm?category=KARNEVAL), [DJ](https://www.bumannundsohn.de/programm?category=DJ), [Event](https://www.bumannundsohn.de/programm?category=Event)
-[ELFTER ELFTER](https://www.bumannundsohn.de/programm/2026/11/11/eflterelfterbumannundsohn)
-Wed, Nov 11, 2026
-9:30 AM
-09:30
-Thu, Nov 12, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=ELFTER%20ELFTER&dates=20261111T083000Z/20261112T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/11/eflterelfterbumannundsohn?format=ical)
-MITTWOCH / 11.11.26 / 09:30 - 05:00
-TICKET VVK STARTET AM
-FREITAG, DEN 11.09.26, UM 11:11 UHR
-[TICKETS](https://t.rausgegangen.de/tickets/elfter-elfter-im-bumann-sohn-1)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/11/eflterelfterbumannundsohn)

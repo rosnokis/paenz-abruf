@@ -27,17 +27,16 @@ Unsere nächsten Aufführungen
 [(Ein) Winternachtstraum](https://www.k-k-t.de/stuecke/winternachtstraum)
 Undine und Paul finden den verlorenen König
 Nächste Termine
-Samstag, 05. Dezember 2026
-16:00 Uhr
 Sonntag, 06. Dezember 2026
 15:00 Uhr
 Montag, 07. Dezember 2026
 10:00 Uhr
 Fällt leider aus, nächste Vorstellung am 8.12., 10 Uhr
+Dienstag, 08. Dezember 2026
+Bitte vorab reservieren
 ★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
 Mr. Scrooge und eine Weihnachtsnacht voller Geister
 Donnerstag, 10. Dezember 2026
-Bitte vorab reservieren
 Freitag, 11. Dezember 2026
 Mittwoch, 16. Dezember 2026
 Erwachsenentheater

@@ -49,35 +49,34 @@ bis 50 €
 ab 200 €
 ★ Kinder-Events in Köln
 Link kopiert!
-1 - 40 von 81
+1 - 40 von 79
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Dein Kartenauschnitt wurde verändert. Aktualisiere für neue Ergebnisse
-★ [Die chinesische Nachtigall - Familienoper](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-familienoper-koeln-huerth/)
-★ Kinderfreundliches Event
-KAMMEROPER KÖLN, KÖLN-HÜRTH
-★ Samstag, 5. Dezember 2026 - KAMMEROPER KÖLN - KÖLN-HÜRTH - Die chinesische Nachtigall - Familienoper - Die chinesische Nachtigall - Kammeroper Köln
-05.12.2026
+[Der satanarchäolügenialkohöllische Wunschpunsch - Leverkusen](https://www.mvp.de/leverkusen/veranstaltungen/der-satanarchaeoluegenialkohoellische-wunschpunsch-forum-grosser-saal/)
+★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
+Forum Großer Saal, Leverkusen
+Sonntag, 6. Dezember 2026 - Forum Großer Saal - Leverkusen - Der satanarchäolügenialkohöllische Wunschpunsch
+06.12.2026
 (heute)
 ab
+9 €
+[zur Veranstaltung](https://www.mvp.de/leverkusen/veranstaltungen/der-satanarchaeoluegenialkohoellische-wunschpunsch-forum-grosser-saal/)
+[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2518438)
+[Die chinesische Nachtigall](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-koeln-huerth/)
+★ Kinderfreundliches Event
+KAMMEROPER KÖLN, KÖLN-HÜRTH
+Sonntag, 6. Dezember 2026 und Sonntag, 6. Dezember 2026 - KAMMEROPER KÖLN - KÖLN-HÜRTH - Die chinesische Nachtigall - Die chinesische Nachtigall - Kammeroper Köln
 20,50 €
-★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-familienoper-koeln-huerth/)
-[Tickets kaufen](https://www.eventim.de/noapp/event/22091042/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
-★ [Familienkonzert - Rubin Quartett -Das Schäfchen und der Stern - Rubin Quartett -Das Schäfchen und der Stern](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienkonzert-rubin-quartett-das-schaefchen-und-der-stern-pulheim/)
-★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event
-Theater im Walzwerk, Pulheim
-★ Samstag, 5. Dezember 2026 - Theater im Walzwerk - Pulheim - Familienkonzert - Rubin Quartett -Das Schäfchen und der Stern - Rubin Quartett -Das Schäfchen und der Stern
-7,60 €
-★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienkonzert-rubin-quartett-das-schaefchen-und-der-stern-pulheim/)
-[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2618722)
+[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-koeln-huerth/)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-06&checkout=2026-12-10&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-07&checkout=2026-12-11&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
 Deine Reisedaten:
-06.12. bis 10.12.26
+07.12. bis 11.12.26
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-06&checkout=2026-12-10&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-07&checkout=2026-12-11&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
@@ -88,25 +87,9 @@ Anzeigen finanzieren dieses Portal.
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
 ★ Puppenspiele der Stadt Köln, KÖLN
 ★ bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech zom Chressfess | Puppenspiele...
-05.12. bis 20.12.26
+06.12. bis 20.12.26
 17,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
-[Der satanarchäolügenialkohöllische Wunschpunsch - Leverkusen](https://www.mvp.de/leverkusen/veranstaltungen/der-satanarchaeoluegenialkohoellische-wunschpunsch-forum-grosser-saal/)
-★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
-Forum Großer Saal, Leverkusen
-Sonntag, 6. Dezember 2026 - Forum Großer Saal - Leverkusen - Der satanarchäolügenialkohöllische Wunschpunsch
-06.12.2026
-(morgen)
-9 €
-[zur Veranstaltung](https://www.mvp.de/leverkusen/veranstaltungen/der-satanarchaeoluegenialkohoellische-wunschpunsch-forum-grosser-saal/)
-[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2518438)
-[Die chinesische Nachtigall](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-koeln-huerth/)
-Sonntag, 6. Dezember 2026 und Sonntag, 6. Dezember 2026 - KAMMEROPER KÖLN - KÖLN-HÜRTH - Die chinesische Nachtigall - Die chinesische Nachtigall - Kammeroper Köln
-[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-koeln-huerth/)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 ★ Kinderoper, KÖLN
 ★ Mittwoch, 9. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
@@ -119,6 +102,10 @@ Donnerstag, 10. Dezember 2026 bis Sonntag, 13. Dezember 2026 - Brunosaal - KÖLN
 10.12. bis 13.12.26
 22,56 €
 [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Das Schäfchen und der Stern - KiTA / Familienkonzert](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/das-schaefchen-und-der-stern-kita-familienkonzert-frechen/)
 ★ Konzert - Klassik, Kinderfreundliches Event
 Stadtsaal, Frechen
@@ -151,6 +138,7 @@ Sonntag, 13. Dezember 2026 und Sonntag, 13. Dezember 2026 - Theater am Tanzbrunn
 30 €
 [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-theater-am-tanzbrunnen-koeln-deutz/)
 [Pippi Langstrumpf - HÜRTH](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/pippi-langstrumpf-buergerhaus-huerth-huerth/)
+★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event
 Bürgerhaus Hürth, HÜRTH
 Sonntag, 13. Dezember 2026 - Bürgerhaus Hürth - Pippi Langstrumpf - Pippi Langstrumpf - Bürgerhaus Hürth
 23,50 €
@@ -174,6 +162,7 @@ Montag, 21. Dezember 2026 - Bürgerhaus Hürth - Aladin - das Musical - Aladin -
 [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-buergerhaus-huerth-huerth/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21162736/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 ★ [Familienprogramm - Tobis kleines Weihnachtswunder - Figurentheater Seifenblasen](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienprogramm-tobis-kleines-weihnachtswunder-figurentheater-pulheim/)
+Theater im Walzwerk, Pulheim
 ★ Mittwoch, 23. Dezember 2026 - Theater im Walzwerk - Pulheim - Familienprogramm - Tobis kleines Weihnachtswunder - Figurentheater Seifenblasen - Seifenblasen...
 23.12.2026
 14,75 €
@@ -309,6 +298,17 @@ Freitag, 19. Februar 2027 - Bürgerhaus Bergischer Löwe - BERGISCH GLADBACH - A
 21.02.2027
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-fridolino-in-koeln-eine-musikalische-entdeckungsreise/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2638061)
+[Pinocchio - BERGISCH GLADBACH](https://www.mvp.de/bergisch-gladbach/veranstaltungen/pinocchio-buergerhaus-bergischer-loewe-bergisch-gladbach/)
+Samstag, 27. Februar 2027 - Bürgerhaus Bergischer Löwe - BERGISCH GLADBACH - Pinocchio - Pinocchio - das Musical | Kleine Oper Bad Homburg
+27.02.2027
+17,20 €
+[zur Veranstaltung](https://www.mvp.de/bergisch-gladbach/veranstaltungen/pinocchio-buergerhaus-bergischer-loewe-bergisch-gladbach/)
+[Tickets kaufen](https://www.eventim.de/noapp/event/21594129/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[Heldinnen](https://www.mvp.de/koeln/veranstaltungen/heldinnen-koelner-philharmonie/)
+★ Sonntag, 28. Februar 2027 - Kölner Philharmonie - Heldinnen - Für alle - Familienkonzerte | Gürzenich Orchester
+28.02.2027
+[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/heldinnen-koelner-philharmonie/)
+[Tickets kaufen](https://www.eventim.de/noapp/event/21660573/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 Karte schließen
 vorherige Seite
 Suchen während ich die Karte bewege
