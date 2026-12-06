@@ -580,3 +580,9 @@ quellen:
   url: https://www.kollwitz.de/kalender
   note: Offene Druckwerkstatt, Kinderworkshops und Elternzeit mit Baby.
   seit: '2026-12-01'
+- id: babykonzert-bonn
+  name: Babykonzert (Bonn)
+  group: Musik & Bühne
+  url: https://babykonzert.de/
+  note: Babykonzerte 0-3 J. mit Begleitperson in Bonn
+  seit: '2026-12-06'

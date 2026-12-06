@@ -3,10 +3,6 @@
 # Felder: url (Pflicht), note (frei), bis (letzter Termin, JJJJ-MM-TT; danach wird die Seite nicht mehr geprüft),
 # js: true (Seite braucht JavaScript), seit (Tag der Aufnahme). Pflege per Werkzeug: python -m scraper.pflege
 seiten:
-- url: https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9534
-  note: PhilharmonieVeedel Baby Funkelzeit, bis 4.12.
-  bis: '2026-12-04'
-  js: true
 - url: https://www.horizont-theater.de/produktionen/kuhswantje.html
   note: Die Kuh Swantje (Krabbeltheater), mehrere Termine
 - url: https://www.guerzenich-orchester.de/en/event-detail/das-geheimnis-der-weihnachtswichtel
@@ -55,10 +51,6 @@ seiten:
   note: Warten auf das Christkind (Nippes), 13.12.
   bis: '2026-12-13'
   seit: '2026-11-26'
-- url: https://www.kindertheater-zauberfloeckchen.de/produkt/warten-auf-das-christkind-2026-koeln-suelz/
-  note: Warten auf das Christkind (Sülz), 5.12.
-  bis: '2026-12-05'
-  seit: '2026-11-26'
 - url: https://www.bumannundsohn.de/programm/2026/12/13/clownmarco
   note: Zauberei & Clownerie mit Clown Marco, 13.12.
   bis: '2026-12-13'
@@ -103,18 +95,10 @@ seiten:
   note: Warten auf das Christkind, Kindertheater Zauberflöckchen, 19.12.
   bis: '2026-12-19'
   seit: '2026-11-28'
-- url: https://www.mvp.de/nordrhein-westfalen/veranstaltungen/planschemaloeoers-kinderweihnachtsplansch-kulturkirche-koeln-koeln-nippes/
-  note: Planschemalöörs Kinderweihnachtsplansch, 4.12.
-  bis: '2026-12-04'
-  seit: '2026-11-28'
 - url: https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/
   note: Die Weihnachtsgeschichte erzählt vom Engel und vom Esel, 13.12. bis 24.12.
   bis: '2026-12-24'
   seit: '2026-11-28'
-- url: https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-familienoper-koeln-huerth/
-  note: Die chinesische Nachtigall, Familienoper, 5.12.
-  bis: '2026-12-05'
-  seit: '2026-11-29'
 - url: https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/
   note: Drache Kokosnuss feiert Weihnachten, 10.12. bis 14.12.
   bis: '2026-12-14'
