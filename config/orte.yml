@@ -4,24 +4,10 @@
 orte:
 - place: Bürgerzentrum Engelshof, Oberstr. 96, Porz-Westhoven
   veedel: Porz
-  versuche: 2
-  grund: kein passender Treffer nahe Porz
+  versuche: 0
 - place: Bürgerzentrum Engelshof, Oberstraße 96, Porz-Westhoven
   veedel: Porz
-  versuche: 2
-  grund: kein passender Treffer nahe Porz
-- place: Elfenhaus, Im MediaPark, Neustadt-Nord
-  veedel: Neustadt-Nord
-  versuche: 2
-  grund: kein passender Treffer nahe Neustadt-Nord
-- place: Heinzels Wintermärchen, Alter Markt, Altstadt
-  veedel: Altstadt
-  versuche: 2
-  grund: kein passender Treffer nahe Altstadt
-- place: Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt
-  veedel: Altstadt
-  versuche: 2
-  grund: kein passender Treffer nahe Altstadt
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -142,6 +128,12 @@ orte:
   lon: 6.86954
   quelle: osm
   stand: '2026-12-07'
+- place: Elfenhaus, Im MediaPark, Neustadt-Nord
+  veedel: Neustadt-Nord
+  lat: 50.9481
+  lon: 6.9443
+  quelle: hand
+  stand: '2026-12-07'
 - place: Elisabeth-von-Mumm-Platz, Sülz
   veedel: Sülz
   lat: 50.91496
@@ -213,6 +205,12 @@ orte:
   lat: 50.87485
   lon: 6.96052
   quelle: osm
+  stand: '2026-12-07'
+- place: Heinzels Wintermärchen, Alter Markt, Altstadt
+  veedel: Altstadt
+  lat: 50.9384
+  lon: 6.959
+  quelle: hand
   stand: '2026-12-07'
 - place: Hermannstr. 50, Bonn
   veedel: Bonn
@@ -621,6 +619,12 @@ orte:
   lat: 50.91682
   lon: 6.92915
   quelle: osm
+  stand: '2026-12-07'
+- place: Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt
+  veedel: Altstadt
+  lat: 50.9373
+  lon: 6.953
+  quelle: hand
   stand: '2026-12-07'
 - place: Zirkusfabrik, Bergisch Gladbacher Str. 1007a, Dellbrück
   veedel: Dellbrück

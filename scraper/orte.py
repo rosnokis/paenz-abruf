@@ -38,6 +38,7 @@ OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private
 UMLAND = {"Leverkusen", "Hürth", "Pulheim", "Bergisch Gladbach", "Odenthal", "Bonn", "Dormagen"}
 RADIUS_KOELN = 4.0     # km um die Stadtteilmitte
 RADIUS_UMLAND = 9.0
+RADIUS_SONDER = {"Porz": 7.0}   # Sammelname für mehrere Stadtteile
 MAX_SUCHE = 80         # Anfragen je Lauf (Nominatim: höchstens 1 pro Sekunde)
 MAX_VERSUCHE = 3
 MAX_NEU = 80           # neue Orte je sammeln
@@ -81,7 +82,8 @@ def plausibel(lat: float, lon: float, veedel: str, mitten: dict) -> bool:
     mitte = mitten.get(veedel)
     if not mitte:
         return BBOX[0] - 0.2 < lat < BBOX[2] + 0.2 and BBOX[1] - 0.3 < lon < BBOX[3] + 0.3
-    return km((lat, lon), mitte) <= (RADIUS_UMLAND if veedel in UMLAND else RADIUS_KOELN)
+    grenze = RADIUS_SONDER.get(veedel) or (RADIUS_UMLAND if veedel in UMLAND else RADIUS_KOELN)
+    return km((lat, lon), mitte) <= grenze
 
 
 def sauber(text: str) -> str:
