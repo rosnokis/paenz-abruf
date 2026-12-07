@@ -4,23 +4,23 @@
 orte:
 - place: Bürgerzentrum Engelshof, Oberstr. 96, Porz-Westhoven
   veedel: Porz
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Porz
 - place: Bürgerzentrum Engelshof, Oberstraße 96, Porz-Westhoven
   veedel: Porz
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Porz
 - place: Elfenhaus, Im MediaPark, Neustadt-Nord
   veedel: Neustadt-Nord
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Neustadt-Nord
 - place: Heinzels Wintermärchen, Alter Markt, Altstadt
   veedel: Altstadt
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Altstadt
 - place: Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt
   veedel: Altstadt
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Altstadt
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
