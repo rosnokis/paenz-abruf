@@ -4,40 +4,24 @@
 orte:
 - place: Bürgerzentrum Engelshof, Oberstr. 96, Porz-Westhoven
   veedel: Porz
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Porz
 - place: Bürgerzentrum Engelshof, Oberstraße 96, Porz-Westhoven
   veedel: Porz
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Porz
 - place: Elfenhaus, Im MediaPark, Neustadt-Nord
   veedel: Neustadt-Nord
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Neustadt-Nord
 - place: Heinzels Wintermärchen, Alter Markt, Altstadt
   veedel: Altstadt
-  versuche: 0
-- place: Hültzstraße/Ecke Aachener Straße, Braunsfeld
-  veedel: Braunsfeld
-  versuche: 0
-- place: Kinderbibliothek im Interim der Zentralbibliothek, Hohe Str. 68–82, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: Kinderoper Köln, Offenbachplatz, Altstadt
-  veedel: Altstadt
-  versuche: 0
-- place: Kirchplatz am Marienberger Weg, Lindweiler
-  veedel: Lindweiler
-  versuche: 0
-- place: Liebig-Gelände, Liebigstraße / Ecke Pettenkoferstraße, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Start an der Severinstorburg, Südstadt
-  veedel: Südstadt
-  versuche: 0
-- place: Turnhalle GGS Nesselrodestraße 15, Niehl
-  veedel: Niehl
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Altstadt
 - place: Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt
   veedel: Altstadt
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Altstadt
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -242,6 +226,12 @@ orte:
   lon: 6.96006
   quelle: osm
   stand: '2026-12-07'
+- place: Hültzstraße/Ecke Aachener Straße, Braunsfeld
+  veedel: Braunsfeld
+  lat: 50.93566
+  lon: 6.90656
+  quelle: osm
+  stand: '2026-12-07'
 - place: Im Mediapark, Platz am KölnTower, Neustadt-Nord
   veedel: Neustadt-Nord
   lat: 50.94781
@@ -290,6 +280,12 @@ orte:
   lon: 6.9541
   quelle: osm
   stand: '2026-12-07'
+- place: Kinderbibliothek im Interim der Zentralbibliothek, Hohe Str. 68–82, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93712
+  lon: 6.95656
+  quelle: osm
+  stand: '2026-12-07'
 - place: Kindernöte e.V., Florenzer Str. 82, Chorweiler
   veedel: Chorweiler
   lat: 51.02143
@@ -302,10 +298,22 @@ orte:
   lon: 6.8946
   quelle: osm
   stand: '2026-12-07'
+- place: Kinderoper Köln, Offenbachplatz, Altstadt
+  veedel: Altstadt
+  lat: 50.93806
+  lon: 6.95314
+  quelle: osm
+  stand: '2026-12-07'
 - place: Kirche St. Karl Borromäus, Zülpicher Str. 275, Sülz
   veedel: Sülz
   lat: 50.92231
   lon: 6.92225
+  quelle: osm
+  stand: '2026-12-07'
+- place: Kirchplatz am Marienberger Weg, Lindweiler
+  veedel: Lindweiler
+  lat: 51.00295
+  lon: 6.88975
   quelle: osm
   stand: '2026-12-07'
 - place: Kirchplatz St. Aposteln, Neumarkt 30, Innenstadt
@@ -342,6 +350,12 @@ orte:
   veedel: Riehl
   lat: 50.95358
   lon: 6.97705
+  quelle: osm
+  stand: '2026-12-07'
+- place: Liebig-Gelände, Liebigstraße / Ecke Pettenkoferstraße, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.95355
+  lon: 6.92744
   quelle: osm
   stand: '2026-12-07'
 - place: Liebig257, Liebigstraße 257, Nippes
@@ -536,6 +550,12 @@ orte:
   lon: 6.92593
   quelle: osm
   stand: '2026-12-07'
+- place: Start an der Severinstorburg, Südstadt
+  veedel: Südstadt
+  lat: 50.92196
+  lon: 6.95932
+  quelle: osm
+  stand: '2026-12-07'
 - place: Studio UN-Label, Hosterstraße 1–5, Ehrenfeld
   veedel: Ehrenfeld
   lat: 50.95905
@@ -570,6 +590,12 @@ orte:
   veedel: Südstadt
   lat: 50.92196
   lon: 6.95932
+  quelle: osm
+  stand: '2026-12-07'
+- place: Turnhalle GGS Nesselrodestraße 15, Niehl
+  veedel: Niehl
+  lat: 50.97767
+  lon: 6.96422
   quelle: osm
   stand: '2026-12-07'
 - place: Volksbühne am Rudolfplatz, Aachener Str. 5, Innenstadt
