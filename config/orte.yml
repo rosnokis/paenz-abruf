@@ -2,207 +2,42 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Adenauerallee 37, Bonn
-  veedel: Bonn
-  versuche: 0
-- place: Adventsdorf, Höninger Weg 212, Zollstock
-  veedel: Zollstock
-  versuche: 0
-- place: Alte Wursterei, Studiotheater, Pettenkoferstraße 4, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Alter Flughafen Butzweilerhof, Köhlstraße 12, Ossendorf
-  veedel: Ossendorf
-  versuche: 0
-- place: Anne-Frank-Schule, Adlerstraße 13, Rodenkirchen
-  veedel: Rodenkirchen
-  versuche: 0
-- place: Bayer Erholungshaus, Nobelstraße 37, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
-- place: Blackfoot Beach, Stallagsbergweg 1, Fühlingen
-  veedel: Fühlingen
-  versuche: 0
-- place: Brunosaal, Klettenberggürtel 65, Klettenberg
-  veedel: Klettenberg
-  versuche: 0
-- place: Bumann & Sohn, Bartholomäus-Schink-Straße 2, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Bundeskunsthalle, Helmut-Kohl-Allee 4, Bonn
-  veedel: Bonn
-  versuche: 0
-- place: Bürgerhaus Kalk, Kalk-Mülheimer Str. 58, Kalk
-  veedel: Kalk
-  versuche: 0
-- place: Bürgerzentrum Chorweiler, Pariser Platz 1, Chorweiler
-  veedel: Chorweiler
-  versuche: 0
-- place: Bürgerzentrum Ehrenfeld, Venloer Straße 429, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
 - place: Bürgerzentrum Engelshof, Oberstr. 96, Porz-Westhoven
   veedel: Porz
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Porz
 - place: Bürgerzentrum Engelshof, Oberstraße 96, Porz-Westhoven
   veedel: Porz
-  versuche: 0
-- place: Chlodwigplatz, Südstadt
-  veedel: Südstadt
-  versuche: 0
-- place: CINENOVA, Herbrandstraße 11, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: City Center Porz, Josefstraße 12–14, Porz
-  veedel: Porz
-  versuche: 0
-- place: Comedia Theater, Vondelstr. 4–8, Südstadt
-  veedel: Südstadt
-  versuche: 0
-- place: Comedia Theater, Vondelstraße 4–8, Südstadt
-  veedel: Südstadt
-  versuche: 0
-- place: Contzenstraße, Longerich
-  veedel: Longerich
-  versuche: 0
-- place: Dinger’s Gartencenter, Vogelsang
-  veedel: Vogelsang
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Porz
 - place: Elfenhaus, Im MediaPark, Neustadt-Nord
   veedel: Neustadt-Nord
-  versuche: 0
-- place: Elisabeth-von-Mumm-Platz, Sülz
-  veedel: Sülz
-  versuche: 0
-- place: Erlebnisbauernhof Gertrudenhof (Strohtenne), Lortzingstr. 160, Hürth-Hermülheim
-  veedel: Hürth
-  versuche: 0
-- place: Ev. Philippus-Gemeinde Raderthal, Albert-Schweitzer-Str. 3, Raderthal
-  veedel: Raderthal
-  versuche: 0
-- place: Evangelische Kirche Kalk, Steinmetzstraße 57, Kalk
-  veedel: Kalk
-  versuche: 0
-- place: Freies Werkstatt Theater, Zugweg 10, Südstadt
-  veedel: Südstadt
-  versuche: 0
-- place: Friedrich-Karl-Straße, Niehl
-  veedel: Niehl
-  versuche: 0
-- place: Geisselmarkt, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Gemeindehaus Auferstehungskirche, Haager Weg 40, Bonn-Venusberg
-  veedel: Bonn
-  versuche: 0
-- place: Gertrudenhof, Lortzingstraße 160, Hürth
-  veedel: Hürth
-  versuche: 0
-- place: Gut Leidenhausen, Karthäuserhäuschen, Porz-Eil
-  veedel: Porz
-  versuche: 0
-- place: Hauptstraße, Rodenkirchen
-  veedel: Rodenkirchen
-  versuche: 0
-- place: Haus der Familie, Reiherstraße 21, Rondorf
-  veedel: Rodenkirchen
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Neustadt-Nord
 - place: Heinzels Wintermärchen, Alter Markt, Altstadt
   veedel: Altstadt
-  versuche: 0
-- place: Hermannstr. 50, Bonn
-  veedel: Bonn
-  versuche: 0
-- place: Horizont Theater, Thürmchenswall 25, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Altstadt
 - place: Hültzstraße/Ecke Aachener Straße, Braunsfeld
   veedel: Braunsfeld
-  versuche: 0
-- place: Im Mediapark, Platz am KölnTower, Neustadt-Nord
-  veedel: Neustadt-Nord
-  versuche: 0
-- place: Industriestr. 170, Rodenkirchen
-  veedel: Rodenkirchen
-  versuche: 0
-- place: Industriestraße 170, Rodenkirchen
-  veedel: Rodenkirchen
-  versuche: 0
-- place: Interim der Zentralbibliothek, Hohe Str. 68–82, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: Kammermusiksaal, Unter Krahnenbäumen 87, Altstadt
-  veedel: Altstadt
-  versuche: 0
-- place: Karl-Schwering-Platz, Lindenthal
-  veedel: Lindenthal
-  versuche: 0
-- place: Katholischer Pfarrsaal St. Jakobus, Hauptstraße 10, Widdersdorf
-  veedel: Lövenich
-  versuche: 0
-- place: Kinderbereich, Alte Feuerwache, Melchiorstr. 3, Agnesviertel
-  veedel: Agnesviertel
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Braunsfeld
 - place: Kinderbibliothek im Interim der Zentralbibliothek, Hohe Str. 68–82, Innenstadt
   veedel: Innenstadt
-  versuche: 0
-- place: Kindernöte e.V., Florenzer Str. 82, Chorweiler
-  veedel: Chorweiler
-  versuche: 0
-- place: Kindernöte, Florenzer Straße 82, Chorweiler
-  veedel: Chorweiler
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Innenstadt
 - place: Kinderoper Köln, Offenbachplatz, Altstadt
   veedel: Altstadt
-  versuche: 0
-- place: Kirche St. Karl Borromäus, Zülpicher Str. 275, Sülz
-  veedel: Sülz
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Altstadt
 - place: Kirchplatz am Marienberger Weg, Lindweiler
   veedel: Lindweiler
-  versuche: 0
-- place: Kirchplatz St. Aposteln, Neumarkt 30, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: Kirchplatz St. Heribert, Deutzer Freiheit 64, Deutz
-  veedel: Deutz
-  versuche: 0
-- place: KKT Kölner Künstler:innen Theater, Grüner Weg 5, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Klettenberggürtel 65, Klettenberg (Brunosaal)
-  veedel: Klettenberg
-  versuche: 0
-- place: Kunstmuseum Bonn, Helmut-Kohl-Allee 2, Bonn
-  veedel: Bonn
-  versuche: 0
-- place: Kölner Seilbahn, Station Zoo (Riehl) oder Station Rheinpark
-  veedel: Riehl
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Lindweiler
 - place: Liebig-Gelände, Liebigstraße / Ecke Pettenkoferstraße, Ehrenfeld
   veedel: Ehrenfeld
-  versuche: 0
-- place: Liebig257, Liebigstraße 257, Nippes
-  veedel: Nippes
-  versuche: 0
-- place: Live Music Hall, Lichtstraße 30, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: LiZ am Markt, Fronhofstraße 42, Sürth
-  veedel: Sürth
-  versuche: 0
-- place: Mainzer Straße 30–34, Neustadt-Süd
-  veedel: Neustadt-Süd
-  versuche: 0
-- place: Markusstraße, Zollstock
-  veedel: Zollstock
-  versuche: 0
-- place: Merheimer Treff, Hopfenstraße 76, Merheim
-  veedel: Neubrück
-  versuche: 0
-- place: Metropol Theater, Eifelstraße 33, Neustadt-Süd
-  veedel: Neustadt-Süd
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Ehrenfeld
 - place: Museum Ludwig, Heinrich-Böll-Platz, Altstadt
   veedel: Altstadt
   versuche: 0
@@ -329,3 +164,351 @@ orte:
 - place: Zirkusfabrik, Bergisch Gladbacher Str. 1007a, Dellbrück
   veedel: Dellbrück
   versuche: 0
+- place: Adenauerallee 37, Bonn
+  veedel: Bonn
+  lat: 50.73195
+  lon: 7.10881
+  quelle: osm
+  stand: '2026-12-07'
+- place: Adventsdorf, Höninger Weg 212, Zollstock
+  veedel: Zollstock
+  lat: 50.90948
+  lon: 6.94059
+  quelle: osm
+  stand: '2026-12-07'
+- place: Alte Wursterei, Studiotheater, Pettenkoferstraße 4, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.95638
+  lon: 6.93287
+  quelle: osm
+  stand: '2026-12-07'
+- place: Alter Flughafen Butzweilerhof, Köhlstraße 12, Ossendorf
+  veedel: Ossendorf
+  lat: 50.97301
+  lon: 6.89537
+  quelle: osm
+  stand: '2026-12-07'
+- place: Anne-Frank-Schule, Adlerstraße 13, Rodenkirchen
+  veedel: Rodenkirchen
+  lat: 50.87659
+  lon: 6.96414
+  quelle: osm
+  stand: '2026-12-07'
+- place: Bayer Erholungshaus, Nobelstraße 37, Leverkusen
+  veedel: Leverkusen
+  lat: 51.03428
+  lon: 6.98054
+  quelle: osm
+  stand: '2026-12-07'
+- place: Blackfoot Beach, Stallagsbergweg 1, Fühlingen
+  veedel: Fühlingen
+  lat: 51.02162
+  lon: 6.91959
+  quelle: osm
+  stand: '2026-12-07'
+- place: Brunosaal, Klettenberggürtel 65, Klettenberg
+  veedel: Klettenberg
+  lat: 50.91133
+  lon: 6.9251
+  quelle: osm
+  stand: '2026-12-07'
+- place: Bumann & Sohn, Bartholomäus-Schink-Straße 2, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.95213
+  lon: 6.91799
+  quelle: osm
+  stand: '2026-12-07'
+- place: Bundeskunsthalle, Helmut-Kohl-Allee 4, Bonn
+  veedel: Bonn
+  lat: 50.71418
+  lon: 7.12202
+  quelle: osm
+  stand: '2026-12-07'
+- place: Bürgerhaus Kalk, Kalk-Mülheimer Str. 58, Kalk
+  veedel: Kalk
+  lat: 50.93981
+  lon: 7.0015
+  quelle: osm
+  stand: '2026-12-07'
+- place: Bürgerzentrum Chorweiler, Pariser Platz 1, Chorweiler
+  veedel: Chorweiler
+  lat: 51.02238
+  lon: 6.89954
+  quelle: osm
+  stand: '2026-12-07'
+- place: Bürgerzentrum Ehrenfeld, Venloer Straße 429, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.95281
+  lon: 6.91232
+  quelle: osm
+  stand: '2026-12-07'
+- place: Chlodwigplatz, Südstadt
+  veedel: Südstadt
+  lat: 50.92156
+  lon: 6.95948
+  quelle: osm
+  stand: '2026-12-07'
+- place: CINENOVA, Herbrandstraße 11, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.95135
+  lon: 6.9113
+  quelle: osm
+  stand: '2026-12-07'
+- place: City Center Porz, Josefstraße 12–14, Porz
+  veedel: Porz
+  lat: 50.8846
+  lon: 7.05819
+  quelle: osm
+  stand: '2026-12-07'
+- place: Comedia Theater, Vondelstr. 4–8, Südstadt
+  veedel: Südstadt
+  lat: 50.92068
+  lon: 6.95562
+  quelle: osm
+  stand: '2026-12-07'
+- place: Comedia Theater, Vondelstraße 4–8, Südstadt
+  veedel: Südstadt
+  lat: 50.92068
+  lon: 6.95562
+  quelle: osm
+  stand: '2026-12-07'
+- place: Contzenstraße, Longerich
+  veedel: Longerich
+  lat: 50.99609
+  lon: 6.91161
+  quelle: osm
+  stand: '2026-12-07'
+- place: Dinger’s Gartencenter, Vogelsang
+  veedel: Vogelsang
+  lat: 50.96486
+  lon: 6.86954
+  quelle: osm
+  stand: '2026-12-07'
+- place: Elisabeth-von-Mumm-Platz, Sülz
+  veedel: Sülz
+  lat: 50.91496
+  lon: 6.9191
+  quelle: osm
+  stand: '2026-12-07'
+- place: Erlebnisbauernhof Gertrudenhof (Strohtenne), Lortzingstr. 160, Hürth-Hermülheim
+  veedel: Hürth
+  lat: 50.88805
+  lon: 6.87911
+  quelle: osm
+  stand: '2026-12-07'
+- place: Ev. Philippus-Gemeinde Raderthal, Albert-Schweitzer-Str. 3, Raderthal
+  veedel: Raderthal
+  lat: 50.90344
+  lon: 6.95103
+  quelle: osm
+  stand: '2026-12-07'
+- place: Evangelische Kirche Kalk, Steinmetzstraße 57, Kalk
+  veedel: Kalk
+  lat: 50.94289
+  lon: 7.00903
+  quelle: osm
+  stand: '2026-12-07'
+- place: Freies Werkstatt Theater, Zugweg 10, Südstadt
+  veedel: Südstadt
+  lat: 50.91943
+  lon: 6.95894
+  quelle: osm
+  stand: '2026-12-07'
+- place: Friedrich-Karl-Straße, Niehl
+  veedel: Niehl
+  lat: 50.97464
+  lon: 6.97145
+  quelle: osm
+  stand: '2026-12-07'
+- place: Geisselmarkt, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.94771
+  lon: 6.92138
+  quelle: osm
+  stand: '2026-12-07'
+- place: Gemeindehaus Auferstehungskirche, Haager Weg 40, Bonn-Venusberg
+  veedel: Bonn
+  lat: 50.69964
+  lon: 7.09318
+  quelle: osm
+  stand: '2026-12-07'
+- place: Gertrudenhof, Lortzingstraße 160, Hürth
+  veedel: Hürth
+  lat: 50.88805
+  lon: 6.87911
+  quelle: osm
+  stand: '2026-12-07'
+- place: Gut Leidenhausen, Karthäuserhäuschen, Porz-Eil
+  veedel: Porz
+  lat: 50.89701
+  lon: 7.09957
+  quelle: osm
+  stand: '2026-12-07'
+- place: Hauptstraße, Rodenkirchen
+  veedel: Rodenkirchen
+  lat: 50.89116
+  lon: 6.99741
+  quelle: osm
+  stand: '2026-12-07'
+- place: Haus der Familie, Reiherstraße 21, Rondorf
+  veedel: Rodenkirchen
+  lat: 50.87485
+  lon: 6.96052
+  quelle: osm
+  stand: '2026-12-07'
+- place: Hermannstr. 50, Bonn
+  veedel: Bonn
+  lat: 50.73655
+  lon: 7.11703
+  quelle: osm
+  stand: '2026-12-07'
+- place: Horizont Theater, Thürmchenswall 25, Innenstadt
+  veedel: Innenstadt
+  lat: 50.94948
+  lon: 6.96006
+  quelle: osm
+  stand: '2026-12-07'
+- place: Im Mediapark, Platz am KölnTower, Neustadt-Nord
+  veedel: Neustadt-Nord
+  lat: 50.94781
+  lon: 6.94312
+  quelle: osm
+  stand: '2026-12-07'
+- place: Industriestr. 170, Rodenkirchen
+  veedel: Rodenkirchen
+  lat: 50.87165
+  lon: 6.9991
+  quelle: osm
+  stand: '2026-12-07'
+- place: Industriestraße 170, Rodenkirchen
+  veedel: Rodenkirchen
+  lat: 50.87165
+  lon: 6.9991
+  quelle: osm
+  stand: '2026-12-07'
+- place: Interim der Zentralbibliothek, Hohe Str. 68–82, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93701
+  lon: 6.95639
+  quelle: osm
+  stand: '2026-12-07'
+- place: Kammermusiksaal, Unter Krahnenbäumen 87, Altstadt
+  veedel: Altstadt
+  lat: 50.94781
+  lon: 6.96107
+  quelle: osm
+  stand: '2026-12-07'
+- place: Karl-Schwering-Platz, Lindenthal
+  veedel: Lindenthal
+  lat: 50.9331
+  lon: 6.91713
+  quelle: osm
+  stand: '2026-12-07'
+- place: Katholischer Pfarrsaal St. Jakobus, Hauptstraße 10, Widdersdorf
+  veedel: Lövenich
+  lat: 50.96409
+  lon: 6.82754
+  quelle: osm
+  stand: '2026-12-07'
+- place: Kinderbereich, Alte Feuerwache, Melchiorstr. 3, Agnesviertel
+  veedel: Agnesviertel
+  lat: 50.95239
+  lon: 6.9541
+  quelle: osm
+  stand: '2026-12-07'
+- place: Kindernöte e.V., Florenzer Str. 82, Chorweiler
+  veedel: Chorweiler
+  lat: 51.02143
+  lon: 6.89452
+  quelle: osm
+  stand: '2026-12-07'
+- place: Kindernöte, Florenzer Straße 82, Chorweiler
+  veedel: Chorweiler
+  lat: 51.02148
+  lon: 6.8946
+  quelle: osm
+  stand: '2026-12-07'
+- place: Kirche St. Karl Borromäus, Zülpicher Str. 275, Sülz
+  veedel: Sülz
+  lat: 50.92231
+  lon: 6.92225
+  quelle: osm
+  stand: '2026-12-07'
+- place: Kirchplatz St. Aposteln, Neumarkt 30, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93661
+  lon: 6.94499
+  quelle: osm
+  stand: '2026-12-07'
+- place: Kirchplatz St. Heribert, Deutzer Freiheit 64, Deutz
+  veedel: Deutz
+  lat: 50.93631
+  lon: 6.97296
+  quelle: osm
+  stand: '2026-12-07'
+- place: KKT Kölner Künstler:innen Theater, Grüner Weg 5, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.94743
+  lon: 6.91338
+  quelle: osm
+  stand: '2026-12-07'
+- place: Klettenberggürtel 65, Klettenberg (Brunosaal)
+  veedel: Klettenberg
+  lat: 50.91133
+  lon: 6.9251
+  quelle: osm
+  stand: '2026-12-07'
+- place: Kunstmuseum Bonn, Helmut-Kohl-Allee 2, Bonn
+  veedel: Bonn
+  lat: 50.71523
+  lon: 7.1209
+  quelle: osm
+  stand: '2026-12-07'
+- place: Kölner Seilbahn, Station Zoo (Riehl) oder Station Rheinpark
+  veedel: Riehl
+  lat: 50.95358
+  lon: 6.97705
+  quelle: osm
+  stand: '2026-12-07'
+- place: Liebig257, Liebigstraße 257, Nippes
+  veedel: Nippes
+  lat: 50.95855
+  lon: 6.94068
+  quelle: osm
+  stand: '2026-12-07'
+- place: Live Music Hall, Lichtstraße 30, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.94932
+  lon: 6.90948
+  quelle: osm
+  stand: '2026-12-07'
+- place: LiZ am Markt, Fronhofstraße 42, Sürth
+  veedel: Sürth
+  lat: 50.86183
+  lon: 7.00871
+  quelle: osm
+  stand: '2026-12-07'
+- place: Mainzer Straße 30–34, Neustadt-Süd
+  veedel: Neustadt-Süd
+  lat: 50.91972
+  lon: 6.96366
+  quelle: osm
+  stand: '2026-12-07'
+- place: Markusstraße, Zollstock
+  veedel: Zollstock
+  lat: 50.90043
+  lon: 6.95054
+  quelle: osm
+  stand: '2026-12-07'
+- place: Merheimer Treff, Hopfenstraße 76, Merheim
+  veedel: Neubrück
+  lat: 50.94229
+  lon: 7.05679
+  quelle: osm
+  stand: '2026-12-07'
+- place: Metropol Theater, Eifelstraße 33, Neustadt-Süd
+  veedel: Neustadt-Süd
+  lat: 50.92439
+  lon: 6.94497
+  quelle: osm
+  stand: '2026-12-07'
