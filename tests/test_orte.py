@@ -27,11 +27,16 @@ class OrteTest(unittest.TestCase):
         self.assertEqual(q[0], "Grüner Weg 5, Köln")
         self.assertIn("KKT Kölner Künstler:innen Theater, Köln", q)
         q = orte.anfragen("Interim der Zentralbibliothek, Hohe Str. 68–82, Innenstadt", "Innenstadt")
-        self.assertEqual(q[0], "Hohe Str. 68, Köln")
+        self.assertEqual(q[0], "Hohe Straße 68, Innenstadt, Köln")
+        q = orte.anfragen("Turnhalle GGS Nesselrodestraße 15, Niehl", "Niehl")
+        self.assertIn("Nesselrodestraße 15, Niehl, Köln", q)
+        q = orte.anfragen("Hültzstraße/Ecke Aachener Straße, Braunsfeld", "Braunsfeld")
+        self.assertEqual(q[0], "Hültzstraße, Braunsfeld, Köln")
         q = orte.anfragen("Erlebnisbauernhof Gertrudenhof, Lortzingstr. 160, Hürth-Hermülheim", "Hürth")
         self.assertEqual(q[0], "Lortzingstr. 160, Hürth")
         q = orte.anfragen("Museum Ludwig, Heinrich-Böll-Platz, Innenstadt", "Innenstadt")
-        self.assertEqual(q[0], "Museum Ludwig, Köln")
+        self.assertEqual(q[0], "Heinrich-Böll-Platz, Innenstadt, Köln")
+        self.assertIn("Museum Ludwig, Köln", q)
 
     def test_plausibel(self):
         m = orte.veedel_mitten()
@@ -43,6 +48,7 @@ class OrteTest(unittest.TestCase):
         self.assertTrue(orte.place_ok("Bürgerhaus Kalk, Kalk-Mülheimer Str. 58, Kalk"))
         self.assertFalse(orte.place_ok("Infos unter www.example.de"))
         self.assertFalse(orte.place_ok("x" * 200))
+        self.assertFalse(orte.place_ok("Strecke siehe Link, Sürth"))
 
     def test_sammeln_und_out(self):
         data = {"events": [

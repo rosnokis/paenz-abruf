@@ -92,7 +92,7 @@ def sauber(text: str) -> str:
 def place_ok(place: str) -> bool:
     if not place or len(place) > MAX_PLACE:
         return False
-    if re.search(r"https?:|www\.|@|[<>{}`$\\]", place):
+    if re.search(r"https?:|www\.|@|[<>{}`$\\]|siehe Link", place):
         return False
     return bool(re.search(r"[A-Za-zÄÖÜäöüß]", place))
 
@@ -127,21 +127,39 @@ def sammeln(pfad: str) -> int:
 STRASSE = re.compile(r"[A-Za-zÄÖÜäöüß][^,]*?\s\d+[a-z]?\b")
 
 
+def _lang(t: str) -> str:
+    t = re.sub(r"(?<=[a-zäöüß])str\.?(?=\s|$)", "straße", t)
+    return re.sub(r"\bStr\.?(?=\s|$)", "Straße", t)
+
+
+STRWORT = re.compile(r"((?:[A-ZÄÖÜ][\wäöüß-]*\s(?:Straße|Str\.|Weg|Platz|Allee|Ufer|Ring|Wall|Damm|Gasse)"
+                     r"|[A-ZÄÖÜ][\wäöüß-]*(?:straße|str\.|weg|platz|allee|ring|gasse|ufer|wall|damm|gürtel))"
+                     r"(?:\s\d+[a-z]?)?)")
+VORSATZ = re.compile(r"^(Start an der|Start am|Treffpunkt|Treffpunkt am|Im|Am|An der)\s+", re.I)
+
+
 def anfragen(place: str, veedel: str) -> list[str]:
-    teile = [t.strip() for t in place.split(",") if t.strip()]
+    teile = [VORSATZ.sub("", t.strip()) for t in place.replace("–", "-").split(",") if t.strip()]
+    teile = [t for t in teile if t]
     stadt = veedel if veedel in UMLAND else "Köln"
-    if teile and teile[-1] != veedel and veedel in UMLAND:
-        stadt = veedel
+    ort = f"{veedel}, Köln" if veedel and veedel not in UMLAND else stadt
     out = []
     for t in teile:
-        m = STRASSE.search(t.replace("–", "-"))
-        if m and not re.match(r"^\d", t):
-            out.append(f"{m.group(0)}, {stadt}")
+        m = STRASSE.search(t)
+        if m and not re.match(r"^\d", t) and m.group(0) == t:
+            out += [f"{t}, {stadt}", f"{_lang(t)}, {ort}"]
+            break
+    for t in teile:
+        if t == veedel:
+            continue
+        erst = re.split(r"\s*/\s*|\s+Ecke\s+", t)[0]
+        ws = [w.strip() for w in STRWORT.findall(erst)]
+        if ws:
+            w = next((x for x in ws if re.search(r"\d", x)), ws[-1])
+            out.append(f"{_lang(w)}, {ort}")
             break
     if teile:
-        name = teile[0]
-        if not out or name not in out[0]:
-            out.append(f"{name}, {stadt}")
+        out.append(f"{teile[0]}, {stadt}")
     if len(teile) > 1:
         out.append(f"{teile[0]}, {teile[1]}, {stadt}")
     seen, uniq = set(), []
@@ -149,7 +167,7 @@ def anfragen(place: str, veedel: str) -> list[str]:
         if q not in seen:
             seen.add(q)
             uniq.append(q)
-    return uniq
+    return uniq[:4]
 
 
 def suche() -> int:

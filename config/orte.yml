@@ -4,64 +4,40 @@
 orte:
 - place: Bürgerzentrum Engelshof, Oberstr. 96, Porz-Westhoven
   veedel: Porz
-  versuche: 2
-  grund: kein passender Treffer nahe Porz
+  versuche: 0
 - place: Bürgerzentrum Engelshof, Oberstraße 96, Porz-Westhoven
   veedel: Porz
-  versuche: 2
-  grund: kein passender Treffer nahe Porz
+  versuche: 0
 - place: Elfenhaus, Im MediaPark, Neustadt-Nord
   veedel: Neustadt-Nord
-  versuche: 2
-  grund: kein passender Treffer nahe Neustadt-Nord
+  versuche: 0
 - place: Heinzels Wintermärchen, Alter Markt, Altstadt
   veedel: Altstadt
-  versuche: 2
-  grund: kein passender Treffer nahe Altstadt
+  versuche: 0
 - place: Hültzstraße/Ecke Aachener Straße, Braunsfeld
   veedel: Braunsfeld
-  versuche: 2
-  grund: kein passender Treffer nahe Braunsfeld
+  versuche: 0
 - place: Kinderbibliothek im Interim der Zentralbibliothek, Hohe Str. 68–82, Innenstadt
   veedel: Innenstadt
-  versuche: 2
-  grund: kein passender Treffer nahe Innenstadt
+  versuche: 0
 - place: Kinderoper Köln, Offenbachplatz, Altstadt
   veedel: Altstadt
-  versuche: 2
-  grund: kein passender Treffer nahe Altstadt
+  versuche: 0
 - place: Kirchplatz am Marienberger Weg, Lindweiler
   veedel: Lindweiler
-  versuche: 2
-  grund: kein passender Treffer nahe Lindweiler
+  versuche: 0
 - place: Liebig-Gelände, Liebigstraße / Ecke Pettenkoferstraße, Ehrenfeld
   veedel: Ehrenfeld
-  versuche: 2
-  grund: kein passender Treffer nahe Ehrenfeld
+  versuche: 0
 - place: Start an der Severinstorburg, Südstadt
   veedel: Südstadt
-  versuche: 1
-  grund: kein passender Treffer nahe Südstadt
-- place: Strecke siehe Link, Rondorf
-  veedel: Rodenkirchen
-  versuche: 1
-  grund: kein passender Treffer nahe Rodenkirchen
-- place: Strecke siehe Link, Sürth
-  veedel: Sürth
-  versuche: 1
-  grund: kein passender Treffer nahe Sürth
-- place: Strecke siehe Link, Weiß
-  veedel: Weiß
-  versuche: 1
-  grund: kein passender Treffer nahe Weiß
+  versuche: 0
 - place: Turnhalle GGS Nesselrodestraße 15, Niehl
   veedel: Niehl
-  versuche: 1
-  grund: kein passender Treffer nahe Niehl
+  versuche: 0
 - place: Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt
   veedel: Altstadt
-  versuche: 1
-  grund: kein passender Treffer nahe Altstadt
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
