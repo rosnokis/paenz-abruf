@@ -1,0 +1,331 @@
+# Orte für die Karte (Pflege per Werkzeug: python -m scraper.orte). place = Ortstext genau wie im Kalender.
+# quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
+# Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
+orte:
+- place: Adenauerallee 37, Bonn
+  veedel: Bonn
+  versuche: 0
+- place: Adventsdorf, Höninger Weg 212, Zollstock
+  veedel: Zollstock
+  versuche: 0
+- place: Alte Wursterei, Studiotheater, Pettenkoferstraße 4, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Alter Flughafen Butzweilerhof, Köhlstraße 12, Ossendorf
+  veedel: Ossendorf
+  versuche: 0
+- place: Anne-Frank-Schule, Adlerstraße 13, Rodenkirchen
+  veedel: Rodenkirchen
+  versuche: 0
+- place: Bayer Erholungshaus, Nobelstraße 37, Leverkusen
+  veedel: Leverkusen
+  versuche: 0
+- place: Blackfoot Beach, Stallagsbergweg 1, Fühlingen
+  veedel: Fühlingen
+  versuche: 0
+- place: Brunosaal, Klettenberggürtel 65, Klettenberg
+  veedel: Klettenberg
+  versuche: 0
+- place: Bumann & Sohn, Bartholomäus-Schink-Straße 2, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Bundeskunsthalle, Helmut-Kohl-Allee 4, Bonn
+  veedel: Bonn
+  versuche: 0
+- place: Bürgerhaus Kalk, Kalk-Mülheimer Str. 58, Kalk
+  veedel: Kalk
+  versuche: 0
+- place: Bürgerzentrum Chorweiler, Pariser Platz 1, Chorweiler
+  veedel: Chorweiler
+  versuche: 0
+- place: Bürgerzentrum Ehrenfeld, Venloer Straße 429, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Bürgerzentrum Engelshof, Oberstr. 96, Porz-Westhoven
+  veedel: Porz
+  versuche: 0
+- place: Bürgerzentrum Engelshof, Oberstraße 96, Porz-Westhoven
+  veedel: Porz
+  versuche: 0
+- place: Chlodwigplatz, Südstadt
+  veedel: Südstadt
+  versuche: 0
+- place: CINENOVA, Herbrandstraße 11, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: City Center Porz, Josefstraße 12–14, Porz
+  veedel: Porz
+  versuche: 0
+- place: Comedia Theater, Vondelstr. 4–8, Südstadt
+  veedel: Südstadt
+  versuche: 0
+- place: Comedia Theater, Vondelstraße 4–8, Südstadt
+  veedel: Südstadt
+  versuche: 0
+- place: Contzenstraße, Longerich
+  veedel: Longerich
+  versuche: 0
+- place: Dinger’s Gartencenter, Vogelsang
+  veedel: Vogelsang
+  versuche: 0
+- place: Elfenhaus, Im MediaPark, Neustadt-Nord
+  veedel: Neustadt-Nord
+  versuche: 0
+- place: Elisabeth-von-Mumm-Platz, Sülz
+  veedel: Sülz
+  versuche: 0
+- place: Erlebnisbauernhof Gertrudenhof (Strohtenne), Lortzingstr. 160, Hürth-Hermülheim
+  veedel: Hürth
+  versuche: 0
+- place: Ev. Philippus-Gemeinde Raderthal, Albert-Schweitzer-Str. 3, Raderthal
+  veedel: Raderthal
+  versuche: 0
+- place: Evangelische Kirche Kalk, Steinmetzstraße 57, Kalk
+  veedel: Kalk
+  versuche: 0
+- place: Freies Werkstatt Theater, Zugweg 10, Südstadt
+  veedel: Südstadt
+  versuche: 0
+- place: Friedrich-Karl-Straße, Niehl
+  veedel: Niehl
+  versuche: 0
+- place: Geisselmarkt, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Gemeindehaus Auferstehungskirche, Haager Weg 40, Bonn-Venusberg
+  veedel: Bonn
+  versuche: 0
+- place: Gertrudenhof, Lortzingstraße 160, Hürth
+  veedel: Hürth
+  versuche: 0
+- place: Gut Leidenhausen, Karthäuserhäuschen, Porz-Eil
+  veedel: Porz
+  versuche: 0
+- place: Hauptstraße, Rodenkirchen
+  veedel: Rodenkirchen
+  versuche: 0
+- place: Haus der Familie, Reiherstraße 21, Rondorf
+  veedel: Rodenkirchen
+  versuche: 0
+- place: Heinzels Wintermärchen, Alter Markt, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Hermannstr. 50, Bonn
+  veedel: Bonn
+  versuche: 0
+- place: Horizont Theater, Thürmchenswall 25, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: Hültzstraße/Ecke Aachener Straße, Braunsfeld
+  veedel: Braunsfeld
+  versuche: 0
+- place: Im Mediapark, Platz am KölnTower, Neustadt-Nord
+  veedel: Neustadt-Nord
+  versuche: 0
+- place: Industriestr. 170, Rodenkirchen
+  veedel: Rodenkirchen
+  versuche: 0
+- place: Industriestraße 170, Rodenkirchen
+  veedel: Rodenkirchen
+  versuche: 0
+- place: Interim der Zentralbibliothek, Hohe Str. 68–82, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: Kammermusiksaal, Unter Krahnenbäumen 87, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Karl-Schwering-Platz, Lindenthal
+  veedel: Lindenthal
+  versuche: 0
+- place: Katholischer Pfarrsaal St. Jakobus, Hauptstraße 10, Widdersdorf
+  veedel: Lövenich
+  versuche: 0
+- place: Kinderbereich, Alte Feuerwache, Melchiorstr. 3, Agnesviertel
+  veedel: Agnesviertel
+  versuche: 0
+- place: Kinderbibliothek im Interim der Zentralbibliothek, Hohe Str. 68–82, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: Kindernöte e.V., Florenzer Str. 82, Chorweiler
+  veedel: Chorweiler
+  versuche: 0
+- place: Kindernöte, Florenzer Straße 82, Chorweiler
+  veedel: Chorweiler
+  versuche: 0
+- place: Kinderoper Köln, Offenbachplatz, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Kirche St. Karl Borromäus, Zülpicher Str. 275, Sülz
+  veedel: Sülz
+  versuche: 0
+- place: Kirchplatz am Marienberger Weg, Lindweiler
+  veedel: Lindweiler
+  versuche: 0
+- place: Kirchplatz St. Aposteln, Neumarkt 30, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: Kirchplatz St. Heribert, Deutzer Freiheit 64, Deutz
+  veedel: Deutz
+  versuche: 0
+- place: KKT Kölner Künstler:innen Theater, Grüner Weg 5, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Klettenberggürtel 65, Klettenberg (Brunosaal)
+  veedel: Klettenberg
+  versuche: 0
+- place: Kunstmuseum Bonn, Helmut-Kohl-Allee 2, Bonn
+  veedel: Bonn
+  versuche: 0
+- place: Kölner Seilbahn, Station Zoo (Riehl) oder Station Rheinpark
+  veedel: Riehl
+  versuche: 0
+- place: Liebig-Gelände, Liebigstraße / Ecke Pettenkoferstraße, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Liebig257, Liebigstraße 257, Nippes
+  veedel: Nippes
+  versuche: 0
+- place: Live Music Hall, Lichtstraße 30, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: LiZ am Markt, Fronhofstraße 42, Sürth
+  veedel: Sürth
+  versuche: 0
+- place: Mainzer Straße 30–34, Neustadt-Süd
+  veedel: Neustadt-Süd
+  versuche: 0
+- place: Markusstraße, Zollstock
+  veedel: Zollstock
+  versuche: 0
+- place: Merheimer Treff, Hopfenstraße 76, Merheim
+  veedel: Neubrück
+  versuche: 0
+- place: Metropol Theater, Eifelstraße 33, Neustadt-Süd
+  veedel: Neustadt-Süd
+  versuche: 0
+- place: Museum Ludwig, Heinrich-Böll-Platz, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Museum Ludwig, Heinrich-Böll-Platz, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: Märchenwaldweg 15, Odenthal
+  veedel: Odenthal
+  versuche: 0
+- place: Palastzelt, Peter-Huppertz-Straße 11, Mülheim
+  veedel: Mülheim
+  versuche: 0
+- place: Pauluskirche, Houdainer Str. 32, Zündorf
+  veedel: Zündorf
+  versuche: 0
+- place: Pfarrsaal St. Albertus Magnus, Suitbert-Heimbach-Platz 9, Lindenthal
+  veedel: Lindenthal
+  versuche: 0
+- place: Rhein-Center, Aachener Str. 1253, Weiden
+  veedel: Weiden
+  versuche: 0
+- place: RheinBerg Galerie, Hauptstr. 131, Bergisch Gladbach
+  veedel: Bergisch Gladbach
+  versuche: 0
+- place: Rheinkasseler Weg, Langel
+  veedel: Langel & Rheindörfer
+  versuche: 0
+- place: Rommerskirchener Str. 21, Pulheim (Theater im Walzwerk)
+  veedel: Pulheim
+  versuche: 0
+- place: Rosenhöfe, Venloer Straße 193, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Schokoladenmuseum, Am Schokoladenmuseum 1a, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Seeterrassen Leonardo Royal Hotel, Dürener Straße 287, Lindenthal
+  veedel: Lindenthal
+  versuche: 0
+- place: Spielwerkstatt Luftschiff, Luftschiff-Platz 5, Nippes
+  veedel: Nippes
+  versuche: 0
+- place: Stadtbibliothek Leverkusen, Friedrich-Ebert-Platz 3D, Leverkusen
+  veedel: Leverkusen
+  versuche: 0
+- place: Stadtteilbibliothek Bocklemünd/Mengenich, Görlinger-Zentrum 13–15, Bocklemünd
+  veedel: Bocklemünd
+  versuche: 0
+- place: Stadtteilbibliothek Chorweiler, Pariser Platz 1, Chorweiler
+  veedel: Chorweiler
+  versuche: 0
+- place: Stadtteilbibliothek Ehrenfeld, Subbelrather Str. 247–249, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Stadtteilbibliothek Haus Balchem, Severinstr. 15, Südstadt
+  veedel: Südstadt
+  versuche: 0
+- place: Stadtteilbibliothek Kalk, Kalker Hauptstr. 247–273, Kalk
+  veedel: Kalk
+  versuche: 0
+- place: Stadtteilbibliothek Mülheim, Wiener Platz 2a, Mülheim
+  veedel: Mülheim
+  versuche: 0
+- place: Stadtteilbibliothek Nippes, Neusser Str. 450, Nippes
+  veedel: Nippes
+  versuche: 0
+- place: Stadtteilbibliothek Porz, Alfred-Moritz-Platz 1, Porz
+  veedel: Porz
+  versuche: 0
+- place: Stadtteilbibliothek Rodenkirchen, Schillingsrotter Str. 38, Rodenkirchen
+  veedel: Rodenkirchen
+  versuche: 0
+- place: Stadtteilbibliothek Sülz, Wichterichstr. 1, Sülz
+  veedel: Sülz
+  versuche: 0
+- place: Start an der Severinstorburg, Südstadt
+  veedel: Südstadt
+  versuche: 0
+- place: Strecke siehe Link, Rondorf
+  veedel: Rodenkirchen
+  versuche: 0
+- place: Strecke siehe Link, Sürth
+  veedel: Sürth
+  versuche: 0
+- place: Strecke siehe Link, Weiß
+  veedel: Weiß
+  versuche: 0
+- place: Studio UN-Label, Hosterstraße 1–5, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Studio11, Cilly-Servé-Str. 11, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Tante Astrid e.V., Vogelsanger Straße 282, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Theater im Puppenpavillon, Kaule 21, Bergisch Gladbach
+  veedel: Bergisch Gladbach
+  versuche: 0
+- place: Theater im Walzwerk, Pulheim
+  veedel: Pulheim
+  versuche: 0
+- place: Treffpunkt Severinstorburg, Chlodwigplatz 19, Südstadt
+  veedel: Südstadt
+  versuche: 0
+- place: Turnhalle GGS Nesselrodestraße 15, Niehl
+  veedel: Niehl
+  versuche: 0
+- place: Volksbühne am Rudolfplatz, Aachener Str. 5, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: Volksbühne am Rudolfplatz, Aachener Straße 5, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: Waldbad Dünnwald, Peter-Baum-Weg 20, Dünnwald
+  veedel: Dünnwald
+  versuche: 0
+- place: Weisshaus Kino, Luxemburger Str. 255, Sülz
+  veedel: Sülz
+  versuche: 0
+- place: Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Zirkusfabrik, Bergisch Gladbacher Str. 1007a, Dellbrück
+  veedel: Dellbrück
+  versuche: 0
