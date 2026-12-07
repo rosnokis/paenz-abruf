@@ -2,12 +2,6 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Bürgerzentrum Engelshof, Oberstr. 96, Porz-Westhoven
-  veedel: Porz
-  versuche: 0
-- place: Bürgerzentrum Engelshof, Oberstraße 96, Porz-Westhoven
-  veedel: Porz
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -84,6 +78,18 @@ orte:
   veedel: Ehrenfeld
   lat: 50.95281
   lon: 6.91232
+  quelle: osm
+  stand: '2026-12-07'
+- place: Bürgerzentrum Engelshof, Oberstr. 96, Porz-Westhoven
+  veedel: Porz
+  lat: 50.90018
+  lon: 7.02132
+  quelle: osm
+  stand: '2026-12-07'
+- place: Bürgerzentrum Engelshof, Oberstraße 96, Porz-Westhoven
+  veedel: Porz
+  lat: 50.90018
+  lon: 7.02132
   quelle: osm
   stand: '2026-12-07'
 - place: Chlodwigplatz, Südstadt
