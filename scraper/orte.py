@@ -133,7 +133,7 @@ def _lang(t: str) -> str:
 
 
 STRWORT = re.compile(r"((?:[A-ZÄÖÜ][\wäöüß-]*\s(?:Straße|Str\.|Weg|Platz|Allee|Ufer|Ring|Wall|Damm|Gasse)"
-                     r"|[A-ZÄÖÜ][\wäöüß-]*(?:straße|str\.|weg|platz|allee|ring|gasse|ufer|wall|damm|gürtel))"
+                     r"|[A-ZÄÖÜ][\wäöüß-]*(?:straße|str\.|weg|platz|allee|ring|gasse|ufer|wall|damm|gürtel|-Platz|-Straße|-Weg|-Allee|-Ufer))"
                      r"(?:\s\d+[a-z]?)?)")
 VORSATZ = re.compile(r"^(Start an der|Start am|Treffpunkt|Treffpunkt am|Im|Am|An der)\s+", re.I)
 
