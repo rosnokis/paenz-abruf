@@ -600,3 +600,16 @@ quellen:
     14 Tage vorher auf der Website (z. B. „Der Weihnachtsmantelbaum“ am 6.12.2026, „Loss mer singe för Pänz“ am
     16.1.2027, das aber eher ab 5 Jahren). Gefunden über Kinderkalender, die das Haus nennen.'
   seit: '2026-12-07'
+- id: krippenfeiern-kindergottesdienste-heiligabend
+  name: Krippenfeiern und Kindergottesdienste an Heiligabend
+  group: Übersichten
+  url: https://www.koeln.de/weihnachten/weihnachten-gottesdienste-koeln
+  note: 'Saisonal, nur November bis Dezember prüfen. Gesucht sind Krippenfeiern, Krippenspiele und Kinderchristmetten
+    für Familien mit kleinen Kindern, meist am 24.12. zwischen 14 und 16 Uhr in Pfarr- und Gemeindekirchen. Quellen:
+    Übersicht auf koeln.de, Pfarrbriefe der katholischen Seelsorgebereiche (z. B. Mauenheim-Niehl-Weidenpesch) und
+    die Gottesdienst-Übersichten je Stadtbezirk auf kirche-koeln.de (evangelisch, PDF, Dateiname ändert sich jedes
+    Jahr). Vorrang für Köln-Nord und Nippes.'
+  urls:
+  - https://www.kirche-koeln.de/
+  - https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/
+  seit: '2026-12-07'
