@@ -4,15 +4,15 @@
 orte:
 - place: Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt
   veedel: Südstadt
-  versuche: 2
+  versuche: 3
   grund: kein passender Treffer nahe Südstadt
 - place: Heumarkt und Alter Markt, Altstadt
   veedel: Altstadt
-  versuche: 2
+  versuche: 3
   grund: kein passender Treffer nahe Altstadt
 - place: Puppenspiele der Stadt Köln, Eisenmarkt, Altstadt
   veedel: Altstadt
-  versuche: 2
+  versuche: 3
   grund: kein passender Treffer nahe Altstadt
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
