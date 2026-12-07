@@ -277,7 +277,7 @@ def vereinfache(pts: list[tuple[float, float]], tol: float) -> list[tuple[float,
     return [p for p, k in zip(pts, keep) if k]
 
 
-KLASSE = {"motorway": "a", "trunk": "b", "primary": "b", "secondary": "c"}
+KLASSE = {"motorway": "a", "trunk": "b", "primary": "b", "secondary": "c", "tertiary": "d"}
 
 
 def strassen() -> int:
@@ -285,7 +285,7 @@ def strassen() -> int:
     from .fetch import USER_AGENT
 
     s, w, n, e = BBOX
-    q = (f'[out:json][timeout:180];way["highway"~"^(motorway|trunk|primary|secondary)$"]'
+    q = (f'[out:json][timeout:180];way["highway"~"^(motorway|trunk|primary|secondary|tertiary)$"]'
          f'({s},{w},{n},{e});out tags geom;')
     r = None
     for versuch, url in enumerate(OVERPASS * 2):
