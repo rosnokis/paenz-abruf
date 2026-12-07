@@ -4,166 +4,64 @@
 orte:
 - place: Bürgerzentrum Engelshof, Oberstr. 96, Porz-Westhoven
   veedel: Porz
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Porz
 - place: Bürgerzentrum Engelshof, Oberstraße 96, Porz-Westhoven
   veedel: Porz
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Porz
 - place: Elfenhaus, Im MediaPark, Neustadt-Nord
   veedel: Neustadt-Nord
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Neustadt-Nord
 - place: Heinzels Wintermärchen, Alter Markt, Altstadt
   veedel: Altstadt
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Altstadt
 - place: Hültzstraße/Ecke Aachener Straße, Braunsfeld
   veedel: Braunsfeld
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Braunsfeld
 - place: Kinderbibliothek im Interim der Zentralbibliothek, Hohe Str. 68–82, Innenstadt
   veedel: Innenstadt
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Innenstadt
 - place: Kinderoper Köln, Offenbachplatz, Altstadt
   veedel: Altstadt
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Altstadt
 - place: Kirchplatz am Marienberger Weg, Lindweiler
   veedel: Lindweiler
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Lindweiler
 - place: Liebig-Gelände, Liebigstraße / Ecke Pettenkoferstraße, Ehrenfeld
   veedel: Ehrenfeld
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Ehrenfeld
-- place: Museum Ludwig, Heinrich-Böll-Platz, Altstadt
-  veedel: Altstadt
-  versuche: 0
-- place: Museum Ludwig, Heinrich-Böll-Platz, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: Märchenwaldweg 15, Odenthal
-  veedel: Odenthal
-  versuche: 0
-- place: Palastzelt, Peter-Huppertz-Straße 11, Mülheim
-  veedel: Mülheim
-  versuche: 0
-- place: Pauluskirche, Houdainer Str. 32, Zündorf
-  veedel: Zündorf
-  versuche: 0
-- place: Pfarrsaal St. Albertus Magnus, Suitbert-Heimbach-Platz 9, Lindenthal
-  veedel: Lindenthal
-  versuche: 0
-- place: Rhein-Center, Aachener Str. 1253, Weiden
-  veedel: Weiden
-  versuche: 0
-- place: RheinBerg Galerie, Hauptstr. 131, Bergisch Gladbach
-  veedel: Bergisch Gladbach
-  versuche: 0
-- place: Rheinkasseler Weg, Langel
-  veedel: Langel & Rheindörfer
-  versuche: 0
-- place: Rommerskirchener Str. 21, Pulheim (Theater im Walzwerk)
-  veedel: Pulheim
-  versuche: 0
-- place: Rosenhöfe, Venloer Straße 193, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Schokoladenmuseum, Am Schokoladenmuseum 1a, Altstadt
-  veedel: Altstadt
-  versuche: 0
-- place: Seeterrassen Leonardo Royal Hotel, Dürener Straße 287, Lindenthal
-  veedel: Lindenthal
-  versuche: 0
-- place: Spielwerkstatt Luftschiff, Luftschiff-Platz 5, Nippes
-  veedel: Nippes
-  versuche: 0
-- place: Stadtbibliothek Leverkusen, Friedrich-Ebert-Platz 3D, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
-- place: Stadtteilbibliothek Bocklemünd/Mengenich, Görlinger-Zentrum 13–15, Bocklemünd
-  veedel: Bocklemünd
-  versuche: 0
-- place: Stadtteilbibliothek Chorweiler, Pariser Platz 1, Chorweiler
-  veedel: Chorweiler
-  versuche: 0
-- place: Stadtteilbibliothek Ehrenfeld, Subbelrather Str. 247–249, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Stadtteilbibliothek Haus Balchem, Severinstr. 15, Südstadt
-  veedel: Südstadt
-  versuche: 0
-- place: Stadtteilbibliothek Kalk, Kalker Hauptstr. 247–273, Kalk
-  veedel: Kalk
-  versuche: 0
-- place: Stadtteilbibliothek Mülheim, Wiener Platz 2a, Mülheim
-  veedel: Mülheim
-  versuche: 0
-- place: Stadtteilbibliothek Nippes, Neusser Str. 450, Nippes
-  veedel: Nippes
-  versuche: 0
-- place: Stadtteilbibliothek Porz, Alfred-Moritz-Platz 1, Porz
-  veedel: Porz
-  versuche: 0
-- place: Stadtteilbibliothek Rodenkirchen, Schillingsrotter Str. 38, Rodenkirchen
-  veedel: Rodenkirchen
-  versuche: 0
-- place: Stadtteilbibliothek Sülz, Wichterichstr. 1, Sülz
-  veedel: Sülz
-  versuche: 0
 - place: Start an der Severinstorburg, Südstadt
   veedel: Südstadt
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Südstadt
 - place: Strecke siehe Link, Rondorf
   veedel: Rodenkirchen
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Rodenkirchen
 - place: Strecke siehe Link, Sürth
   veedel: Sürth
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Sürth
 - place: Strecke siehe Link, Weiß
   veedel: Weiß
-  versuche: 0
-- place: Studio UN-Label, Hosterstraße 1–5, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Studio11, Cilly-Servé-Str. 11, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Tante Astrid e.V., Vogelsanger Straße 282, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Theater im Puppenpavillon, Kaule 21, Bergisch Gladbach
-  veedel: Bergisch Gladbach
-  versuche: 0
-- place: Theater im Walzwerk, Pulheim
-  veedel: Pulheim
-  versuche: 0
-- place: Treffpunkt Severinstorburg, Chlodwigplatz 19, Südstadt
-  veedel: Südstadt
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Weiß
 - place: Turnhalle GGS Nesselrodestraße 15, Niehl
   veedel: Niehl
-  versuche: 0
-- place: Volksbühne am Rudolfplatz, Aachener Str. 5, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: Volksbühne am Rudolfplatz, Aachener Straße 5, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: Waldbad Dünnwald, Peter-Baum-Weg 20, Dünnwald
-  veedel: Dünnwald
-  versuche: 0
-- place: Weisshaus Kino, Luxemburger Str. 255, Sülz
-  veedel: Sülz
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Niehl
 - place: Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt
   veedel: Altstadt
-  versuche: 0
-- place: Zirkusfabrik, Bergisch Gladbacher Str. 1007a, Dellbrück
-  veedel: Dellbrück
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Altstadt
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -510,5 +408,221 @@ orte:
   veedel: Neustadt-Süd
   lat: 50.92439
   lon: 6.94497
+  quelle: osm
+  stand: '2026-12-07'
+- place: Museum Ludwig, Heinrich-Böll-Platz, Altstadt
+  veedel: Altstadt
+  lat: 50.94083
+  lon: 6.96002
+  quelle: osm
+  stand: '2026-12-07'
+- place: Museum Ludwig, Heinrich-Böll-Platz, Innenstadt
+  veedel: Innenstadt
+  lat: 50.94083
+  lon: 6.96002
+  quelle: osm
+  stand: '2026-12-07'
+- place: Märchenwaldweg 15, Odenthal
+  veedel: Odenthal
+  lat: 51.05975
+  lon: 7.1317
+  quelle: osm
+  stand: '2026-12-07'
+- place: Palastzelt, Peter-Huppertz-Straße 11, Mülheim
+  veedel: Mülheim
+  lat: 50.97119
+  lon: 7.01263
+  quelle: osm
+  stand: '2026-12-07'
+- place: Pauluskirche, Houdainer Str. 32, Zündorf
+  veedel: Zündorf
+  lat: 50.86526
+  lon: 7.04638
+  quelle: osm
+  stand: '2026-12-07'
+- place: Pfarrsaal St. Albertus Magnus, Suitbert-Heimbach-Platz 9, Lindenthal
+  veedel: Lindenthal
+  lat: 50.92021
+  lon: 6.90672
+  quelle: osm
+  stand: '2026-12-07'
+- place: Rhein-Center, Aachener Str. 1253, Weiden
+  veedel: Weiden
+  lat: 50.93797
+  lon: 6.83561
+  quelle: osm
+  stand: '2026-12-07'
+- place: RheinBerg Galerie, Hauptstr. 131, Bergisch Gladbach
+  veedel: Bergisch Gladbach
+  lat: 50.99025
+  lon: 7.12425
+  quelle: osm
+  stand: '2026-12-07'
+- place: Rheinkasseler Weg, Langel
+  veedel: Langel & Rheindörfer
+  lat: 51.04103
+  lon: 6.93255
+  quelle: osm
+  stand: '2026-12-07'
+- place: Rommerskirchener Str. 21, Pulheim (Theater im Walzwerk)
+  veedel: Pulheim
+  lat: 50.99976
+  lon: 6.79481
+  quelle: osm
+  stand: '2026-12-07'
+- place: Rosenhöfe, Venloer Straße 193, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.9456
+  lon: 6.92628
+  quelle: osm
+  stand: '2026-12-07'
+- place: Schokoladenmuseum, Am Schokoladenmuseum 1a, Altstadt
+  veedel: Altstadt
+  lat: 50.93198
+  lon: 6.96444
+  quelle: osm
+  stand: '2026-12-07'
+- place: Seeterrassen Leonardo Royal Hotel, Dürener Straße 287, Lindenthal
+  veedel: Lindenthal
+  lat: 50.92734
+  lon: 6.90355
+  quelle: osm
+  stand: '2026-12-07'
+- place: Spielwerkstatt Luftschiff, Luftschiff-Platz 5, Nippes
+  veedel: Nippes
+  lat: 50.96622
+  lon: 6.96187
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtbibliothek Leverkusen, Friedrich-Ebert-Platz 3D, Leverkusen
+  veedel: Leverkusen
+  lat: 51.03336
+  lon: 6.98846
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Bocklemünd/Mengenich, Görlinger-Zentrum 13–15, Bocklemünd
+  veedel: Bocklemünd
+  lat: 50.98023
+  lon: 6.86693
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Chorweiler, Pariser Platz 1, Chorweiler
+  veedel: Chorweiler
+  lat: 51.02238
+  lon: 6.89954
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Ehrenfeld, Subbelrather Str. 247–249, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.954
+  lon: 6.91921
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Haus Balchem, Severinstr. 15, Südstadt
+  veedel: Südstadt
+  lat: 50.92256
+  lon: 6.95897
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Kalk, Kalker Hauptstr. 247–273, Kalk
+  veedel: Kalk
+  lat: 50.93939
+  lon: 7.00844
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Mülheim, Wiener Platz 2a, Mülheim
+  veedel: Mülheim
+  lat: 50.96089
+  lon: 7.00388
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Nippes, Neusser Str. 450, Nippes
+  veedel: Nippes
+  lat: 50.9728
+  lon: 6.95246
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Porz, Alfred-Moritz-Platz 1, Porz
+  veedel: Porz
+  lat: 50.88495
+  lon: 7.05481
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Rodenkirchen, Schillingsrotter Str. 38, Rodenkirchen
+  veedel: Rodenkirchen
+  lat: 50.88936
+  lon: 6.99171
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Sülz, Wichterichstr. 1, Sülz
+  veedel: Sülz
+  lat: 50.91633
+  lon: 6.92593
+  quelle: osm
+  stand: '2026-12-07'
+- place: Studio UN-Label, Hosterstraße 1–5, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.95905
+  lon: 6.91873
+  quelle: osm
+  stand: '2026-12-07'
+- place: Studio11, Cilly-Servé-Str. 11, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.95287
+  lon: 6.92092
+  quelle: osm
+  stand: '2026-12-07'
+- place: Tante Astrid e.V., Vogelsanger Straße 282, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.95189
+  lon: 6.90397
+  quelle: osm
+  stand: '2026-12-07'
+- place: Theater im Puppenpavillon, Kaule 21, Bergisch Gladbach
+  veedel: Bergisch Gladbach
+  lat: 50.95277
+  lon: 7.11616
+  quelle: osm
+  stand: '2026-12-07'
+- place: Theater im Walzwerk, Pulheim
+  veedel: Pulheim
+  lat: 51.00096
+  lon: 6.79366
+  quelle: osm
+  stand: '2026-12-07'
+- place: Treffpunkt Severinstorburg, Chlodwigplatz 19, Südstadt
+  veedel: Südstadt
+  lat: 50.92196
+  lon: 6.95932
+  quelle: osm
+  stand: '2026-12-07'
+- place: Volksbühne am Rudolfplatz, Aachener Str. 5, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93636
+  lon: 6.9368
+  quelle: osm
+  stand: '2026-12-07'
+- place: Volksbühne am Rudolfplatz, Aachener Straße 5, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93636
+  lon: 6.9368
+  quelle: osm
+  stand: '2026-12-07'
+- place: Waldbad Dünnwald, Peter-Baum-Weg 20, Dünnwald
+  veedel: Dünnwald
+  lat: 50.99553
+  lon: 7.05966
+  quelle: osm
+  stand: '2026-12-07'
+- place: Weisshaus Kino, Luxemburger Str. 255, Sülz
+  veedel: Sülz
+  lat: 50.91682
+  lon: 6.92915
+  quelle: osm
+  stand: '2026-12-07'
+- place: Zirkusfabrik, Bergisch Gladbacher Str. 1007a, Dellbrück
+  veedel: Dellbrück
+  lat: 50.98114
+  lon: 7.07175
   quelle: osm
   stand: '2026-12-07'
