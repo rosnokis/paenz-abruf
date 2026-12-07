@@ -18,6 +18,10 @@
 50.97301,
 6.89537
 ],
+"Am Schokoladenmuseum, Rheinauhafen": [
+50.93198,
+6.96444
+],
 "Anne-Frank-Schule, Adlerstraße 13, Rodenkirchen": [
 50.87659,
 6.96414
@@ -25,6 +29,10 @@
 "Bayer Erholungshaus, Nobelstraße 37, Leverkusen": [
 51.03428,
 6.98054
+],
+"Bischofsgartenstraße 1, Altstadt": [
+50.94062,
+6.96082
 ],
 "Blackfoot Beach, Stallagsbergweg 1, Fühlingen": [
 51.02162,
@@ -62,6 +70,22 @@
 50.90018,
 7.02132
 ],
+"Bürgerzentrum Nippes, Altenberger Hof": [
+50.96851,
+6.94871
+],
+"Bürgerzentrum Nippes, Altenberger Hof, Mauenheimer Str. 92": [
+50.96874,
+6.94882
+],
+"Bürgerzentrum Nippes, Altenberger Hof, Mauenheimer Str. 92, Nippes": [
+50.96874,
+6.94882
+],
+"Cassiopeia Bühne, Bergisch-Gladbacher Str. 499–501, Holweide": [
+50.96889,
+7.04126
+],
 "Chlodwigplatz, Südstadt": [
 50.92156,
 6.95948
@@ -86,9 +110,17 @@
 50.99609,
 6.91161
 ],
+"Die Zirkusfabrik, Bergisch Gladbacher Straße 1007a, Dellbrück": [
+50.98114,
+7.07175
+],
 "Dinger’s Gartencenter, Vogelsang": [
 50.96486,
 6.86954
+],
+"Ehrenfeld": [
+50.94886,
+6.91989
 ],
 "Elfenhaus, Im MediaPark, Neustadt-Nord": [
 50.9481,
@@ -99,6 +131,10 @@
 6.9191
 ],
 "Erlebnisbauernhof Gertrudenhof (Strohtenne), Lortzingstr. 160, Hürth-Hermülheim": [
+50.88805,
+6.87911
+],
+"Erlebnisbauernhof Gertrudenhof, Lortzingstraße 160, Hürth": [
 50.88805,
 6.87911
 ],
@@ -142,6 +178,10 @@
 50.87485,
 6.96052
 ],
+"Haus der Kirche, Baudriplatz 17, Nippes": [
+50.96386,
+6.95174
+],
 "Heinzels Wintermärchen, Alter Markt, Altstadt": [
 50.9384,
 6.959
@@ -149,6 +189,14 @@
 "Hermannstr. 50, Bonn": [
 50.73655,
 7.11703
+],
+"Horizont Theater, Thürmchenswall 25": [
+50.94948,
+6.96006
+],
+"Horizont Theater, Thürmchenswall 25, Altstadt-Nord": [
+50.94948,
+6.96006
 ],
 "Horizont Theater, Thürmchenswall 25, Innenstadt": [
 50.94948,
@@ -206,9 +254,17 @@
 50.93806,
 6.95314
 ],
+"Kirche St. Franziskus, An St. Franziskus 2, Bilderstöckchen": [
+50.97158,
+6.92989
+],
 "Kirche St. Karl Borromäus, Zülpicher Str. 275, Sülz": [
 50.92231,
 6.92225
+],
+"Kirchgarten Lutherkirche, Siebachstr. 85, Nippes": [
+50.96162,
+6.94903
 ],
 "Kirchplatz am Marienberger Weg, Lindweiler": [
 51.00295,
@@ -230,13 +286,25 @@
 50.91133,
 6.9251
 ],
+"Kollwitz Museum Köln, Neumarkt 18–24, Innenstadt": [
+50.93667,
+6.94616
+],
 "Kunstmuseum Bonn, Helmut-Kohl-Allee 2, Bonn": [
 50.71523,
 7.1209
 ],
+"Kölner Philharmonie": [
+50.94062,
+6.96082
+],
 "Kölner Seilbahn, Station Zoo (Riehl) oder Station Rheinpark": [
 50.95358,
 6.97705
+],
+"LANXESS arena, Deutz": [
+50.9385,
+6.98288
 ],
 "Liebig-Gelände, Liebigstraße / Ecke Pettenkoferstraße, Ehrenfeld": [
 50.95355,
@@ -278,6 +346,10 @@
 50.94083,
 6.96002
 ],
+"Museum Morsbroich, Gustav-Heinemann-Str. 80, Leverkusen-Alkenrath": [
+51.03613,
+7.03229
+],
 "Märchenwaldweg 15, Odenthal": [
 51.05975,
 7.1317
@@ -293,6 +365,10 @@
 "Pfarrsaal St. Albertus Magnus, Suitbert-Heimbach-Platz 9, Lindenthal": [
 50.92021,
 6.90672
+],
+"Quartier B (ehemaliges 4711-Gelände), Venloer Straße 769": [
+50.94525,
+6.92845
 ],
 "Rhein-Center, Aachener Str. 1253, Weiden": [
 50.93797,
@@ -314,6 +390,14 @@
 50.9456,
 6.92628
 ],
+"Rudolfplatz, Innenstadt": [
+50.93667,
+6.93989
+],
+"Schillplatz, Nippes": [
+50.96625,
+6.95152
+],
 "Schokoladenmuseum, Am Schokoladenmuseum 1a, Altstadt": [
 50.93198,
 6.96444
@@ -321,6 +405,14 @@
 "Seeterrassen Leonardo Royal Hotel, Dürener Straße 287, Lindenthal": [
 50.92734,
 6.90355
+],
+"Senftöpfchen Theater, Große Neugasse 2-4, Altstadt": [
+50.93972,
+6.96022
+],
+"Senftöpfchen-Theater, Große Neugasse 2–4, Altstadt": [
+50.93972,
+6.96022
 ],
 "Spielwerkstatt Luftschiff, Luftschiff-Platz 5, Nippes": [
 50.96622,
@@ -330,9 +422,17 @@
 51.03336,
 6.98846
 ],
+"Stadtgarten, Venloer Str. 40, Belgisches Viertel": [
+50.94299,
+6.93516
+],
 "Stadtteilbibliothek Bocklemünd/Mengenich, Görlinger-Zentrum 13–15, Bocklemünd": [
 50.98023,
 6.86693
+],
+"Stadtteilbibliothek Chorweiler, Pariser Platz 1": [
+51.02238,
+6.89954
 ],
 "Stadtteilbibliothek Chorweiler, Pariser Platz 1, Chorweiler": [
 51.02238,
@@ -353,6 +453,10 @@
 "Stadtteilbibliothek Mülheim, Wiener Platz 2a, Mülheim": [
 50.96089,
 7.00388
+],
+"Stadtteilbibliothek Nippes, Neusser Str. 450": [
+50.9728,
+6.95246
 ],
 "Stadtteilbibliothek Nippes, Neusser Str. 450, Nippes": [
 50.9728,
@@ -386,6 +490,10 @@
 51.07007,
 7.01361
 ],
+"Tante Astrid e.V., Vogelsanger Str. 282, Ehrenfeld": [
+50.95189,
+6.90397
+],
 "Tante Astrid e.V., Vogelsanger Straße 282, Ehrenfeld": [
 50.95189,
 6.90397
@@ -406,6 +514,10 @@
 50.97767,
 6.96422
 ],
+"Verein KluG, Liebigstr. 257, Nippes": [
+50.95855,
+6.94068
+],
 "Volksbühne am Rudolfplatz, Aachener Str. 5, Innenstadt": [
 50.93636,
 6.9368
@@ -421,6 +533,10 @@
 "Weisshaus Kino, Luxemburger Str. 255, Sülz": [
 50.91682,
 6.92915
+],
+"Weißenburgstr. 14, Agnesviertel": [
+50.95399,
+6.95548
 ],
 "Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt": [
 50.9373,

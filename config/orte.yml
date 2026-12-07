@@ -2,102 +2,18 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Am Schokoladenmuseum, Rheinauhafen
-  veedel: Südstadt
-  versuche: 0
-- place: Bischofsgartenstraße 1, Altstadt
-  veedel: Altstadt
-  versuche: 0
-- place: Bürgerzentrum Nippes, Altenberger Hof
-  veedel: Nippes
-  versuche: 0
-- place: Bürgerzentrum Nippes, Altenberger Hof, Mauenheimer Str. 92
-  veedel: Nippes
-  versuche: 0
-- place: Bürgerzentrum Nippes, Altenberger Hof, Mauenheimer Str. 92, Nippes
-  veedel: Nippes
-  versuche: 0
-- place: Cassiopeia Bühne, Bergisch-Gladbacher Str. 499–501, Holweide
-  veedel: Holweide
-  versuche: 0
-- place: Die Zirkusfabrik, Bergisch Gladbacher Straße 1007a, Dellbrück
-  veedel: Dellbrück
-  versuche: 0
-- place: Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Erlebnisbauernhof Gertrudenhof, Lortzingstraße 160, Hürth
-  veedel: Hürth
-  versuche: 0
 - place: Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt
   veedel: Südstadt
-  versuche: 0
-- place: Haus der Kirche, Baudriplatz 17, Nippes
-  veedel: Nippes
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Südstadt
 - place: Heumarkt und Alter Markt, Altstadt
   veedel: Altstadt
-  versuche: 0
-- place: Horizont Theater, Thürmchenswall 25
-  veedel: Innenstadt
-  versuche: 0
-- place: Horizont Theater, Thürmchenswall 25, Altstadt-Nord
-  veedel: Altstadt
-  versuche: 0
-- place: Kirche St. Franziskus, An St. Franziskus 2, Bilderstöckchen
-  veedel: Bilderstöckchen
-  versuche: 0
-- place: Kirchgarten Lutherkirche, Siebachstr. 85, Nippes
-  veedel: Nippes
-  versuche: 0
-- place: Kollwitz Museum Köln, Neumarkt 18–24, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: Kölner Philharmonie
-  veedel: Altstadt
-  versuche: 0
-- place: LANXESS arena, Deutz
-  veedel: Deutz
-  versuche: 0
-- place: Museum Morsbroich, Gustav-Heinemann-Str. 80, Leverkusen-Alkenrath
-  veedel: Leverkusen
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Altstadt
 - place: Puppenspiele der Stadt Köln, Eisenmarkt, Altstadt
   veedel: Altstadt
-  versuche: 0
-- place: Quartier B (ehemaliges 4711-Gelände), Venloer Straße 769
-  veedel: Bickendorf
-  versuche: 0
-- place: Rudolfplatz, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: Schillplatz, Nippes
-  veedel: Nippes
-  versuche: 0
-- place: Senftöpfchen Theater, Große Neugasse 2-4, Altstadt
-  veedel: Altstadt
-  versuche: 0
-- place: Senftöpfchen-Theater, Große Neugasse 2–4, Altstadt
-  veedel: Altstadt
-  versuche: 0
-- place: Stadtgarten, Venloer Str. 40, Belgisches Viertel
-  veedel: Innenstadt
-  versuche: 0
-- place: Stadtteilbibliothek Chorweiler, Pariser Platz 1
-  veedel: Chorweiler
-  versuche: 0
-- place: Stadtteilbibliothek Nippes, Neusser Str. 450
-  veedel: Nippes
-  versuche: 0
-- place: Tante Astrid e.V., Vogelsanger Str. 282, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Verein KluG, Liebigstr. 257, Nippes
-  veedel: Nippes
-  versuche: 0
-- place: Weißenburgstr. 14, Agnesviertel
-  veedel: Agnesviertel
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Altstadt
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -122,6 +38,12 @@ orte:
   lon: 6.89537
   quelle: osm
   stand: '2026-12-07'
+- place: Am Schokoladenmuseum, Rheinauhafen
+  veedel: Südstadt
+  lat: 50.93198
+  lon: 6.96444
+  quelle: osm
+  stand: '2026-12-07'
 - place: Anne-Frank-Schule, Adlerstraße 13, Rodenkirchen
   veedel: Rodenkirchen
   lat: 50.87659
@@ -132,6 +54,12 @@ orte:
   veedel: Leverkusen
   lat: 51.03428
   lon: 6.98054
+  quelle: osm
+  stand: '2026-12-07'
+- place: Bischofsgartenstraße 1, Altstadt
+  veedel: Altstadt
+  lat: 50.94062
+  lon: 6.96082
   quelle: osm
   stand: '2026-12-07'
 - place: Blackfoot Beach, Stallagsbergweg 1, Fühlingen
@@ -188,6 +116,30 @@ orte:
   lon: 7.02132
   quelle: osm
   stand: '2026-12-07'
+- place: Bürgerzentrum Nippes, Altenberger Hof
+  veedel: Nippes
+  lat: 50.96851
+  lon: 6.94871
+  quelle: osm
+  stand: '2026-12-07'
+- place: Bürgerzentrum Nippes, Altenberger Hof, Mauenheimer Str. 92
+  veedel: Nippes
+  lat: 50.96874
+  lon: 6.94882
+  quelle: osm
+  stand: '2026-12-07'
+- place: Bürgerzentrum Nippes, Altenberger Hof, Mauenheimer Str. 92, Nippes
+  veedel: Nippes
+  lat: 50.96874
+  lon: 6.94882
+  quelle: osm
+  stand: '2026-12-07'
+- place: Cassiopeia Bühne, Bergisch-Gladbacher Str. 499–501, Holweide
+  veedel: Holweide
+  lat: 50.96889
+  lon: 7.04126
+  quelle: osm
+  stand: '2026-12-07'
 - place: Chlodwigplatz, Südstadt
   veedel: Südstadt
   lat: 50.92156
@@ -224,10 +176,22 @@ orte:
   lon: 6.91161
   quelle: osm
   stand: '2026-12-07'
+- place: Die Zirkusfabrik, Bergisch Gladbacher Straße 1007a, Dellbrück
+  veedel: Dellbrück
+  lat: 50.98114
+  lon: 7.07175
+  quelle: osm
+  stand: '2026-12-07'
 - place: Dinger’s Gartencenter, Vogelsang
   veedel: Vogelsang
   lat: 50.96486
   lon: 6.86954
+  quelle: osm
+  stand: '2026-12-07'
+- place: Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.94886
+  lon: 6.91989
   quelle: osm
   stand: '2026-12-07'
 - place: Elfenhaus, Im MediaPark, Neustadt-Nord
@@ -243,6 +207,12 @@ orte:
   quelle: osm
   stand: '2026-12-07'
 - place: Erlebnisbauernhof Gertrudenhof (Strohtenne), Lortzingstr. 160, Hürth-Hermülheim
+  veedel: Hürth
+  lat: 50.88805
+  lon: 6.87911
+  quelle: osm
+  stand: '2026-12-07'
+- place: Erlebnisbauernhof Gertrudenhof, Lortzingstraße 160, Hürth
   veedel: Hürth
   lat: 50.88805
   lon: 6.87911
@@ -308,6 +278,12 @@ orte:
   lon: 6.96052
   quelle: osm
   stand: '2026-12-07'
+- place: Haus der Kirche, Baudriplatz 17, Nippes
+  veedel: Nippes
+  lat: 50.96386
+  lon: 6.95174
+  quelle: osm
+  stand: '2026-12-07'
 - place: Heinzels Wintermärchen, Alter Markt, Altstadt
   veedel: Altstadt
   lat: 50.9384
@@ -318,6 +294,18 @@ orte:
   veedel: Bonn
   lat: 50.73655
   lon: 7.11703
+  quelle: osm
+  stand: '2026-12-07'
+- place: Horizont Theater, Thürmchenswall 25
+  veedel: Innenstadt
+  lat: 50.94948
+  lon: 6.96006
+  quelle: osm
+  stand: '2026-12-07'
+- place: Horizont Theater, Thürmchenswall 25, Altstadt-Nord
+  veedel: Altstadt
+  lat: 50.94948
+  lon: 6.96006
   quelle: osm
   stand: '2026-12-07'
 - place: Horizont Theater, Thürmchenswall 25, Innenstadt
@@ -404,10 +392,22 @@ orte:
   lon: 6.95314
   quelle: osm
   stand: '2026-12-07'
+- place: Kirche St. Franziskus, An St. Franziskus 2, Bilderstöckchen
+  veedel: Bilderstöckchen
+  lat: 50.97158
+  lon: 6.92989
+  quelle: osm
+  stand: '2026-12-07'
 - place: Kirche St. Karl Borromäus, Zülpicher Str. 275, Sülz
   veedel: Sülz
   lat: 50.92231
   lon: 6.92225
+  quelle: osm
+  stand: '2026-12-07'
+- place: Kirchgarten Lutherkirche, Siebachstr. 85, Nippes
+  veedel: Nippes
+  lat: 50.96162
+  lon: 6.94903
   quelle: osm
   stand: '2026-12-07'
 - place: Kirchplatz am Marienberger Weg, Lindweiler
@@ -440,16 +440,34 @@ orte:
   lon: 6.9251
   quelle: osm
   stand: '2026-12-07'
+- place: Kollwitz Museum Köln, Neumarkt 18–24, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93667
+  lon: 6.94616
+  quelle: osm
+  stand: '2026-12-07'
 - place: Kunstmuseum Bonn, Helmut-Kohl-Allee 2, Bonn
   veedel: Bonn
   lat: 50.71523
   lon: 7.1209
   quelle: osm
   stand: '2026-12-07'
+- place: Kölner Philharmonie
+  veedel: Altstadt
+  lat: 50.94062
+  lon: 6.96082
+  quelle: osm
+  stand: '2026-12-07'
 - place: Kölner Seilbahn, Station Zoo (Riehl) oder Station Rheinpark
   veedel: Riehl
   lat: 50.95358
   lon: 6.97705
+  quelle: osm
+  stand: '2026-12-07'
+- place: LANXESS arena, Deutz
+  veedel: Deutz
+  lat: 50.9385
+  lon: 6.98288
   quelle: osm
   stand: '2026-12-07'
 - place: Liebig-Gelände, Liebigstraße / Ecke Pettenkoferstraße, Ehrenfeld
@@ -512,6 +530,12 @@ orte:
   lon: 6.96002
   quelle: osm
   stand: '2026-12-07'
+- place: Museum Morsbroich, Gustav-Heinemann-Str. 80, Leverkusen-Alkenrath
+  veedel: Leverkusen
+  lat: 51.03613
+  lon: 7.03229
+  quelle: osm
+  stand: '2026-12-07'
 - place: Märchenwaldweg 15, Odenthal
   veedel: Odenthal
   lat: 51.05975
@@ -534,6 +558,12 @@ orte:
   veedel: Lindenthal
   lat: 50.92021
   lon: 6.90672
+  quelle: osm
+  stand: '2026-12-07'
+- place: Quartier B (ehemaliges 4711-Gelände), Venloer Straße 769
+  veedel: Bickendorf
+  lat: 50.94525
+  lon: 6.92845
   quelle: osm
   stand: '2026-12-07'
 - place: Rhein-Center, Aachener Str. 1253, Weiden
@@ -566,6 +596,18 @@ orte:
   lon: 6.92628
   quelle: osm
   stand: '2026-12-07'
+- place: Rudolfplatz, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93667
+  lon: 6.93989
+  quelle: osm
+  stand: '2026-12-07'
+- place: Schillplatz, Nippes
+  veedel: Nippes
+  lat: 50.96625
+  lon: 6.95152
+  quelle: osm
+  stand: '2026-12-07'
 - place: Schokoladenmuseum, Am Schokoladenmuseum 1a, Altstadt
   veedel: Altstadt
   lat: 50.93198
@@ -576,6 +618,18 @@ orte:
   veedel: Lindenthal
   lat: 50.92734
   lon: 6.90355
+  quelle: osm
+  stand: '2026-12-07'
+- place: Senftöpfchen Theater, Große Neugasse 2-4, Altstadt
+  veedel: Altstadt
+  lat: 50.93972
+  lon: 6.96022
+  quelle: osm
+  stand: '2026-12-07'
+- place: Senftöpfchen-Theater, Große Neugasse 2–4, Altstadt
+  veedel: Altstadt
+  lat: 50.93972
+  lon: 6.96022
   quelle: osm
   stand: '2026-12-07'
 - place: Spielwerkstatt Luftschiff, Luftschiff-Platz 5, Nippes
@@ -590,10 +644,22 @@ orte:
   lon: 6.98846
   quelle: osm
   stand: '2026-12-07'
+- place: Stadtgarten, Venloer Str. 40, Belgisches Viertel
+  veedel: Innenstadt
+  lat: 50.94299
+  lon: 6.93516
+  quelle: osm
+  stand: '2026-12-07'
 - place: Stadtteilbibliothek Bocklemünd/Mengenich, Görlinger-Zentrum 13–15, Bocklemünd
   veedel: Bocklemünd
   lat: 50.98023
   lon: 6.86693
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Chorweiler, Pariser Platz 1
+  veedel: Chorweiler
+  lat: 51.02238
+  lon: 6.89954
   quelle: osm
   stand: '2026-12-07'
 - place: Stadtteilbibliothek Chorweiler, Pariser Platz 1, Chorweiler
@@ -624,6 +690,12 @@ orte:
   veedel: Mülheim
   lat: 50.96089
   lon: 7.00388
+  quelle: osm
+  stand: '2026-12-07'
+- place: Stadtteilbibliothek Nippes, Neusser Str. 450
+  veedel: Nippes
+  lat: 50.9728
+  lon: 6.95246
   quelle: osm
   stand: '2026-12-07'
 - place: Stadtteilbibliothek Nippes, Neusser Str. 450, Nippes
@@ -674,6 +746,12 @@ orte:
   lon: 7.01361
   quelle: osm
   stand: '2026-12-07'
+- place: Tante Astrid e.V., Vogelsanger Str. 282, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.95189
+  lon: 6.90397
+  quelle: osm
+  stand: '2026-12-07'
 - place: Tante Astrid e.V., Vogelsanger Straße 282, Ehrenfeld
   veedel: Ehrenfeld
   lat: 50.95189
@@ -704,6 +782,12 @@ orte:
   lon: 6.96422
   quelle: osm
   stand: '2026-12-07'
+- place: Verein KluG, Liebigstr. 257, Nippes
+  veedel: Nippes
+  lat: 50.95855
+  lon: 6.94068
+  quelle: osm
+  stand: '2026-12-07'
 - place: Volksbühne am Rudolfplatz, Aachener Str. 5, Innenstadt
   veedel: Innenstadt
   lat: 50.93636
@@ -726,6 +810,12 @@ orte:
   veedel: Sülz
   lat: 50.91682
   lon: 6.92915
+  quelle: osm
+  stand: '2026-12-07'
+- place: Weißenburgstr. 14, Agnesviertel
+  veedel: Agnesviertel
+  lat: 50.95399
+  lon: 6.95548
   quelle: osm
   stand: '2026-12-07'
 - place: Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt
