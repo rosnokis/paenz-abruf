@@ -41,6 +41,7 @@ jobs:
         run: python -m scraper.orte suche
       - name: Straßen laden
         if: inputs.strassen
+        continue-on-error: true
         run: python -m scraper.orte strassen
       - name: Prüfen
         run: python -m scraper.orte pruefe

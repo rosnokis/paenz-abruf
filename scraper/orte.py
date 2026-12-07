@@ -33,7 +33,8 @@ OUT = ROOT / "out" / "orte.json"
 STRASSEN = ROOT / "out" / "geo" / "strassen.json"
 
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
-OVERPASS = "https://overpass-api.de/api/interpreter"
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
 UMLAND = {"Leverkusen", "Hürth", "Pulheim", "Bergisch Gladbach", "Odenthal", "Bonn", "Dormagen"}
 RADIUS_KOELN = 4.0     # km um die Stadtteilmitte
 RADIUS_UMLAND = 9.0
@@ -266,8 +267,19 @@ def strassen() -> int:
     s, w, n, e = BBOX
     q = (f'[out:json][timeout:180];way["highway"~"^(motorway|trunk|primary|secondary)$"]'
          f'({s},{w},{n},{e});out tags geom;')
-    r = requests.post(OVERPASS, data={"data": q}, headers={"User-Agent": USER_AGENT}, timeout=240)
-    r.raise_for_status()
+    r = None
+    for versuch, url in enumerate(OVERPASS * 2):
+        try:
+            r = requests.post(url, data={"data": q}, headers={"User-Agent": USER_AGENT}, timeout=240)
+            r.raise_for_status()
+            break
+        except Exception as exc:
+            print(f"Overpass {url}: {exc}")
+            r = None
+            time.sleep(10 * (versuch + 1))
+    if r is None:
+        print("Straßen nicht geladen.")
+        return 1
     feats = []
     for way in r.json().get("elements", []):
         geom = way.get("geometry") or []
