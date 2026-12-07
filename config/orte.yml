@@ -118,9 +118,9 @@ orte:
   stand: '2026-12-07'
 - place: Bürgerzentrum Nippes, Altenberger Hof
   veedel: Nippes
-  lat: 50.96851
-  lon: 6.94871
-  quelle: osm
+  lat: 50.96874
+  lon: 6.94882
+  quelle: hand
   stand: '2026-12-07'
 - place: Bürgerzentrum Nippes, Altenberger Hof, Mauenheimer Str. 92
   veedel: Nippes
@@ -562,9 +562,9 @@ orte:
   stand: '2026-12-07'
 - place: Quartier B (ehemaliges 4711-Gelände), Venloer Straße 769
   veedel: Bickendorf
-  lat: 50.94525
-  lon: 6.92845
-  quelle: osm
+  lat: 50.957
+  lon: 6.898
+  quelle: hand
   stand: '2026-12-07'
 - place: Rhein-Center, Aachener Str. 1253, Weiden
   veedel: Weiden
