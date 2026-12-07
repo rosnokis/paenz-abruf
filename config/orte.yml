@@ -2,9 +2,6 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Talstraße 4, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -573,6 +570,12 @@ orte:
   veedel: Ehrenfeld
   lat: 50.95287
   lon: 6.92092
+  quelle: osm
+  stand: '2026-12-07'
+- place: Talstraße 4, Leverkusen
+  veedel: Leverkusen
+  lat: 51.07007
+  lon: 7.01361
   quelle: osm
   stand: '2026-12-07'
 - place: Tante Astrid e.V., Vogelsanger Straße 282, Ehrenfeld
