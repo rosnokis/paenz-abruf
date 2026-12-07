@@ -586,3 +586,9 @@ quellen:
   url: https://babykonzert.de/
   note: Babykonzerte 0-3 J. mit Begleitperson in Bonn
   seit: '2026-12-06'
+- id: naturgut-ophoven-leverkusen
+  name: NaturGut Ophoven (Leverkusen)
+  group: Draußen & Höfe
+  url: https://naturgut-ophoven.de/
+  note: Regelmäßige Familienangebote, Sinnesreisen ab 3 Jahren
+  seit: '2026-12-07'
