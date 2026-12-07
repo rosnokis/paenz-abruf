@@ -4,10 +4,6 @@
 Previous
 Next
 Aktuelle Termine
-6. Dez. 2026
-So.., 11:00 Uhr | [Gottesdienst](https://www.lutherkirche-nippes.de/termin/gottesdienst-261206/)
-Lutherkirche Nippes
-Gottesdienst
 9. Dez. 2026
 Mi.., 09:45 Uhr | [DiakoniePunkt: Gemeinsames Frühstück für Senior*innen](https://www.lutherkirche-nippes.de/termin/seniorenfruehstueck-2612/)
 DiakoniePunkt Nippes
@@ -18,7 +14,11 @@ Gemeindehaus
 Jugend | Spaß | Spiele
 12. Dez. 2026
 Sa.., 12:00 Uhr | [Weihnachtsmarkt 2026](https://www.lutherkirche-nippes.de/termin/weihnachtsmarkt-26/)
+Lutherkirche Nippes
 Fest
+13. Dez. 2026
+So.., 11:00 Uhr | [Gottesdienst Gemeinsam zum Weihnachtsmarkt](https://www.lutherkirche-nippes.de/termin/gottesdienst-261213/)
+Gottesdienst
 [Alle Termine](https://www.lutherkirche-nippes.de/termine/)
 [Gottes­dienste](https://www.lutherkirche-nippes.de/lutherkirche/gottesdienste/)
 Podcasts unserer Gemeinde

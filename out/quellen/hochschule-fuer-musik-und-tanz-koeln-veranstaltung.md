@@ -2,19 +2,10 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Winterfest](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2026-winterfest/)
-06.12.2026
-11:00
-Uhr
-Konzertsaal Neubau
-Köln
-Winterfest
-[LA BOHÈME](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2026-la-boheme/)
-18:00
-LA BOHÈME
 [Gesangsabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2026-gesangsabend/)
 07.12.2026
 19:00
+Uhr
 Konzertsaal
 Aachen
 Gesangsabend
@@ -24,6 +15,7 @@ Flötenabend
 [Combo-Doppelkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2026-combo-doppelkonzert/)
 20:00
 King Georg
+Köln
 Combo-Doppelkonzert
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-lunchtime-konzerte-in-st-kunibert/)
 08.12.2026
@@ -37,9 +29,11 @@ Kammer­musik­abend
 Kammermusiksaal
 Klassenabend Historische Violine und Viola
 [Klassenabend der Posaunenklasse](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-klassenabend-der-posaunenklasse/)
+Konzertsaal Neubau
 Klassenabend der Posaunenklasse
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-12-2026-ringvorlesung-kanons-in-der-krise/)
 09.12.2026
+18:00
 Ringvorlesung - KANONS IN DER KRISE
 [tanz.tausch: The Container](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-tanztausch-the-container/)
 Tanzfaktur Köln
@@ -60,6 +54,7 @@ Die Zauberflöte - W. A. Mozart
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-12-2026-klavierabend-1/)
 [Cello Matinée](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-cello-matinee/)
 12.12.2026
+11:00
 Cello Matinée
 [Kontrabasskonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-kontrabassabend-der-klasse-robert-grondzel/)
 15:00

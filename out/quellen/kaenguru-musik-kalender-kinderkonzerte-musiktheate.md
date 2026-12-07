@@ -6,37 +6,12 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[Adventssingen](https://www.kaenguru-online.de/kalender/musik/adventssingen-1/2026-12-06)
-★ Singen für die ganze Familie
-06.12.2026
-11:00 Uhr
-13:00 Uhr
-Stiftung Schloss und Park Benrath
-Düsseldorf
-[„Ox und Esel"](https://www.kaenguru-online.de/kalender/musik/ox-und-esel/2026-12-06)
-★ Weihnachtliches Krippenspiel mit Kinderorchester und gemeinsamem Singen für Familien
-15:00 Uhr
-Tonhalle Düsseldorf
-Düsseldorf
-★ [Familientag beim Winterfest der HfMT Köln](https://www.kaenguru-online.de/kalender/musik/familientag-beim-winterfest-der-hfmt-koeln/2026-12-06)
-★ Familientag mit Konzerten, Tanzaufführungen und musikalischen Mitmachangeboten
-11:00 - 18:00 Uhr
-Hochschule für Musik und Tanz
-Köln
-[„Die chinesische Nachtigall"](https://www.kaenguru-online.de/kalender/musik/die-chinesische-nachtigall-3/2026-12-06)
-★ Familienoper von Esther Hilsberg nach Hans Christian Andersen für Kinder von 5 bis 12 Jahren
-11:30 Uhr
-Kammeroper Köln
-Hürth
-★ [Weihnachtliches Familienkonzert](https://www.kaenguru-online.de/kalender/musik/weihnachtliches-familienkonzert/2026-12-06)
-★ Weihnachtliches Familienkonzert mit Auszügen aus der Märchenoper „Hänsel und Gretel“
-17:00 Uhr
-Rüngsdorfer Kulturbad
-Bonn
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-09)
 ★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
 09.12.2026
+11:30 Uhr
 ★ Kinderoper Köln
+Köln
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-10)
 10.12.2026
 [„Das Schäfchen und der Stern"](https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern-2/2026-12-11)
@@ -57,6 +32,7 @@ Bürgerzentrum Nippes/Altenberger Hof
 Uhr
 Offene Jazz Haus Schule e.V.
 [„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-13)
+11:00 Uhr
 [„Das Geheimnis der Weihnachtswichtel"](https://www.kaenguru-online.de/kalender/musik/das-geheimnis-der-weihnachtswichtel/2026-12-13)
 ★ Weihnachtskonzert nach einer Geschichte von Sven Nordqvist für Kinder ab 5 Jahren
 14:00 Uhr
@@ -77,3 +53,15 @@ Bergheim
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-17)
 17.12.2026
 [„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker-1/2026-12-17)
+[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-18)
+18.12.2026
+[„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker-1/2026-12-18)
+[Winterfestival 2026](https://www.kaenguru-online.de/kalender/musik/winterfestival-2026-1/2026-12-19)
+★ Konzerte mit Kinder- und Jugendbands, Bigbands, Chören und Erwachsenenbands der Offenen Jazz Haus Schule
+19.12.2026
+[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-19)
+15:00 Uhr
+[Mitsingkonzert in der Philippus-Kirche](https://www.kaenguru-online.de/kalender/musik/mitsingkonzert-in-der-philippus-kirche/2026-12-19)
+Weihnachtliches Mitsingkonzert mit Band und Projektchor
+19:30 Uhr
+Ev. Philippus-Gemeinde Raderthal

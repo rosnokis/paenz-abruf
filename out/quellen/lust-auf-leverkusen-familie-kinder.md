@@ -3,26 +3,20 @@
 ## Quelle: https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/
 ★ Veranstaltungskalender Familie & Kinder in Leverkusen.
 ★ Finde die besten Events und Tickets für Familie & Kinder.
-88 kommende Veranstaltungen in dieser Kategorie
+87 kommende Veranstaltungen in dieser Kategorie
 Große Abenteuer für kleine Entdecker in ganz Leverkusen
 ★ Das Beste für die Kleinen! Vom Puppentheater über Kinderfeste bis hin zu Ferienangeboten – wir zeigen dir die familienfreundlichsten Events in Leverkusen.
 Aktuell laufend (0)
 Veranstaltungen
-(88)
-Highlight
-06
+(87)
+07
 Dez
 ★ [Familie & Kinder](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/)
-[Tickets](https://leverkusen-kultur.reservix.de/p/reservix/event/2518438)
-So
-15:00 Uhr
-[Der satanarchäolügenialkohöllische Wunschpunsch](https://lust-auf-leverkusen.de/veranstaltung/der-satanarchaeoluegenialkohoellische-wunschpunsch/)
-[Forum Leverkusen](https://lust-auf-leverkusen.de/veranstaltungsort/forum/)
-07
 Mo
 11:30 Uhr
 Ausverkauft
 [Die drei??? Kids – Zirkus der Rätsel](https://lust-auf-leverkusen.de/veranstaltung/die-drei-kids-zirkus-der-raetsel/2026-12-07-11-30/)
+[Forum Leverkusen](https://lust-auf-leverkusen.de/veranstaltungsort/forum/)
 08
 Di
 09:30 Uhr
@@ -38,12 +32,12 @@ Mi
 ★ [Die Museumsflöhe. Mit Kleinkindern ins Museum Morsbroich.](https://lust-auf-leverkusen.de/veranstaltung/museumsfloehe/2026-12-09-09-30/)
 [Museum Morsbroich](https://lust-auf-leverkusen.de/veranstaltungsort/schloss-morsbroich/)
 10
-[Lesungen & Literatur](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/lesungen-literatur/)
 Do
 16:00 Uhr
-[Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2026-12-10-16-00/)
-[Stadtbibliothek Leverkusen](https://lust-auf-leverkusen.de/veranstaltungsort/stadtbibliothek/)
 [Fledermaus-Basteln](https://lust-auf-leverkusen.de/veranstaltung/fledermaus-basteln/)
+[Stadtbibliothek Leverkusen](https://lust-auf-leverkusen.de/veranstaltungsort/stadtbibliothek/)
+[Lesungen & Literatur](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/lesungen-literatur/)
+[Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2026-12-10-16-00/)
 12
 [Theater & Schauspiel](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/theater-schauspiel/)
 ★ [Tickets](https://vbnlev.de/maerchen)
@@ -53,6 +47,7 @@ Sa
 [Erholungshaus](https://lust-auf-leverkusen.de/veranstaltungsort/erholungshaus/)
 [Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-12-17-00/)
 13
+So
 [Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-13-14-00/)
 [Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-13-17-00/)
 15
@@ -68,3 +63,5 @@ Sa
 [Advent & Weihnachten](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/advent-weihnachten/)
 [Kuscheltierparty. Weihnachtsspecial.](https://lust-auf-leverkusen.de/veranstaltung/kuscheltierparty-weihnachtsspecial/)
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2026-12-17-16-00/)
+19
+[Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-19-14-00/)

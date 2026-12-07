@@ -49,63 +49,45 @@ bis 50 €
 ab 200 €
 ★ Kinder-Events in Köln
 Link kopiert!
-1 - 40 von 79
+1 - 40 von 77
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Dein Kartenauschnitt wurde verändert. Aktualisiere für neue Ergebnisse
-[Der satanarchäolügenialkohöllische Wunschpunsch - Leverkusen](https://www.mvp.de/leverkusen/veranstaltungen/der-satanarchaeoluegenialkohoellische-wunschpunsch-forum-grosser-saal/)
-★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
-Forum Großer Saal, Leverkusen
-Sonntag, 6. Dezember 2026 - Forum Großer Saal - Leverkusen - Der satanarchäolügenialkohöllische Wunschpunsch
-06.12.2026
-(heute)
-ab
-9 €
-[zur Veranstaltung](https://www.mvp.de/leverkusen/veranstaltungen/der-satanarchaeoluegenialkohoellische-wunschpunsch-forum-grosser-saal/)
-[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2518438)
-[Die chinesische Nachtigall](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-koeln-huerth/)
+★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 ★ Kinderfreundliches Event
-KAMMEROPER KÖLN, KÖLN-HÜRTH
-Sonntag, 6. Dezember 2026 und Sonntag, 6. Dezember 2026 - KAMMEROPER KÖLN - KÖLN-HÜRTH - Die chinesische Nachtigall - Die chinesische Nachtigall - Kammeroper Köln
-20,50 €
-[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/die-chinesische-nachtigall-koeln-huerth/)
+★ Kinderoper, KÖLN
+★ Mittwoch, 9. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
+09.12.26 - 02.01.27
+ab
+26,50 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
+★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
+★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
+★ Puppenspiele der Stadt Köln, KÖLN
+★ bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech zom Chressfess | Puppenspiele...
+10.12. bis 20.12.26
+17,50 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-07&checkout=2026-12-11&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-08&checkout=2026-12-12&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
 Deine Reisedaten:
-07.12. bis 11.12.26
+08.12. bis 12.12.26
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-07&checkout=2026-12-11&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-08&checkout=2026-12-12&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
 Anzeigen zu einer Pause.
 [Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
 Anzeigen finanzieren dieses Portal.
-★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
-★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
-★ Puppenspiele der Stadt Köln, KÖLN
-★ bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech zom Chressfess | Puppenspiele...
-06.12. bis 20.12.26
-17,50 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
-★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
-★ Kinderoper, KÖLN
-★ Mittwoch, 9. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
-09.12.26 - 02.01.27
-26,50 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 [Drache Kokosnuss feiert Weihnachten - KÖLN-KLETTENBERG](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
 Brunosaal, KÖLN-KLETTENBERG
 Donnerstag, 10. Dezember 2026 bis Sonntag, 13. Dezember 2026 - Brunosaal - KÖLN-KLETTENBERG - Drache Kokosnuss feiert Weihnachten - Drache Kokosnuss feiert...
 10.12. bis 13.12.26
 22,56 €
 [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Das Schäfchen und der Stern - KiTA / Familienkonzert](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/das-schaefchen-und-der-stern-kita-familienkonzert-frechen/)
 ★ Konzert - Klassik, Kinderfreundliches Event
 Stadtsaal, Frechen
@@ -121,6 +103,10 @@ Sonntag, 13. Dezember 2026 - Bürgerhaus Bergischer Löwe - BERGISCH GLADBACH - 
 36,55 €
 [zur Veranstaltung](https://www.mvp.de/bergisch-gladbach/veranstaltungen/ingo-siegner-der-kleine-drache-kokosnuss-bergisch-gladbach/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21377458/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 [Das Geheimnis der Weihnachtswichtel](https://www.mvp.de/koeln/veranstaltungen/das-geheimnis-der-weihnachtswichtel-koelner-philharmonie/)
 Kölner Philharmonie, KÖLN
 ★ Sonntag, 13. Dezember 2026 und Sonntag, 13. Dezember 2026 - Kölner Philharmonie - Das Geheimnis der Weihnachtswichtel - Für alle - Familienkonzerte | Gürzenich Orchester
@@ -151,6 +137,7 @@ Sonntag, 13. Dezember 2026 - Bürgerhaus Hürth - Pippi Langstrumpf - Pippi Lang
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/kokosnuss-feiert-weihnachten-familientag-brunosaal-koeln-klettenberg/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21684538/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 [Engel&Esel-Produktionen - Weihnachtskonzert](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/)
+★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
 Senftöpfchen-Theater, Köln
 Montag, 21. Dezember 2026 und Dienstag, 22. Dezember 2026 - Senftöpfchen-Theater - Köln - Engel&Esel-Produktionen - Weihnachtskonzert
 21.12. bis 22.12.26
@@ -175,6 +162,7 @@ Mittwoch, 30. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Linus Faber -
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21811448/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 [Aladin - das Musical - Leverkusen](https://www.mvp.de/leverkusen/veranstaltungen/aladin-das-musical-forum-grosser-saal-leverkusen/)
+Forum Großer Saal, Leverkusen
 Dienstag, 5. Januar 2027 - Forum Großer Saal - Leverkusen - Aladin - das Musical - Theater Liberi
 05.01.2027
 29 €
@@ -309,6 +297,18 @@ Samstag, 27. Februar 2027 - Bürgerhaus Bergischer Löwe - BERGISCH GLADBACH - P
 28.02.2027
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/heldinnen-koelner-philharmonie/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21660573/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+★ [Familienkonzert »Flussgeflüster«](https://www.mvp.de/koeln/veranstaltungen/familienkonzert-flussgefluester-koelner-philharmonie/)
+★ Sonntag, 7. März 2027 - Kölner Philharmonie - Familienkonzert »Flussgeflüster« - Familienkonzerte - Kölner Philharmonie
+07.03.2027
+18 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/familienkonzert-flussgefluester-koelner-philharmonie/)
+[Tickets kaufen](https://www.eventim.de/noapp/event/21474604/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[SchwippSchwapp](https://www.mvp.de/koeln/veranstaltungen/schwippschwapp-aula-der-rheinischen-musikschule-koeln/)
+Aula der Rheinischen Musikschule, KÖLN
+★ Sonntag, 7. März 2027 bis Sonntag, 21. März 2027 - Aula der Rheinischen Musikschule - KÖLN - SchwippSchwapp - Für alle - Familienkonzerte | Gürzenich Orchester
+07.03. bis 21.03.27
+11 €
+[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/schwippschwapp-aula-der-rheinischen-musikschule-koeln/)
 Karte schließen
 vorherige Seite
 Suchen während ich die Karte bewege

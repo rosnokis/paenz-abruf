@@ -1,56 +1,14 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 5 to Dec 6](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[PARTY // BOOGIE NIGHTS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
-Sat, Dec 5, 2026
-10:00 PM
-22:00
-Sun, Dec 6, 2026
-5:00 AM
-05:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BOOGIE%20NIGHTS&dates=20261205T210000Z/20261206T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights?format=ical)
-SAMSTAG / 05.12.26 / 22:00 - 05:00
-Boogie Nights
-MUSIC: HOUSE
-FREE ENTRY
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
-★ [Dec 6 2:30 PM 14:30](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
-★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
-★ [DER NIKOLAUS KOMMT](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
-Sunday, December 6, 2026
-2:30 PM
-3:30 PM
-14:30
-15:30
-★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=DER%20NIKOLAUS%20KOMMT&dates=20261206T133000Z/20261206T143000Z)
-★ [ICS](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt?format=ical)
-SONNTAG / 06.12.26 / 14:30 - 15:30
-★ ✨Der Nikolaus kommt auf den Ehrenfelder Weihnachtsmarkt
-🗓️Sonntag, 06.12.2026
-📍Bartholomäus-Schink-Straße 2, 50825 Köln
-14:30 Uhr - Eintritt frei
-★ [View Event →](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
-[Dec 6 4:30 PM 16:30](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[XMAS DAYDRINKING - SINGLES ONLY](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
-4:30 PM
-9:00 PM
-16:30
-21:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=XMAS%20DAYDRINKING%20-%20SINGLES%20ONLY&dates=20261206T153000Z/20261206T200000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly?format=ical)
-SAMSTAG / 06.12.26 / 16:30 - 21:00
-[TICKETS](https://event.taptic.de/event/NO-FI-no-filter-needed-GmbH_HLknmxjMJP/X-MAS-DAYDRINKING-BUMANN-SOHN_Eii0ZQk1q1oU3rRy)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
 [Dec 7 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
 [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Concert: EBBB](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
 Monday, December 7, 2026
 7:00 PM
+10:00 PM
 19:00
+22:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20EBBB&dates=20261207T180000Z/20261207T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/07/ebbb?format=ical)
 MONTAG / 07.12.26 / 19:00 - 22:00
@@ -83,14 +41,18 @@ Auch ohne Reservierung dürft ihr mitspielen.
 Eintritt ist frei.
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
 [Dec 11 to Dec 12](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // HITS DON'T LIE](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
 Fri, Dec 11, 2026
 Sat, Dec 12, 2026
+5:00 AM
+05:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HITS%20DON%27T%20LIE&dates=20261211T210000Z/20261212T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie?format=ical)
 FREITAG / 11.12.26 / 22:00 - 05:00
 DJs: Quartett der Liebe
 Music: Hits x Hits x Hits
+FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
 ★ [Dec 12 12:00 PM 12:00](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
 ★ [Charity-Winterflohmarkt](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
@@ -129,8 +91,10 @@ Sun, Dec 13, 2026
 SAMSTAG / 12.12.26 / 22:00 - 05:00
 HOUSEGEMACHT
 DJ: LEON HAGEN
+MUSIC: HOUSE
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
 [Dec 13 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
+★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
 ★ [ZAUBEREI & CLOWNERIE FÜR KINDER](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
 Sunday, December 13, 2026
 2:45 PM
@@ -188,6 +152,7 @@ DJ: DJ Densen x Miky
 MUSIC: HIPHOP x AFROBEATS x DANCEHALL
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
 [Dec 19 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [Retro Ragazzi - Christmas Special](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
 Saturday, December 19, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Retro%20Ragazzi%20-%20Christmas%20Special&dates=20261219T130000Z/20261219T210000Z)
@@ -197,6 +162,8 @@ SAMSTAG / 19.12.26 / 14:00 - 22:00
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
 [Dec 19 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
 [Mainz - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
+3:30 PM
+15:30
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Mainz%20-%201.%20FC%20K%C3%B6ln&dates=20261219T143000Z/20261219T163000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln?format=ical)
 SAMSTAG / 19.12.26 / 15:30 - 17:30
@@ -278,6 +245,8 @@ MONTAG / 28.12.26 / 18:30 - 22:00
 [Konzert](https://www.bumannundsohn.de/programm?category=Konzert)
 [OK KID Jahresabschluss-Konzert](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
 Tuesday, December 29, 2026
+9:00 PM
+21:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=OK%20KID%20Jahresabschluss-Konzert&dates=20261229T173000Z/20261229T200000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert?format=ical)
 DIENSTAG / 29.12.26 / 18:30 - 21:00
@@ -300,6 +269,37 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 6 4:30 PM 16:30](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
+[XMAS DAYDRINKING - SINGLES ONLY](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
+Sunday, December 6, 2026
+4:30 PM
+16:30
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=XMAS%20DAYDRINKING%20-%20SINGLES%20ONLY&dates=20261206T153000Z/20261206T200000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly?format=ical)
+SAMSTAG / 06.12.26 / 16:30 - 21:00
+[TICKETS](https://event.taptic.de/event/NO-FI-no-filter-needed-GmbH_HLknmxjMJP/X-MAS-DAYDRINKING-BUMANN-SOHN_Eii0ZQk1q1oU3rRy)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
+★ [Dec 6 2:30 PM 14:30](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
+★ [DER NIKOLAUS KOMMT](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
+2:30 PM
+14:30
+★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=DER%20NIKOLAUS%20KOMMT&dates=20261206T133000Z/20261206T143000Z)
+★ [ICS](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt?format=ical)
+SONNTAG / 06.12.26 / 14:30 - 15:30
+★ ✨Der Nikolaus kommt auf den Ehrenfelder Weihnachtsmarkt
+🗓️Sonntag, 06.12.2026
+📍Bartholomäus-Schink-Straße 2, 50825 Köln
+14:30 Uhr - Eintritt frei
+★ [View Event →](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
+[Dec 5 to Dec 6](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
+[PARTY // BOOGIE NIGHTS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
+Sat, Dec 5, 2026
+Sun, Dec 6, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BOOGIE%20NIGHTS&dates=20261205T210000Z/20261206T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights?format=ical)
+SAMSTAG / 05.12.26 / 22:00 - 05:00
+Boogie Nights
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
 [Dec 5 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
 [Augsburg - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
 Saturday, December 5, 2026
@@ -555,29 +555,3 @@ SONNTAG / 15.11.26 / 14:45 - 16:00
 ★ Empfohlen ab 4 Jahren – Geschwister, Eltern und Großeltern sind herzlich willkommen.
 ★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/kinder-zaubershow-zaubern-zum-mitmachen-mit-markus-poetes)
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/15/zaubershow-markuspoetes)
-[Nov 14 to Nov 15](https://www.bumannundsohn.de/programm/2026/11/14/housegemacht)
-[PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2026/11/14/housegemacht)
-Sat, Nov 14, 2026
-Sun, Nov 15, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HOUSEGEMACHT&dates=20261114T210000Z/20261115T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/14/housegemacht?format=ical)
-SAMSTAG / 14.11.26 / 22:00 - 05:00
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/14/housegemacht)
-[Nov 14 to Nov 15](https://www.bumannundsohn.de/programm/2026/11/14/spohorevivaldayandnightparty)
-[Party](https://www.bumannundsohn.de/programm?category=Party)
-[Spoho Revival - Day & Night Party](https://www.bumannundsohn.de/programm/2026/11/14/spohorevivaldayandnightparty)
-3:00 PM
-15:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Spoho%20Revival%20-%20Day%20%26amp%3B%20Night%20Party&dates=20261114T140000Z/20261115T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/14/spohorevivaldayandnightparty?format=ical)
-SAMSTAG / 14.11.26 / 15:00 - 05:00
-15 - 22 Uhr im Backyard
-ab 22 Uhr → Party Indoor
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/14/spohorevivaldayandnightparty)
-[Nov 13 to Nov 14](https://www.bumannundsohn.de/programm/2026/11/13/toohot)
-[PARTY // TOO HOT](https://www.bumannundsohn.de/programm/2026/11/13/toohot)
-Fri, Nov 13, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20TOO%20HOT&dates=20261113T210000Z/20261114T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/13/toohot?format=ical)
-FREITAG / 13.11.26 / 22:00 - 05:00
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/13/toohot)

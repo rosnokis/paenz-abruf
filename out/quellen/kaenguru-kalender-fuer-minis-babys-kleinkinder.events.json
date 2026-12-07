@@ -1,5 +1,14 @@
 [
  {
+  "name": "Baby-Massage",
+  "location": {
+   "name": "Hennef"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/baby-massage/2026-12-14",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
   "name": "Babys in Bewegung",
   "location": {
    "name": "Hennef"
@@ -15,6 +24,15 @@
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/bastelwerkstatt/2026-12-08",
   "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
+  "name": "Elternzeit",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/elternzeit/2026-12-14",
+  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
@@ -51,15 +69,6 @@
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-09",
   "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
-  "name": "Nikolaus Spezial „Kleiner Drache, wünsch dir was\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/nikolaus-spezial-kleiner-drache-wuensch-dir-was/2026-12-06",
-  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
@@ -122,15 +131,6 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel/2026-12-13",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
-  "name": "„Kalophonios Clown\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kalophonios-clown/2026-12-06",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },

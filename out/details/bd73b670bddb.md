@@ -1,10 +1,13 @@
 URL: https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/
-ABGERUFEN: 2026-11-28T05:26
+ABGERUFEN: 2026-12-07T02:11
 VON: verliebtinkoeln-wochenendtipps
 
 Kölsche Sprache
+[17 kölsche Sätze, die mit „Isch hann“ beginnen](https://verliebtinkoeln.com/11-koelsche-saetze-die-mit-isch-han-beginnen/)
+Unsere kölsche Sprache zeichnet es ja aus, dass wir so manche Eigenart haben, die uns vom Rest der Welt unterscheidet. Unter anderem haben wir Satzanfänge, die gerne mal mit „Isch hann“ … beginnen. Klar, gibt es sinngemäß im Hochdeutschen auch – aber…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 05.12.2026 • 2 Min. Lesedauer
 [„Brod der en Ääz!“ – Verstehst du diese 7 kölschen Redensarten? Mach den Test!](https://verliebtinkoeln.com/koelsche-redensarten-quiz/)
-Wenn dir jemand auf Kölsch rät, dir eine Erbse zu braten, geht es selten ums Abendessen. Und wer wissen soll, was die Butter kostet, muss dafür nicht in den Supermarkt. Hinter beiden Sätzen steckt etwas ganz anderes, als die wörtliche Übersetzung vermuten…
+Wenn dir jemand auf Kölsch rät, dir eine Erbse zu braten, geht es selten ums Abendessen. Und wer wissen soll, was die Butter kostet, muss…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 27.11.2026 • 2 Min. Lesedauer
 [11 Dinge, die in Köln ganz anders heißen als im Rest von Deutschland](https://verliebtinkoeln.com/11-koelsche-woerter-bedeutung/)
 Ein Regenschirm ist ein Paraplü, ein Federbett heißt Plümo und wer von einer Mösch spricht, meint einen Spatz. In der kölschen Sprache haben viele ganz…
@@ -39,9 +42,6 @@ Hefte raus! Vokalbeltest! Hier kannst du testen, wie gut du wirklich in der köl
 [Pullem, Bröhl, Schäbbisch Gläbbisch: So sprechen die Menschen rund um Köln ihre Ortsnamen aus](https://verliebtinkoeln.com/ortsnamen-koeln-umland-dialekt-aussprache/)
 Wer in Pulheim wohnt, sagt nicht unbedingt Pulheim. Für viele Einheimische heißt die Stadt einfach Pullem. Aus Brühl wird Bröhl, aus Troisdorf wird Troosdorf und…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 17.10.2026 • 4 Min. Lesedauer
-[14 vergessene kölsche Wörter, die kaum noch jemand benutzt](https://verliebtinkoeln.com/vergessene-koelsche-woerter/)
-Viele dieser kölschen Wörter kennen wir nicht mehr aus dem alltäglichen Sprachgebrauch, sondern von Oma oder Opa. Es sind Wörter, die heute kaum noch benutzt…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 14.10.2026 • 2 Min. Lesedauer
 Schaltfläche: Alle akzeptieren
 Schaltfläche: Nur funktionale
 Schaltfläche: Optionen verwalten

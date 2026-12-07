@@ -3,31 +3,37 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
-[Kölsche Weihnachtsplätzchen: 7 Ideen mit Dom und Hennes](https://verliebtinkoeln.com/5-ideen-fuer-alle-die-koelsche-weihnachtsplaetzchen-backen-wollen/)
-Dom, Hennes oder das Kölner Stadtwappen: Mit den passenden Formen wird aus einem Blech Weihnachtsplätzchen eine kleine Liebeserklärung an Köln. Dafür braucht es nicht immer aufwendige Dekoration. Schon die Silhouette der Domtürme oder eines Geißbocks macht die Kekse unverwechselbar. Diese sieben Ideen…
-[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 04.12.2026 • 4 Min. Lesedauer
-[Bierdorf in Köln: Kennst du noch den legendären Colon?](https://verliebtinkoeln.com/bierdorf-koeln/)
-04.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
-[Hofweihnacht auf Schloss Türnich 2026: Termine und Eintritt](https://verliebtinkoeln.com/hofweihnacht-auf-schloss-tuernich-barockzauber-20km-vom-koelner-dom/)
-04.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/)
-[Warum leuchtete der Kölner Dom früher grün?](https://verliebtinkoeln.com/koelner-dom-leuchtet-nicht-mehr-gruen/)
-[8 Führungen, die man im Kölner Dom buchen kann](https://verliebtinkoeln.com/koelner-dom-fuehrungen/)
-04.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
-[Kölsche Sudoku am Freitag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/sudoku-koeln/)
-04.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-[34 Kölner-Weihnachtskonzerte und Mitsing-Veranstaltungen im Advent](https://verliebtinkoeln.com/weihnachtskonzerte-koeln/)
-04.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-Das Bierdorf in Köln war ein unterirdisches Vergnügungsdorf unter den heutigen Opernpassagen. Unter dem Namen „Colon“ vereinte es Kneipen, Imbisse, Cafés und die Diskothek Chari…
-[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 04.12.2026 • 3 Min. Lesedauer
-Ein Weihnachtsmarkt zwischen Wassergräben, alten Hofgebäuden und einem beleuchteten Landschaftspark: Zur Hofweihnacht öffnet Schloss Türnich in Kerpen seine historische Anlage. Neben Kunsthandwerk und Bio-Spezialitäten gehören…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 04.12.2026 • 4 Min. Lesedauer
+★ [Warum steht eine Nikolausfigur am Kölner Rheinauhafen?](https://verliebtinkoeln.com/warum-steht-ein-nikolaus-am-eingang-des-rheinauhafens/)
+★ An der nördlichen Spitze des Kölner Rheinauhafens, unmittelbar neben dem Schokoladenmuseum, steht seit 1955 eine Statue des heiligen Nikolaus. Sie erinnert an die Geschichte der Kölner Rheinschifffahrt, denn der heilige Nikolaus gilt als Schutzpatron der Schiffer, Seeleute und Fischer. Die mehr als…
+[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 06.12.2026 • 3 Min. Lesedauer
+[22 Standorte: Hier findet man Heinzelmännchen-Figuren in der Kölner City](https://verliebtinkoeln.com/heinzelmaennchen/)
+06.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
+[Wie einer auszog, Bürger das Einmischen zu lehren](https://verliebtinkoeln.com/frank-deja-koeln-kann-auch-anders/)
+06.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/)
+[Kölsche Sudoku am Sonntag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-sonntag-hier-kostenlos-am-handy-oder-computer-spielen/)
+05.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+★ [Wie wird der Nikolaus in Köln genannt?](https://verliebtinkoeln.com/wie-wird-der-nikolaus-in-koeln-genannt/)
+[Kölner Bastei muss zurückgebaut und neu errichtet werden – Konzept kommt 2027](https://verliebtinkoeln.com/bastei-koeln-rueckbau-wiederaufbau/)
+05.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
+[Das kölsche Sudoku am Samstag – hier kostenlos spielen](https://verliebtinkoeln.com/das-koelsche-sudoku-am-samstag-hier-kostenlos-spielen/)
+05.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/)
+In Köln sind die Heinzelmännchen zurückgekehrt: An Hausfassaden, vor Brauhäusern und in Schaufenstern verstecken sich in der ganzen Stadt kleine Bronzefiguren, die an die berühmte…
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 06.12.2026 • 7 Min. Lesedauer
+Dieser Text stammt aus dem Newsletter des Kölner Presseclubs. Autor ist Peter Pauls, ehemaliger Chefredakteur des Kölner Stadt-Anzeigers. Verliebt in Köln übernimmt den Text mit…
+[Köln](https://verliebtinkoeln.com/category/koeln/) • 06.12.2026 • 5 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
+★ An der nördlichen Spitze des Kölner Rheinauhafens, unmittelbar neben dem Schokoladenmuseum, steht seit 1955 eine Statue des heiligen Nikolaus. Sie erinnert an die…
+In Köln sind die Heinzelmännchen zurückgekehrt: An Hausfassaden, vor Brauhäusern und in Schaufenstern verstecken sich in der ganzen Stadt kleine Bronzefiguren, die an…
+[Dieser Film zeigt, wie Köln in den 90er-Jahren aussah](https://verliebtinkoeln.com/koeln-1990er-jahre/)
+Jeder von uns kennt noch die 1990er-Jahre und weiß, wie es damals in Köln aussah. Seitdem hat sich das Gesicht der Stadt jedoch…
+[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 05.12.2026 • 3 Min. Lesedauer
+[Kölsche Weihnachtsplätzchen: 7 Ideen mit Dom und Hennes](https://verliebtinkoeln.com/5-ideen-fuer-alle-die-koelsche-weihnachtsplaetzchen-backen-wollen/)
 Dom, Hennes oder das Kölner Stadtwappen: Mit den passenden Formen wird aus einem Blech Weihnachtsplätzchen eine kleine Liebeserklärung an Köln. Dafür braucht es…
-Das Bierdorf in Köln war ein unterirdisches Vergnügungsdorf unter den heutigen Opernpassagen. Unter dem Namen „Colon“ vereinte es Kneipen, Imbisse, Cafés und die…
-Auf älteren Fotos schimmert der Kölner Dom manchmal grün. Der ungewöhnliche Farbeffekt hing mit der damaligen Beleuchtung zusammen und war kurz nach dem…
-Wie sieht es eigentlich im Dachstuhl des Kölner Doms aus? Was verbirgt sich unter der Kathedrale? Und wie erlebt man den Dom nachts,…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 04.12.2026 • 6 Min. Lesedauer
+[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 04.12.2026 • 4 Min. Lesedauer
 [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/)
+[17 kölsche Sätze, die mit „Isch hann“ beginnen](https://verliebtinkoeln.com/11-koelsche-saetze-die-mit-isch-han-beginnen/)
+Unsere kölsche Sprache zeichnet es ja aus, dass wir so manche Eigenart haben, die uns vom Rest der Welt unterscheidet. Unter anderem haben…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 05.12.2026 • 2 Min. Lesedauer
 [„Brod der en Ääz!“ – Verstehst du diese 7 kölschen Redensarten? Mach den Test!](https://verliebtinkoeln.com/koelsche-redensarten-quiz/)
 Wenn dir jemand auf Kölsch rät, dir eine Erbse zu braten, geht es selten ums Abendessen. Und wer wissen soll, was die Butter…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 27.11.2026 • 2 Min. Lesedauer
@@ -37,27 +43,27 @@ Ein Regenschirm ist ein Paraplü, ein Federbett heißt Plümo und wer von einer 
 [11 Möglichkeiten, um Glück in kölscher Sprache auszudrücken](https://verliebtinkoeln.com/glueck-koelsche-sprache/)
 Die kölsche Sprache ist weit mehr als nur ein Dialekt – sie ist Ausdruck einer ganz besonderen Lebensart. Kölsch lebt von seiner Direktheit…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 03.11.2026 • 2 Min. Lesedauer
-[14 Sätze, wie Menschen aus Köln „Mir ist kalt“ sagen](https://verliebtinkoeln.com/14-moeglichkeiten-mir-ist-kalt-op-koelsch-zu-sagen/)
-Wenn die Tage kälter werden, kommt auch wieder die Zeit der Frostbeulen. Kalte Füße, kalte Ohren, kalte Hände, sprich: Mir ist kalt. Doch…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 28.10.2026 • 2 Min. Lesedauer
 [Ausflugstipps Köln](https://stage.verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/)
+[Der Winterwanderweg um die Maare der Vulkaneifel 100km von Köln](https://verliebtinkoeln.com/der-winterwanderweg-an-der-maaren-der-vulkaneifel-100km-von-koeln/)
+Rund 100 Kilometer südwestlich von Köln beginnt eine Landschaft, die im Winter eine besondere Kraft entfaltet: die Dauner Maare in der Vulkaneifel. Dann…
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 05.12.2026 • 3 Min. Lesedauer
+[Hofweihnacht auf Schloss Türnich 2026: Termine und Eintritt](https://verliebtinkoeln.com/hofweihnacht-auf-schloss-tuernich-barockzauber-20km-vom-koelner-dom/)
 Ein Weihnachtsmarkt zwischen Wassergräben, alten Hofgebäuden und einem beleuchteten Landschaftspark: Zur Hofweihnacht öffnet Schloss Türnich in Kerpen seine historische Anlage. Neben Kunsthandwerk und…
-Gemeinsam Weihnachtslieder singen, einem Chor in einer der historischen Kölner Kirchen lauschen oder bei einem Orgelkonzert eine kleine Auszeit vom vorweihnachtlichen Trubel nehmen:…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 04.12.2026 • 9 Min. Lesedauer
-[Der versteckte Weihnachtsmarkt am Kölner Dom](https://verliebtinkoeln.com/weihnachtsmarkt-im-lichte-des-doms-koeln/)
-Wer in der Adventszeit über den Roncalliplatz am Kölner Dom schlendert, ahnt möglicherweise gar nicht, dass sich nur wenige Meter entfernt noch ein…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 30.11.2026 • 3 Min. Lesedauer
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 04.12.2026 • 4 Min. Lesedauer
+[8 Führungen, die man im Kölner Dom buchen kann](https://verliebtinkoeln.com/koelner-dom-fuehrungen/)
+Wie sieht es eigentlich im Dachstuhl des Kölner Doms aus? Was verbirgt sich unter der Kathedrale? Und wie erlebt man den Dom nachts,…
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 04.12.2026 • 6 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 05.12.2026 • 3, 3 Min. Lesedauer
+★ Am Abend des 5. Dezember stellen auch in Köln viele Pänz ihre Stiefel vor die Tür. Doch der Nikolaus, der in der Nacht…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 05.12.2026 • 2 Min. Lesedauer
+[Kölsche Sudoku am Freitag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/sudoku-koeln/)
 Willkommen beim kölschen Sudoku am Freitag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 04.12.2026 • 3 Min. Lesedauer
 [Welchen gefährlichen kölschen Gangster-Namen hast du? Mach den Test!](https://verliebtinkoeln.com/wie-lautet-dein-koelscher-milieu-name-dieser-test-verraet-es-dir/)
 Wenn du im kölschen Miljö das Sagen hättest, wie würde man dich nennen? Ein guter Spitzname muss schließlich am Tresen funktionieren: kölsch genug…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 03.12.2026 • 2 Min. Lesedauer
-[Weißt du, welches Kölsch es in diesen 7 bekannten Kölner Brauhäusern gibt?](https://verliebtinkoeln.com/koelsch-test-welches-koelsch-gibt-es-in-diesen-7-koelner-brauhaeusern/)
-Wir wissen ja alle: Kölsch ist die einzige Sprache, die man auch trinken kann. Und es schmeckt. In diesem Test kannst du herausfinden,…
-[Kölsche Sudoku am Mittwoch: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-mittwoch-hier-kostenlos-am-handy-oder-computer-spielen/)
-Willkommen beim kölschen Sudoku am Mittwoch und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 01.12.2026 • 2, 2, 2 Min. Lesedauer
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/)
 [1. FC Köln nach Elversberg: Jetzt funktioniert, was lange ein Problem war](https://verliebtinkoeln.com/1-fc-koeln-elversberg-kiel-dreierkette/)
 Ein 1:1 beim FC Bayern, ein 5:0 gegen Elversberg und die Aussicht, im DFB-Pokal zu überwintern: Beim 1. FC Köln hat sich die…

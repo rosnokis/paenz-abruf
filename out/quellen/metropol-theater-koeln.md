@@ -11,7 +11,6 @@ Dezember
 SA
 05.12.
 16:00
-[Das Schneemädchen](https://www.metropol-theater-koeln.de/spielplan/das-schneemädchen/) entfällt leider krankheitsbedingt - stattdessen spielen wir:
 [Die Froschkönigin](https://www.metropol-theater-koeln.de/spielplan/die-froschkönigin/)
 FR
 11.12.

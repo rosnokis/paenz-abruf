@@ -13,32 +13,29 @@ April
 Mai
 Juni
 Juli
-06.12.2026
-Heute
-So., 11:00
-Kölner Philharmonie
-Sinfoniekonzert
-[Schicksalsschläge](https://www.guerzenich-orchester.de/de/event-detail/schicksalsschlaege)
-Werk von Gustav Mahler
-ab 12,00 €
-[Restkarten](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26302&language=de)
 07.12.2026
-07.12.
-2026
+Heute
 Mo., 12:00
+Kölner Philharmonie
 Gesprächskonzert zur Mittagszeit
 [Kurz & Klassisch](https://www.guerzenich-orchester.de/de/event-detail/kurz-klassisch)
 Ein Gesprächskonzert mit Andrés
 ab 5,00 €
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26359&language=de)
 Mo., 20:00
+Sinfoniekonzert
+[Schicksalsschläge](https://www.guerzenich-orchester.de/de/event-detail/schicksalsschlaege)
+Werk von Gustav Mahler
+ab 12,00 €
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26312&language=de)
 08.12.2026
 08.12.
+2026
 Di., 20:00
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26322&language=de)
 13.12.2026
 13.12.
+So., 11:00
 ★ Familienkonzert
 [Das Geheimnis der Weihnachtswichtel](https://www.guerzenich-orchester.de/de/event-detail/das-geheimnis-der-weihnachtswichtel)
 ★ Für Familien mit Kindern ab 5 Jahren

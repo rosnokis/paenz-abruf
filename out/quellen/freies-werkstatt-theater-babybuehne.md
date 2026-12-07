@@ -36,28 +36,29 @@ Mo 28
 Di 29
 Mi 30
 Do 31
-04.12.2026
-Fr, 20:00 Uhr
-Die heutige Vorstellung muss krankheitsbedingt leider entfallen!
-[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-03&tx_calendarize_calendar%5BstartDate%5D=2026-12-04&cHash=8c21414c1aef05bbddae216fa4f513e1)
-[Tickets](https://tickets.qultor.de/event/touch-the-line/touch-the-line-2026-12-04-2000)
-05.12.2026
-Sa, 20:00 Uhr
-Grenzerfahrungen und Lebensläufe | Theater-Performance von Emel Aydoğdu | Dieser außergewöhnlich sinnliche Theaterabend macht das Unsagbare spürbar, lässt Raum für zutiefst persönliche Erinnerungen und zeigt, wie intensiv uns familiäre Bande prägen, halten und bewegen. Die tief emotionale Musik und der kurdisch-türkische Gesang entstehen live auf der Bühne. Nominiert für den Kurt-Hackenberg-Preis für politisches Theater 2026
-[Tickets](https://tickets.qultor.de/event/touch-the-line/touch-the-line-2026-12-05-2000)
 06.12.2026
 So, 18:00 Uhr
 ★ Grenzerfahrungen und Lebensläufe | Theater-Performance von Emel Aydoğdu | Nominiert für den Kurt-Hackenberg-Preis für politisches Theater 2026. HEUTE mit Nikolaus-Aktion “Bring a friend”: 2 Tickets zum Preis von einem Ticket der Kategorie “Empfohlener Preis”.
+[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-05&tx_calendarize_calendar%5BstartDate%5D=2026-12-06&cHash=c808e263aa3d33578c0b94b6e3f92932)
 [Tickets](https://tickets.qultor.de/event/touch-the-line/touch-the-line-2026-12-06-1800)
 09.12.2026
 Mi, 20:00 Uhr
 Schauspiel | Sivan Ben Yishais Stück ist ein radikaler, krasser und zugleich komischer Selbstversuch über die Liebe. Darüber, wie sich Jedefrau (und Jedermann) darin verändert.
 NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2022
 AUTORIN SIVAN BEN YISHAI AUSGEZEICHNET MIT DEM MÜLHEIMER DRAMATIKPREIS 2024
-[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-03&tx_calendarize_calendar%5BstartDate%5D=2026-12-04&cHash=8c21414c1aef05bbddae216fa4f513e1)
+[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-05&tx_calendarize_calendar%5BstartDate%5D=2026-12-06&cHash=c808e263aa3d33578c0b94b6e3f92932)
 [Tickets](https://tickets.qultor.de/event/liebe-eine-argumentative-uebung/liebe-eine-argumentative-uebung-2026-12-09-2000)
 10.12.2026
 Do, 19:30 Uhr
 Lesungs- und Gesprächsreihe für queer-feministische, intersektionale Inhalte. Neue und bisher noch wenig bekannte Stimmen kommen hier zu Wort – ohne Gattungsbeschränkung. Am 10. Dezember 2026, 19:30 Uhr: SANFTE MÄNNLICHKEITEN
 [Tickets](https://tickets.qultor.de/event/ohne-pronomen/ohne-pronomen-2026-12-10-1930)
+13.12.2026
+Schauspiel | Sivan Ben Yishais Stück ist ein radikaler, krasser und zugleich komischer Selbstversuch über die Liebe. Darüber, wie sich Jedefrau (und Jedermann) darin verändert. Heute zum letzten Mal!
+[Tickets](https://tickets.qultor.de/event/liebe-eine-argumentative-uebung/liebe-eine-argumentative-uebung-2026-12-13-1800)
+16.12.2026
+Mi, 11:00 Uhr
+★ Theater für die Allerkleinsten | Babys erforschen ihre Umwelt mit allen Sinnen. Kunst spielend erfahren: Für Babys im Alter von 0-14 Monaten und ihre Eltern. Koproduktion wehrli-theater/andrea bleikamp & FWT
+Seit 13 Jahren auf der FWT-Bühne!
+[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2027-01-05&tx_calendarize_calendar%5BstartDate%5D=2026-12-06&cHash=c808e263aa3d33578c0b94b6e3f92932)
+★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-16-1100)
 [Gesamter Spielplan](https://www.fwt-koeln.de/spielplan)

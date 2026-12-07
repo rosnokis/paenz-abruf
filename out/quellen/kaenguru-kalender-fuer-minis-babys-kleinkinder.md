@@ -6,16 +6,6 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [„Kalophonios Clown"](https://www.kaenguru-online.de/kalender/fuer-minis/kalophonios-clown/2026-12-06)
-★ Ein Stück für Kinder ab 2 Jahren
-06.12.2026
-10:00 Uhr
-Horizont Theater
-Köln
-★ [Nikolaus Spezial „Kleiner Drache, wünsch dir was"](https://www.kaenguru-online.de/kalender/fuer-minis/nikolaus-spezial-kleiner-drache-wuensch-dir-was/2026-12-06)
-★ Lustiges Abenteuer für Theaterstarter ab 3 Jahren und ihre Eltern
-15:00 Uhr
-Cassiopeia Bühne
 ★ [Babys in Bewegung](https://www.kaenguru-online.de/kalender/fuer-minis/babys-in-bewegung/2026-12-07)
 ★ Kostenfreies Angebot mit der Familienhebamme der Stadt Hennef
 07.12.2026
@@ -23,8 +13,11 @@ Cassiopeia Bühne
 ★ Familienzentrum Waldwichtel Hennef-Lichtenberg
 Hennef
 ★ [„Kleiner Drache, wünsch dir was"](https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-08)
+★ Lustiges Abenteuer für Theaterstarter ab 3 Jahren und ihre Eltern
 08.12.2026
 10:30 Uhr
+Cassiopeia Bühne
+Köln
 ★ [Mit Baby ins Museum](https://www.kaenguru-online.de/kalender/fuer-minis/mit-baby-ins-museum-2/2026-12-08)
 ★ Führung und Gespräche über Kunst für Eltern mit Kindern bis 1 Jahr
 10:30 - 12:00 Uhr
@@ -43,8 +36,8 @@ Leverkusen
 ★ [„Kasperle und der Weihnachtsroboter"](https://www.kaenguru-online.de/kalender/fuer-minis/kasperle-und-der-weihnachtsroboter/2026-12-10)
 ★ Ein lustiges Puppentheaterstück für Kinder ab 2 Jahren zum Mitmachen, mit einem tanzenden Roboter und einem Kasperle der viel Hilfe braucht vom LUK-Puppentheater
 10.12.2026
-11:00 Uhr
 09:30 Uhr
+11:00 Uhr
 Bürgerhaus Kalk
 ★ [Frühstückstreff für Schwangere und frisch gebackene Eltern](https://www.kaenguru-online.de/kalender/fuer-minis/fruehstueckstreff-fuer-schwangere-und-frisch-gebackene-eltern-1/2026-12-11)
 ★ Kostenfreier Austausch für Schwangere und frisch gebackene Eltern
@@ -53,6 +46,8 @@ Generationenhaus Hennef
 ★ [„BlubberBlasen SeifenZauber"](https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-12-12)
 ★ Krabbeltheater für die Kleinsten ab 2 Jahren
 12.12.2026
+10:00 Uhr
+Horizont Theater
 ★ [„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel"](https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-1/2026-12-12)
 ★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
 14:00 Uhr
@@ -60,6 +55,7 @@ Generationenhaus Hennef
 Haus der Springmaus
 Bonn
 ★ [„Kleiner Drache, wünsch dir was"](https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-12)
+15:00 Uhr
 ★ [„Das kleine Zottel Mottel feiert Weihnachten"](https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-12)
 ★ Ein Stück zum Mitfiebern und Mitsingen für Kinder ab 3 Jahren
 KKT Kölner Künstler:innen Theater
@@ -80,3 +76,9 @@ Volksbühne am Rudolfplatz
 Theater Wolkenstein bei Barnes Crossing
 ★ [„Das kleine Zottel Mottel feiert Weihnachten"](https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-14)
 14.12.2026
+★ [Baby-Massage](https://www.kaenguru-online.de/kalender/fuer-minis/baby-massage/2026-12-14)
+Kostenfreier Kurs im Rahmen der „Frühen HIlfen"
+★ [Elternzeit](https://www.kaenguru-online.de/kalender/fuer-minis/elternzeit/2026-12-14)
+★ Führung für Eltern mit Baby
+11:00 - 12:30 Uhr
+Kollwitz Museum Köln

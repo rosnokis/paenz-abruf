@@ -7,16 +7,11 @@ MI
 DO
 FR
 SA
+SO
 25
 26
 28
 MO
-SO 06.12.
-[Kultur Carte Blanche Cologne 19:00 · Halle](https://altefeuerwachekoeln.de/programm/carte-blanche-cologne-3/)
-[SO 06.12. Verein für deutsch-kurdische Freundschaft 14:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/verein-fuer-deutsch-kurdische-freundschaft-9/)
-[SO 06.12. Narcotics Anonymous | persisch 14:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-persisch-9/)
-[SO 06.12. Baumbestimmung im Winter 14:30 BUND-Büro | Branddirektion](https://altefeuerwachekoeln.de/programm/baumbestimmung-im-winter/)
-[SO 06.12. Narcotics Anonymous 18:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-3/)
 MO 07.12.
 ★ [Kinder & Familie, Kreatives Gemeinsames Kochen und Backen 16:00 · Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/gemeinsames-kochen-und-backen-3/)
 [Kultur Soundscapes - Free Impro Guitars 19:00 · Kino | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/soundscapes-free-impro-guitars/)
