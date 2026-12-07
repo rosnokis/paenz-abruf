@@ -2,6 +2,102 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
+- place: Am Schokoladenmuseum, Rheinauhafen
+  veedel: Südstadt
+  versuche: 0
+- place: Bischofsgartenstraße 1, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Bürgerzentrum Nippes, Altenberger Hof
+  veedel: Nippes
+  versuche: 0
+- place: Bürgerzentrum Nippes, Altenberger Hof, Mauenheimer Str. 92
+  veedel: Nippes
+  versuche: 0
+- place: Bürgerzentrum Nippes, Altenberger Hof, Mauenheimer Str. 92, Nippes
+  veedel: Nippes
+  versuche: 0
+- place: Cassiopeia Bühne, Bergisch-Gladbacher Str. 499–501, Holweide
+  veedel: Holweide
+  versuche: 0
+- place: Die Zirkusfabrik, Bergisch Gladbacher Straße 1007a, Dellbrück
+  veedel: Dellbrück
+  versuche: 0
+- place: Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Erlebnisbauernhof Gertrudenhof, Lortzingstraße 160, Hürth
+  veedel: Hürth
+  versuche: 0
+- place: Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt
+  veedel: Südstadt
+  versuche: 0
+- place: Haus der Kirche, Baudriplatz 17, Nippes
+  veedel: Nippes
+  versuche: 0
+- place: Heumarkt und Alter Markt, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Horizont Theater, Thürmchenswall 25
+  veedel: Innenstadt
+  versuche: 0
+- place: Horizont Theater, Thürmchenswall 25, Altstadt-Nord
+  veedel: Altstadt
+  versuche: 0
+- place: Kirche St. Franziskus, An St. Franziskus 2, Bilderstöckchen
+  veedel: Bilderstöckchen
+  versuche: 0
+- place: Kirchgarten Lutherkirche, Siebachstr. 85, Nippes
+  veedel: Nippes
+  versuche: 0
+- place: Kollwitz Museum Köln, Neumarkt 18–24, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: Kölner Philharmonie
+  veedel: Altstadt
+  versuche: 0
+- place: LANXESS arena, Deutz
+  veedel: Deutz
+  versuche: 0
+- place: Museum Morsbroich, Gustav-Heinemann-Str. 80, Leverkusen-Alkenrath
+  veedel: Leverkusen
+  versuche: 0
+- place: Puppenspiele der Stadt Köln, Eisenmarkt, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Quartier B (ehemaliges 4711-Gelände), Venloer Straße 769
+  veedel: Bickendorf
+  versuche: 0
+- place: Rudolfplatz, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: Schillplatz, Nippes
+  veedel: Nippes
+  versuche: 0
+- place: Senftöpfchen Theater, Große Neugasse 2-4, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Senftöpfchen-Theater, Große Neugasse 2–4, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Stadtgarten, Venloer Str. 40, Belgisches Viertel
+  veedel: Innenstadt
+  versuche: 0
+- place: Stadtteilbibliothek Chorweiler, Pariser Platz 1
+  veedel: Chorweiler
+  versuche: 0
+- place: Stadtteilbibliothek Nippes, Neusser Str. 450
+  veedel: Nippes
+  versuche: 0
+- place: Tante Astrid e.V., Vogelsanger Str. 282, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Verein KluG, Liebigstr. 257, Nippes
+  veedel: Nippes
+  versuche: 0
+- place: Weißenburgstr. 14, Agnesviertel
+  veedel: Agnesviertel
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195

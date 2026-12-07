@@ -68,6 +68,16 @@ class OrteTest(unittest.TestCase):
         out = json.loads(orte.OUT.read_text(encoding="utf-8"))
         self.assertEqual(out["orte"], {"Bürgerhaus Kalk, Kalk-Mülheimer Str. 58, Kalk": [50.9381, 7.0062]})
 
+    def test_sammeln_alle(self):
+        data = {"events": [{"place": "Alte Feuerwache, Melchiorstr. 3, Agnesviertel", "veedel": "Agnesviertel",
+                            "lat": 50.95, "lon": 6.95}]}
+        f = Path(self.tmp.name) / "data.json"
+        f.write_text(json.dumps(data), encoding="utf-8")
+        orte.sammeln(str(f))
+        self.assertEqual(orte.lade(), [])
+        orte.sammeln(str(f), alle=True)
+        self.assertEqual([o["place"] for o in orte.lade()], ["Alte Feuerwache, Melchiorstr. 3, Agnesviertel"])
+
     def test_vereinfache(self):
         pts = [(50.0, 7.0), (50.00001, 7.001), (50.0, 7.002), (50.01, 7.003)]
         self.assertEqual(orte.vereinfache(pts, 0.0001), [(50.0, 7.0), (50.0, 7.002), (50.01, 7.003)])

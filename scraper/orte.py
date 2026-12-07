@@ -99,7 +99,9 @@ def place_ok(place: str) -> bool:
     return bool(re.search(r"[A-Za-zÄÖÜäöüß]", place))
 
 
-def sammeln(pfad: str) -> int:
+def sammeln(pfad: str, alle: bool = False) -> int:
+    """Neue Orte aus data.json aufnehmen. alle=True nimmt auch Orte auf, deren Termine schon lat/lon haben
+    (zum Abgleich der Koordinaten aus dem Bestand), ohne Obergrenze."""
     data = json.loads(Path(pfad).read_text(encoding="utf-8"))
     mitten = veedel_mitten()
     orte = lade()
@@ -107,14 +109,14 @@ def sammeln(pfad: str) -> int:
     neu = 0
     for e in list(data.get("events") or []):
         place = sauber(e.get("place") or "")
-        if e.get("lat") is not None and e.get("lon") is not None:
+        if not alle and e.get("lat") is not None and e.get("lon") is not None:
             continue
         if place in bekannt or not place_ok(place):
             continue
         veedel = sauber(e.get("veedel") or "")
         if veedel not in mitten:
             veedel = ""
-        if neu >= MAX_NEU:
+        if not alle and neu >= MAX_NEU:
             print(f"Grenze {MAX_NEU} erreicht, Rest beim nächsten Mal.")
             break
         orte.append({"place": place, "veedel": veedel, "versuche": 0})
@@ -287,21 +289,24 @@ def strassen() -> int:
     s, w, n, e = BBOX
     q = (f'[out:json][timeout:180];way["highway"~"^(motorway|trunk|primary|secondary|tertiary)$"]'
          f'({s},{w},{n},{e});out tags geom;')
-    r = None
+    daten = None
     for versuch, url in enumerate(OVERPASS * 2):
         try:
             r = requests.post(url, data={"data": q}, headers={"User-Agent": USER_AGENT}, timeout=240)
             r.raise_for_status()
+            daten = r.json()
+            if not daten.get("elements"):
+                raise ValueError("leere Antwort")
             break
         except Exception as exc:
             print(f"Overpass {url}: {exc}")
-            r = None
+            daten = None
             time.sleep(10 * (versuch + 1))
-    if r is None:
+    if daten is None:
         print("Straßen nicht geladen.")
         return 1
     feats = []
-    for way in r.json().get("elements", []):
+    for way in daten.get("elements", []):
         geom = way.get("geometry") or []
         tags = way.get("tags") or {}
         k = KLASSE.get(tags.get("highway"))
@@ -328,12 +333,13 @@ def main(argv: list[str] | None = None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("sammeln")
     s.add_argument("data")
+    s.add_argument("--alle", action="store_true", help="auch Orte mit vorhandenen Koordinaten aufnehmen")
     sub.add_parser("suche")
     sub.add_parser("strassen")
     sub.add_parser("pruefe")
     a = ap.parse_args(argv)
     if a.cmd == "sammeln":
-        return sammeln(a.data)
+        return sammeln(a.data, a.alle)
     if a.cmd == "suche":
         return suche()
     if a.cmd == "strassen":
