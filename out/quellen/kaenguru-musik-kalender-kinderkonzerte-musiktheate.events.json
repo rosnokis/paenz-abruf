@@ -1,11 +1,20 @@
 [
  {
-  "name": "Mitsingkonzert in der Philippus-Kirche",
+  "name": "Adventskonzert der Rochus Musikschule",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/mitsingkonzert-in-der-philippus-kirche/2026-12-19",
+  "url": "https://www.kaenguru-online.de/kalender/musik/adventskonzert-der-rochus-musikschule/2026-12-13",
   "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "Weihnachtliches Kinderkonzert",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/weihnachtliches-kinderkonzert/2026-12-19",
+  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
@@ -113,15 +122,6 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-18",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Der König verschenkt was\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-19",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },

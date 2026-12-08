@@ -30,3 +30,10 @@ Okt.
 [Zauberlehrstunde auf Hogwarts](https://www.eventbrite.de/e/zauberlehrstunde-auf-hogwarts-tickets-2005995618896)
 ★ Interaktive Kinderzaubershow auf Hogwarts: Kleine Zauberlehrlinge erleben mit dem Zauberlehrer magische Abenteuer.Bei…
 [Tickets](https://www.eventbrite.de/e/zauberlehrstunde-auf-hogwarts-tickets-2005995618896)
+November 2027
+Nov.
+21
+01:00
+[Die unendliche Geschichte – Live Hörspiel](https://www.eventbrite.de/e/die-unendliche-geschichte-live-horspiel-tickets-2005995617893)
+Die unendliche Geschichte als interaktives Livehörspiel! Bereits zum 2. Mal im TheaterDie Unendliche Geschichte -…
+[Tickets](https://www.eventbrite.de/e/die-unendliche-geschichte-live-horspiel-tickets-2005995617893)

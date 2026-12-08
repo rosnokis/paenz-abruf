@@ -53,12 +53,13 @@ Link kopiert!
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
-Dein Kartenauschnitt wurde verändert. Aktualisiere für neue Ergebnisse
+Kartenausschnitt geändert.
 ★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 ★ Kinderfreundliches Event
 ★ Kinderoper, KÖLN
 ★ Mittwoch, 9. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
 09.12.26 - 02.01.27
+(morgen)
 ab
 26,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
@@ -70,12 +71,12 @@ ab
 17,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-08&checkout=2026-12-12&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-09&checkout=2026-12-13&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
-Deine Reisedaten:
-08.12. bis 12.12.26
+Reisedaten:
+09.12. bis 13.12.26
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-08&checkout=2026-12-12&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-09&checkout=2026-12-13&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
@@ -311,8 +312,7 @@ Aula der Rheinischen Musikschule, KÖLN
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/schwippschwapp-aula-der-rheinischen-musikschule-koeln/)
 Karte schließen
 vorherige Seite
-Suchen während ich die Karte bewege
-Kartenauschnitt wurde verändert
+Beim Verschieben der Karte automatisch suchen
 Dezember 2026
 Mo
 Di

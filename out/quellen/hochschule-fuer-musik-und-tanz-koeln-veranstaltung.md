@@ -2,27 +2,17 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Gesangsabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2026-gesangsabend/)
-07.12.2026
-19:00
-Uhr
-Konzertsaal
-Aachen
-Gesangsabend
-[Flötenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2026-floetenabend/)
-Orchesterprobensaal (R. 410)
-Flötenabend
-[Combo-Doppelkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-12-2026-combo-doppelkonzert/)
-20:00
-King Georg
-Köln
-Combo-Doppelkonzert
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-lunchtime-konzerte-in-st-kunibert/)
 08.12.2026
 13:30
+Uhr
 St. Kunibert
+Köln
 Lunchtime-Konzerte in St. Kunibert
 [Kammer­musik­abend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-kammermusikabend/)
+19:00
+Konzertsaal
+Aachen
 Kammer­musik­abend
 [Klassenabend Historische Violine und Viola](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-klassenabend-historische-violine-und-viola/)
 19:30
@@ -41,11 +31,13 @@ tanz.tausch: The Container
 [Zwischen den Fronten: Hugo Wolf und die Kunst der Originalität](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-12-2026-zwischen-den-fronten-hugo-wolf-und-die-kunst-der-originalitaet/)
 Zwischen den Fronten: Hugo Wolf und die Kunst der Originalität
 [Zwei Klangwelten eines Gedankens](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-12-2026-brahms-projekt/)
+20:00
 Zwei Klangwelten eines Gedankens
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-12-2026-klavierabend/)
 10.12.2026
 Klavierabend
 [AIX•TENT 2026](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-12-2026-aixtent-2026/)
+Orchesterprobensaal (R. 410)
 AIX•TENT 2026
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-12-2026-klavierabend/)
 11.12.2026
@@ -96,6 +88,7 @@ WDR3 CAMPUS KONZERT
 [Vortragsabend der Trompetenklasse](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-vortragsabend-der-trompetenklasse/)
 Vortragsabend der Trompetenklasse
 [Jazzlines – Songlines](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-jazzlines-songlines/)
+King Georg
 Jazzlines – Songlines
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-lunchtime-konzerte-in-st-kunibert/)
 15.12.2026
@@ -187,6 +180,7 @@ Cologne String Big Band feat. Gregor Huebner (D/USA)
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-01-2027-lunchtime-konzerte-in-st-kunibert/)
 12.01.2027
 [Flötenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-01-2027-floetenabend/)
+Flötenabend
 [Stimme und Instrument](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-01-2027-stimme-und-instrument/)
 Stimme und Instrument
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-01-2027-ringvorlesung-kanons-in-der-krise/)
@@ -222,6 +216,7 @@ Mandolinenabend
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-01-2027-lunchtime-konzerte-in-st-kunibert/)
 19.01.2027
 [Gesangsabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-01-2027-gesangsabend/)
+Gesangsabend
 [Antrittskonzert: Prof. Mischa Pfeiffer (Viola)](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-01-2027-antrittskonzert-prof-mischa-pfeiffer-bratsche/)
 Antrittskonzert: Prof. Mischa Pfeiffer (Viola)
 [Bläser-Kammermusik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-02-2024-floetenabend-1-1-3-1-2-1-1-1/)

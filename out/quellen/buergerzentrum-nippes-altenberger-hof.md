@@ -25,23 +25,10 @@ Veranstaltungen
 ★ So bunt & divers das Veedel, so unterschiedlich sind auch unsere Veranstaltungen. Einiges organisiert das Team des Bürgerzentrums, anderes wird von externen Veranstaltern angeboten… Von Kabarett, Lesungen, Podiumsdiskussionen, Kindertheater, (Open-Air-) Konzerten über Tischtennis-Rundlauf-Turnieren bis hin zu den mitreißenden Sinfonie-Konzerten des Flora Sinfonie Orchesters…
 Alle zwei Monate erscheint hier auch der Veranstaltungskalender als PDF zum Download.
 [Mehr erfahren](https://buergerzentrum-nippes.de/veranstaltungen/)
-Fr. 04
-Dezember
-11:00 - 11:45
-Scheune
-★ [PhilharmonieVeedel Baby – »Funkelzeit «](https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit/?occurrence=2026-12-04&time=1796382000)
-Wenn es draußen kälter wird und der Winter die Welt in leise Töne hüllt, wird es drinnen umso gemütlicher. In dieser magischen Zeit laden wir dazu ein, gemeinsam bekannten und unbekannten Winterliedern zu lauschen. Melodien werden zu Sonnenstrahlen und bunten Farben. Hier darf mitgesummt, mitgebrummt, mitgewippt und mitgesungen werden!...
-★ [Details anzeigen](https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit/?occurrence=2026-12-04&time=1796382000)
-14:00 - 15:00
-★ [PhilharmonieVeedel Baby – »Funkelzeit «](https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit-630/?occurrence=2026-12-04&time=1796392800)
-★ [Details anzeigen](https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit-630/?occurrence=2026-12-04&time=1796392800)
-Sa. 05
-18:00 - 22:00
-[NIPPES TANZT](https://buergerzentrum-nippes.de/events/nippes-tanzt-663/?occurrence=2026-12-05)
-Endlich wieder tanzen, ohne den nächsten Tag zu opfern!Wir bringen die Party direkt in dein Veedel.Keine lange Anreise, kein Vorglühen nötig – Wenn andere noch auf die Nacht warten, feiern wir schon.Genieße Musik und Tanz, ohne weit zu fahren oder die Nacht durchzumachen.Sei dabei, wenn Nippes seine Tanzschuhe schnürt. Tanzt zu den besten Hits […]...
-[Details anzeigen](https://buergerzentrum-nippes.de/events/nippes-tanzt-663/?occurrence=2026-12-05)
 Mo. 07
+Dezember
 20:00 - 21:20
+Scheune
 [Kölner Geschichten Haus – Systemisch](https://buergerzentrum-nippes.de/events/premiere-koelner-geschichten-haus-systemisch-277/?occurrence=2026-12-07&time=1796673600)
 ★ Systemisch – Eine Tragödie in 3 Akten 1992 – Mira hat das Abitur bestanden. Sie möchte studieren, aber ihre Eltern verwehren ihr diesen Wunsch. Für Mira gibt es keine Chance zu ergreifen, sondern eine Ordnung zu akzeptieren. Es stellt sich die Frage, warum die Wünsche des einen als Argumente zählen und die Wünsche der anderen […]...
 [Details anzeigen](https://buergerzentrum-nippes.de/events/premiere-koelner-geschichten-haus-systemisch-277/?occurrence=2026-12-07&time=1796673600)
@@ -53,6 +40,17 @@ Mi. 09
 16:30 - 17:15
 ★ [Kindertheater – Die Weihnachtsgeschichte](https://buergerzentrum-nippes.de/events/kindertheater-die-weihnachtsgeschichte/?occurrence=2026-12-09&time=1796833800)
 ★ [Details anzeigen](https://buergerzentrum-nippes.de/events/kindertheater-die-weihnachtsgeschichte/?occurrence=2026-12-09&time=1796833800)
+Do. 10
+10:00 - 12:00
+Herrenhaus
+[„Offener Treff“ – Das SeniorenNetzwerk Nippes lädt ein](https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-881/?occurrence=2026-12-10&time=1796896800)
+Sie möchten neue Kontakte in Ihrem Viertel knüpfen, Ihren Ruhestand aktiv gestalten, Informationen und Angebote für unsere Generation erhalten? Dann kommen Sie zum Kennenlernen zu unserem „Offenen Treff“. Eine Anmeldung ist notwendig. Mail: [E-Mail] oder Tel.: 0157 – 55718091 Neuinteressierte begrüßen wir ab 09:45 Uhr im Foyer für eine Vorabinformation.Beim „Offenen Treff“ frühstücken wir gemeinsam, […]...
+[Details anzeigen](https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-881/?occurrence=2026-12-10&time=1796896800)
+Sa. 12
+16:00 - 17:00
+★ [Flora Sinfonie Orchester – Kinderkonzert: Der Nussknacker](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker/?occurrence=2026-12-12)
+★ Dirigent: Sejoon Park Erzähler: Lukas Winterberger Geeignet für Kinder im Grundschulalter Einlass ab 15:30 Uhr...
+★ [Details anzeigen](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker/?occurrence=2026-12-12)
 [Aktuelles – der Bürgerzentrum Blog](https://buergerzentrum-nippes.de/aktuelles/)
 [30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/) 14. August 2026
 Unglaublich aber war – das Bürgerzentrum Nippes gibt es schon seit 30 Jahren im Altenberger Hof – Zeit sich einmal… [Weiterlesen: 30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/)

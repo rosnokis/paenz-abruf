@@ -13,13 +13,6 @@ Bischofsgartenstraße 1, 50667 Köln
 Termin je nach Event
 Eintritt frei
 ★ [Mehr Info](https://www.koelner-philharmonie.de/de/d/fuer-familien/kinderkonzerte/277)
-© Christoph Seelbach
-★ Sportgeschichte zum Mitmachen im Deutschen Sport & Olympia Museum
-★ Die Ausstellung "Fertig, los!" nimmt die ganze Familie mit von den Olympischen Spielen im antiken Griechenland bis ins heutige Sportgeschehen. Original-Exponate erzählen von Rekorden, großen Gefühlen, legendären Siegen – und auch von den Schattenseiten des Sports. Die Kids können sogar selbst aktiv werden, zum Beispiel beim antiken Weitsprung mit Gewichten, bei Turnübungen nach "Turnvater" Jahn oder auf dem Rennrad im Windkanal.
-Im Zollhafen 1, 50678 Köln
-Dienstag bis Sonntag: 10–18 Uhr
-Eintritt: ab 7,50 Euro, Führung: 4,50 Euro
-[Mehr Info](https://shop.sportmuseum.de/de/guided-tours/4)
 © Weihnachtsmarkt im Stadtgarten
 ★ Kinderprogramm auf dem Weihnachtsmarkt im Stadtgarten
 ★ Auf dem Weihnachtsmarkt im Stadtgarten kommen auch die kleinen Besucher*innen auf ihre Kosten. Von Dienstag bis Freitag sorgt das Theater SternKundt mit seinem Kasperletheater für jede Menge Spaß und Unterhaltung. Mal trifft Kasper auf einen gefährlichen Drachen, mal auf die Eiskönigin oder pupsende Pferde. Im Dezember wird es mit Geschichten rund um den Schneekönig und die Weihnachtsüberraschung außerdem richtig festlich. Die Vorstellungen finden jeweils zweimal am Nachmittag statt und sind kostenlos.
@@ -32,55 +25,62 @@ bis 18. Dezember, dienstags bis freitags: 16.30 und 17.30 Uhr
 Goldammerweg 361, 50829 Köln
 verschiedene Termine bis 13. Dezember
 [Mehr Info](https://www.dingers.de/dingers-winterdoerfchen)
-© KölnTourismus | Christoph Seelbach
-Der Zauber von Oz im Comedia Theater
-★ Im Comedia Theater erwartet Kinder ab fünf Jahren mit "Der Zauber von Oz" eine fantasievolle Reise in eine andere Welt. Eines Nachts taucht vor Doros Fenster ein riesiger grüner Heißluftballon auf und bringt sie in das bunte Land Oz. Dort trifft sie auf eine Blechfrau ohne Herz, einen Strohmann ohne Hirn und einen Löwen, dem der Mut fehlt. Gemeinsam machen sie sich auf die Suche nach dem geheimnisvollen Zauberer und erleben dabei jede Menge Abenteuer.
-Vondelstraße 4–8, 50677 Köln
-22. November bis 22. Januar
-18,10 Euro
-[Mehr Info](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
-© Theater Liberi
-"Dschungelbuch – das Musical" im Theater am Tanzbrunnen
-★ Mogli, Balu und Baghira kommen auf die Bühne! Mit "Dschungelbuch – das Musical" bringt das Theater Liberi den beliebten Kinderbuchklassiker als buntes Familienmusical ins Theater am Tanzbrunnen. Gemeinsam mit dem gemütlichen Bären Balu und dem klugen Panther Baghira erlebt Mogli spannende Abenteuer im Dschungel und trifft dabei auf allerlei tierische Bewohner. Doch auch der gefährliche Tiger Shir Khan ist nicht weit. Mit neuen Songs, fantasievollen Kostümen, viel Humor und einer bunten Dschungelkulisse erwartet Kinder ab vier Jahren und ihre Familien ein unterhaltsames Musicalerlebnis.
-Rheinparkweg 1, 50679 Köln
-27. November: 15 Uhr, 28. November: 11 Uhr und 15 Uhr
-ab 33 Euro
-[Mehr Info](https://www.eventim.de/artist/theater-liberi/dschungelbuch-das-musical-theater-liberi-1920529/?cityname=K%C3%B6ln)
-© Casamax Theater
-Hans im Glück im Casamax Theater
-★ Was braucht man eigentlich, um glücklich zu sein? Im Casamax Theater wird aus dem bekannten Märchen "Hans im Glück" eine spielerische und philosophische Schatzsuche für Kinder ab sechs Jahren. Hans tauscht seinen Besitz immer weiter ein und bleibt dabei erstaunlich gut gelaunt. Doch ist er wirklich so unvernünftig – oder weiß er vielleicht einfach besser, was ihm wichtig ist? Mit viel Humor geht das Stück der Frage nach, was Glück für jeden Einzelnen bedeutet und warum es sich nicht unbedingt in Geld und Besitz finden lässt.
-Berrenrather Straße 177, 50937 Köln
-10 Euro
-[Mehr Info](https://www.koelnticket.de/artist/theater-liberi/dschungelbuch-das-musical-theater-liberi-1920529/)
+© Thilo Beu
+"Der König verschenkt was" in der Oper Köln
+★ Mit "Der König verschenkt was" bringt die Kinderoper Köln ein musikalisches Märchen für Kinder ab sechs Jahren auf die Bühne. Ein alter König kann sich nicht entscheiden, welchem seiner drei Kinder er die Krone hinterlassen soll. Kurzerhand lässt er seinen Königsring zweimal nachmachen und schenkt jedem seiner Kinder einen Ring. Doch damit geht der Ärger erst richtig los: Die Geschwister geraten in einen Streit um den Thron, während die benachbarten Könige ihre Chance wittern. Eine spannende Oper über Gerechtigkeit, Geschwisterliebe und Zusammenhalt, begleitet vom Gürzenich-Orchester Köln.
+Offenbachplatz, 50667 Köln
+verschiedene Termine bis 2. Januar
+23 Euro
+[Mehr Info](https://www.oper.koeln/produktion/der-koenig-verschenkt-was)
+© Dmitry Shakhin
+Cirque Bouffon – "Harmonia" in der Kirche St. Michael
+★ Akrobatik, Musik und jede Menge Zirkuskunst: Mit seiner neuen Weihnachtsshow "Harmonia" verwandelt der Cirque Bouffon die Kirche St. Michael am Brüsseler Platz in eine besondere Zirkusbühne. Internationale Artist*innen, Musiker*innen und Clowns nehmen kleine und große Besucher*innen mit in eine fantasievolle Welt voller Bewegung, Licht und Musik. Zwischen schwebender Akrobatik, lustigen Clownseinlagen und stimmungsvoller Live-Musik entsteht ein poetisches Zirkuserlebnis für die ganze Familie.
+Brüsseler Platz 13–15, 50674 Köln
+bis 3. Januar
+ab 39,25 Euro
+[Mehr Info](https://www.cirque-bouffon.com/)
 © Kölner Weihnachtscircus
 Kölner Weihnachtscircus im Schanzenviertel
 ★ Manege frei für den Kölner Weihnachtscircus! Im festlich geschmückten Zirkuszelt im Schanzenviertel wartet eine bunte Show auf kleine und große Zirkusfans. Über 60 Artist*innen aus aller Welt zeigen ihr Können mit beeindruckender Akrobatik, Jonglage, verblüffenden Zaubertricks und jeder Menge Spaß. Für viele Lacher sorgen die Clowns, während waghalsige Kunststücke und überraschende Showeinlagen Kinder und Erwachsene zum Staunen bringen. Ein schöner Ausflug für die ganze Familie in der Weihnachtszeit.
 Peter-Huppertz-Straße 2, 51063 Köln
-27. November bis 3. Januar
-ab 94,76 Euro
+ab 24,90 Euro
 [Mehr Info](https://koelner-weihnachtscircus.de/)
-© Gut Leidenhausen
-Waldweihnacht auf Gut Leidenhausen
-★ Auf Gut Leidenhausen wird es am ersten Adventswochenende richtig gemütlich. Bei der Waldweihnacht können Familien zwischen festlich geschmückten Ständen und funkelnden Lichtern die Vorweihnachtszeit genießen. Für die kleinen Besucher*innen gibt es jede Menge zu entdecken: Gemeinsam werden Plätzchen gebacken, Weihnachtsdekorationen gebastelt und Geschichten gelauscht.
-Grengeler Mauspfad 80, 51147 Köln
-28. und 29. November: 12–19.30 Uhr
-[Mehr Info](https://www.gut-leidenhausen.de/aktuelles/waldweihnacht-2/)
-© Patrick Schneiderwind
+© KölnTourismus | Christoph Seelbach
+Der Zauber von Oz im Comedia Theater
+★ Im Comedia Theater erwartet Kinder ab fünf Jahren mit "Der Zauber von Oz" eine fantasievolle Reise in eine andere Welt. Eines Nachts taucht vor Doros Fenster ein riesiger grüner Heißluftballon auf und bringt sie in das bunte Land Oz. Dort trifft sie auf eine Blechfrau ohne Herz, einen Strohmann ohne Hirn und einen Löwen, dem der Mut fehlt. Gemeinsam machen sie sich auf die Suche nach dem geheimnisvollen Zauberer und erleben dabei jede Menge Abenteuer.
+Vondelstraße 4–8, 50677 Köln
+verschiedene Termine bis 22. Januar
+18,10 Euro
+[Mehr Info](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
+China Lights im Kölner Zoo
+★ Bei den China Lights verwandelt sich der Kölner Zoo nach Einbruch der Dunkelheit in eine bunte Lichterwelt. Unter dem Motto "Reise um die Welt" könnt ihr auf eurem Rundgang leuchtende Nachbildungen des Eiffelturms, der Freiheitsstatue, der Pyramiden und vieler weiterer Sehenswürdigkeiten entdecken. Dazwischen tummeln sich farbenfrohe Elefanten, Tiger, Kängurus und andere tierische Lichtfiguren. Für Kids gibt es einiges zum Mitmachen: Beim Bienen-Memory ist ein gutes Gedächtnis gefragt, leuchtende Papageien plappern Gesagtes nach und einige Lichtfiguren können selbst zum Leuchten gebracht werde …
+Riehler Straße 173, 50735 Köln
+bis 31. Januar: täglich 17.30–21 Uhr (außer Heiligabend und Silvester)
+★ Kinder: ab 12 Euro, Erwachsene: ab 22 Euro, Kinder unter 4 Jahren frei
+[Mehr Info](https://koelnerzoo.de/aktuell/)
+© Hänneschen-Theater
+★ Weihnachtsmärchen "'E Leech zom Chressfess" im Hänneschen-Theater
+★ Im Hänneschen-Theater wird es in der Vorweihnachtszeit festlich! Mit "'E Leech zom Chressfess" bringen die Puppenspiele der Stadt Köln ein musikalisches Weihnachtsmärchen auf die Bühne. Mit kölscher Mundart, Musik und den beliebten Puppen erzählt das Stück von kleinen Wundern, Mut und der Bedeutung von Zusammenhalt. Ein schöner Theaterbesuch für kleine und große Hänneschen-Fans in der Weihnachtszeit.
+Eisenmarkt 2–4, 50667 Köln
+10.–13. und 16.–20. Dezember: jeweils 15 und 17.30 Uhr
+★ Kinder: 11 Euro, Erwachsene: 17,50 Euro
+★ [Mehr Info](https://www.koelnticket.de/artist/haenneschen-theater/weihnachtsmaerchen-e-leech-zom-chressfess-puppenspiele-der-stadt-koeln-4112724/?affiliate=KT1)
+© Horizont Theater
 10
-Disney in Concert in der Lanxess arena
-Große und kleine Disney-Fans können sich auf einen Abend voller bekannter Melodien in der Lanxess Arena freuen. Bei "Disney in Concert" bringen Solist*innen gemeinsam mit dem Hollywood-Sound-Orchestra die Musik aus der Disney-Welt live auf die Bühne. Von großen Klassikern bis zu neueren Songs geht es auf eine musikalische Reise durch verschiedene Disney-Geschichten.
-Willy-Brandt-Platz 1, 50679 Köln
-30. November: 19.30 Uhr
-ab 64,40 Euro
-[Mehr Info](https://www.eventim.de/event/disney-in-concert-a-whole-new-show-lanxess-arena-22217133/)
-© Dmitry Shakhin
+"Die Eiskönigin" am Horizont Theater
+★ In der Weihnachtszeit lädt das Horizont Theater Kinder ab vier Jahren und ihre Familien zum Märchen "Die Eiskönigin" ein. Als ein Zauberspiegel zerbricht, verschwinden die Farben aus der Welt und die Eiskönigin übernimmt die Herrschaft. Auch Kays beste Freundin Tilda verschwindet spurlos. Auf der Suche nach ihr erlebt Kay allerlei Abenteuer und stellt sich mutig der Eiskönigin. Eine fantasievolle Inszenierung nach Motiven von Hans Christian Andersen, die von Freundschaft, Mut und Zusammenhalt erzählt.
+Thürmchenswall 25, 50668 Köln
+13. Dezember: 14 Uhr, 20. Dezember: 14 Uhr, 21. Dezember: 14 Uhr, 9. Januar: 16 Uhr
+10 Euro
+[Mehr Info](https://www.horizont-theater.de/produktionen/eiskoenigin.html)
+© Lanxess Arena
 11
-Cirque Bouffon – "Harmonia" in der Kirche St. Michael
-★ Akrobatik, Musik und jede Menge Zirkuskunst: Mit seiner neuen Weihnachtsshow "Harmonia" verwandelt der Cirque Bouffon die Kirche St. Michael am Brüsseler Platz in eine besondere Zirkusbühne. Internationale Artist*innen, Musiker*innen und Clowns nehmen kleine und große Besucher*innen mit in eine fantasievolle Welt voller Bewegung, Licht und Musik. Zwischen schwebender Akrobatik, lustigen Clownseinlagen und stimmungsvoller Live-Musik entsteht ein poetisches Zirkuserlebnis für die ganze Familie.
-Brüsseler Platz 13–15, 50674 Köln
-2. Dezember bis 3. Januar
-ab 39,25 Euro
-[Mehr Info](https://www.cirque-bouffon.com/)
+★ Lachende PÄNZarena in der LANXESS arena
+★ Bei der "Lachenden PÄNZarena" verwandelt sich die LANXESS arena an gleich zwei Terminen in eine riesige Karnevalsparty für Kinder und Familien. Mit dabei sind das Kölner Kinderdreigestirn, zahlreiche Kindertanzgruppen und bekannte kölsche Bands wie Miljö, Cat Ballou, Brings und die Klüngelköpp. Auch die Maskottchen Hennes, Jecko und Sharky sorgen für jede Menge Spaß. Drei Stunden lang darf gemeinsam gesungen, getanzt und geschunkelt werden. Wie bei der Lachenden Kölnarena könnt ihr eure eigenen Snacks und Getränke mitbringen.
+Willy-Brandt-Platz 1, 50679 Köln
+9. Januar: 11.30 Uhr, 16. Januar: 11.30 Uhr
+★ Kinder: ab 23 Euro, Erwachsene: ab 25,90 Euro
+★ [Mehr Info](https://www.lanxess-arena.de/veranstaltungsreihe/lachende-paenzarena)
 ★ Noch mehr Ideen für Familien mit Kindern
 ★ Wochenende mit Kindern
 ★ Wir haben 11 Ideen für euch gesammelt, mit denen euch und euren Kindern am Wochenende garantiert nicht langweilig wird.

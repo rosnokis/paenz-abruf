@@ -1,25 +1,14 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 7 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
+[Dec 9 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
 [Event](https://www.bumannundsohn.de/programm?category=Event)
-[Concert: EBBB](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
-Monday, December 7, 2026
+[Concert: IEDEREEN](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
+Wednesday, December 9, 2026
 7:00 PM
 10:00 PM
 19:00
 22:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20EBBB&dates=20261207T180000Z/20261207T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/07/ebbb?format=ical)
-MONTAG / 07.12.26 / 19:00 - 22:00
-EBBB (UK)
-w/ EESE
-[TICKET i/O](https://popanz.ticket.io/8NLOplAN/)
-[GOOD TIX](https://www.getgoodtix.com/event/ebbb)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
-[Dec 9 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
-[Concert: IEDEREEN](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
-Wednesday, December 9, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20IEDEREEN&dates=20261209T180000Z/20261209T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/09/iedereen?format=ical)
 MITTWOCH / 09.12.26 / 19:00 - 22:00
@@ -269,6 +258,17 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 7 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
+[Concert: EBBB](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
+Monday, December 7, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20EBBB&dates=20261207T180000Z/20261207T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/07/ebbb?format=ical)
+MONTAG / 07.12.26 / 19:00 - 22:00
+EBBB (UK)
+w/ EESE
+[TICKET i/O](https://popanz.ticket.io/8NLOplAN/)
+[GOOD TIX](https://www.getgoodtix.com/event/ebbb)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
 [Dec 6 4:30 PM 16:30](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
 [XMAS DAYDRINKING - SINGLES ONLY](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
 Sunday, December 6, 2026
@@ -545,13 +545,3 @@ Tue, Nov 17, 2026
 [ICS](https://www.bumannundsohn.de/programm/2026/11/16/karaoke?format=ical)
 MONTAG / 16.11.26 / 19:00
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/16/karaoke)
-[Nov 15 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/11/15/zaubershow-markuspoetes)
-★ [ZAUBERSHOW FÜR KINDER](https://www.bumannundsohn.de/programm/2026/11/15/zaubershow-markuspoetes)
-Sunday, November 15, 2026
-★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=ZAUBERSHOW%20F%C3%9CR%20KINDER&dates=20261115T134500Z/20261115T150000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/15/zaubershow-markuspoetes?format=ical)
-SONNTAG / 15.11.26 / 14:45 - 16:00
-🪄✨ ZAUBERSHOW MIT MARKUS POÉTES
-★ Empfohlen ab 4 Jahren – Geschwister, Eltern und Großeltern sind herzlich willkommen.
-★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/kinder-zaubershow-zaubern-zum-mitmachen-mit-markus-poetes)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/15/zaubershow-markuspoetes)

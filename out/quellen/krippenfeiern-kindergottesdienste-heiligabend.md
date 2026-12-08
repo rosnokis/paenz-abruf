@@ -1,0 +1,276 @@
+# Krippenfeiern und Kindergottesdienste an Heiligabend (krippenfeiern-kindergottesdienste-heiligabend)
+
+## Quelle: https://www.koeln.de/weihnachten/weihnachten-gottesdienste-koeln
+Kölner Kirchen laden ein
+Gottesdienste an den Weihnachtsfeiertagen
+Foto: IMAGO/Future Image
+In Köln werden die Weihnachtstage mit feierlichen Gottesdiensten in zahlreichen Kirchen zelebriert. Gläubige und Besucher versammeln sich, um die Geburt Jesu Christi zu feiern, begleitet von festlicher Musik und besinnlichen Predigten.
+Wir geben euch einen Überblick über die Termine der Christmetten und Gottesdienste im Kölner Dom sowie in ausgewählten Kirchen und Gemeinden der katholischen und evangelischen Kirche.
+Weihnachts-Gottesdienste im Kölner Dom
+Der [Kölner Dom](https://www.koeln.de/tourismus/sehenswertes/koelner_dom/) als Wahrzeichen und größtes Gotteshaus Kölns ist für viele Gläubige an Weihnachten das erste Ziel, um der Geburt Jesu zu gedenken. Wie zu Sonn- und Feiertagen üblich, überträgt das [Domradio](http://www.domradio.de/) viele Heiligen Messen live in Bild und Ton auf domradio.de und im Web-TV. Eine Übersicht der Übertragungen im Livestream findet ihr unter [www.domradio.de](https://www.domradio.de/gottesdienst).
+Heiligabend, 24. Dezember 2026
+06:30 | Frühmesse
+07:15 | Messfeier
+08:00 | Kapitelsmesse
+[Zum Live-Stream](https://www.domradio.de/mediathek/web-tv)
+09:00 | Messfeier
+12:00 | Friedensgebet
+★ 16:30 | Christvesper (besonders für Familien)
+[Zum Live-Stream](https://www.domradio.de/event/christvesper-2024-12-24)
+23:30 | Weihnachtliche Musik bis zum Beginn der Christmette um 24 Uhr
+23:55 | Christmette (mit Kardinal Woelki)
+[Zum Live-Stream](https://www.domradio.de/event/christmette-2023-12-24)
+1. Weihnachtstag, 25. Dezember 2026
+7:00 | Messfeier
+8:30 | Hirtenmesse am Hochaltar
+10:00 | Pontifikalamt zum Weihnachtsfest (mit Kölner Domchor)
+[Zum Live-Stream](https://www.domradio.de/event/pontifikalamt-zum-weihnachtsfest-2024-12-25)
+12:00 | Heilige Messe am Vierungsaltar
+17:30 | Feierliche Vesper mit Kölner Domchor
+18:30 | Heilige Messe am Vierungsaltar
+2. Weihnachtstag, 26. Dezember 2026
+8:30 | Morgenmesse
+10:00 | Hochamt am Vierungsaltar (mit dem Mädchenchor am Kölner Dom)
+[Zum Live-Stream](https://www.domradio.de/event/pontifikalamt-zum-zweiten-weihnachtstag-2024-12-26)
+Weihnachten in katholischen Kirchen
+★ Die katholischen Kirchen Kölns veranstalten Gottesdienste, Krippenspiele, Andachten und ein vielseitiges Musikprogramm. Viele Kirchen bieten außerdem Angebote für Schulkinder und Senioren an. Auf dieser Seite finden Sie die Gottesdienstzeiten einiger ausgewählter Kirchen, eine Übersicht über die Weihnachtsgottesdienste findet ihr auf der Webseite [katholisch-in-koeln.de.](https://www.katholisch-in-koeln.de/weihnachtsgottesdienste)
+★ Groß St. Martin
+18:00 | 1. Vesper von Weihnachten
+22:00 | Vigilien zu Weihnachten anschließend Christmette
+St. Agnes
+★ 13:00 | Gottesdienst zum Mitmachen für Kinder von 0 bis 5 Jahren
+15:00 | Krippenfeier
+16:30 | Krippenfeier
+22:00 | Christmette mit Pfr. Seul
+11:15 | Hochamt am ersten Weihnachtsfeiertag
+Musikalisch gestaltet vom Großen Chor St. Agnes – mit Pfr. Dr. Peter Seul
+★ 10:00 | Familienmesse mit Kindersegnung
+11:15 | Hochamt am zweiten Weihnachtsfeiertag
+St. Aposteln
+★ 16:00 | Krippenfeier für Kinder und Familien
+22:50 | Einstimmung auf die Christmette mit Liedern und Musik
+23:30 | Feierliche Christmette (mit Live-Übertragung des WDR)
+Weihnachtslieder zum Zuhören und Mitsingen in Arrangements für Soli, Chor, Orchester und Orgel von David Willcocks, Reiner Schuhenn, Klaus Wallrath u. a.
+10:30 | Lateinisches Hochamt am 1. Weihnachtstag
+10:30 | Lateinisches Hochamt am 2. Weihnachtstag
+St. Gereon
+★ 16:00 | Feierliche Christmette für Familien mit Krippenspiel
+★ Diese Christmette mit Krippenspiel richtet sich besonders an Familien mit Kindern im Grundschulalter. Der Einlass beginnt jeweils eine 1/2 Stunde vor der Messe.
+★ 17:30 | Festliche Familienchristmette
+mit vielen klassischen Weihnachtsliedernmit vielen klassischen Weihnachtsliedern
+22:00 | Festliche Christmette
+in der wunderschönen Basilika mit weihnachtlicher Musik für Sopran und Orgel
+11:00 | Feierliches Hochamt zum 1. Weihnachtstag
+★ 11:00 | Familienmesse zum 2. Weihnachtsfeiertag mit Kindersegnung
+St. Maria im Kapitol
+★ 16:30 | Christmette und Krippenspiel für Kinder und ihre Angehörigen
+22:00 | Christmette der Gemeinde mit besonderer Musik
+10:30 | Festhochamt zum 1. Weihnachtstag mit mit besonderer Musik
+10:30 | Festhochamt zum 2. Weihnachtstag mit besonderer Musik
+St. Heribert
+14:30 | Krippenfeier
+★ 17:00 | Familienchristmette
+22:00 | Christmette
+9:45 | Festhochamt
+Weihnachten in den evangelischen Kirchen
+★ Die evangelische Kirche bietet neben Gottesdiensten und Andachten, auch Krippenspiele und Angebote für Familien und Senioren an. Auf dieser Seite finden Sie die Gottesdienstzeiten einiger ausgewählter Kirchen, das komplette Angebot findet ihr auf der [Seite des evangelischen Kirchenverbands Köln und der Region](https://www.kirche-koeln.de/gottesdiensttermine/).
+Antoniterkirche
+16:00 | Christvesper am Heiligen Abend
+Mit Pfarrer Dr. Bock, Pfarrer Heimbach, Susanne Siller (Violine), Kirchenmusikdirektor Johannes Quack (Orgel)
+18:00 | Christvesper am Heiligen Abend
+Mit Pfarrer Herzberg, Chor der Antoniterkirche, Kirchenmusikdirektor Johannes Quack (Leitung)
+23:00 | Christmette mit Abendmahl in der Heiligen Nacht
+Pfarrer Markus Herzberg, Kirchenmusikdirektor Johannes Quack (Orgel)
+18:00 | Evangelische Messe am 1. Weihnachtstag
+Pfarrer Professor Dr. Wirth, Wolfgang Stinshoff (Saxophon), Kirchenmusikdirektor Johannes Quack (Orgel)
+10:00 | Evangelische Messe am 2. Weihnachtstag
+Mit Pfarrer Herzberg, Peter Scheerer (Trompete), Kirchenmusikdirektor Johannes Quack (Orgel)
+Kartäuserkirche
+16:00 | „Friede auf Erden“ – Gottesdienst für Alle
+Mit Pfarrer Mathias Bonhoeffer, Thomas Frerichs (Orgel), Roya Schaper (Cello)
+18:00 | Christvesper „Und es wird ein Reis hervorgehen“
+Mit Pfarrer Mathias Bonhoeffer, Pfarrerin Nicola Thomas-Landgrebe, Vikarin Lynn Schroeter, Gertraud Thalhammer (Sopran); Mathias Hudelmayer (Cello); Kantor Thomas Frerichs
+22:30 | 22:30, Christmette „Fürchtet euch nicht!“
+Mit Pfarrerin Nicola Thomas-Landgrebe, Gertraud Thalhammer (Sopran), Mathias Hudelmayer (Cello), Kantor Thomas Frerichs,
+17:00 | Musikgottesdienst
+Christuskirche
+13:30 | Festgottesdienst für Hunde und deren Begleitung
+mit Pfarrer Christoph Rollbühler
+★ 15:00 | Gottesdienst für Kindergartenkinder
+Mit Pfarrer Christoph Rollbühler
+★ 16:30 | Gottesdienst für Familien
+18:30 | Christvesper
+Mit Pfarrer Christoph Rollbühler und Diakon Andreas Mittmann
+Friedenskirche
+16:00 | Gottesdienst
+18:00 | Gottesdienst
+22:00 | Christnacht
+Das komplette Gottesdienst-Programm findest Du auf der Webseite des [evangelischen Kirchenverbands Köln und der Region](https://www.kirche-koeln.de/gottesdiensttermine/).
+Weihnachten in den Freikirchen
+In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
+
+## Quelle: https://www.kirche-koeln.de/
+★ [Gemeinsam wachsen, kreativ werden: Neue FBS-Angebote für Väter und Familien entdecken und Kursplätze sichern](https://www.kirche-koeln.de/gemeinsam-wachsen-kreativ-werden-neue-fbs-angebote-fuer-vaeter-und-familien-entdecken-und-kursplaetze-sichern/)
+8. Dezember 2026
+★ Schnippeln, brutzeln, drucken, spielen und dabei ganz nebenbei Zeit mit deinem Kind verbringen und andere Väter kennenlernen: Die Familienbildungsstätte Köln startet mit neuen Ideen ins Jahr 2027. Manche Angebote sind …
+★ [weiterlesen](https://www.kirche-koeln.de/gemeinsam-wachsen-kreativ-werden-neue-fbs-angebote-fuer-vaeter-und-familien-entdecken-und-kursplaetze-sichern/)
+★ [„Wie Sterne, so klein, so leuchtend“: Gottesdienst im Gedenken an verstorbene Kinder](https://www.kirche-koeln.de/wie-sterne-so-klein-so-leuchtend-gottesdienst-im-gedenken-an-verstorbene-kinder/)
+7. Dezember 2026
+★ In der Christuskirche, Dorothee-Sölle-Platz 5, findet am Sonntag, 13. Dezember, 18 Uhr, ein Gottesdienst im Gedenken an Kinder, die vor, …
+★ [weiterlesen](https://www.kirche-koeln.de/wie-sterne-so-klein-so-leuchtend-gottesdienst-im-gedenken-an-verstorbene-kinder/)
+[Weihnachtszauber verschicken: Nächstenliebe geht bei uns auch digital](https://www.kirche-koeln.de/weihnachtszauber-verschicken-naechstenliebe-geht-bei-uns-auch-digital/)
+Advent, Advent, ein Pixel brennt! Oh Tannenbaum, oh Tannenbaum – dich gibt’s jetzt auch in digital. Hier können Sie Ihren eigenen …
+[weiterlesen](https://www.kirche-koeln.de/weihnachtszauber-verschicken-naechstenliebe-geht-bei-uns-auch-digital/)
+[Das perfekte Fest? Warum Weihnachten nicht perfekt sein muss](https://www.kirche-koeln.de/das-perfekte-fest-warum-weihnachten-nicht-perfekt-sein-muss/)
+6. Dezember 2026
+Alle Jahre wieder nehmen wir es uns vor: Dieses Jahr wird Weihnachten perfekt. Die Tafel ist festlich gedeckt, das Essen …
+[weiterlesen](https://www.kirche-koeln.de/das-perfekte-fest-warum-weihnachten-nicht-perfekt-sein-muss/)
+[Kirche mit Herz: Danke an unsere Ehrenamtlichen!](https://www.kirche-koeln.de/kirche-mit-herz-danke-an-unsere-ehrenamtlichen/)
+5. Dezember 2026
+Sie schenken Zeit, wo andere jemanden zum Zuhören brauchen. Sie öffnen Türen, schaffen Begegnungen, spenden Trost und bringen Menschen zusammen. …
+[weiterlesen](https://www.kirche-koeln.de/kirche-mit-herz-danke-an-unsere-ehrenamtlichen/)
+[Campus Kartause feierlich eröffnet: Kalkulierte Kosten unterschritten](https://www.kirche-koeln.de/campus-kartause-feierlich-eroeffnet-kalkulierte-kosten-unterschritten/)
+4. Dezember 2026
+„Wow, was für ein Bau!“ Dr. Thorsten Latzel, Präses der Rheinischen Landeskirche, war sichtlich angetan, als am Campus Kartause die …
+[weiterlesen](https://www.kirche-koeln.de/campus-kartause-feierlich-eroeffnet-kalkulierte-kosten-unterschritten/)
+[„Trauer als Entwicklungsprozess“: Hospiz- und Palliativtag 2026 im Domforum](https://www.kirche-koeln.de/trauer-als-entwicklungsprozess-hospiz-und-palliativtag-2026-im-domforum/)
+„Die Zeit heilt alle Wunden“, sagt der Volksmund. Die Medizinerin Dr. Andrijana Glavas hielt in ihrem komplexen, perspektivreichen Vortrag auf …
+[weiterlesen](https://www.kirche-koeln.de/trauer-als-entwicklungsprozess-hospiz-und-palliativtag-2026-im-domforum/)
+Mediathek
+Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
+[deezer](https://www.deezer.com/de/show/995302) und
+[itunes](https://podcasts.apple.com/de/podcast/gott-und-klopapier/id1505054843)
+Beliebte Themen
+
+## Quelle: https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/
+Skip to Main Content
+[Start](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/index.html)
+[Aktuelles](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/aktuelles/)
+[Nachrichten](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/aktuelles/nachrichten/)
+[Pfarrbrief](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/aktuelles/pfarrbrief/)
+[Neues aus Rom](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/aktuelles/neues_aus_rom/)
+[Karneval](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/aktuelles/karneval/)
+[Kalender](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/aktuelles/kalender/)
+[Termine als Liste](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/aktuelles/kalender/terminliste/)
+[Lebendige Gemeinde](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/)
+[Büchereien](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/buechereien/)
+[Heilig Kreuz](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/buechereien/index.html)
+[St. Quirinus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/buechereien/koeb_quirinus/)
+[St. Katharina](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/buechereien/koeb_katharina/)
+[Frauen](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/frauengemeinschaft/)
+[KFD St. Katharina und St. Clemens](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/frauengemeinschaft/kfd_katharina/)
+[Gesellschaftskreise](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/gesellschaftskreise/)
+[St. Quirinus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/gesellschaftskreise/gk_quirinus/)
+[Caritas](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/caritas/)
+[Gemeindecaritas](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/caritas/gemeindecaritas/)
+[Kölsch Hätz](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/caritas/koelsch_haetz/)
+★ [Kinder und Jugend](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/kinder_und_jugend/)
+★ [Mutter-Kind-Gruppe](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/kinder_und_jugend/mutter_kind_gruppe/)
+★ [KJG](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/kinder_und_jugend/kjg/)
+★ [Ministranten](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/kinder_und_jugend/ministranten/)
+★ [Pfadfinder Mauenheim](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/kinder_und_jugend/pfadfinder_mauenheim/)
+★ [Pfadfinder Niehl](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/kinder_und_jugend/pfadfinder_niehl/)
+★ [Schülercafe](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/kinder_und_jugend/schuelercafe/)
+[Männer](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/maenner/)
+[Musik](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/musik/)
+[Blockflötenkreis](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/musik/blockfloetenkreis/)
+[Frauenchor Laudate](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/musik/frauenchor/)
+[Kirchenchor St. Katharina](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/musik/kirchenchor_katharina/)
+[MC-Kapelle](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/musik/mc_kapelle/)
+[Singekreis](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/musik/libenter_canto/)
+[Schützenbruderschaften](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/schuetzenbruderschaften/)
+[St. Hubertus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/schuetzenbruderschaften/hubertus/)
+[St. Sebastianus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/schuetzenbruderschaften/sebastianus/)
+[St. Stephanus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/schuetzenbruderschaften/stephanus/)
+[Senioren](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/senioren/)
+[Quirinus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/senioren/senioren_quirinus/)
+[Handarbeitskreis](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/senioren/handarbeitskreis/)
+[Weidenpescher Amseln](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/senioren/weidenpescher-amseln/)
+[Sonstiges](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/sonstiges/)
+[Freunde und Förderer Pfarrheim Heilig Kreuz](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/sonstiges/freunde_pfarrheim/)
+★ [KITA Feldgärtenstraße](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/sonstiges/staedt_kita/)
+[Bürger- und Heimatverein](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/sonstiges/buergerverein/)
+[Tischtennisgruppe Salvator](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/lebendige_gemeinde/sonstiges/tischtennisgruppe/)
+★ [Familien- zentrum](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/familienzentrum/)
+★ [Veranstaltungen / Programm](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/familienzentrum/familienzentrum_veranstaltungen/)
+★ [Einrichtungen](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/familienzentrum/familienzentrum_einrichtungen/)
+★ [KITA St. Christophorus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/familienzentrum/familienzentrum_einrichtungen/kita_st_christophorus/)
+★ [KITA St. Quirinuns und Salvator](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/familienzentrum/familienzentrum_einrichtungen/kita_quirinus/)
+★ [KITA Heilig Kreuz](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/familienzentrum/familienzentrum_einrichtungen/kita_heiligkreuz/)
+★ [Kontakt](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/familienzentrum/familienzentrum_kontakt/)
+[Begleitung/ Seelsorge](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/begleitung_seelsorge/)
+[Taufe](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/begleitung_seelsorge/taufe/)
+[Eucharistie - Erstkommunion - Messe](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/begleitung_seelsorge/eucharistie/)
+[Firmung](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/begleitung_seelsorge/firmung/)
+[Trauung / Hochzeit - Ehe](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/begleitung_seelsorge/trauung/)
+[Versöhnung - Buße - Beichte](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/begleitung_seelsorge/versoehnung/)
+[Krankheit - Alter - Sterben](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/begleitung_seelsorge/krankheit/)
+[Wallfahrten](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/begleitung_seelsorge/wallfahrten/)
+[Über uns](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/)
+[Wir als Gemeinde](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/index.html)
+[Kirchorte](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/)
+[St. Quirinus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/quirinus/)
+[Salvator](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/salvator/)
+[St. Katharina](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/st_katharina/)
+[St. Clemens](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/st_clemens/)
+[Alt St. Katharina](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/alt_st_katharina/)
+[St. Christophorus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/st_christophorus/)
+[Heilig Kreuz](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/heilig_kreuz/)
+[Madonna im Grünen](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/madonna_im_gruenen/)
+[Weitere Gottesdienstorte](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/Weitere/)
+[Mitarbeiter und Gremien](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/mitarbeiter_gremien/)
+[Seelsorger](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/mitarbeiter_gremien/index.html)
+[Kirchenmusiker](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/mitarbeiter_gremien/kirchenmusiker/)
+[Kirchengemeindeverband](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/mitarbeiter_gremien/kirchengemeindeverband/)
+[Kirchenvorstände](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/mitarbeiter_gremien/kirchenvorstaende/)
+[KV St. Quirinuns und Salvator](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/mitarbeiter_gremien/kv_quirinus/)
+[KV St. Katharina und St. Clemens](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/mitarbeiter_gremien/kv_katharina/)
+[KV Heilig Kreuz](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/mitarbeiter_gremien/kv_heilgkreuz/)
+[Pfarrgemeinderat](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/mitarbeiter_gremien/pfarrgemeinderat/)
+[Pastoralkonzept](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/pastoralkonzept/)
+[Ihre Mithilfe](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ihre_mithilfe/)
+[Ehrenamt](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ihre_mithilfe/index.html)
+[Spenden](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ihre_mithilfe/spenden.html)
+[Gottesdienste](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/gottesdienste/)
+[Gottesdienste](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/gottesdienste/regelmaessige_gottesdienste/)
+[Besonderheiten](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/gottesdienste/index.html)
+[Kontakt](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/kontakt/)
+[Büros und Öffnungszeiten](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/kontakt/index.html)
+[Veranstaltungen](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/veranstaltungen/)
+[Archiv](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/archiv/)
+["Miteinander"](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/Pfarrnachrichten_2026/pfarrnachrichten_2026_49-50.pdf)
+Aktuelle Wochenmitteilungen
+[Pastoralkonzept MauNieWei](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/Pastoralkonzept_online.pdf)
+[Caritas in MauNieWei](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/2023_aktuell/2023_Flyer_Caritas.pdf)
+[Caritas Wegweiser](http://www.caritas-wegweiser-koeln.de/)
+Prävention in MauNieWei
+[Präventionsschutzkonzept](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/ISK_2020_01.pdf)
+[Verhaltenkodex](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/verhaltenskodex.pdf)
+[Schott Tagesliturgie](https://www.erzabtei-beuron.de/schott/)
+[Evangelium Tag für Tag](https://evangeliumtagfuertag.org/DE/gospel)
+Runder Tisch MauNieWei
+Hier finden Sie Informationen über die Arbeit mit unseren neuen Nachbarn
+Aktuelle Nachrichten
+[Programm des Katholischen Bildungswerks Köln](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/aktuelles/Programm-des-Katholischen-Bildungswerks-Koeln/)
+01.09.2026
+für das
+[2. Halbjahr 2026](https://programm.bildungswerk-ev.de/webflip/Kath_Bildungswerk_Koeln/2026_2/index.html)
+ist online
+[Die Tür steht offen](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/aktuelles/Die-Tuer-steht-offen/)
+16.08.2020
+Firmung - Wiedereintritt/Konversion - Erwachsenentaufe
+Der Pfarrverband MauNieWei im Kölner Norden umfasst die katholischen Kirchengemeinden der Stadtteile Mau enheim, Nie hl und Wei denpesch: [St. Qurinus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/quirinus/index.html), [Salvator](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/salvator/index.html), [St. Katharina](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/st_katharina/index.html), [St. Clemens](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/s …
+Erster Adventssonntag
+1. Lesung: Jesaja 63,16b-17.19b; 64, 3-7
+2. Lesung: 1. Korinther 1,3-9
+[Erläuterungen zu den Sonntagslesungen](https://www.bibelwerk.de/verein/was-wir-bieten/sonntagslesungen/6-sonntagslesungen/)
+Evangelium: Lesejahr B - Markus 13,33-37
+[Erläuterung zum Sonntagsevangelium](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/1Adv_B_Mk13_33-37_Ernst.pdf)
+Bibelprojekt des Erzbistums Köln mit den
+Auslegungen der Sonntagslesungen
+[in-principio.de](https://www.in-principio.de/sonntags-lesungen/jahr-uebersicht/Lesejahr-A-2025-2026/)
+Wer soll unser Patron werden?
+Hier können Sie das Formular auch digital einreichen:
+https://www.kirche-im-veedel.de/patronatsfindung
+[Impressum](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/impressum/)
+[Datenschutz](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/datenschutz/)

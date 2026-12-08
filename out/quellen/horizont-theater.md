@@ -19,7 +19,7 @@ Studenten/Schüler: 15 €, ab 40 Personen 10 €
 Eintrittspreis bei Gastspielen können abweichen
 Keine Kartenzahlung möglich
 Aktuelles
-★ Wir gratulieren unserem Regisseur Rasoul Mohammadi Koussehabad und unseren Schauspielern Martin-Maria Vogel und Mikail Gürbüz für die Nominierung von [Opa Bär und die Menz](https://www.horizont-theater.de/produktionen/opabaer.html) für den 37. Kölner Tanz- und Theaterpreise 2026
+★ Wir gratulieren unserem Regisseur Rasoul Mohammadi Koussehabad und unseren Schauspielern Martin-Maria Vogel und Mikail Gürbüz für die Nominierung von [Opa Bär und die Menz](https://www.horizont-theater.de/produktionen/opabaer.html) für den 37. Kölner Kinder- und Jugendtheaterpreis 2026
 Engagierter Theatermacher der freien Kölner Tanz- und Theaterszene
 Christos Nicopoulos erhält den Kölner Ehrentheaterpreis 2025
 → [Pressemeldung als PDF](https://www.horizont-theater.de/images/ehrentheaterpreis2025.pdf)

@@ -13,28 +13,18 @@ April
 Mai
 Juni
 Juli
-07.12.2026
+08.12.2026
 Heute
-Mo., 12:00
+Di., 20:00
 Kölner Philharmonie
-Gesprächskonzert zur Mittagszeit
-[Kurz & Klassisch](https://www.guerzenich-orchester.de/de/event-detail/kurz-klassisch)
-Ein Gesprächskonzert mit Andrés
-ab 5,00 €
-[Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26359&language=de)
-Mo., 20:00
 Sinfoniekonzert
 [Schicksalsschläge](https://www.guerzenich-orchester.de/de/event-detail/schicksalsschlaege)
 Werk von Gustav Mahler
 ab 12,00 €
-[Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26312&language=de)
-08.12.2026
-08.12.
-2026
-Di., 20:00
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26322&language=de)
 13.12.2026
 13.12.
+2026
 So., 11:00
 ★ Familienkonzert
 [Das Geheimnis der Weihnachtswichtel](https://www.guerzenich-orchester.de/de/event-detail/das-geheimnis-der-weihnachtswichtel)
@@ -51,6 +41,7 @@ Schulkonzert
 Für Klassen 1–3
 ausverkauft
 Mo., 11:30
+ab 5,00 €
 ★ [Bestellformular](https://www.guerzenich-orchester.de/de/fuer-alle/saison-2026/27/kitas-schulen/formular-schuko-das-geheimnis-der-weihnachtswichtel)
 15.12.2026
 15.12.
@@ -79,6 +70,9 @@ ab 14,00 €
 15.01.2027
 15.01.
 Fr., 12:00
+Gesprächskonzert zur Mittagszeit
+[Kurz & Klassisch](https://www.guerzenich-orchester.de/de/event-detail/kurz-klassisch)
+Ein Gesprächskonzert mit Andrés
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=382&language=de)
 17.01.2027
 17.01.
@@ -123,6 +117,7 @@ Werke Jean Sibelius, Antonín Dvořák und Carl Nielsen
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26304&language=de)
 22.02.2027
 22.02.
+Mo., 20:00
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26314&language=de)
 23.02.2027
 23.02.
@@ -224,6 +219,7 @@ Werke von Matthias Pintscher, Paul Hindemith und Béla Bartók
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26344&language=de)
 24.05.2027
 24.05.
+Mo., 12:00
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26360&language=de)
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26317&language=de)
 25.05.2027

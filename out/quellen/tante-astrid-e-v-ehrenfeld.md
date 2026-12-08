@@ -17,61 +17,47 @@ Sa. 12.12.
 [Infos & Buchung](https://tante-astrid.de/der-gestiefelte-kater/)
 
 ## Quelle: https://tante-astrid.de/eventkalender/
-November 2026
-So. 01.11.
-Allerheiligen
-[Eventräume ansehen](https://tante-astrid.de/private-feste/)
-02.11.-06.11.
+Dezember 2026
+01.12.-04.12.
 Kursprogramm im Tante Astrid e.V.
 [Zum Kurskalender](https://tante-astrid.de/kurskalender/)
-Do. 05.11., 17.00h
+Do. 03.12., 17.00h
 ★ Klebstoffsyndikat. Der offene Kreativraum für Kinder
 ★ [Infos & Buchung](https://tante-astrid.de/klebstoffsyndikat-offener-kreativraum-fuer-kinder/)
-Do. 05.11., 18.30h
+Do. 03.12., 18.30h
 Klebstoffsyndikat. Der offene Kreativraum für Erwachsene
 [Infos & Buchung](https://tante-astrid.de/klebstoffsyndikat-offener-kreativraum-fuer-erwachsene/)
-Fr. 06.11., 12.30h
-Krawall. Lass die Farben fliegen.
-[Infos & Buchung](https://tante-astrid.de/krawall-malen/)
-Sa. 07.11., 10.00h
+Sa. 05.12., 10.00h
 ★ 1te Hilfe am Säugling und Kleinkind
 ★ [Infos & Buchung](https://tante-astrid.de/erste-hilfe-fuer-babys-kleinkinder/)
-Sa. 07.11., 11.00h
-★ Puppentheater Pumuckl
-[Infos & Buchung](https://tante-astrid.de/pumuckl/)
-Sa. 07.11., 14.00h
+Sa. 05.12., 11.00h
+★ Puppentheater „Paw Patrol“
+[Infos & Buchung](https://tante-astrid.de/paw-patrol/)
+Sa. 05.12., 14.00h
 Nähkurs für Erwachsene
 [Infos & Buchung](https://tante-astrid.de/naehkurse-fuer-erwachsene/)
-So. 08.11., 11.00h
+Sa. 05.12.
+Geschlossene Gesellschaft – in Halle 2
+[Eventräume ansehen](https://tante-astrid.de/private-feste/)
+So. 06.12., 11.00h
 ★ Kinder- & Familienflohmarkt
 ★ [Infos & Buchung](https://tante-astrid.de/kinder-und-familienflohmarkt/)
-09.11.-13.11.
-Do. 12.11., 17.00h
-Do. 12.11., 18.30h
-Fr. 13.11., 19.00h
+07.12.-11.12.
+Do. 10.12., 17.00h
+Do. 10.12., 18.30h
+Fr. 11.12., 19.00h
 Analog House – Offline Event 19h-21h
 [Infos & Buchung](https://tante-astrid.de/analog-house/)
-Sa. 14.11., 10.00h
-★ Nähkurs für Kinder
-★ [Infos & Buchung](https://tante-astrid.de/naehkurse-fuer-kinder/)
-So. 15.11.
-Geschlossene Gesellschaft
-16.11.-20.11.
-Do. 19.11., 17.00h
-Do. 19.11., 18.30h
-Sa. 21.11.
-So. 22.11., 10.00h
-Weihnachtswerkstatt: DIY-Stoff-Weihnachtskränze
-[Infos & Buchung](https://tante-astrid.de/diy-weihnachts-workshop-stoff-weihnachtskraenze/)
-23.11.-27.11.
-Do. 26.11., 17.00h
-Do. 26.11., 18.30h
-Fr. 27.11., 19.00h
-Sa. 28.11., 10.00h
-Weihnachtswerkstatt: DIY-Dip-Dye-Weihnachtskerzen
-[Infos & Buchung](https://tante-astrid.de/diy-weihnachts-workshop-dip-dye-weihnachtskerzen/)
-Sa. 28.11., 13.00h
-★ Flohmarkt für Erwachsene
-★ [Infos & Buchung](https://tante-astrid.de/flohmarkt/)
-So. 29.11., 11.00h
-30.11.-04.12.
+Sa. 12.12., 11.00h
+★ Puppentheater „Der gestiefelte Kater“
+[Infos & Buchung](https://tante-astrid.de/der-gestiefelte-kater/)
+Sa. 12.12., 14.00h
+Weihnachtswerkstatt: DIY-Workshop Jesmonite Weihnachtsdeko
+[Infos & Buchung](https://tante-astrid.de/diy-weihnachts-gips-giessen/)
+So. 13.12., 11.00h
+14.12.-18.12.
+Do. 17.12., 17.00h
+Do. 17.12., 18.30h
+21.12.-23.12.
+24.12.-03.01.2027
+*** Wir machen Ferien – frohe Weihnachten & einen guten Rutsch! ***

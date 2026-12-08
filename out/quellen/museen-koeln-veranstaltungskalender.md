@@ -13,7 +13,6 @@ Fremdsprachige Angebote
 ★ Kinder 9 bis 13
 ★ Kinder ab 10 Jahren
 ★ Kinder ab 5 Jahren
-★ Kinder ab 6 Jahren
 ★ Kinder ab 7 Jahren
 ★ Kinder ab 8 Jahren
 Lehrkräfte
@@ -34,7 +33,6 @@ Rautenstrauch-Joest-Museum - Kulturen der Welt
 Römisch-Germanisches Museum
 Skulpturenpark Köln
 Tanzmuseum des Deutschen Tanzarchivs Köln
-Eröffnung
 Event
 Exkursion
 Film
@@ -53,7 +51,6 @@ Workshop
 Bildung für nachhaltige Entwicklung
 Ferienprogramm
 Filmgeschichten
-Kunst + Frühstück
 Lesewelten
 Programm plus
 Vielfalt

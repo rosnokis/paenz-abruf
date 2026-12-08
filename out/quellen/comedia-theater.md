@@ -12,22 +12,6 @@ Bauchgefühl 2026, Bittertropfen Series
 Ausstellung: Kamalanetra Hung
 [Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/ausstellung-bauchgefuehl-2026-bittertropfen-series/)
 6+
-Was für ein Chaos
-Stückentwicklung von Manuel Moser und Ensemble eine Produktion des theaterkohlenpott
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/was-fuer-ein-chaos/)
-Quichotte: Guter Dinge
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/quichotte-guter-dinge/)
-Kölner Stadt-Anzeiger:
-Fantastische Frauen aus 150 Jahren Kölner Stadtgeschichte
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/koelner-stadt-anzeiger-fantastische-frauen-aus-150-jahren-koelner-stadtgeschichte/)
-Berni Wagner: Monster
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/berni-wagner-monster/)
-4+
-Die Schnetts und die Schmoos
-★ Theaterlesung für Kinder ab 4 Jahren
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/die-schnetts-und-die-schmoos/)
-Tino Bomelino: Alles wird super gut*
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/tino-bomelino-alles-wird-super-gut/)
 Riesen Probleme
 von Fayer Koch
 [Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/riesen-probleme/)
@@ -35,13 +19,16 @@ von Fayer Koch
 Der Zauber von Oz
 von Sergej Gößner in einer Inszenierung von Manuel Moser
 [Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
+Titanic
+Schöne Menschen spielen große Gefühle von Bettina Hamel, Tobias Krechel, Birte Schrein, Stefan A. Schulz, Julia Wieninger
+[Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/titanic/)
+33 Frauen
+Fem-Fame-Night von Manuel Moser und Sibel Polat - in Koproduktion mit c.t.201, Köln
+Die letzten Vorstellungen!
+[Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/33-frauen/)
 Willkommen
 Willkommen in der HALLE
 Ausstellung
-Quichotte
-KStA
-Berni Wagner
-Tino Bomelino
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/barrierefreiheit/)
 COMEDIA
 Theater
@@ -49,24 +36,11 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-6.12.
-So 14:00 Uhr
-[Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
-Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
-bis 22:00 Uhr
-So 14:30 Uhr
-[Die Schnetts und die Schmoos | Eintritt frei »](https://comedia-koeln.de/programm/unsere-gaeste/die-schnetts-und-die-schmoos/)
-★ Lesung für Kinder
-Comedia Theater (Halle/Garten)
-So 15:30 Uhr
-7.12.
-Mo 10:00 Uhr
+8.12.
+Di 10:00 Uhr
 [Riesen Probleme »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/riesen-probleme/)
 Comedia Theater (Grüner Saal)
 [Tickets](https://comedia-koeln.de/schulvorstellungen/)
-Mo 12:00 Uhr
-8.12.
-Di 10:00 Uhr
 Di 20:00 Uhr
 Werwolf - Das Live-Spiel
 In der Halle des COMEDIA THEATERS Köln!
@@ -106,5 +80,16 @@ Fr 19:00 Uhr
 [Tickets](https://api.qultor.de/33-frauen/33-frauen-2026-12-11-1900/tickets)
 Fr 20:00 Uhr
 [Tickets](https://api.qultor.de/titanic/titanic-2026-12-11-2000/tickets)
+12.12.
+Sa 15:00 Uhr
+[Tickets](https://api.qultor.de/der-zauber-von-oz/der-zauber-von-oz-2026-12-12-1500/tickets)
+Sa 17:00 Uhr
+[Tickets](https://api.qultor.de/der-zauber-von-oz/der-zauber-von-oz-2026-12-12-1700/tickets)
+Sa 20:00 Uhr
+[Köfte & Karaoke »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/koefte-karaoke/)
+Late Night Koch- und Unterhaltugsshow mit Kübra Sekin und Gäst*innen
+[Hinweis](https://qultor.de/veranstaltungshinweis)
+13.12.
+So 14:00 Uhr
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

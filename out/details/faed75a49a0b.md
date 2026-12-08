@@ -1,6 +1,6 @@
 URL: https://www.kaenguru-online.de/kalender/fuer-minis/mit-baby-ins-museum-2/2026-12-08
-ABGERUFEN: 2026-12-02T23:49
-VON: kaenguru-kalender-fuer-minis-babys-kleinkinder
+ABGERUFEN: 2026-12-08T04:39
+VON: kaenguru-familienmagazin-koeln-bonn
 
 ★ Für Minis
 ★ Mit Baby ins Museum
@@ -32,5 +32,4 @@ Konrad-Adenauer-Platz 8
 Veranstalter Info
 Veranstalter Informationen
 [Auf Google Maps anzeigen](https://www.google.de/maps?q=Konrad-Adenauer-Platz 8+51465+Bergisch Gladbach)
-[vorherige Veranstaltung „Die Physiker"](https://www.kaenguru-online.de/kalender/fuer-teenager/die-physiker/2026-12-07)
 ★ [nächste Veranstaltung Museumsflöhe](https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-09)

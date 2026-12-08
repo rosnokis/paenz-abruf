@@ -37,6 +37,10 @@ Offene Jazz Haus Schule e.V.
 ★ Weihnachtskonzert nach einer Geschichte von Sven Nordqvist für Kinder ab 5 Jahren
 14:00 Uhr
 Gürzenich-Orchester Köln
+[Adventskonzert der Rochus Musikschule](https://www.kaenguru-online.de/kalender/musik/adventskonzert-der-rochus-musikschule/2026-12-13)
+Adventskonzert mit gemeinsamem Weihnachtssingen und anschließender Baustellenbesichtigung
+15:00 Uhr
+Rochus-Musikschule
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-14)
 14.12.2026
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-15)
@@ -59,9 +63,7 @@ Bergheim
 [Winterfestival 2026](https://www.kaenguru-online.de/kalender/musik/winterfestival-2026-1/2026-12-19)
 ★ Konzerte mit Kinder- und Jugendbands, Bigbands, Chören und Erwachsenenbands der Offenen Jazz Haus Schule
 19.12.2026
-[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-19)
-15:00 Uhr
-[Mitsingkonzert in der Philippus-Kirche](https://www.kaenguru-online.de/kalender/musik/mitsingkonzert-in-der-philippus-kirche/2026-12-19)
-Weihnachtliches Mitsingkonzert mit Band und Projektchor
-19:30 Uhr
-Ev. Philippus-Gemeinde Raderthal
+★ [Weihnachtliches Kinderkonzert](https://www.kaenguru-online.de/kalender/musik/weihnachtliches-kinderkonzert/2026-12-19)
+★ Weihnachtliches Mitmachkonzert mit Blasorchester für die ganze Familie
+11:00 - 12:00 Uhr
+St. Karl Borromäus Sülz

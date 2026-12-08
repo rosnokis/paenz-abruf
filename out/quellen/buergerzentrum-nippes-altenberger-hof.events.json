@@ -1,59 +1,5 @@
 [
  {
-  "name": "PhilharmonieVeedel Baby &#8211; »Funkelzeit «",
-  "startDate": "2026-12-04",
-  "endDate": "2026-12-04",
-  "location": {
-   "name": "Scheune"
-  },
-  "offers": [
-   {
-    "price": "ab 4€",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit/?occurrence=2026-12-04&",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
-  "name": "PhilharmonieVeedel Baby &#8211; »Funkelzeit «",
-  "startDate": "2026-12-04",
-  "endDate": "2026-12-04",
-  "location": {
-   "name": "Scheune"
-  },
-  "offers": [
-   {
-    "price": "ab 4€",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/philharmonieveedel-baby-funkelzeit-630/?occurrence=2026-12-04&",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
-  "name": "NIPPES TANZT",
-  "startDate": "2026-12-05",
-  "endDate": "2026-12-05",
-  "location": {
-   "name": "Scheune"
-  },
-  "offers": [
-   {
-    "price": "16€ inkl. Gebühren",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/nippes-tanzt-663/?occurrence=2026-12-05",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
   "name": "Kölner Geschichten Haus &#8211; Systemisch",
   "startDate": "2026-12-07",
   "endDate": "2026-12-07",
@@ -85,6 +31,42 @@
    }
   ],
   "url": "https://buergerzentrum-nippes.de/events/kindertheater-die-weihnachtsgeschichte/?occurrence=2026-12-09&",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "„Offener Treff“ – Das SeniorenNetzwerk Nippes lädt ein",
+  "startDate": "2026-12-10",
+  "endDate": "2026-12-10",
+  "location": {
+   "name": "Herrenhaus"
+  },
+  "offers": [
+   {
+    "price": "Eintritt frei!",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-881/?occurrence=2026-12-10&",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "Flora Sinfonie Orchester &#8211; Kinderkonzert: Der Nussknacker",
+  "startDate": "2026-12-12",
+  "endDate": "2026-12-12",
+  "location": {
+   "name": "Scheune"
+  },
+  "offers": [
+   {
+    "price": "10€",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker/?occurrence=2026-12-12",
   "eventStatus": "EventScheduled",
   "kinder": true,
   "quelle": "https://www.buergerzentrum-nippes.de"

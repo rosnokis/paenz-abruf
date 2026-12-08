@@ -8,30 +8,10 @@ DO
 FR
 SA
 SO
+MO
 25
 26
 28
-MO
-MO 07.12.
-★ [Kinder & Familie, Kreatives Gemeinsames Kochen und Backen 16:00 · Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/gemeinsames-kochen-und-backen-3/)
-[Kultur Soundscapes - Free Impro Guitars 19:00 · Kino | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/soundscapes-free-impro-guitars/)
-[MO 07.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-63/)
-★ [MO 07.12. Eltern-Kind-Treff 09:30 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/eltern-kind-treff-6/)
-[MO 07.12. The Green Room | psycholgoische Beratung für Künstler*innen 09:30 Konferenzraum | Steigeturm](https://altefeuerwachekoeln.de/programm/the-green-room-psycholgoische-beratung-fuer-kuenstlerinnen-10/)
-[MO 07.12. TPSK | Seniorensport 10:00 Großes Forum | Südtrackt](https://altefeuerwachekoeln.de/programm/tpsk-seniorensport-10/)
-[MO 07.12. YOGA - Back to Basics 10:15 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/yoga-back-to-basics-9/)
-[MO 07.12. Seniorennetzwerk Neustadt-Nord | Gespächsgruppe 11:00 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/seniorennetzwerk-neustadt-nord-gespaechsgruppe-4/)
-[MO 07.12. YOGA - Inside Out 11:45 Theaterproberaum | Manschaftshaus](https://altefeuerwachekoeln.de/programm/yoga-inside-out-9/)
-[MO 07.12. ADHS Späterkennung bei Frauen 15:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/adhs-spaeterkennung-bei-frauen-3/)
-[MO 07.12. DAKO | Englisch für Anfänger*innen 16:30 Raum 5 | Steigeturm](https://altefeuerwachekoeln.de/programm/englisch-fuer-anfaengerinnen-dako-e-v-13/)
-★ [MO 07.12. Junior house | Schauspielkurs für Kinder und Jugendliche 17:00 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/junior-house-schauspielkurs-fuer-kinder-und-jugendliche-107/)
-[MO 07.12. Rechtsberatung Feminist Law Clinic 17:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/rechtsberatung-feminist-law-clinic-fuer-flinta-10/)
-[MO 07.12. DAKO | Sprich dich fit - Konversationskurs Deutsch 18:00 Raum 5 | Steigeturm](https://altefeuerwachekoeln.de/programm/sprich-dich-fit-konversationskurs-deutsch-dako-e-v-10/)
-★ [MO 07.12. Junior house | Schauspielkurs für Kinder und Jugendliche 18:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/junior-house-schauspielkurs-fuer-kinder-und-jugendliche-14-18-jahre-10/)
-[MO 07.12. Recht auf Stadt 19:00 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/recht-auf-stadt-4/)
-[MO 07.12. Taubenhaucher - Improtheater 19:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/taubenhaucher-improtheater-10/)
-[MO 07.12. SoLaLa! 19:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/solala-10/)
-[MO 07.12. Chor JJVBB 20:00 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-jjvbb-10/)
 DI 08.12.
 [Kultur Trio Abstrakt: chambers#2 20:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/trio-abstrakt-chambers2/)
 [DI 08.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-64/)
