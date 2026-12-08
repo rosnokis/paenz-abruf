@@ -2,18 +2,6 @@
 "stand": "2026-12-08",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
-"Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt": [
-50.93209,
-6.96404
-],
-"Heumarkt und Alter Markt, Altstadt": [
-50.9368,
-6.96
-],
-"Puppenspiele der Stadt Köln, Eisenmarkt, Altstadt": [
-50.93697,
-6.96215
-],
 "Adenauerallee 37, Bonn": [
 50.73195,
 7.10881
@@ -182,6 +170,10 @@
 50.89701,
 7.09957
 ],
+"Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt": [
+50.93209,
+6.96404
+],
 "Hauptstraße, Rodenkirchen": [
 50.89116,
 6.99741
@@ -201,6 +193,14 @@
 "Hermannstr. 50, Bonn": [
 50.73655,
 7.11703
+],
+"Heumarkt und Alter Markt, Altstadt": [
+50.9368,
+6.96
+],
+"Hohenzollernring 22, Innenstadt": [
+50.93792,
+6.93982
 ],
 "Horizont Theater, Thürmchenswall 25": [
 50.94948,
@@ -378,6 +378,10 @@
 50.92021,
 6.90672
 ],
+"Puppenspiele der Stadt Köln, Eisenmarkt, Altstadt": [
+50.93697,
+6.96215
+],
 "Quartier B (ehemaliges 4711-Gelände), Venloer Straße 769": [
 50.957,
 6.898
@@ -390,9 +394,17 @@
 50.99025,
 7.12425
 ],
+"Rheinische Musikschule, Probenaula, Köln": [
+50.94441,
+6.92413
+],
 "Rheinkasseler Weg, Langel": [
 51.04103,
 6.93255
+],
+"Rochuskirche, Rochusstraße, Bickendorf": [
+50.96323,
+6.90543
 ],
 "Rommerskirchener Str. 21, Pulheim (Theater im Walzwerk)": [
 50.99976,
@@ -429,6 +441,22 @@
 "Spielwerkstatt Luftschiff, Luftschiff-Platz 5, Nippes": [
 50.96622,
 6.96187
+],
+"St. Agnes, Neusser Platz, Agnesviertel": [
+50.95491,
+6.95805
+],
+"St. Aposteln, Neumarkt 30, Innenstadt": [
+50.93661,
+6.94499
+],
+"St. Gereon, Gereonsdriesch, Innenstadt": [
+50.94324,
+6.94589
+],
+"St. Maria im Kapitol, Marienplatz, Altstadt": [
+50.93403,
+6.95744
 ],
 "Stadtbibliothek Leverkusen, Friedrich-Ebert-Platz 3D, Leverkusen": [
 51.03336,
@@ -502,6 +530,10 @@
 51.07007,
 7.01361
 ],
+"Talstraße 62, Leverkusen": [
+51.0702,
+7.02066
+],
 "Tante Astrid e.V., Vogelsanger Str. 282, Ehrenfeld": [
 50.95189,
 6.90397
@@ -549,6 +581,10 @@
 "Weißenburgstr. 14, Agnesviertel": [
 50.95399,
 6.95548
+],
+"Wildpark Dünnwald, Kalkweg / Ecke Dünnwalder Mauspfad, Dünnwald": [
+50.99057,
+7.05509
 ],
 "Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt": [
 50.9373,

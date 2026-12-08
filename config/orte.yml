@@ -2,51 +2,6 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt
-  veedel: Südstadt
-  lat: 50.93209
-  lon: 6.96404
-  quelle: hand
-  stand: '2026-12-08'
-- place: Heumarkt und Alter Markt, Altstadt
-  veedel: Altstadt
-  lat: 50.9368
-  lon: 6.96
-  quelle: hand
-  stand: '2026-12-08'
-- place: Hohenzollernring 22, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: Puppenspiele der Stadt Köln, Eisenmarkt, Altstadt
-  veedel: Altstadt
-  lat: 50.93697
-  lon: 6.96215
-  quelle: hand
-  stand: '2026-12-08'
-- place: Rheinische Musikschule, Probenaula, Köln
-  veedel: Ehrenfeld
-  versuche: 0
-- place: Rochuskirche, Rochusstraße, Bickendorf
-  veedel: Bickendorf
-  versuche: 0
-- place: St. Agnes, Neusser Platz, Agnesviertel
-  veedel: Agnesviertel
-  versuche: 0
-- place: St. Aposteln, Neumarkt 30, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: St. Gereon, Gereonsdriesch, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: St. Maria im Kapitol, Marienplatz, Altstadt
-  veedel: Altstadt
-  versuche: 0
-- place: Talstraße 62, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
-- place: Wildpark Dünnwald, Kalkweg / Ecke Dünnwalder Mauspfad, Dünnwald
-  veedel: Dünnwald
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -299,6 +254,12 @@ orte:
   lon: 7.09957
   quelle: osm
   stand: '2026-12-07'
+- place: Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt
+  veedel: Südstadt
+  lat: 50.93209
+  lon: 6.96404
+  quelle: hand
+  stand: '2026-12-08'
 - place: Hauptstraße, Rodenkirchen
   veedel: Rodenkirchen
   lat: 50.89116
@@ -329,6 +290,18 @@ orte:
   lon: 7.11703
   quelle: osm
   stand: '2026-12-07'
+- place: Heumarkt und Alter Markt, Altstadt
+  veedel: Altstadt
+  lat: 50.9368
+  lon: 6.96
+  quelle: hand
+  stand: '2026-12-08'
+- place: Hohenzollernring 22, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93792
+  lon: 6.93982
+  quelle: osm
+  stand: '2026-12-08'
 - place: Horizont Theater, Thürmchenswall 25
   veedel: Innenstadt
   lat: 50.94948
@@ -593,6 +566,12 @@ orte:
   lon: 6.90672
   quelle: osm
   stand: '2026-12-07'
+- place: Puppenspiele der Stadt Köln, Eisenmarkt, Altstadt
+  veedel: Altstadt
+  lat: 50.93697
+  lon: 6.96215
+  quelle: hand
+  stand: '2026-12-08'
 - place: Quartier B (ehemaliges 4711-Gelände), Venloer Straße 769
   veedel: Bickendorf
   lat: 50.957
@@ -611,12 +590,24 @@ orte:
   lon: 7.12425
   quelle: osm
   stand: '2026-12-07'
+- place: Rheinische Musikschule, Probenaula, Köln
+  veedel: Ehrenfeld
+  lat: 50.94441
+  lon: 6.92413
+  quelle: osm
+  stand: '2026-12-08'
 - place: Rheinkasseler Weg, Langel
   veedel: Langel & Rheindörfer
   lat: 51.04103
   lon: 6.93255
   quelle: osm
   stand: '2026-12-07'
+- place: Rochuskirche, Rochusstraße, Bickendorf
+  veedel: Bickendorf
+  lat: 50.96323
+  lon: 6.90543
+  quelle: osm
+  stand: '2026-12-08'
 - place: Rommerskirchener Str. 21, Pulheim (Theater im Walzwerk)
   veedel: Pulheim
   lat: 50.99976
@@ -671,6 +662,30 @@ orte:
   lon: 6.96187
   quelle: osm
   stand: '2026-12-07'
+- place: St. Agnes, Neusser Platz, Agnesviertel
+  veedel: Agnesviertel
+  lat: 50.95491
+  lon: 6.95805
+  quelle: osm
+  stand: '2026-12-08'
+- place: St. Aposteln, Neumarkt 30, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93661
+  lon: 6.94499
+  quelle: osm
+  stand: '2026-12-08'
+- place: St. Gereon, Gereonsdriesch, Innenstadt
+  veedel: Innenstadt
+  lat: 50.94324
+  lon: 6.94589
+  quelle: osm
+  stand: '2026-12-08'
+- place: St. Maria im Kapitol, Marienplatz, Altstadt
+  veedel: Altstadt
+  lat: 50.93403
+  lon: 6.95744
+  quelle: osm
+  stand: '2026-12-08'
 - place: Stadtbibliothek Leverkusen, Friedrich-Ebert-Platz 3D, Leverkusen
   veedel: Leverkusen
   lat: 51.03336
@@ -779,6 +794,12 @@ orte:
   lon: 7.01361
   quelle: osm
   stand: '2026-12-07'
+- place: Talstraße 62, Leverkusen
+  veedel: Leverkusen
+  lat: 51.0702
+  lon: 7.02066
+  quelle: osm
+  stand: '2026-12-08'
 - place: Tante Astrid e.V., Vogelsanger Str. 282, Ehrenfeld
   veedel: Ehrenfeld
   lat: 50.95189
@@ -851,6 +872,12 @@ orte:
   lon: 6.95548
   quelle: osm
   stand: '2026-12-07'
+- place: Wildpark Dünnwald, Kalkweg / Ecke Dünnwalder Mauspfad, Dünnwald
+  veedel: Dünnwald
+  lat: 50.99057
+  lon: 7.05509
+  quelle: osm
+  stand: '2026-12-08'
 - place: Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt
   veedel: Altstadt
   lat: 50.9373
