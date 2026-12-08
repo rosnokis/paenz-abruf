@@ -613,3 +613,9 @@ quellen:
   - https://www.kirche-koeln.de/
   - https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/
   seit: '2026-12-07'
+- id: rochus-musikschule-bickendorf
+  name: Rochus-Musikschule (Bickendorf)
+  group: Musik & Bühne
+  url: https://www.rochusmusikschule.de/ueber-uns/termine-und-veranstaltungen/termine/
+  note: Konzerte, Musiknest für Babys und Früherziehung
+  seit: '2026-12-08'

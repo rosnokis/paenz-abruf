@@ -4,16 +4,49 @@
 orte:
 - place: Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt
   veedel: Südstadt
-  versuche: 3
-  grund: kein passender Treffer nahe Südstadt
+  lat: 50.93209
+  lon: 6.96404
+  quelle: hand
+  stand: '2026-12-08'
 - place: Heumarkt und Alter Markt, Altstadt
   veedel: Altstadt
-  versuche: 3
-  grund: kein passender Treffer nahe Altstadt
+  lat: 50.9368
+  lon: 6.96
+  quelle: hand
+  stand: '2026-12-08'
+- place: Hohenzollernring 22, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
 - place: Puppenspiele der Stadt Köln, Eisenmarkt, Altstadt
   veedel: Altstadt
-  versuche: 3
-  grund: kein passender Treffer nahe Altstadt
+  lat: 50.93697
+  lon: 6.96215
+  quelle: hand
+  stand: '2026-12-08'
+- place: Rheinische Musikschule, Probenaula, Köln
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Rochuskirche, Rochusstraße, Bickendorf
+  veedel: Bickendorf
+  versuche: 0
+- place: St. Agnes, Neusser Platz, Agnesviertel
+  veedel: Agnesviertel
+  versuche: 0
+- place: St. Aposteln, Neumarkt 30, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: St. Gereon, Gereonsdriesch, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: St. Maria im Kapitol, Marienplatz, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Talstraße 62, Leverkusen
+  veedel: Leverkusen
+  versuche: 0
+- place: Wildpark Dünnwald, Kalkweg / Ecke Dünnwalder Mauspfad, Dünnwald
+  veedel: Dünnwald
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
