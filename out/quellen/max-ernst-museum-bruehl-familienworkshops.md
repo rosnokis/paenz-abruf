@@ -1,8 +1,8 @@
 # Max Ernst Museum Brühl – Familienworkshops (max-ernst-museum-bruehl-familienworkshops)
 
 ## Quelle: https://maxernstmuseum.lvr.de
-Kreativ geht's weiter!
-Entdecken Sie unsere Workshops und Veranstaltungen im Fantasie Labor / Max-Ernst-Geburtshaus.
+Auf ins Fantasie Labor!
+Entdecken Sie unsere Workshops und Veranstaltungen in den Atelierräumen am Max-Ernst-Geburtshaus.
 [Zum Programm](https://www.lvr.de/max-ernst-museum/programm/)
 Museum vorübergehend geschlossen
 Aktuelle Veranstaltungen

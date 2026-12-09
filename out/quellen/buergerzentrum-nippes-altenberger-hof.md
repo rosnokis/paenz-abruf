@@ -25,15 +25,10 @@ Veranstaltungen
 ★ So bunt & divers das Veedel, so unterschiedlich sind auch unsere Veranstaltungen. Einiges organisiert das Team des Bürgerzentrums, anderes wird von externen Veranstaltern angeboten… Von Kabarett, Lesungen, Podiumsdiskussionen, Kindertheater, (Open-Air-) Konzerten über Tischtennis-Rundlauf-Turnieren bis hin zu den mitreißenden Sinfonie-Konzerten des Flora Sinfonie Orchesters…
 Alle zwei Monate erscheint hier auch der Veranstaltungskalender als PDF zum Download.
 [Mehr erfahren](https://buergerzentrum-nippes.de/veranstaltungen/)
-Mo. 07
-Dezember
-20:00 - 21:20
-Scheune
-[Kölner Geschichten Haus – Systemisch](https://buergerzentrum-nippes.de/events/premiere-koelner-geschichten-haus-systemisch-277/?occurrence=2026-12-07&time=1796673600)
-★ Systemisch – Eine Tragödie in 3 Akten 1992 – Mira hat das Abitur bestanden. Sie möchte studieren, aber ihre Eltern verwehren ihr diesen Wunsch. Für Mira gibt es keine Chance zu ergreifen, sondern eine Ordnung zu akzeptieren. Es stellt sich die Frage, warum die Wünsche des einen als Argumente zählen und die Wünsche der anderen […]...
-[Details anzeigen](https://buergerzentrum-nippes.de/events/premiere-koelner-geschichten-haus-systemisch-277/?occurrence=2026-12-07&time=1796673600)
 Mi. 09
+Dezember
 10:30 - 11:15
+Scheune
 ★ [Kindertheater – Die Weihnachtsgeschichte](https://buergerzentrum-nippes.de/events/kindertheater-die-weihnachtsgeschichte/?occurrence=2026-12-09&time=1796812200)
 ★ Dennis Nahke spielt und erzählt die Weihnachtsgeschichte. Die Kinder können aktiv mitspielen, tanzen und singen und werden Teil der Geschichte um die Geburt Jesus Christus. In diesem Theaterstück wird die biblische Geschichte der Geburt Jesu mit sehr viel Humor dargestellt: Die Verkündigung des Engels, die Herbergssuche von Maria und Josef, die bei den Menschen keinen […]...
 ★ [Details anzeigen](https://buergerzentrum-nippes.de/events/kindertheater-die-weihnachtsgeschichte/?occurrence=2026-12-09&time=1796812200)
@@ -51,6 +46,10 @@ Sa. 12
 ★ [Flora Sinfonie Orchester – Kinderkonzert: Der Nussknacker](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker/?occurrence=2026-12-12)
 ★ Dirigent: Sejoon Park Erzähler: Lukas Winterberger Geeignet für Kinder im Grundschulalter Einlass ab 15:30 Uhr...
 ★ [Details anzeigen](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker/?occurrence=2026-12-12)
+20:00 - 22:00
+[Flora Sinfonie Orchester -Sinfoniekonzert](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-sinfoniekonzert-3/?occurrence=2026-12-12)
+Das Flora Sinfonie Orchester gibt unter der Leitung seines Dirigenten Sejoon Park ein Sinfoniekonzert. RICHARD WAGNER „Die Walküre“, 1.Akt Sänger: Siegmund: Tobias Haaks, Sieglinde: Monica Mascus, Hunding: Ulrich SchneiderEinlass ab 19:00 Uhr EIN WORT ZU RICHARD WAGNER:Richard Wagner war nicht nur ein bedeutender Komponist, sondern auch ein überzeugter Antisemit. Seine judenfeindlichen Schriften und Äußerungen waren […]...
+[Details anzeigen](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-sinfoniekonzert-3/?occurrence=2026-12-12)
 [Aktuelles – der Bürgerzentrum Blog](https://buergerzentrum-nippes.de/aktuelles/)
 [30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/) 14. August 2026
 Unglaublich aber war – das Bürgerzentrum Nippes gibt es schon seit 30 Jahren im Altenberger Hof – Zeit sich einmal… [Weiterlesen: 30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/)

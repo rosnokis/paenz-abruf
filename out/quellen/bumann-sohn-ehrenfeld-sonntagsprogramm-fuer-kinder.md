@@ -72,6 +72,15 @@ LIVE im Backyard
 Auch ohne Reservierung dürft ihr das Spiel bei uns gucken.
 Eintritt ist frei
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
+[Dec 12 6:00 PM 18:00](https://www.bumannundsohn.de/programm/2026/12/12/bumitango)
+[Party](https://www.bumannundsohn.de/programm?category=Party)
+[PARTY // BUMITANGO](https://www.bumannundsohn.de/programm/2026/12/12/bumitango)
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BUMITANGO&dates=20261212T170000Z/20261212T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/12/bumitango?format=ical)
+SAMSTAG / 12.12.26 / 18:00 - 22:00
+BUMITANGO
+MUSIC: CUMBIA x REGGAETON
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/12/bumitango)
 [Dec 12 to Dec 13](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
 [PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
 Sun, Dec 13, 2026

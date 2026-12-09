@@ -1,5 +1,5 @@
 URL: https://www.koelner-karneval.org/author/peter-schwegmann/
-ABGERUFEN: 2026-12-05T06:52
+ABGERUFEN: 2026-12-09T04:40
 VON: koelner-karneval-kinderkarneval
 
 Peter Schwegmann

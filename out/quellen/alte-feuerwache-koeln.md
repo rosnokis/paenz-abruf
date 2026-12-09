@@ -12,16 +12,6 @@ MO
 25
 26
 28
-DI 08.12.
-[Kultur Trio Abstrakt: chambers#2 20:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/trio-abstrakt-chambers2/)
-[DI 08.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-64/)
-★ [DI 08.12. Lernförderung 15:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/lernfoerderung-10/)
-[DI 08.12. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-15/)
-[DI 08.12. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-22/)
-[DI 08.12. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-11/)
-[DI 08.12. Horus | Selbsthilfegruppe 18:00 Raum 5 | Steigeturm](https://altefeuerwachekoeln.de/programm/horus-selbsthilfegruppe-5/)
-[DI 08.12. Singen1 19:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/singen1-224/)
-[DI 08.12. Anonyme Alkoholiker 19:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-3/)
 MI 09.12.
 [MI 09.12. DAKO | Yoga für Frauen 08:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/yoga-fuer-frauen-dako-e-v-221/)
 [MI 09.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-65/)

@@ -1,23 +1,5 @@
 [
  {
-  "name": "Kölner Geschichten Haus &#8211; Systemisch",
-  "startDate": "2026-12-07",
-  "endDate": "2026-12-07",
-  "location": {
-   "name": "Scheune"
-  },
-  "offers": [
-   {
-    "price": "10€/ erm.5€",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/premiere-koelner-geschichten-haus-systemisch-277/?occurrence=2026-12-07&",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
   "name": "Kindertheater &#8211; Die Weihnachtsgeschichte",
   "startDate": "2026-12-09",
   "endDate": "2026-12-09",
@@ -69,6 +51,24 @@
   "url": "https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker/?occurrence=2026-12-12",
   "eventStatus": "EventScheduled",
   "kinder": true,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "Flora Sinfonie Orchester -Sinfoniekonzert",
+  "startDate": "2026-12-12",
+  "endDate": "2026-12-12",
+  "location": {
+   "name": "Scheune"
+  },
+  "offers": [
+   {
+    "price": "20€",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-sinfoniekonzert-3/?occurrence=2026-12-12",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
   "quelle": "https://www.buergerzentrum-nippes.de"
  }
 ]

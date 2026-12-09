@@ -9,15 +9,6 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "Bastelwerkstatt",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/bastelwerkstatt/2026-12-08",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
   "name": "Elternzeit",
   "location": {
    "name": "Köln"
@@ -45,12 +36,12 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "Mit Baby ins Museum",
+  "name": "Museumsflöhe",
   "location": {
-   "name": "Bergisch Gladbach"
+   "name": "Leverkusen"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/mit-baby-ins-museum-2/2026-12-08",
-  "kinder": true,
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-09",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
@@ -58,7 +49,16 @@
   "location": {
    "name": "Leverkusen"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-09",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-16",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
+  "name": "Spieletreff",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/spieletreff-1/2026-12-15",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
@@ -144,12 +144,12 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "„Kleiner Drache, wünsch dir was\"",
+  "name": "„Kasperle und der Weihnachtsroboter\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-08",
-  "kinder": false,
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kasperle-und-der-weihnachtsroboter-1/2026-12-15",
+  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {

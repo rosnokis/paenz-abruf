@@ -18,6 +18,15 @@
   "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
  },
  {
+  "name": "Kinderflohmarkt",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/maerkte/86-kinderflohmarkt/2027-01-23",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
+ },
+ {
   "name": "Modellspielzeug-Markt",
   "location": {
    "name": "Troisdorf"

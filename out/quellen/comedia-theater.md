@@ -37,10 +37,6 @@ Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
 8.12.
-Di 10:00 Uhr
-[Riesen Probleme »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/riesen-probleme/)
-Comedia Theater (Grüner Saal)
-[Tickets](https://comedia-koeln.de/schulvorstellungen/)
 Di 20:00 Uhr
 Werwolf - Das Live-Spiel
 In der Halle des COMEDIA THEATERS Köln!
@@ -51,6 +47,7 @@ Mi 09:00 Uhr
 [Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
 ★ von Sergej Gößner, für alle ab 5 Jahren
 Comedia Theater (Roter Saal)
+[Tickets](https://comedia-koeln.de/schulvorstellungen/)
 Mi 11:00 Uhr
 Mi 20:00 Uhr
 [Titanic »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/titanic/)
@@ -91,5 +88,9 @@ Late Night Koch- und Unterhaltugsshow mit Kübra Sekin und Gäst*innen
 [Hinweis](https://qultor.de/veranstaltungshinweis)
 13.12.
 So 14:00 Uhr
+So 15:00 Uhr
+[Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
+Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
+bis 22:00 Uhr
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

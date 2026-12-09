@@ -2,39 +2,27 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-lunchtime-konzerte-in-st-kunibert/)
-08.12.2026
-13:30
-Uhr
-St. Kunibert
-Köln
-Lunchtime-Konzerte in St. Kunibert
-[Kammer­musik­abend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-kammermusikabend/)
-19:00
-Konzertsaal
-Aachen
-Kammer­musik­abend
-[Klassenabend Historische Violine und Viola](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-klassenabend-historische-violine-und-viola/)
-19:30
-Kammermusiksaal
-Klassenabend Historische Violine und Viola
-[Klassenabend der Posaunenklasse](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-12-2026-klassenabend-der-posaunenklasse/)
-Konzertsaal Neubau
-Klassenabend der Posaunenklasse
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-12-2026-ringvorlesung-kanons-in-der-krise/)
 09.12.2026
 18:00
+Uhr
+Kammermusiksaal
+Köln
 Ringvorlesung - KANONS IN DER KRISE
 [tanz.tausch: The Container](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-tanztausch-the-container/)
 Tanzfaktur Köln
 tanz.tausch: The Container
 [Zwischen den Fronten: Hugo Wolf und die Kunst der Originalität](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-12-2026-zwischen-den-fronten-hugo-wolf-und-die-kunst-der-originalitaet/)
+19:30
+Konzertsaal
 Zwischen den Fronten: Hugo Wolf und die Kunst der Originalität
 [Zwei Klangwelten eines Gedankens](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-12-2026-brahms-projekt/)
 20:00
 Zwei Klangwelten eines Gedankens
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-12-2026-klavierabend/)
 10.12.2026
+19:00
+Aachen
 Klavierabend
 [AIX•TENT 2026](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-12-2026-aixtent-2026/)
 Orchesterprobensaal (R. 410)
@@ -84,6 +72,7 @@ Violaabend
 13:00
 Abschlusskonzert Master Lied­gestaltung Klavier und Master Gesang Lied/Konzert
 [WDR3 CAMPUS KONZERT](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-wdr3-campus-konzert/)
+Konzertsaal Neubau
 WDR3 CAMPUS KONZERT
 [Vortragsabend der Trompetenklasse](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-vortragsabend-der-trompetenklasse/)
 Vortragsabend der Trompetenklasse
@@ -92,6 +81,9 @@ King Georg
 Jazzlines – Songlines
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-lunchtime-konzerte-in-st-kunibert/)
 15.12.2026
+13:30
+St. Kunibert
+Lunchtime-Konzerte in St. Kunibert
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/27-06-2025-klavierabend-1-2-3/)
 [Fagottissimo – Musik aus 4 Jahrhunderten für 2-20 Fagotte](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-ensembleabend-fagott/)
 Fagottissimo – Musik aus 4 Jahrhunderten für 2-20 Fagotte
@@ -259,6 +251,7 @@ Klavierabend - Neue Klaviermusik
 [Schlagzeugabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/23-11-2021-schlagzeugabend-1-1-1-1-1-2/)
 Schlagzeugabend
 [Kammer­musik­abend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/26-01-2027-kammermusikabend/)
+Kammer­musik­abend
 [Spitzentöne - Antrittskonzert von Prof. Matthias Kowalczyk (Trompete)](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/26-01-2027-spitzentoene-antrittskonzert-von-prof-matthias-kowalczyk-trompete/)
 Spitzentöne - Antrittskonzert von Prof. Matthias Kowalczyk (Trompete)
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/27-01-2027-ringvorlesung-kanons-in-der-krise/)

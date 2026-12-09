@@ -1,5 +1,5 @@
 URL: https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623
-ABGERUFEN: 2026-12-08T04:39
+ABGERUFEN: 2026-12-09T04:40
 VON: tickets.yml
 
 Der König verschenkt was
@@ -78,6 +78,7 @@ Wed, 09.12.2026, 11:30
 [Geonmuk Lim](https://www.oper.koeln/lim-geonmuk)
 [Ferhat Baday](https://www.oper.koeln/baday-ferhat)
 [Lena Geiger](https://www.oper.koeln/geiger-lena)
+[Wonjun Kim](https://www.oper.koeln/kim-wonjun)
 [Wolfgang Stefan Schwaiger](https://www.oper.koeln/schwaiger-wolfgang-stefan)
 [KS Dalia Schaechter](https://www.oper.koeln/schaechter-ks-dalia)
 Thursday, 10 December 2026
@@ -86,7 +87,6 @@ Thu
 [buy ticket Der König verschenkt was December 10, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2232)
 Thu, 10.12.2026, 11:30
 [Lana Sophie Westendorf](https://www.oper.koeln/westendorf-lana-sophie)
-[Wonjun Kim](https://www.oper.koeln/kim-wonjun)
 Friday, 11 December 2026
 Fri
 11

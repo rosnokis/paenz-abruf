@@ -1,5 +1,5 @@
 URL: https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen
-ABGERUFEN: 2026-12-08T04:39
+ABGERUFEN: 2026-12-09T04:40
 VON: tickets.yml
 
 ★ Ein Weihnachtsmärchen
@@ -19,9 +19,10 @@ Galerie
 Termine
 Donnerstag, 10. Dezember 2026
 10:00 Uhr
-Bitte vorab reservieren
+fällt leider aus!
 Freitag, 11. Dezember 2026
 Mittwoch, 16. Dezember 2026
+Bitte vorab reservieren
 Donnerstag, 17. Dezember 2026
 Freitag, 18. Dezember 2026
 Samstag, 19. Dezember 2026

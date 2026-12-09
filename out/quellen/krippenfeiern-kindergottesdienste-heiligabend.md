@@ -110,11 +110,18 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Unsere Wochentipps: Kölsche Weihnacht, Weihnachtskonzert und vegetarischer Weihnachtsmarkt](https://www.kirche-koeln.de/unsere-wochentipps-koelsche-weihnacht-weihnachtskonzert-und-vegetarischer-weihnachtsmarkt/)
+9. Dezember 2026
+Unsere Wochentipps bieten wieder ein vielfältiges Veranstaltungsprogramm in Köln und der Region. Dazu gehören der nachhaltige Weihnachtsmarkt in Nippes, „Kölsche Weihnacht & mehr“ in Sindorf, das Weihnachtskonzert der Chorgemeinschaft Cäcilia …
+[weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-koelsche-weihnacht-weihnachtskonzert-und-vegetarischer-weihnachtsmarkt/)
+[Kölner Krippenweg 2026 „Folget dem Stern“ ist eröffnet. Die Weihnachtsbotschaft mitten im Alltag entdecken](https://www.kirche-koeln.de/koelner-krippenweg-2026-folget-dem-stern-ist-eroeffnet-die-weihnachtsbotschaft-mitten-im-alltag-entdecken/)
+Wer in diesen Wochen durch Köln geht, entdeckt sie fast überall: Krippen im Kirchenschiff, im Schaufenster, zwischen Weihnachtsmarktbuden. Der 31. …
+[weiterlesen](https://www.kirche-koeln.de/koelner-krippenweg-2026-folget-dem-stern-ist-eroeffnet-die-weihnachtsbotschaft-mitten-im-alltag-entdecken/)
 ★ [Gemeinsam wachsen, kreativ werden: Neue FBS-Angebote für Väter und Familien entdecken und Kursplätze sichern](https://www.kirche-koeln.de/gemeinsam-wachsen-kreativ-werden-neue-fbs-angebote-fuer-vaeter-und-familien-entdecken-und-kursplaetze-sichern/)
 8. Dezember 2026
-★ Schnippeln, brutzeln, drucken, spielen und dabei ganz nebenbei Zeit mit deinem Kind verbringen und andere Väter kennenlernen: Die Familienbildungsstätte Köln startet mit neuen Ideen ins Jahr 2027. Manche Angebote sind …
+★ Schnippeln, brutzeln, drucken, spielen und dabei ganz nebenbei Zeit mit deinem Kind verbringen und andere Väter kennenlernen: Die Familienbildungsstätte Köln …
 ★ [weiterlesen](https://www.kirche-koeln.de/gemeinsam-wachsen-kreativ-werden-neue-fbs-angebote-fuer-vaeter-und-familien-entdecken-und-kursplaetze-sichern/)
-★ [„Wie Sterne, so klein, so leuchtend“: Gottesdienst im Gedenken an verstorbene Kinder](https://www.kirche-koeln.de/wie-sterne-so-klein-so-leuchtend-gottesdienst-im-gedenken-an-verstorbene-kinder/)
+★ [Gottesdienste im Gedenken an verstorbene Kinder](https://www.kirche-koeln.de/wie-sterne-so-klein-so-leuchtend-gottesdienst-im-gedenken-an-verstorbene-kinder/)
 7. Dezember 2026
 ★ In der Christuskirche, Dorothee-Sölle-Platz 5, findet am Sonntag, 13. Dezember, 18 Uhr, ein Gottesdienst im Gedenken an Kinder, die vor, …
 ★ [weiterlesen](https://www.kirche-koeln.de/wie-sterne-so-klein-so-leuchtend-gottesdienst-im-gedenken-an-verstorbene-kinder/)
@@ -129,13 +136,6 @@ Alle Jahre wieder nehmen wir es uns vor: Dieses Jahr wird Weihnachten perfekt. D
 5. Dezember 2026
 Sie schenken Zeit, wo andere jemanden zum Zuhören brauchen. Sie öffnen Türen, schaffen Begegnungen, spenden Trost und bringen Menschen zusammen. …
 [weiterlesen](https://www.kirche-koeln.de/kirche-mit-herz-danke-an-unsere-ehrenamtlichen/)
-[Campus Kartause feierlich eröffnet: Kalkulierte Kosten unterschritten](https://www.kirche-koeln.de/campus-kartause-feierlich-eroeffnet-kalkulierte-kosten-unterschritten/)
-4. Dezember 2026
-„Wow, was für ein Bau!“ Dr. Thorsten Latzel, Präses der Rheinischen Landeskirche, war sichtlich angetan, als am Campus Kartause die …
-[weiterlesen](https://www.kirche-koeln.de/campus-kartause-feierlich-eroeffnet-kalkulierte-kosten-unterschritten/)
-[„Trauer als Entwicklungsprozess“: Hospiz- und Palliativtag 2026 im Domforum](https://www.kirche-koeln.de/trauer-als-entwicklungsprozess-hospiz-und-palliativtag-2026-im-domforum/)
-„Die Zeit heilt alle Wunden“, sagt der Volksmund. Die Medizinerin Dr. Andrijana Glavas hielt in ihrem komplexen, perspektivreichen Vortrag auf …
-[weiterlesen](https://www.kirche-koeln.de/trauer-als-entwicklungsprozess-hospiz-und-palliativtag-2026-im-domforum/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

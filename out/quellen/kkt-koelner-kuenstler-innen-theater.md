@@ -24,23 +24,25 @@ Wir werden gefördert von der Stadt Köln
 ★ sowie von weiteren [Förderern](https://www.k-k-t.de/mitmachen/foerderer).
 Unsere nächsten Aufführungen
 ★ Kindertheater
-[(Ein) Winternachtstraum](https://www.k-k-t.de/stuecke/winternachtstraum)
-Undine und Paul finden den verlorenen König
-Nächste Termine
-Dienstag, 08. Dezember 2026
-10:00 Uhr
-Bitte vorab reservieren
-Samstag, 09. Januar 2027
-16:00 Uhr
-Sonntag, 10. Januar 2027
-15:00 Uhr
 ★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
 Mr. Scrooge und eine Weihnachtsnacht voller Geister
+Nächste Termine
 Donnerstag, 10. Dezember 2026
+10:00 Uhr
+fällt leider aus!
 Freitag, 11. Dezember 2026
 Mittwoch, 16. Dezember 2026
+Bitte vorab reservieren
 Erwachsenentheater
 [Alina Manoukian - Na Mi Naz Ouni](https://www.k-k-t.de/stuecke/na-mi-naz-ouni)
 Alina Manoukian - Na Mi Naz Ouni - Mit dem Tonbandgerät nach Armenien
 20:00 Uhr
 Gesprächskonzert
+[Das kleine Zottel Mottel feiert Weihnachten](https://www.k-k-t.de/stuecke/das-kleine-zottel-mottel-feiert-weihnachten)
+Das kleine Zottel Mottel erlebt sein erstes Weihnachtsfest
+Samstag, 12. Dezember 2026
+16:00 Uhr
+Sonntag, 13. Dezember 2026
+15:00 Uhr
+Montag, 14. Dezember 2026
+Ausverkauft

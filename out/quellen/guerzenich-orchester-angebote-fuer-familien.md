@@ -13,19 +13,11 @@ April
 Mai
 Juni
 Juli
-08.12.2026
-Heute
-Di., 20:00
-Kölner Philharmonie
-Sinfoniekonzert
-[Schicksalsschläge](https://www.guerzenich-orchester.de/de/event-detail/schicksalsschlaege)
-Werk von Gustav Mahler
-ab 12,00 €
-[Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26322&language=de)
 13.12.2026
 13.12.
 2026
 So., 11:00
+Kölner Philharmonie
 ★ Familienkonzert
 [Das Geheimnis der Weihnachtswichtel](https://www.guerzenich-orchester.de/de/event-detail/das-geheimnis-der-weihnachtswichtel)
 ★ Für Familien mit Kindern ab 5 Jahren
@@ -49,8 +41,10 @@ Di., 09:30
 Di., 11:30
 20.12.2026
 20.12.
+Sinfoniekonzert
 [Lichterglanz](https://www.guerzenich-orchester.de/de/event-detail/lichterglanz)
 Werke von Bach, Mozart, Schubert und Berlioz
+ab 12,00 €
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26332&language=de)
 09.01.2027
 09.01.
@@ -121,6 +115,7 @@ Mo., 20:00
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26314&language=de)
 23.02.2027
 23.02.
+Di., 20:00
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26324&language=de)
 28.02.2027
 28.02.
@@ -261,7 +256,6 @@ Sa., 17:00
 [JSO meets GO](https://www.guerzenich-orchester.de/de/event-detail/jso-meets-go)
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26345&language=de)
 Sa., 18:00
-Event-Kategorien,
 Singen mit Klasse!
 [ELLEN oder ES WIRD GUT](https://www.guerzenich-orchester.de/de/event-detail/ellen-oder-es-wird-gut)
 ★ Für Familien mit Kindern ab 6 Jahren

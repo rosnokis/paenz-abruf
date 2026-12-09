@@ -27,3 +27,9 @@ innen und außen!
 20.12.2026
 11:00 - 17:00 Uhr
 Bürgerzentrum Engelshof
+★ [Kinderflohmarkt](https://www.kaenguru-online.de/kalender/maerkte/86-kinderflohmarkt/2027-01-23)
+★ Flohmarkt mit Kinder- und Babykleidung, Karnevalskostümen, Spielzeug und Büchern
+23.01.2027
+10:00 - 13:00 Uhr
+★ Kita St. Adelheid, Pützchen
+Bonn
