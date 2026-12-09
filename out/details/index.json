@@ -240,6 +240,11 @@
   "von": "alte-feuerwache-koeln",
   "zeilen": 17
  },
+ "https://api.qultor.de/33-frauen/33-frauen-2026-12-13-1900/tickets": {
+  "abgerufen": "2026-12-09T18:33",
+  "fehler": "robots.txt verbietet den Abruf",
+  "von": "comedia-theater"
+ },
  "https://api.qultor.de/berni-wagner-monster/berni-wagner-monster-2026-12-05-2030/tickets": {
   "abgerufen": "2026-12-01T04:39",
   "fehler": "robots.txt verbietet den Abruf",
@@ -252,6 +257,11 @@
  },
  "https://api.qultor.de/der-zauber-von-oz/der-zauber-von-oz-2026-11-24-0900/tickets": {
   "abgerufen": "2026-11-14T05:26",
+  "fehler": "robots.txt verbietet den Abruf",
+  "von": "comedia-theater"
+ },
+ "https://api.qultor.de/der-zauber-von-oz/der-zauber-von-oz-2026-12-13-1600/tickets": {
+  "abgerufen": "2026-12-09T18:33",
   "fehler": "robots.txt verbietet den Abruf",
   "von": "comedia-theater"
  },
@@ -302,6 +312,12 @@
   "datei": "out/details/0ac079a7a5a1.md",
   "von": "buergerzentrum-nippes-altenberger-hof",
   "zeilen": 19
+ },
+ "https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker-277/?occurrence=2026-12-13": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/e83fc63b8ffe.md",
+  "von": "buergerzentrum-nippes-altenberger-hof",
+  "zeilen": 18
  },
  "https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker/?occurrence=2026-12-12": {
   "abgerufen": "2026-12-08T04:39",
@@ -623,7 +639,7 @@
   "zeilen": 61
  },
  "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/33-frauen/": {
-  "abgerufen": "2026-12-05T06:52",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/eb61107cb4a8.md",
   "von": "comedia-theater",
   "zeilen": 97
@@ -731,7 +747,7 @@
   "zeilen": 42
  },
  "https://erlebnisbauernhof-gertrudenhof.de/event/family-night-2026-12-12/": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/67bf10c585f9.md",
   "von": "tickets.yml",
   "zeilen": 30
@@ -749,7 +765,7 @@
   "zeilen": 63
  },
  "https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/27509426e0cd.md",
   "von": "tickets.yml",
   "zeilen": 122
@@ -773,13 +789,13 @@
   "zeilen": 87
  },
  "https://eventfrog.de/de/p/gruppen/warten-auf-das-christkind-kindertheater-zauberfloeckchen-7512528862162468940.html": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/a056597bf3a8.md",
   "von": "tickets.yml",
   "zeilen": 45
  },
  "https://eventfrog.de/de/p/gruppen/warten-auf-das-christkind-kindertheater-zauberfloeckchen-7512530867866044697.html": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/1ce992b9dc84.md",
   "von": "tickets.yml",
   "zeilen": 45
@@ -791,7 +807,7 @@
   "zeilen": 31
  },
  "https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-koeln-7532017260979817828.html": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/412f996b010f.md",
   "von": "tickets.yml",
   "zeilen": 37
@@ -803,7 +819,7 @@
   "zeilen": 37
  },
  "https://eventfrog.de/de/p/kinderveranstaltungen/kinderzirkus/klamauk-kinder-und-jugendzirkus-koeln-7435670043994649978.html": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/cced4b253c32.md",
   "von": "tickets.yml",
   "zeilen": 43
@@ -899,10 +915,10 @@
   "zeilen": 43
  },
  "https://eventfrog.de/de/p/kinderveranstaltungen/kurs/workshop-offener-kreativraum-fuer-kinder-ab-1-jahr-koeln-7517244742163237767.html": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/76b7ab8ebb92.md",
   "von": "tickets.yml",
-  "zeilen": 357
+  "zeilen": 359
  },
  "https://eventfrog.de/de/p/kinderveranstaltungen/puppentheater/der-gestiefelte-kater-kommt-zu-tante-astrid-koeln-7531304990637294232.html": {
   "abgerufen": "2026-11-26T05:26",
@@ -911,7 +927,7 @@
   "zeilen": 33
  },
  "https://eventfrog.de/de/p/kinderveranstaltungen/puppentheater/warten-auf-das-christkind-kindertheater-zauberfloeckchen-koeln-7512532382420854205.html": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/b9aee4aba328.md",
   "von": "tickets.yml",
   "zeilen": 45
@@ -1114,6 +1130,12 @@
   "von": "familienhopper-koeln",
   "zeilen": 34
  },
+ "https://familienhopper.de/events/der-zauber-von-oz-koeln-2026-12-09": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/061c5ec72022.md",
+  "von": "familienhopper-koeln",
+  "zeilen": 32
+ },
  "https://familienhopper.de/events/der-zauberlehrling-koeln-2026-11-29": {
   "abgerufen": "2026-11-29T04:36",
   "datei": "out/details/f230acd901ad.md",
@@ -1137,6 +1159,12 @@
   "datei": "out/details/c8f10c102fb3.md",
   "von": "familienhopper-koeln",
   "zeilen": 19
+ },
+ "https://familienhopper.de/events/die-kleine-hexe-koeln-2026-12-12": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/bfd71b6fae6a.md",
+  "von": "familienhopper-koeln",
+  "zeilen": 22
  },
  "https://familienhopper.de/events/die-kuh-swantje-koeln-2026-11-21": {
   "abgerufen": "2026-11-21T06:52",
@@ -1625,7 +1653,7 @@
   "zeilen": 20
  },
  "https://familienhopper.de/events/mint-vorlesen-koeln-2026-12-09": {
-  "abgerufen": "2026-12-05T06:52",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/080df0f316fe.md",
   "von": "familienhopper-koeln",
   "zeilen": 20
@@ -1695,6 +1723,12 @@
   "datei": "out/details/5a10447bc44f.md",
   "von": "familienhopper-koeln",
   "zeilen": 22
+ },
+ "https://familienhopper.de/events/oh-wie-schoen-ist-panama-n-janosch-koeln-2026-12-12": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/179748f5c206.md",
+  "von": "familienhopper-koeln",
+  "zeilen": 21
  },
  "https://familienhopper.de/events/pettersson-und-findus-ein-feuerwerk-fuer-den-fuchs-koeln-2026-11-28": {
   "abgerufen": "2026-11-27T05:26",
@@ -1855,6 +1889,12 @@
  "https://familienhopper.de/events/spieletester-innen-koeln-2026-12-08": {
   "abgerufen": "2026-12-02T23:49",
   "datei": "out/details/666b71bc5909.md",
+  "von": "familienhopper-koeln",
+  "zeilen": 19
+ },
+ "https://familienhopper.de/events/spieletester-innen-koeln-2026-12-15": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/9a344cbc0608.md",
   "von": "familienhopper-koeln",
   "zeilen": 19
  },
@@ -2122,10 +2162,10 @@
   "zeilen": 225
  },
  "https://familienhopper.de/koeln/kostenlos/": {
-  "abgerufen": "2026-12-01T18:33",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/9bb91dfddbc1.md",
   "von": "familienhopper-koeln",
-  "zeilen": 119
+  "zeilen": 112
  },
  "https://familienhopper.de/koeln/nikolaus/": {
   "abgerufen": "2026-11-15T05:27",
@@ -2679,11 +2719,47 @@
   "von": "muelheimer-freiheit-termine",
   "zeilen": 27
  },
+ "https://kunstfreunde.koeln/events/close-up-august-sander/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/a192d40853ff.md",
+  "von": "kunstfreunde-koeln-familie",
+  "zeilen": 53
+ },
+ "https://kunstfreunde.koeln/events/familientag-drachenstark/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/7cee3a461d01.md",
+  "von": "kunstfreunde-koeln-familie",
+  "zeilen": 54
+ },
+ "https://kunstfreunde.koeln/events/kiki-kuenstlerin-muse-ikone/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/6e648302d2e2.md",
+  "von": "kunstfreunde-koeln-familie",
+  "zeilen": 56
+ },
+ "https://kunstfreunde.koeln/events/max-beckmann-mit-ecken-und-kanten/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/45d66d12ab0a.md",
+  "von": "kunstfreunde-koeln-familie",
+  "zeilen": 53
+ },
+ "https://kunstfreunde.koeln/events/moeglichkeitsraeume-andere-welten-denken/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/b5592b44784a.md",
+  "von": "kunstfreunde-koeln-familie",
+  "zeilen": 55
+ },
+ "https://kunstfreunde.koeln/events/pop-art-und-postmoderne-wege-durchs-design/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/f62ccf7165e1.md",
+  "von": "kunstfreunde-koeln-familie",
+  "zeilen": 58
+ },
  "https://kunstfreunde.koeln/events/surrealismus-traumhaft-verrueckt/": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/338df557c138.md",
   "von": "tickets.yml",
-  "zeilen": 56
+  "zeilen": 57
  },
  "https://leverkusen-kultur.reservix.de/p/reservix/event/2518438": {
   "abgerufen": "2026-11-18T05:35",
@@ -2960,6 +3036,12 @@
   "von": "lust-auf-leverkusen-familie-kinder",
   "zeilen": 88
  },
+ "https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-14-16-00/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/8dd13f80652e.md",
+  "von": "lust-auf-leverkusen-familie-kinder",
+  "zeilen": 88
+ },
  "https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel/2026-12-03-16-00/": {
   "abgerufen": "2026-11-18T05:35",
   "datei": "out/details/641aa9c3d1a0.md",
@@ -3210,6 +3292,12 @@
   "fehler": "gesperrt (HTTP 403)",
   "von": "mvp-de-kinder-events-koeln"
  },
+ "https://naturgut-ophoven.de/events/die-gluecksbande-nachhaltigkeit-in-kita-und-grundschule-leicht-gemacht-fobi-4/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/c4f5e82171cc.md",
+  "von": "naturgut-ophoven-leverkusen",
+  "zeilen": 24
+ },
  "https://naturgut-ophoven.de/naturgut-entdecken/mutreiferei/?utm_source=losgezogen&utm_medium=newsletter&utm_campaign=sponsor-mutreiferei-winterguide": {
   "abgerufen": "2026-12-05T06:52",
   "datei": "out/details/8b58e8077f15.md",
@@ -3428,13 +3516,18 @@
   "fehler": "robots.txt verbietet den Abruf",
   "von": "freies-werkstatt-theater-babybuehne"
  },
+ "https://tickets.qultor.de/veranstaltungshinweis": {
+  "abgerufen": "2026-12-09T18:33",
+  "fehler": "robots.txt verbietet den Abruf",
+  "von": "comedia-theater"
+ },
  "https://tiertafel-koeln.jimdofree.com/": {
   "abgerufen": "2026-12-01T04:39",
   "fehler": "gesperrt (HTTP 403)",
   "von": "muelheimer-freiheit-termine"
  },
  "https://vbnlev.de/maerchen": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/c24d7e0ae883.md",
   "von": "tickets.yml",
   "zeilen": 26
@@ -3499,6 +3592,12 @@
   "von": "verliebtinkoeln-wochenendtipps",
   "zeilen": 96
  },
+ "https://verliebtinkoeln.com/19-namen-fuer-berufe-die-es-so-nur-in-koeln-gibt/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/66d90e961eaa.md",
+  "von": "verliebtinkoeln-wochenendtipps",
+  "zeilen": 138
+ },
  "https://verliebtinkoeln.com/5-ideen-fuer-alle-die-koelsche-weihnachtsplaetzchen-backen-wollen/": {
   "abgerufen": "2026-12-05T02:46",
   "datei": "out/details/3c9a08a8528b.md",
@@ -3522,6 +3621,12 @@
   "datei": "out/details/5123f72da857.md",
   "von": "verliebtinkoeln-wochenendtipps",
   "zeilen": 29
+ },
+ "https://verliebtinkoeln.com/als-ford-noch-das-koelner-stadtwappen-als-logo-hatte/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/205be5dd1a97.md",
+  "von": "verliebtinkoeln-wochenendtipps",
+  "zeilen": 45
  },
  "https://verliebtinkoeln.com/angerbachtalbruecke-ratingen-a44-bruecke-ins-nichts/": {
   "abgerufen": "2026-11-17T05:26",
@@ -3655,6 +3760,12 @@
   "von": "verliebtinkoeln-wochenendtipps",
   "zeilen": 69
  },
+ "https://verliebtinkoeln.com/flirt-sprueche-op-koelsch/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/c05e997ec442.md",
+  "von": "verliebtinkoeln-wochenendtipps",
+  "zeilen": 59
+ },
  "https://verliebtinkoeln.com/ford-koeln-niedergang-ford-werke/": {
   "abgerufen": "2026-12-01T18:33",
   "datei": "out/details/77a01063c3bc.md",
@@ -3708,6 +3819,12 @@
   "datei": "out/details/271c858851cd.md",
   "von": "verliebtinkoeln-wochenendtipps",
   "zeilen": 37
+ },
+ "https://verliebtinkoeln.com/koebes-zappes-unterschied/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/88e762938793.md",
+  "von": "verliebtinkoeln-wochenendtipps",
+  "zeilen": 31
  },
  "https://verliebtinkoeln.com/koeln-11-sportplaetze-sanierung/": {
   "abgerufen": "2026-12-04T08:29",
@@ -3781,6 +3898,12 @@
   "von": "verliebtinkoeln-wochenendtipps",
   "zeilen": 44
  },
+ "https://verliebtinkoeln.com/koelsch-boennsch-oecher-platt-quiz/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/d14414022726.md",
+  "von": "verliebtinkoeln-wochenendtipps",
+  "zeilen": 55
+ },
  "https://verliebtinkoeln.com/koelsch-test-welches-koelsch-gibt-es-in-diesen-7-koelner-brauhaeusern/": {
   "abgerufen": "2026-12-03T21:10",
   "datei": "out/details/f2c4adeef73b.md",
@@ -3806,7 +3929,7 @@
   "zeilen": 43
  },
  "https://verliebtinkoeln.com/koelsche-sudoku-am-mittwoch-hier-kostenlos-am-handy-oder-computer-spielen/": {
-  "abgerufen": "2026-12-02T23:49",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/865d723e9814.md",
   "von": "verliebtinkoeln-wochenendtipps",
   "zeilen": 48
@@ -3919,6 +4042,12 @@
   "von": "verliebtinkoeln-wochenendtipps",
   "zeilen": 39
  },
+ "https://verliebtinkoeln.com/spricht-man-in-bonn-noch-koelsch-eine-erklaerung/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/9d18b26bd596.md",
+  "von": "verliebtinkoeln-wochenendtipps",
+  "zeilen": 67
+ },
  "https://verliebtinkoeln.com/stage-foer-paenz-in-koeln-elf-tanzgruppen-auf-der-buehne-22-222-euro-fuer-koellealarm/": {
   "abgerufen": "2026-11-28T05:26",
   "datei": "out/details/22757b53706c.md",
@@ -3955,6 +4084,12 @@
   "von": "verliebtinkoeln-wochenendtipps",
   "zeilen": 47
  },
+ "https://verliebtinkoeln.com/verliebtinkoeln-com-bahn-winterfahrplan-2027-neue-zugverbindungen-koeln/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/750fb7541881.md",
+  "von": "verliebtinkoeln-wochenendtipps",
+  "zeilen": 67
+ },
  "https://verliebtinkoeln.com/verliebtinkoeln-com-rudolfplatz-koeln-namensgeber-geschichte/": {
   "abgerufen": "2026-12-01T04:39",
   "datei": "out/details/dea53bf051a9.md",
@@ -3986,10 +4121,10 @@
   "zeilen": 90
  },
  "https://verliebtinkoeln.com/weihnachtskonzerte-koeln/": {
-  "abgerufen": "2026-12-04T08:29",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/eec21036d979.md",
   "von": "verliebtinkoeln-wochenendtipps",
-  "zeilen": 213
+  "zeilen": 140
  },
  "https://verliebtinkoeln.com/weihnachtsmaerkte-koeln-veedel-2026/": {
   "abgerufen": "2026-11-30T02:18",
@@ -4269,7 +4404,7 @@
   "zeilen": 142
  },
  "https://www.blackfoot.de/termine/winterland/": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "fehler": "gesperrt (HTTP 403)",
   "von": "tickets.yml"
  },
@@ -4291,8 +4426,14 @@
   "von": "muelheimer-freiheit-termine",
   "zeilen": 39
  },
+ "https://www.bumannundsohn.de/programm/2026/12/12/bumitango": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/5957e428e361.md",
+  "von": "bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder",
+  "zeilen": 19
+ },
  "https://www.bumannundsohn.de/programm/2026/12/13/clownmarco": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/51769924a35b.md",
   "von": "tickets.yml",
   "zeilen": 32
@@ -5010,7 +5151,7 @@
   "zeilen": 38
  },
  "https://www.fwt-koeln.de/veranstaltung/open-end-babybuehne-20261202": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/a1f00c9088ed.md",
   "von": "tickets.yml",
   "zeilen": 30
@@ -5046,7 +5187,7 @@
   "zeilen": 47
  },
  "https://www.guerzenich-orchester.de/en/event-detail/das-geheimnis-der-weihnachtswichtel": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/9b6478364708.md",
   "fehler": "HTTP 404",
   "von": "tickets.yml",
@@ -5131,7 +5272,7 @@
   "zeilen": 9
  },
  "https://www.gut-leidenhausen.de/aktuelles/kreativkurs-malen-auf-holzscheiten-12/": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/820eb2df650b.md",
   "von": "tickets.yml",
   "zeilen": 10
@@ -5430,6 +5571,12 @@
   "von": "hochschule-fuer-musik-und-tanz-koeln-veranstaltung",
   "zeilen": 22
  },
+ "https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-01-2027-kit-downes-deep-dive-cologne/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/89a6136f14c5.md",
+  "von": "hochschule-fuer-musik-und-tanz-koeln-veranstaltung",
+  "zeilen": 34
+ },
  "https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-bjoerk-revisited/": {
   "abgerufen": "2026-11-20T06:52",
   "datei": "out/details/080bb641e1ab.md",
@@ -5611,7 +5758,7 @@
   "zeilen": 17
  },
  "https://www.horizont-theater.de/produktionen/dieraeuber.html": {
-  "abgerufen": "2026-12-05T02:46",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/2ba942ffe2b6.md",
   "von": "horizont-theater",
   "zeilen": 8
@@ -5623,13 +5770,13 @@
   "zeilen": 25
  },
  "https://www.horizont-theater.de/produktionen/kuhswantje.html": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/bc9b1ca4dd28.md",
   "von": "tickets.yml",
   "zeilen": 12
  },
  "https://www.horizont-theater.de/produktionen/maryhappy.html": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/f84b1ef39a62.md",
   "von": "tickets.yml",
   "zeilen": 19
@@ -5689,7 +5836,7 @@
   "zeilen": 329
  },
  "https://www.k-k-t.de/stuecke/das-kleine-zottel-mottel-feiert-weihnachten": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/dfd60933b5e3.md",
   "von": "tickets.yml",
   "zeilen": 37
@@ -5701,7 +5848,7 @@
   "zeilen": 26
  },
  "https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/4e0dbaa288aa.md",
   "von": "tickets.yml",
   "zeilen": 44
@@ -6383,6 +6530,12 @@
   "datei": "out/details/5bc8e79e65de.md",
   "von": "kaenguru-familienmagazin-koeln-bonn",
   "zeilen": 26
+ },
+ "https://www.kaenguru-online.de/kalender/fuer-minis/der-gestiefelte-kater-1/2026-12-12": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/8842b24fa636.md",
+  "von": "kaenguru-kalender-fuer-minis-babys-kleinkinder",
+  "zeilen": 28
  },
  "https://www.kaenguru-online.de/kalender/fuer-minis/der-grueffelo/2026-11-22": {
   "abgerufen": "2026-11-14T05:26",
@@ -7752,6 +7905,12 @@
   "von": "kaenguru-musik-kalender-kinderkonzerte-musiktheate",
   "zeilen": 27
  },
+ "https://www.kaenguru-online.de/kalender/musik/conni-das-musical-4/2026-12-13": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/1c68337cfca5.md",
+  "von": "kaenguru-musik-kalender-kinderkonzerte-musiktheate",
+  "zeilen": 31
+ },
  "https://www.kaenguru-online.de/kalender/musik/das-geheimnis-der-weihnachtswichtel/2026-12-13": {
   "abgerufen": "2026-12-01T04:39",
   "datei": "out/details/6369b92f1954.md",
@@ -7913,6 +8072,12 @@
   "datei": "out/details/8d94757756fe.md",
   "von": "kaenguru-musik-kalender-kinderkonzerte-musiktheate",
   "zeilen": 33
+ },
+ "https://www.kaenguru-online.de/kalender/musik/gorilla-club/2026-12-18": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/2e2c83ff27ba.md",
+  "von": "kaenguru-musik-kalender-kinderkonzerte-musiktheate",
+  "zeilen": 26
  },
  "https://www.kaenguru-online.de/kalender/musik/im-zauberwald/2026-11-21": {
   "abgerufen": "2026-11-21T06:52",
@@ -8406,6 +8571,12 @@
   "von": "cassiopeia-buehne-holweide",
   "zeilen": 70
  },
+ "https://www.kindaling.de/kindertheater-shows/der-gestiefelte-kater-kommt-zu-tante-astrid/koeln-ehrenfeld": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/61b04eb4e7cf.md",
+  "von": "kindaling-koeln",
+  "zeilen": 60
+ },
  "https://www.kindaling.de/kindertheater-shows/der-kleine-drache-kokosnuss-feiert-weihnachten-brunosaal/koeln-lindenthal": {
   "abgerufen": "2026-12-04T08:29",
   "datei": "out/details/37b275b3670a.md",
@@ -8658,7 +8829,7 @@
   "von": "lust-auf-leverkusen-familie-kinder"
  },
  "https://www.kindertheater-zauberfloeckchen.de/produkt/warten-auf-das-christkind-2026-koeln-nippes/": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/1c90ff876f49.md",
   "von": "tickets.yml",
   "zeilen": 41
@@ -8693,6 +8864,12 @@
   "datei": "out/details/bd56f5924797.md",
   "von": "muelheimer-freiheit-termine",
   "zeilen": 14
+ },
+ "https://www.kirche-koeln.de/sterben-ist-mehr-als-medizin-wie-wuerde-am-lebensende-gelingt/": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/a52e61db8d43.md",
+  "von": "krippenfeiern-kindergottesdienste-heiligabend",
+  "zeilen": 28
  },
  "https://www.kirche-leverkusen-mitte.de/events/weihnachtskonzert-des-bayer-maennerchores/": {
   "abgerufen": "2026-11-30T02:18",
@@ -8761,8 +8938,9 @@
   "zeilen": 88
  },
  "https://www.koelner-philharmonie.de/en/events/philharmonieveedel-panz/9540": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/428ea72eb1f8.md",
+  "fehler": "Timeout",
   "von": "tickets.yml",
   "zeilen": 99
  },
@@ -8846,7 +9024,7 @@
   "von": "qultor-kinder"
  },
  "https://www.koelnticket.de/eventseries/die-weihnachtsgeschichte-mitmachtheater-im-altenberger-hof-4270824/": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "fehler": "robots.txt nicht erreichbar (Timeout)",
   "von": "tickets.yml"
  },
@@ -8863,7 +9041,7 @@
   "zeilen": 78
  },
  "https://www.kollwitz.de/default.aspx?s=6309&vt_id=224": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/121ed01fe610.md",
   "von": "tickets.yml",
   "zeilen": 51
@@ -9194,7 +9372,7 @@
   "zeilen": 85
  },
  "https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/c2f4c8f3bebe.md",
   "von": "tickets.yml",
   "zeilen": 91
@@ -9212,7 +9390,7 @@
   "zeilen": 75
  },
  "https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/53112fc2f14a.md",
   "von": "tickets.yml",
   "zeilen": 85
@@ -9332,7 +9510,7 @@
   "zeilen": 153
  },
  "https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/9ee270a84e30.md",
   "von": "tickets.yml",
   "zeilen": 114
@@ -9368,7 +9546,7 @@
   "zeilen": 5
  },
  "https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/06ef5a5afa3a.md",
   "von": "tickets.yml",
   "zeilen": 269
@@ -9390,6 +9568,12 @@
   "datei": "out/details/a8d13a1ca566.md",
   "von": "freies-werkstatt-theater-babybuehne",
   "zeilen": 25
+ },
+ "https://www.qultor.de/veranstaltungen/33-frauen": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/43b3e21e01f6.md",
+  "von": "qultor-kinder",
+  "zeilen": 97
  },
  "https://www.qultor.de/veranstaltungen/back-to-ussr": {
   "abgerufen": "2026-12-05T02:46",
@@ -9434,7 +9618,7 @@
   "zeilen": 39
  },
  "https://www.qultor.de/veranstaltungen/das-kleine-zottel-mottel-feiert-weihnachten": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/6df33a96000d.md",
   "von": "tickets.yml",
   "zeilen": 82
@@ -9446,7 +9630,7 @@
   "zeilen": 64
  },
  "https://www.qultor.de/veranstaltungen/das-schneemaedchen": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/dd8103b9f79b.md",
   "von": "tickets.yml",
   "zeilen": 85
@@ -9488,7 +9672,7 @@
   "zeilen": 104
  },
  "https://www.qultor.de/veranstaltungen/die-froschkoenigin-1": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/13aa45ba2806.md",
   "von": "tickets.yml",
   "zeilen": 84
@@ -9506,7 +9690,7 @@
   "zeilen": 37
  },
  "https://www.qultor.de/veranstaltungen/die-schoene-und-das-biest": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/db7a29acdd6f.md",
   "von": "tickets.yml",
   "zeilen": 87
@@ -9518,7 +9702,7 @@
   "zeilen": 48
  },
  "https://www.qultor.de/veranstaltungen/ein-weihnachtsmaerchen": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/3eb518d191fc.md",
   "von": "tickets.yml",
   "zeilen": 85
@@ -9668,10 +9852,10 @@
   "zeilen": 45
  },
  "https://www.qultor.de/veranstaltungen/marthas-mondfahrt": {
-  "abgerufen": "2026-11-26T20:03",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/ee54969a1646.md",
   "von": "qultor-kinder",
-  "zeilen": 50
+  "zeilen": 48
  },
  "https://www.qultor.de/veranstaltungen/mary-happy-und-der-weihnachtsmann": {
   "abgerufen": "2026-11-26T20:03",
@@ -9704,7 +9888,7 @@
   "zeilen": 40
  },
  "https://www.qultor.de/veranstaltungen/peppa-feiert-weihnachten-tanztheater-clowneske-fuer-kinder-ab-3-jahren": {
-  "abgerufen": "2026-12-09T04:40",
+  "abgerufen": "2026-12-09T18:33",
   "datei": "out/details/8c31cf396e5c.md",
   "von": "tickets.yml",
   "zeilen": 97
@@ -11169,6 +11353,24 @@
   "abgerufen": "2026-12-08T04:39",
   "fehler": "robots.txt verbietet den Abruf",
   "von": "weisshaus-kino-kidskino"
+ },
+ "https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=10": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/32d033b60dec.md",
+  "von": "wildpark-duennwald",
+  "zeilen": 61
+ },
+ "https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=20": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/7790b0c5b58b.md",
+  "von": "wildpark-duennwald",
+  "zeilen": 68
+ },
+ "https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=30": {
+  "abgerufen": "2026-12-09T18:33",
+  "datei": "out/details/ddcd4705cbd5.md",
+  "von": "wildpark-duennwald",
+  "zeilen": 27
  },
  "https://www.wildpark-duennwald.de/haeufig-gestellte-fragen": {
   "abgerufen": "2026-11-11T06:59",

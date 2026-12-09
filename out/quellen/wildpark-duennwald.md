@@ -54,8 +54,8 @@ Der Gottesdienst wurde vom Domradio live übertragen. Wer sich bei dem Schneetre
 Wir danken sowohl dem Weihbischof für die Segnung als auch Pater Ralf für den tollen Abschlussgottesdienst. Ein besonderer Dank geht auch an alle Vereine und lieben Menschen die sich in Dünnwald ehrenamtlich engagieren und gerade in diesem Jahr so viele tolle Projekte möglich gemacht haben!!!
 Start
 Zurück
-[2](https://www.wildpark-duennwald.de/?start=10)
-[3](https://www.wildpark-duennwald.de/?start=20)
-[4](https://www.wildpark-duennwald.de/?start=30)
-[Weiter](https://www.wildpark-duennwald.de/?start=10)
-[Ende](https://www.wildpark-duennwald.de/?start=30)
+[2](https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=10)
+[3](https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=20)
+[4](https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=30)
+[Weiter](https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=10)
+[Ende](https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=30)

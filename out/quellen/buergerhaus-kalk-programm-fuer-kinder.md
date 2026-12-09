@@ -13,24 +13,18 @@
 [Kalker KunstRasen](https://www.buergerhauskalk.de/veranstaltungen/kalker-kunstrasen/?no_cache=1)
 [downstairs deluxe feat.](https://www.buergerhauskalk.de/veranstaltungen/downstairs-deluxe-feat/?no_cache=1)
 [Video-Archiv](https://www.buergerhauskalk.de/veranstaltungen/video-archiv/?no_cache=1)
-Mittwoch,
-09.12.2026
+Donnerstag,
+10.12.2026
 09:30 Uhr
 & 11:00 Uhr
-Der kleinste Engel und sein größter Wunsch
-Mimikry Theater
+★ Kasperle und der Weihnachtsroboter
+★ LUK-Puppentheater
 Klicken, um Details einzublenden.
-★ Jetzt dauert es gar nicht mehr lange, dann ist Weihnachten! Eine Zeit der Kerzen und der Tannenbäume. Und: eine Zeit der Engel. Und: Es gibt unsichtbare Engel - die können wir im Herzen fühlen, und die machen uns glücklich. Der kleinste aller Engel, Amadeus, hat einen großen Wunsch: Einmal hinab auf die Erde zu fliegen und einem Menschen den sehnlichsten Weihnachtswunsch erfüllen! Ob ihm das wohl gelingt, erfahrt ihr in diesem Kindertheater.
-★ Alter: 3-7 Jahre | Eintritt: 5,00 €/Person
+★ Im Königsschloss sind alle an einem schlimmen Schnupfen erkrankt. Deshalb kann die Prinzessin nicht mal Weihnachten feiern. Einzig Kasperle hat eine rettende Idee. Er baut einen Roboter, der das Fest vorbereiten soll. Leider bringt der Roboter dabei einiges durcheinander... Ein lustiges Puppentheaterstück für Kinder zum Mitmachen, mit einem tanzenden Roboter und einem Kasperle der viel Hilfe braucht.
+★ Alter: 2-7 Jahre | Eintritt: 5,00 €/Person
 Anmeldung unter: [E-Mail]
 Großer Saal, Kalk-Mülheimer Str. 58, 51103 Köln
 Bürgerhaus Kalk, [E-Mail]
-Donnerstag,
-10.12.2026
-★ Kasperle und der Weihnachtsroboter
-★ LUK-Puppentheater
-★ Im Königsschloss sind alle an einem schlimmen Schnupfen erkrankt. Deshalb kann die Prinzessin nicht mal Weihnachten feiern. Einzig Kasperle hat eine rettende Idee. Er baut einen Roboter, der das Fest vorbereiten soll. Leider bringt der Roboter dabei einiges durcheinander... Ein lustiges Puppentheaterstück für Kinder zum Mitmachen, mit einem tanzenden Roboter und einem Kasperle der viel Hilfe braucht.
-★ Alter: 2-7 Jahre | Eintritt: 5,00 €/Person
 Dienstag,
 15.12.2026
 16:00 Uhr

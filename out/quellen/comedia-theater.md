@@ -11,10 +11,6 @@ ab jetzt für euch geöffnet
 Bauchgefühl 2026, Bittertropfen Series
 Ausstellung: Kamalanetra Hung
 [Mehr erfahren](https://comedia-koeln.de/programm/unsere-gaeste/ausstellung-bauchgefuehl-2026-bittertropfen-series/)
-6+
-Riesen Probleme
-von Fayer Koch
-[Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/riesen-probleme/)
 5+
 Der Zauber von Oz
 von Sergej Gößner in einer Inszenierung von Manuel Moser
@@ -26,6 +22,9 @@ Schöne Menschen spielen große Gefühle von Bettina Hamel, Tobias Krechel, Birt
 Fem-Fame-Night von Manuel Moser und Sibel Polat - in Koproduktion mit c.t.201, Köln
 Die letzten Vorstellungen!
 [Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/33-frauen/)
+Köfte & Karaoke
+von und mit Kübra Sekin
+[Mehr erfahren](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/koefte-karaoke/)
 Willkommen
 Willkommen in der HALLE
 Ausstellung
@@ -36,19 +35,7 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-8.12.
-Di 20:00 Uhr
-Werwolf - Das Live-Spiel
-In der Halle des COMEDIA THEATERS Köln!
-Eintritt frei!
-[Tickets](https://halle.comedia-koeln.de/)
 9.12.
-Mi 09:00 Uhr
-[Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
-★ von Sergej Gößner, für alle ab 5 Jahren
-Comedia Theater (Roter Saal)
-[Tickets](https://comedia-koeln.de/schulvorstellungen/)
-Mi 11:00 Uhr
 Mi 20:00 Uhr
 [Titanic »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/titanic/)
 Eine Komödie über schöne Menschen, die große Gefühle spielen
@@ -57,12 +44,17 @@ Halle
 [Tickets](https://api.qultor.de/titanic/titanic-2026-12-09-2000/tickets)
 10.12.
 Do 09:00 Uhr
+[Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
+★ von Sergej Gößner, für alle ab 5 Jahren
+Comedia Theater (Roter Saal)
+[Tickets](https://comedia-koeln.de/schulvorstellungen/)
 Do 10:00 Uhr
 [33 Frauen »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/33-frauen/)
 Fem-Fame Night
 UA
 14+
 Do 11:00 Uhr
+[Hinweis](https://tickets.qultor.de/veranstaltungshinweis)
 Do 20:00 Uhr
 [Tickets](https://api.qultor.de/titanic/titanic-2026-11-26-1900/tickets)
 11.12.
@@ -92,5 +84,13 @@ So 15:00 Uhr
 [Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
 Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
 bis 22:00 Uhr
+So 16:00 Uhr
+Relaxed Performance
+[Tickets](https://api.qultor.de/der-zauber-von-oz/der-zauber-von-oz-2026-12-13-1600/tickets)
+So 19:00 Uhr
+Letzte Vorstellung
+[Tickets](https://api.qultor.de/33-frauen/33-frauen-2026-12-13-1900/tickets)
+16.12.
+Mi 09:00 Uhr
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

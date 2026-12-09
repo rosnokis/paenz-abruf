@@ -4,74 +4,74 @@
  "stand": "2026-12-09",
  "tage": {
   "2026-12-09": {
-   "w": "Leichter Regen",
+   "w": "Regen",
    "i": "regen",
    "max": 8,
-   "min": 3,
-   "mm": 6.9
+   "min": 8,
+   "mm": 0.7
   },
   "2026-12-10": {
    "w": "Regen",
    "i": "regen",
    "max": 10,
-   "min": 6,
-   "mm": 9.7
+   "min": 7,
+   "mm": 8.3
   },
   "2026-12-11": {
-   "w": "Leichte Regenschauer",
+   "w": "Regenschauer",
    "i": "regen",
    "max": 7,
-   "min": 3,
-   "mm": 2.5
+   "min": 2,
+   "mm": 1.8
   },
   "2026-12-12": {
-   "w": "Regen",
+   "w": "Leichte Regenschauer",
    "i": "regen",
-   "max": 6,
-   "min": 1,
-   "mm": 3.6
+   "max": 5,
+   "min": 2,
+   "mm": 1.8
   },
   "2026-12-13": {
-   "w": "Regen",
+   "w": "Leichter Regen",
    "i": "regen",
-   "max": 7,
-   "min": 3,
-   "mm": 8.4
+   "max": 9,
+   "min": 2,
+   "mm": 4.3
   },
   "2026-12-14": {
-   "w": "Regen",
+   "w": "Starker Regen",
    "i": "regen",
-   "max": 8,
-   "min": 5,
-   "mm": 8.2
+   "max": 12,
+   "min": 7,
+   "mm": 19.5
   },
   "2026-12-15": {
-   "w": "Leichter Regen",
+   "w": "Regen",
    "i": "regen",
-   "max": 7,
-   "min": 4,
-   "mm": 1.9
+   "max": 12,
+   "min": 12,
+   "mm": 3.3
   },
   "2026-12-16": {
-   "w": "Leichter Regen",
-   "i": "regen",
-   "max": 10,
-   "min": 8,
-   "mm": 2.0
+   "w": "Bewölkt",
+   "i": "wolke",
+   "max": 12,
+   "min": 10,
+   "mm": 0.3
   },
   "2026-12-17": {
-   "w": "Leichter Regen",
+   "w": "Regen",
    "i": "regen",
-   "max": 8,
-   "min": 6,
-   "mm": 5.4
+   "max": 10,
+   "min": 7,
+   "mm": 3.7
   },
   "2026-12-18": {
-   "w": "Leichter Regen",
-   "i": "regen",
-   "max": 6,
-   "min": 2,
-   "mm": 1.0
+   "w": "Bewölkt",
+   "i": "wolke",
+   "max": 8,
+   "min": 3,
+   "mm": 0.2
   }
  }
 }

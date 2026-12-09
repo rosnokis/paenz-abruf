@@ -9,12 +9,12 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
-  "name": "Weihnachtliches Kinderkonzert",
+  "name": "Gorilla Club",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/weihnachtliches-kinderkonzert/2026-12-19",
-  "kinder": true,
+  "url": "https://www.kaenguru-online.de/kalender/musik/gorilla-club/2026-12-18",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
@@ -27,11 +27,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
-  "name": "Winterfestival 2026",
+  "name": "„Conni – Das Musical\"",
   "location": {
-   "name": "Köln"
+   "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/winterfestival-2026-1/2026-12-19",
+  "url": "https://www.kaenguru-online.de/kalender/musik/conni-das-musical-4/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },

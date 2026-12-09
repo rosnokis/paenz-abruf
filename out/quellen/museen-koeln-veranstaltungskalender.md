@@ -18,7 +18,6 @@ Fremdsprachige Angebote
 Lehrkräfte
 Menschen mit Behinderung
 Senior*innen
-Student*innen
 Die Photographische Sammlung/Stiftung Kultur
 Filmforum NRW
 Historisches Rathaus Köln
@@ -38,6 +37,7 @@ Exkursion
 Film
 Führung
 Gespräch
+Konzert
 Kurator*innenführung
 Kurs
 Lesung

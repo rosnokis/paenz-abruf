@@ -128,14 +128,13 @@ Wer in diesen Wochen durch Köln geht, entdeckt sie fast überall: Krippen im Ki
 [Weihnachtszauber verschicken: Nächstenliebe geht bei uns auch digital](https://www.kirche-koeln.de/weihnachtszauber-verschicken-naechstenliebe-geht-bei-uns-auch-digital/)
 Advent, Advent, ein Pixel brennt! Oh Tannenbaum, oh Tannenbaum – dich gibt’s jetzt auch in digital. Hier können Sie Ihren eigenen …
 [weiterlesen](https://www.kirche-koeln.de/weihnachtszauber-verschicken-naechstenliebe-geht-bei-uns-auch-digital/)
+[Sterben ist mehr als Medizin: Wie Würde am Lebensende gelingt](https://www.kirche-koeln.de/sterben-ist-mehr-als-medizin-wie-wuerde-am-lebensende-gelingt/)
+Der Umgang mit dem Tod war Thema beim Jahresempfang des Evangelischen Kirchenverbandes Köln und Region. Unter dem Motto „Würde und …
+[weiterlesen](https://www.kirche-koeln.de/sterben-ist-mehr-als-medizin-wie-wuerde-am-lebensende-gelingt/)
 [Das perfekte Fest? Warum Weihnachten nicht perfekt sein muss](https://www.kirche-koeln.de/das-perfekte-fest-warum-weihnachten-nicht-perfekt-sein-muss/)
 6. Dezember 2026
 Alle Jahre wieder nehmen wir es uns vor: Dieses Jahr wird Weihnachten perfekt. Die Tafel ist festlich gedeckt, das Essen …
 [weiterlesen](https://www.kirche-koeln.de/das-perfekte-fest-warum-weihnachten-nicht-perfekt-sein-muss/)
-[Kirche mit Herz: Danke an unsere Ehrenamtlichen!](https://www.kirche-koeln.de/kirche-mit-herz-danke-an-unsere-ehrenamtlichen/)
-5. Dezember 2026
-Sie schenken Zeit, wo andere jemanden zum Zuhören brauchen. Sie öffnen Türen, schaffen Begegnungen, spenden Trost und bringen Menschen zusammen. …
-[weiterlesen](https://www.kirche-koeln.de/kirche-mit-herz-danke-an-unsere-ehrenamtlichen/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

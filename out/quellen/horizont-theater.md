@@ -29,7 +29,7 @@ Uraufführung: ["Der Apfel"](https://www.horizont-theater.de/produktionen/derapf
 Gastspiel: ["Kidaš, Irena"](https://www.horizont-theater.de/produktionen/kidasirena.html) So, 20. Dezember um 20 Uhr
 Gastspiel: ["The Messiah"](https://www.horizont-theater.de/produktionen/messiah.html) Mo, 21. Dezember um 20 Uhr
 Gastspiel: ["Nordic AF"](https://www.horizont-theater.de/produktionen/nordicaf.html) So, 17. Januar um 18 Uhr
-PREMIERE: ["Die Räuber"](https://www.horizont-theater.de/produktionen/dieraeuber.html) Do, 21. Januar um 20 Uhr
+PREMIERE: ["Die Räuber"](https://www.horizont-theater.de/produktionen/dieraeuber.html) Mi, 20. Januar um 20 Uhr
 PREMIERE: ["The Messiah"](https://www.horizont-theater.de/produktionen/messiah.html) Sa 23. Januar um 10 Uhr
 Gastspiel: ["Aranyalkony"](https://www.horizont-theater.de/produktionen/aranyalkony.html) S0 24. Januar um 19:30 Uhr
 [Karten bestellen](https://www.horizont-theater.de/kartenbestellung/karten.html)

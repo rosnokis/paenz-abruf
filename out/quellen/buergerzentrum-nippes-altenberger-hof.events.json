@@ -70,5 +70,23 @@
   "eventStatus": "EventScheduled",
   "kinder": false,
   "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "Flora Sinfonie Orchester &#8211; Kinderkonzert: Der Nussknacker",
+  "startDate": "2026-12-13",
+  "endDate": "2026-12-13",
+  "location": {
+   "name": "Scheune"
+  },
+  "offers": [
+   {
+    "price": "10€",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker-277/?occurrence=2026-12-13",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.buergerzentrum-nippes.de"
  }
 ]

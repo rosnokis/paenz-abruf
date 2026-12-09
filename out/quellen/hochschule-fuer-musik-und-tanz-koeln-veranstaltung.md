@@ -138,6 +138,7 @@ Klarinettenabend
 20.12.2026
 Flötenmatinée
 [Domstädter](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/20-12-2026-domstaedter/)
+16:00
 [Neue-Musik-Abend 2/2](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-12-2026-neue-musik-abend-2/2/)
 21.12.2026
 Neue-Musik-Abend 2/2
@@ -194,6 +195,9 @@ Posaunenabend
 [Kammerkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-06-2025-orchesterkonzert-1/)
 Immanuelskirche
 Kammerkonzert
+[Kit Downes - Deep Dive Cologne](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-01-2027-kit-downes-deep-dive-cologne/)
+Stadtgarten
+Kit Downes - Deep Dive Cologne
 [Violoncellomatinée](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-01-2026-violoncelloabend-1-1-1/)
 17.01.2027
 Violoncellomatinée

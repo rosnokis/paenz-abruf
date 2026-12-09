@@ -48,10 +48,10 @@ Museum Ludwig
 Führung
 Max Ernst: Die Jungfrau züchtigt das Jesuskind vor drei Zeugen, 1926. Köln, Museum Ludwig, Inv.-Nr. ML 10056, Öl auf Leinwand, 196 x 130 cm. Foto: © VG Bild-Kunst, Bonn 2026. Das Bild wird Bestandteil der Führung sein.
 Gemeinsam tauchen wir ein in die faszinierende und oft überraschende Welt des Surrealismus.
-→ Anmelden
+Ausgebucht
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/surrealismus-traumhaft-verrueckt/)
 01.01. - 31.12.
-Unterwegs, Museum Ludwig, Wallraf
+Museum Ludwig, Wallraf, Unterwegs
 [einfach schöne Kunsterlebnisse verschenken](https://kunstfreunde.koeln/events/gutschein-fuer-kunstkind/)
 ★ Du kennst bereits unsere Kunst+Kind-Führungen? Möchtest diese aber Deinen Freund*innen oder Bekannten mit Babys schmackhaft machen?
 Dafür haben wir schön gestaltete Geschenkgutscheine im Angebot.
@@ -64,6 +64,44 @@ Alberto Giacometti, Le nez, (Die Nase), 1947, Bronze, Stahl, Draht und Hanf, 82 
 Beide Werke sind Bestandteil der Führung.
 Draht, Gips, Ton und jede Menge Fantasie! Wir entdecken, wie Picasso und Giacometti mit Materialien experimentierten und daraus außergewöhnliche Kunstwerke schufen.
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/material-matters-picasso-giacometti-experimentieren/)
+03.02.27
+[Kiki – Künstlerin, Muse, Ikone](https://kunstfreunde.koeln/events/kiki-kuenstlerin-muse-ikone/)
+★ [Kunst+Kind. Mit Baby ins Museum Ludwig](https://kunstfreunde.koeln/events/kiki-kuenstlerin-muse-ikone/)
+links: Man Ray, Kiki, 1926, Gelatinesilberpapier 23,2 x 17,9 cm, Ankauf Gruber 1977, Museum Ludwig, Köln, Repro: Historisches Archiv mit Rheinischem Bildarchiv / Rolf Zimmermann, © Man Ray 2015 Trust / VG Bild-Kunst, 2026.
+rechts: Man Ray, Kiki, Violon d’Ingres, 1924, Gelatinesilberpapier, Montage 38,6 x 30 cm, Museum Ludwig, Köln, Repro: Historisches Archiv der Stadt Köln mit Rheinischem Bildarchiv, © Man Ray 2015 Trust / VG Bild-Kunst, 2026.
+★ Was steckt wirklich hinter der Le Violon d’Ingres? Wer ist diese Frau, die Man Ray in seinen Arbeiten als Model dient. Lasst es uns bei dieser Kunst+Kind Führung entdecken!
+[→ Weitere Informationen](https://kunstfreunde.koeln/events/kiki-kuenstlerin-muse-ikone/)
+03.03.27
+[Möglichkeitsräume – andere Welten denken](https://kunstfreunde.koeln/events/moeglichkeitsraeume-andere-welten-denken/)
+★ [Kunst+Kind. Mit Baby ins Museum Ludwig](https://kunstfreunde.koeln/events/moeglichkeitsraeume-andere-welten-denken/)
+Installationsansicht Along the Color Line – Spuren einer transatlantischen Moderne, Museum Ludwig, Köln Foto: Historisches Archiv der Stadt Köln mit Rheinischem Bildarchiv, Karl Krüger
+Lasst uns gemeinsam utopische neue Welten erkunden.
+[→ Weitere Informationen](https://kunstfreunde.koeln/events/moeglichkeitsraeume-andere-welten-denken/)
+17.03.27
+Museum für Angewandte Kunst, Unterwegs
+[Pop Art und Postmoderne – Wege durchs Design](https://kunstfreunde.koeln/events/pop-art-und-postmoderne-wege-durchs-design/)
+★ [Kunst+Kind. Mit Baby ins Museum für Angewandte Kunst Köln](https://kunstfreunde.koeln/events/pop-art-und-postmoderne-wege-durchs-design/)
+Dauerausstellung Kunst + Design im Dialog c DetlefSchumacher.com lr
+★ Lasst Euch bei dieser Kunst+Kind Führung mitreißen von schrillen Farben und ungewöhnlichen Formen!
+[→ Weitere Informationen](https://kunstfreunde.koeln/events/pop-art-und-postmoderne-wege-durchs-design/)
+25.04.27
+So 10:30
+Museum Schnütgen, Unterwegs
+★ [Familientag. Drachenstark!](https://kunstfreunde.koeln/events/familientag-drachenstark/)
+★ [Monster, Mythen und magische Wesen](https://kunstfreunde.koeln/events/familientag-drachenstark/)
+Crossover, Führung, Workshop
+★ Eine Ausstellung nur über Drachen? Lasst sie uns gemeinsam besuchen und entdecken bei unserem Familientag!
+★ [→ Weitere Informationen](https://kunstfreunde.koeln/events/familientag-drachenstark/)
+05.05.27
+[Max Beckmann – Mit Ecken und Kanten](https://kunstfreunde.koeln/events/max-beckmann-mit-ecken-und-kanten/)
+★ [Kunst+Kind. Mit Baby ins Museum Ludwig](https://kunstfreunde.koeln/events/max-beckmann-mit-ecken-und-kanten/)
+Vielschichtig und voller Gegensätze, kommt mit zu einer Führung über Max Beckmann
+[→ Weitere Informationen](https://kunstfreunde.koeln/events/max-beckmann-mit-ecken-und-kanten/)
+02.06.27
+[Close-up: August Sander](https://kunstfreunde.koeln/events/close-up-august-sander/)
+★ [Kunst+Kind. Mit Baby ins Museum Ludwig](https://kunstfreunde.koeln/events/close-up-august-sander/)
+Wie porträtiert man die Gesellschaft? August Sander schuf über 600 sorgfältig sortierte Porträts in fast 50 Mappen bis zu seinem Tod, trotzdem blieb sein Panorama von Menschen unvollendet.
+[→ Weitere Informationen](https://kunstfreunde.koeln/events/close-up-august-sander/)
 [→ alle Veranstaltungen](https://kunstfreunde.koeln/alle-termine/)
 → Bildcredits
 ★ Die Reihenfolge der Bilder kann variieren: Foyer im Wallraf-Richartz-Museum, Köln, 2022, Foto: Alexandra Peter, Kunst+Kind im Museum Ludwig, Köln 2021, Foto: Katja Zakharova, Familientag im Wallraf, Köln 2022, Foto: Anika Lecomte

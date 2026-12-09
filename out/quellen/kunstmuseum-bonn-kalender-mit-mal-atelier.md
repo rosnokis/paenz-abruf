@@ -63,8 +63,6 @@ März 2027
 April 2027
 Mai 2027
 [Zurücksetzen](https://www.kunstmuseum-bonn.de/de/besuch/kalender/)
-[Mi. 09.12.2026, 17:30 Uhr AFTER WORK WEDNESDAY Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/after-work-wednesday-15/)
-[Mi. 09.12.2026, 17:30 Uhr TRAUER UND KUNST Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/trauer-und-kunst-45/)
 [Do. 10.12.2026, 15:00 Uhr PFLEGENDE!MALEN Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/pflegendemalen-47/)
 [Fr. 11.12.2026, 11:30 Uhr KUNST-ZEIT Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kunst-zeit-47/)
 [Fr. 11.12.2026, 16:15 Uhr Philosophie und Kunst Vorlesung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/philosophie-und-kunst-12/)

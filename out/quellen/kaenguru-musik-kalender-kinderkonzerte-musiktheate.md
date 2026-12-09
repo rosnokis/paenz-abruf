@@ -41,6 +41,10 @@ Gürzenich-Orchester Köln
 Adventskonzert mit gemeinsamem Weihnachtssingen und anschließender Baustellenbesichtigung
 15:00 Uhr
 Rochus-Musikschule
+[„Conni – Das Musical"](https://www.kaenguru-online.de/kalender/musik/conni-das-musical-4/2026-12-13)
+★ Die Mitmach-Musicalproduktion von Cocomico für alle ab 4 Jahren
+Brückenforum Bonn
+Bonn
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-14)
 14.12.2026
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-15)
@@ -60,10 +64,5 @@ Bergheim
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-18)
 18.12.2026
 [„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker-1/2026-12-18)
-[Winterfestival 2026](https://www.kaenguru-online.de/kalender/musik/winterfestival-2026-1/2026-12-19)
-★ Konzerte mit Kinder- und Jugendbands, Bigbands, Chören und Erwachsenenbands der Offenen Jazz Haus Schule
-19.12.2026
-★ [Weihnachtliches Kinderkonzert](https://www.kaenguru-online.de/kalender/musik/weihnachtliches-kinderkonzert/2026-12-19)
-★ Weihnachtliches Mitmachkonzert mit Blasorchester für die ganze Familie
-11:00 - 12:00 Uhr
-St. Karl Borromäus Sülz
+[Gorilla Club](https://www.kaenguru-online.de/kalender/musik/gorilla-club/2026-12-18)
+★ Familienkonzert mit der Kölner Kindermusikband Gorilla Club beim Advent am Geisselmarkt

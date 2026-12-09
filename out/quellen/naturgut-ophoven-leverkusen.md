@@ -50,7 +50,7 @@ Der Kurs ist leider ausgebucht.
 [iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20122)
 Mittwoch 13. Januar
 9:00 - 12:00
-★ Die Glücksbande – Nachhaltigkeit in Kita und Grundschule leicht gemacht (FoBi)
+★ Die Glücksbande – Nachhaltigkeit in Kita und Grundschule leicht gemacht (Kursnr. 1F)
 Freie Plätze
 [Fortbildungen](https://naturgut-ophoven.de/mec-category/fortbildungen/)
 ★ In turbulenten Zeiten fällt es Kindern nicht immer leicht, mit Zuversicht in die Zukunft zu blicken. Das neue Praxisbuch „Die GlücksBande“ zeigt, wie Glück und Nachhaltigkeit Hand in Hand gehen und erlebbar gemacht werden können.
@@ -60,7 +60,7 @@ Veranstaltungsort: online
 [Hier bekommen Sie einen Einblick in das Praxishandbuch](https://naturgut-ophoven.de/wp-content/uploads/2026/01/Die-Gluecksbande-Vorschau-Praxishandbuch.pdf)
 ★ Kosten: 43,90 € inkl. Handbuch, Mitmachbuch und Versandkosten
 [Hier zur Buchung](https://ophoven.recras.nl/onlineboeking?package=2085)
-★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Die+Gl%C3%BCcksbande+-+Nachhaltigkeit+in+Kita+und+Grundschule+leicht+gemacht+%28FoBi%29&dates=20270113T080000Z/20270113T110000Z&details=In+turbulenten+Zeiten+f%C3%A4llt+es+Kindern+nicht+immer+leicht%2C+mit+Zuversicht+in+die+Zukunft+zu+blicken.+Das+neue+Praxisbuch+%E2%80%9EDie+Gl%C3%BCcksBande%E2%80%9C+zeigt%2C+wie+Gl%C3%BCck+und+Nachhaltigkeit+Hand+in+Hand+gehen+und+erlebbar+gemacht+werden+k%C3%B6nnen.%0D%0A%0D%0AAuf+Grundlage+des+Handbuchs+vermitteln+wir+praxisnahe+Ideen+um+Kinder+im+Alter+von+vi …
+★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Die+Gl%C3%BCcksbande+-+Nachhaltigkeit+in+Kita+und+Grundschule+leicht+gemacht+%28Kursnr.+1F%29&dates=20270113T080000Z/20270113T110000Z&details=In+turbulenten+Zeiten+f%C3%A4llt+es+Kindern+nicht+immer+leicht%2C+mit+Zuversicht+in+die+Zukunft+zu+blicken.+Das+neue+Praxisbuch+%E2%80%9EDie+Gl%C3%BCcksBande%E2%80%9C+zeigt%2C+wie+Gl%C3%BCck+und+Nachhaltigkeit+Hand+in+Hand+gehen+und+erlebbar+gemacht+werden+k%C3%B6nnen.%0D%0A%0D%0AAuf+Grundlage+des+Handbuchs+vermitteln+wir+praxisnahe+Ideen+um+Kinder+im+Alter+ …
 [iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=19668)
 Sonntag 17. Januar
 11:00 - 14:00

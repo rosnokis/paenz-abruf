@@ -1,7 +1,7 @@
 # Käthe Kollwitz Museum Köln – Kalender (kaethe-kollwitz-museum-koeln-kalender)
 
 ## Quelle: https://www.kollwitz.de/kalender
-Heute geöffnet von 11–18 Uhr
+Heute geschlossen
 [Warenkorb 0](https://www.kollwitz.de/default.aspx?s=5746)
 [EN](https://www.kollwitz.de/kalender?s=4007)
 Programm

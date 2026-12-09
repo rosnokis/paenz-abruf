@@ -30,10 +30,13 @@ Hennef
 12.12.2026
 10:00 Uhr
 Horizont Theater
+★ [„Der gestiefelte Kater“](https://www.kaenguru-online.de/kalender/fuer-minis/der-gestiefelte-kater-1/2026-12-12)
+★ Humorvolles Märchentheater für Kinder und Eltern
+Tante Astrid e.V.
 ★ [„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel"](https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-1/2026-12-12)
 ★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
-14:00 Uhr
 16:00 Uhr
+14:00 Uhr
 Haus der Springmaus
 Bonn
 ★ [„Kleiner Drache, wünsch dir was"](https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-12)
@@ -74,5 +77,3 @@ Kollwitz Museum Köln
 ★ Kindernöte e.V.
 ★ [„Kasperle und der Weihnachtsroboter"](https://www.kaenguru-online.de/kalender/fuer-minis/kasperle-und-der-weihnachtsroboter-1/2026-12-15)
 ★ Ein lustiges und engelhaftes Puppenspiel mit Weihnachtsliedern zum Mitmachen und Mitlachen für Kinder ab 2 Jahren vom LUK-Puppentheater
-★ [Museumsflöhe](https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-16)
-16.12.2026

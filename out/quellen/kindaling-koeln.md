@@ -15,12 +15,13 @@ Freitag, 11. Dezember
 ★ [17:30 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
 Samstag, 12. Dezember
 [8:00 Kölner Gebraucht-Fahrradmarkt Köln Innenstadt](https://www.kindaling.de/flohmaerkte/koelner-gebraucht-fahrradmarkt/koeln-innenstadt)
+★ [11:00 DER GESTIEFELTE KATER KOMMT ZU TANTE ASTRID Köln Ehrenfeld](https://www.kindaling.de/kindertheater-shows/der-gestiefelte-kater-kommt-zu-tante-astrid/koeln-ehrenfeld)
 ★ [11:00 Der kleine Drache Kokosnuss feiert Weihnachten Köln Lindenthal](https://www.kindaling.de/kindertheater-shows/der-kleine-drache-kokosnuss-feiert-weihnachten-brunosaal/koeln-lindenthal)
-★ [13:00 Familien-Führung Playmobil Mettmann](https://www.kindaling.de/sonstige-veranstaltungen/familien-fuehrung-playmobil/mettmann)
 [13:00 Regelmäßige Naturerlebnisse Köln Sülz](https://www.kindaling.de/natur/regelmaessige-naturerlebnisse/koeln-suelz)
+★ [13:00 Familien-Führung Playmobil Mettmann](https://www.kindaling.de/sonstige-veranstaltungen/familien-fuehrung-playmobil/mettmann)
 [14:30 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-e9ce5941-3c95-4059-bbf0-cba60c91455e/koeln-innenstadt)
-★ [15:00 Lars - der kleine Eisbär Solingen](https://www.kindaling.de/kindertheater-shows/lars-der-kleine-eisbaer/solingen)
 ★ [15:00 Offene Kinderwerkstatt Brühl](https://www.kindaling.de/kreatives/offene-kinderwerkstatt/bruehl)
+★ [15:00 Lars - der kleine Eisbär Solingen](https://www.kindaling.de/kindertheater-shows/lars-der-kleine-eisbaer/solingen)
 Sonntag, 13. Dezember
 ★ [11:00 Weihnachts-Babykonzert Bonn](https://www.kindaling.de/kinderkonzerte/weihnachts-babykonzert/bonn)
 ★ [11:00 Der große Kinderflohmarkt in Köln Köln Ehrenfeld](https://www.kindaling.de/flohmaerkte/der-grosse-kinderflohmarkt-in-koeln/koeln-ehrenfeld)
@@ -29,8 +30,6 @@ Sonntag, 13. Dezember
 [14:30 Advent-Mittelalterkrimi: Das magische Schwert des Ritters Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/advent-mittelalterkrimi-das-magische-schwert-des-ritters/koeln-innenstadt)
 ★ [15:00 Kinder- und Jugendzirkus Klamauk - „Film ab, Klappe Klamauk" Köln Dellbrück](https://www.kindaling.de/kindertheater-shows/kinder-und-jugendzirkus-klamauk-film-ab-klappe-klamauk/koeln-dellbrueck)
 Montag, 14. Dezember
-Dienstag, 15. Dezember
-★ [16:00 Kasperle vermisst seinen Weihnachtsengel - LUK-Puppentheater Köln Kalk](https://www.kindaling.de/kindertheater-shows/kasperle-vermisst-seinen-weihnachtsengel-luk-puppentheater-buergerhaus-kalk/koeln-kalk)
 [Die Schlittschuhzeit ist da - die schönsten Eisbahnen auf einen Blick](https://www.kindaling.de/magazin/eislaufen-koeln-die-tollsten-eisbahnen-in-deiner-naehe)
 BELIEBTE KURSE & FERIENCAMPS
 [Jetzt buchen](https://www.kindaling.de/naturcamps/englisches-reitcamp-wiehl/wiehl)
