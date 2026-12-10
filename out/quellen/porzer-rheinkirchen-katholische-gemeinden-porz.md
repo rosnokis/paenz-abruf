@@ -16,6 +16,7 @@ St. Clemens in Porz-Langel.
 An diesen vier Kirchorten sind wir gemeinsam Kirche. Dazu gehören Gottesdienste, Sakramente, caritatives Engagement und Mitverantwortung aller Gemeindemitglieder in den Gruppen und Gremien. Die vielfältigen Aktivitäten werden in Zusammenarbeit von ehren- und hauptamtlichen Mitarbeiterinnen und Mitarbeitern koordiniert und getragen. An erster Stelle steht dabei für uns alle immer die Ausrichtung auf Christus, der in unserer Mitte lebendig ist.
 [Über uns](https://www.porzer-rheinkirchen.de/ueber-uns/)
 Filter:
+[Infos Auf einen Blick: Weihnachtsgottesdienste](https://www.porzer-rheinkirchen.de/auf-einen-blick-weihnachtsgottesdienste/)
 [Infos Ökumenischer Gottesdienst an Heiligabend](https://www.porzer-rheinkirchen.de/friede-auf-erden-den-menschen/)
 ★ [Infos Geschichten-Adventskalender für Kinder](https://www.porzer-rheinkirchen.de/geschichten-adventskalender-fuer-kinder/)
 [Events Musik an der Krippe](https://www.porzer-rheinkirchen.de/musik-an-der-krippe/)
@@ -23,7 +24,6 @@ Filter:
 [Pfarrbrief Himmel un Äd Winter 2026](https://www.porzer-rheinkirchen.de/himmel-un-aed-winter-2026/)
 [Events 50. Gospelnacht 18.12.](https://www.porzer-rheinkirchen.de/50-gospelnacht-18-12/)
 [Events Gospelkonzert 28.11. ausverkauft](https://www.porzer-rheinkirchen.de/gospelkonzert-28-11-ausverkauft/)
-[Events Thekengespräch: Fusion der Kirchengemeinde](https://www.porzer-rheinkirchen.de/thekengespraech-fusion-der-kirchengemeinde/)
 Feiern
 der Porzer Rheinkirchen
 Von der Taufe bis zur Beerdigung begleiten die Sakramente unser Leben. Entdecken Sie die vielfältigen Gottesdienstformen, die wir in den Porzer Rheinkirchen feiern.

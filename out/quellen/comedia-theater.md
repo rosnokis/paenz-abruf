@@ -35,31 +35,24 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-9.12.
-Mi 20:00 Uhr
+10.12.
+Do 20:00 Uhr
 [Titanic »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/titanic/)
 Eine Komödie über schöne Menschen, die große Gefühle spielen
 Halle
 15+
-[Tickets](https://api.qultor.de/titanic/titanic-2026-12-09-2000/tickets)
-10.12.
-Do 09:00 Uhr
+[Tickets](https://api.qultor.de/titanic/titanic-2026-11-26-1900/tickets)
+11.12.
+Fr 09:00 Uhr
 [Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
 ★ von Sergej Gößner, für alle ab 5 Jahren
 Comedia Theater (Roter Saal)
 [Tickets](https://comedia-koeln.de/schulvorstellungen/)
-Do 10:00 Uhr
+Fr 10:00 Uhr
 [33 Frauen »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/33-frauen/)
 Fem-Fame Night
 UA
 14+
-Do 11:00 Uhr
-[Hinweis](https://tickets.qultor.de/veranstaltungshinweis)
-Do 20:00 Uhr
-[Tickets](https://api.qultor.de/titanic/titanic-2026-11-26-1900/tickets)
-11.12.
-Fr 09:00 Uhr
-Fr 10:00 Uhr
 Entfällt
 Fr 11:00 Uhr
 Fr 17:00 Uhr
@@ -80,6 +73,7 @@ Late Night Koch- und Unterhaltugsshow mit Kübra Sekin und Gäst*innen
 [Hinweis](https://qultor.de/veranstaltungshinweis)
 13.12.
 So 14:00 Uhr
+[Tickets](https://api.qultor.de/der-zauber-von-oz/der-zauber-von-oz-2026-12-13-1400/tickets)
 So 15:00 Uhr
 [Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
 Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
@@ -92,5 +86,18 @@ Letzte Vorstellung
 [Tickets](https://api.qultor.de/33-frauen/33-frauen-2026-12-13-1900/tickets)
 16.12.
 Mi 09:00 Uhr
+Mi 11:00 Uhr
+Mi 16:00 Uhr
+Mi 20:00 Uhr
+[Best of Poetry Slam »](https://comedia-koeln.de/programm/unsere-gaeste/best-of-poetry-slam/)
+präsentiert von ReimGold
+[Tickets](https://api.qultor.de/best-of-poetry-slam/best-of-poetry-slam-2026-12-16-2000/tickets)
+17.12.
+Do 10:00 Uhr
+[Träum weiter! (UA) »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/traeum-weiter/)
+Eine Stückentwicklung mit künstlerischer Audiodeskription
+Comedia Theater (Grüner Saal)
+10+
+[Hinweis](https://tickets.qultor.de/veranstaltungshinweis)
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

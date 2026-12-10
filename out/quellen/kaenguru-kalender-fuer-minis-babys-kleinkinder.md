@@ -1,17 +1,12 @@
 # KÄNGURU – Kalender „Für Minis“ (Babys & Kleinkinder) (kaenguru-kalender-fuer-minis-babys-kleinkinder)
 
 ## Quelle: https://www.kaenguru-online.de/kalender/fuer-minis
-★ Für Minis – Veranstaltungen für Babys, Kleinkinder & (werdende) Eltern
+★ Für Minis – Veranstaltungen für Babys, Kleinkinder [&] (werdende) Eltern
 ©oksix/AdobeStock
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
+[nbsp]
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [Museumsflöhe](https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-09)
-★ Mit Kleinkindern ins Museum Morsbroich
-09.12.2026
-09:30 - 11:00 Uhr
-Museum Schloss Morsbroich
-Leverkusen
 ★ [„Kasperle und der Weihnachtsroboter"](https://www.kaenguru-online.de/kalender/fuer-minis/kasperle-und-der-weihnachtsroboter/2026-12-10)
 ★ Ein lustiges Puppentheaterstück für Kinder ab 2 Jahren zum Mitmachen, mit einem tanzenden Roboter und einem Kasperle der viel Hilfe braucht vom LUK-Puppentheater
 10.12.2026
@@ -77,3 +72,9 @@ Kollwitz Museum Köln
 ★ Kindernöte e.V.
 ★ [„Kasperle und der Weihnachtsroboter"](https://www.kaenguru-online.de/kalender/fuer-minis/kasperle-und-der-weihnachtsroboter-1/2026-12-15)
 ★ Ein lustiges und engelhaftes Puppenspiel mit Weihnachtsliedern zum Mitmachen und Mitlachen für Kinder ab 2 Jahren vom LUK-Puppentheater
+★ [Museumsflöhe](https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-16)
+★ Mit Kleinkindern ins Museum Morsbroich
+16.12.2026
+09:30 - 11:00 Uhr
+Museum Schloss Morsbroich
+Leverkusen

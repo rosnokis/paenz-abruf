@@ -1,5 +1,5 @@
 URL: https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/
-ABGERUFEN: 2026-12-09T18:33
+ABGERUFEN: 2026-12-10T19:01
 VON: tickets.yml
 
 [Urlaub & Freizeit in Deutschland Urlaub & Freizeit](https://www.mvp.de/)

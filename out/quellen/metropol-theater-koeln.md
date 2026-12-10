@@ -18,7 +18,7 @@ FR
 [Acting](https://www.eventim-light.com/de/a/682c7871bc0ecd66ed4eed6a) - Gastspiel
 12.12.
 [Das Schneemädchen](https://www.metropol-theater-koeln.de/spielplan/das-schneemädchen/)
-[Seit Jakob](https://www.zwoplusx.de/unsere-stuecke/) - Gastspiel
+[Seit Jakob](https://www.zwoplusx.de/unsere-stuecke/) - Gastspiel - fällt leider aus
 SO
 13.12.
 11:00

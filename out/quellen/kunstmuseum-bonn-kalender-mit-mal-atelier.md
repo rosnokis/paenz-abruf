@@ -63,7 +63,6 @@ März 2027
 April 2027
 Mai 2027
 [Zurücksetzen](https://www.kunstmuseum-bonn.de/de/besuch/kalender/)
-[Do. 10.12.2026, 15:00 Uhr PFLEGENDE!MALEN Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/pflegendemalen-47/)
 [Fr. 11.12.2026, 11:30 Uhr KUNST-ZEIT Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kunst-zeit-47/)
 [Fr. 11.12.2026, 16:15 Uhr Philosophie und Kunst Vorlesung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/philosophie-und-kunst-12/)
 [Sa. 12.12.2026, 14:30 Uhr CAFÉ FARBE Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/cafe-farbe-46/)
@@ -96,8 +95,8 @@ Mai 2027
 [Mi. 03.02.2027, 17:30 Uhr GEM·EINSAM Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/gem%c2%b7einsam-19/)
 [So. 07.02.2027, 11:00 Uhr Museumssonntag Freier Eintritt](https://www.kunstmuseum-bonn.de/de/besuch/kalender/museumssonntag-34/)
 [So. 07.02.2027, 13:00 Uhr GESPRÄCHSANGEBOT IM FOYER Freier Eintritt, Gespräch](https://www.kunstmuseum-bonn.de/de/besuch/kalender/eintrittsfreie-sonntage-mit-gespraechsangeboten-im-foyer-2/)
-[Mi. 10.02.2027, 17:30 Uhr AFTER WORK WEDNESDAY Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/after-work-wednesday-17/)
 [Mi. 10.02.2027, 17:30 Uhr TRAUER UND KUNST Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/trauer-und-kunst-47/)
+[Mi. 10.02.2027, 17:30 Uhr AFTER WORK WEDNESDAY Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/after-work-wednesday-17/)
 [Do. 11.02.2027, 15:00 Uhr PFLEGENDE!MALEN Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/pflegendemalen-49/)
 [Fr. 12.02.2027, 11:30 Uhr KUNST-ZEIT Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kunst-zeit-49/)
 [Sa. 13.02.2027, 14:30 Uhr CAFÉ FARBE Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/cafe-farbe-48/)

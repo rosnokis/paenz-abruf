@@ -54,47 +54,47 @@ Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Kartenausschnitt geändert.
-★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
-★ Kinderfreundliches Event
-★ Kinderoper, KÖLN
-★ Mittwoch, 9. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
-09.12.26 - 02.01.27
-(heute)
-ab
-26,50 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 ★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
 ★ Puppenspiele der Stadt Köln, KÖLN
 ★ Donnerstag, 10. Dezember 2026 bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech...
 10.12. bis 20.12.26
-(morgen)
+(heute)
+ab
 17,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
+[Drache Kokosnuss feiert Weihnachten - KÖLN-KLETTENBERG](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
+★ Kinderfreundliches Event
+Brunosaal, KÖLN-KLETTENBERG
+Donnerstag, 10. Dezember 2026 bis Sonntag, 13. Dezember 2026 - Brunosaal - KÖLN-KLETTENBERG - Drache Kokosnuss feiert Weihnachten - Drache Kokosnuss feiert...
+10.12. bis 13.12.26
+22,56 €
+[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-10&checkout=2026-12-14&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-11&checkout=2026-12-15&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
 Reisedaten:
-10.12. bis 14.12.26
+11.12. bis 15.12.26
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-10&checkout=2026-12-14&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-11&checkout=2026-12-15&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
 Anzeigen zu einer Pause.
 [Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
 Anzeigen finanzieren dieses Portal.
-[Drache Kokosnuss feiert Weihnachten - KÖLN-KLETTENBERG](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
-Brunosaal, KÖLN-KLETTENBERG
-Donnerstag, 10. Dezember 2026 bis Sonntag, 13. Dezember 2026 - Brunosaal - KÖLN-KLETTENBERG - Drache Kokosnuss feiert Weihnachten - Drache Kokosnuss feiert...
-10.12. bis 13.12.26
-22,56 €
-[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
+★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
+★ Kinderoper, KÖLN
+★ Mittwoch, 9. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
+10.12.26 - 02.01.27
+26,50 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 ★ [Das Schäfchen und der Stern - KiTA / Familienkonzert](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/das-schaefchen-und-der-stern-kita-familienkonzert-frechen/)
 ★ Konzert - Klassik, Kinderfreundliches Event
 Stadtsaal, Frechen
 ★ Freitag, 11. Dezember 2026 - Stadtsaal - Frechen - Das Schäfchen und der Stern - KiTA / Familienkonzert - Rubin Quartett und Schauspielerin Stephanie Jost
 11.12.2026
+(morgen)
 7,25 €
 ★ [zum Konzert](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/das-schaefchen-und-der-stern-kita-familienkonzert-frechen/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2570624)

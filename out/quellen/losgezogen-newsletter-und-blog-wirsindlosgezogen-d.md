@@ -1,9 +1,12 @@
 # Losgezogen. – Newsletter und Blog (wirsindlosgezogen.de) (losgezogen-newsletter-und-blog-wirsindlosgezogen-d)
 
 ## Quelle: https://www.wirsindlosgezogen.de/
+[Modellbahnen, Bilderrätsel und Handwerk: fünf Ideen fürs Wochenende](https://www.wirsindlosgezogen.de/modellbahnen-bilderraetsel-und-handwerk-fuenf-ideen-fuers-wochenende/)
+Modellbahnen in Monheim, Handwerk in Zons, Designrallye in Köln, Bilderrätsel in Leverkusen und Hofweihnacht in Kerpen. Drei Tipps gehen ohne Vorabbuchung am Samstagvormittag.
+Von Dima von Losgezogen
+10. Dez. 2026
 ★ [Zirkus-Tickets für die Familie zu gewinnen + 5 Ideen fürs Wochenende](https://www.wirsindlosgezogen.de/raetselweg-papierschoepfen-und-eine-druckwerkstatt/)
 ★ Zu gewinnen: eine Familienkarte für „Harmonia“. Dazu Wichtelrätsel in Grevenbroich, 3D-Druck in Köln, Schlossmarkt in Rösrath, Papierschöpfen in Bergisch Gladbach und Drucken am Neumarkt.
-Von Dima von Losgezogen
 3. Dez. 2026
 ★ [Der Winter-Guide: 32 Ideen für drinnen in Köln und Umland](https://www.wirsindlosgezogen.de/winter-guide-drinnen-mit-kindern-koeln/)
 Der Winter-Guide: 32 Ideen für drinnen in Köln und Umland, nach Gegend sortiert, mit Preisen und Schließtagen.
@@ -35,10 +38,52 @@ Ausgabe #9: Lasercutter in Porz, Roboter in Erkrath, eigene 3D-Modelle, Naturmat
 ★ [Zehn Ferientage, jeden Tag vier Ideen](https://www.wirsindlosgezogen.de/herbstferien-koeln-mit-kindern-2026/)
 Euer Herbstferienplan vom 19. bis 30. Oktober: jeden Tag ein Haupttipp und drei Alternativen, dazu mehrtägige Kunstkurse.
 17. Okt. 2026
-[Am Samstag fährt die Kölner Seilbahn bis Mitternacht](https://www.wirsindlosgezogen.de/am-samstag-faehrt-die-koelner-seilbahn-bis-mitternacht/)
-Ausgabe #8: Seilbahn bei Nacht, Kartoffelfest, Kraftwerk, Igel-Ranger, Dosentelefon.
-15. Okt. 2026
 [Alle anzeigen](https://www.wirsindlosgezogen.de/page/2/)
+
+## Quelle: https://www.wirsindlosgezogen.de/modellbahnen-bilderraetsel-und-handwerk-fuenf-ideen-fuers-wochenende/
+Modellbahnen, Bilderrätsel und Handwerk: fünf Ideen fürs Wochenende
+Modellbahnen in Monheim, Handwerk in Zons, Designrallye in Köln, Bilderrätsel in Leverkusen und Hofweihnacht in Kerpen. Drei Tipps gehen ohne Vorabbuchung am Samstagvormittag.
+★ Eine Spielanlage für Kinder, Handwerk im Museum und Bilderrätsel in einer alten Schmiede: Diese fünf Ideen könnt ihr am Wochenende in Köln und im Umland ausprobieren. Drei funktionieren auch mit einer Entscheidung am Samstagmorgen.
+SPONSOR · Bildhauerei Köln unterstützt diese Ausgabe. [Mehr dazu](https://www.bildhauerei-koeln.de/workshops?utm_source=losgezogen&utm_medium=newsletter&utm_campaign=sponsor-bildhauerei-16-zeile)
+Laut DWD werden es in Köln am Samstag etwa 3 bis 5 Grad, am Sonntag 5 bis 7 Grad. An beiden Tagen sind nasse Stunden möglich, am Sonntag fällt voraussichtlich mehr Regen. Schaut vor der Abfahrt noch einmal auf die Vorhersage.
+1. Sa oder So 10 bis 16 Uhr: Modellbahnen in Monheim fahren lassen.
+★ Im Keller des Mehrgenerationenhauses lässt der Modellbahn-Club seine Züge fahren. Ihr könnt euch die Anlage und die digitale Steuerung ansehen. Für Kinder steht eine eigene Spielanlage bereit. Danach lässt sich der Besuch mit einem Spaziergang durch Monheim verbinden.
+★ Drinnen · Mehrgenerationenhaus, Friedenauer Straße 17 II, Monheim am Rhein. Samstag und Sonntag 10 bis 16 Uhr. Eintritt für vier Personen kostenlos, ohne Anmeldung. Für Kinder von etwa drei bis zwölf Jahren passt die Spielanlage; jüngere Geschwister können mitkommen. Mit dem Bus fahrt ihr nach Monheim, für die letzte Strecke zur Friedenauer Straße prüft ihr eure Verbindung. Fürs Auto prüft ihr vorab eine Parkmöglichkeit nahe der Friedenauer Straße; der Veranstalter nennt keinen Parkplatz.
+[Fahrtage im Kalender der Stadt Monheim](https://www.monheim-entdecken.de/ls/aktuelles/kalender/?ref=wirsindlosgezogen.de)
+★ Weitergeben an Eltern, die auch noch etwas suchen: [An eine Elterngruppe schicken](https://wa.me/?text=Sa%2012.12.%20und%20So%2013.12.%2C%20jeweils%2010%20bis%2016%20Uhr%3A%20Modellbahn-Fahrtage%20im%20Mehrgenerationenhaus%2C%20Friedenauer%20Stra%C3%9Fe%2017%20II%2C%20Monheim.%20Kinder%20k%C3%B6nnen%20an%20einer%20Spielanlage%20selbst%20fahren.%20Etwa%203%20bis%2012%20Jahre%2C%20j%C3%BCngere%20Geschwister%20k%C3%B6nnen%20mit.%20Eintritt%20frei%2C%20ohne%20Anmeldung.%20Veranstalterinfos%3A%20https%3A%2F%2Fwww.monheim-entdecken.de%2Fls%2Faktuelles%2Fkalender%2F%0A%0ALosgezogen%20schickt%20donner …
+SPONSOR · in Zusammenarbeit mit Bildhauerei Köln
+Am Samstag zu zweit töpfern auf Gut Neuenhof
+★ Vier Stunden mit Ton: Ein Elternteil und ein Kind bauen bei Bildhauerei Köln gemeinsam ein Stück. Ton und Brennen sind im Preis enthalten.
+★ „Zeit zu zweit“: Töpfern für Elternteil und Kind
+Termine | Sa 12.12., 10 bis 14 Uhr
+★ Für wen | ein Elternteil oder eine Begleitperson mit einem Kind bis 15 Jahre
+Preis | 98 € pro Termin für beide, Ton und Brennen inklusive
+Ort | Gut Neuenhof, Bonnstraße 90 d, 50226 Frechen
+[Termine und Anmeldung](https://www.bildhauerei-koeln.de/workshops?utm_source=losgezogen&utm_medium=newsletter&utm_campaign=sponsor-bildhauerei-16)
+Anmeldung auch per Mail an [E-Mail] · Foto: Bildhauerei Köln
+2. Sa oder So ab 11 Uhr: Handwerk im KreisMuseum Zons.
+★ Im Museum in Zons arbeiten Kunsthandwerker:innen an ihren Ständen und erklären ihre Techniken. Für Kinder gibt es eine kostenlose Kunstaktion. Ihr könnt außerdem durch die Ausstellungen gehen und anschließend noch einen Rundgang durch die Zonser Altstadt machen.
+★ Drinnen · KreisMuseum Zons, Schloßstraße 1, Dormagen-Zons. Samstag und Sonntag 11 bis 18 Uhr, Einlass bis 17:30 Uhr. Familienkarte 7 Euro für zwei Erwachsene mit Kindern bis 15 Jahre, ohne Anmeldung. Für Kinder von etwa vier bis zwölf Jahren ist die Kunstaktion ein guter Einstieg; jüngere Geschwister können mit durch den Markt gehen. Ab Bahnhof Dormagen fahrt ihr mit dem Bus weiter nach Zons. Fürs Auto sucht ihr einen öffentlichen Parkplatz außerhalb der Altstadt und geht zum Museum.
+[Adventsmarkt, Eintritt und Zeiten beim Rhein-Kreis Neuss](https://www.rhein-kreis-neuss.de/de/freizeit-kultur/kreismuseum-zons/adventsmarkt?ref=wirsindlosgezogen.de)
+3. Sa oder So ab 10 Uhr: Mit der Designrallye durchs MAKK.
+An der Kasse bekommt ihr einen illustrierten Rallyebogen und Stifte. In der Designausstellung sucht ihr mit dem kostenlosen Hörspiel oder einem Buch die Antworten. Wer danach noch Zeit hat, kann sich weitere Stücke aus 100 Jahren Designgeschichte ansehen.
+★ Drinnen · Museum für Angewandte Kunst Köln, An der Rechtschule 7, Innenstadt. Samstag und Sonntag 10 bis 18 Uhr. Zwei Erwachsene mit zwei Kindern bis 18 Jahre zahlen für die Dauerausstellung 12 Euro. Ohne Anmeldung, Tickets an der Kasse. Die Rallye passt für Kinder von etwa sechs bis zwölf Jahren; jüngere Geschwister können mitgehen und einzelne Formen suchen. Vom Kölner Hauptbahnhof geht ihr zu Fuß. Mit dem Auto nutzt ihr ein Parkhaus in der Innenstadt.
+★ [Designrallye beim MAKK](https://makk.de/besuchen/weitere-angebote/fuer-kinder-und-familien/designrallye?ref=wirsindlosgezogen.de) · [Öffnung und Eintritt](https://makk.de/besuchen/besuch-vorbereiten/oeffnungszeiten-und-preise?ref=wirsindlosgezogen.de)
+4. Sa oder So ab 12 Uhr: Bilderrätsel im Sensenhammer.
+In der Fotoausstellung „Geflügelte Worte“ seht ihr Bilder zu Redewendungen. Die Titel stehen durcheinander auf Ratekarten, ihr ordnet sie den Fotos zu. Danach könnt ihr durch die alte Sensenfabrik gehen und sehen, wie hier Werkzeuge hergestellt wurden. Eine laufende Schmiedevorführung ist für dieses Wochenende nicht angekündigt.
+★ Drinnen · Industriemuseum Freudenthaler Sensenhammer, Freudenthal 68, Leverkusen-Schlebusch. Samstag und Sonntag 12 bis 17 Uhr. Die Fotoausstellung ist kostenlos; für das ganze Museum kostet die Familienkarte 10 Euro. Ohne Anmeldung. Die Bilderrätsel passen etwa ab sechs Jahren; jüngere Geschwister können mitgehen und Motive suchen. Vom Bahnhof Leverkusen-Mitte fahrt ihr mit Bus 208 bis Von-Diergardt-Straße und geht etwa zehn Minuten. Mit dem Auto findet ihr einen Parkplatz am Hammerweg, rund 100 Meter vor dem Museum.
+★ [Fotoausstellung beim Sensenhammer](https://www.sensenhammer.de/termine/2026-11-15-gefluegelte-worte---eine-ungewoehnliche-fotoausstellung-?ref=wirsindlosgezogen.de) · [Öffnung und Familienpreis](https://www.sensenhammer.de/?ref=wirsindlosgezogen.de)
+5. Sa ab 14 Uhr: Schattenspiele bei der Hofweihnacht.
+Auf Schloss Türnich stehen Stände mit Keramik, Glas, Holz und Textilien. Dazu kommen Schattenspiele in den Fenstern des Herrenhauses. Zwischen Hof, Kräutergarten und den Innenräumen könnt ihr eine Weile unterwegs sein. Nehmt für den Weg draußen warme Sachen mit.
+★ Drinnen und draußen · Schloss Türnich 1, Kerpen. Samstag 14 bis 21 Uhr, Sonntag 12 bis 20 Uhr. Zwei Erwachsene mit zwei Kindern unter 18 zahlen 18 Euro, ohne Anmeldung; Tickets nur an der Tageskasse. Für Kinder von etwa drei bis zwölf Jahren sind die Schattenspiele und Stände gut zu entdecken; jüngere Geschwister können mitkommen. Der Bus hält laut Schloss direkt am Eingang Lindenallee. Mit dem Auto parkt ihr im angrenzenden Gewerbegebiet; am Samstag und Sonntag fährt alle 15 Minuten ein Shuttle zum Markt.
+[Hofweihnacht, Kasse und Anreise bei Schloss Türnich](https://www.schloss-tuernich.de/weihnachtsmarkt/?ref=wirsindlosgezogen.de)
+★ Für andere Eltern
+★ Kennst du Eltern, die donnerstags auch gern fünf Ideen fürs Wochenende hätten? Wenn du Losgezogen weitergeben magst, antworte mit „Ja“ auf diese Mail. Ich schicke dir einen eigenen Link und einen kurzen Text für deine Elterngruppe oder einzelne Eltern. Nach einer Woche schreibe ich dir, wie viele sich über den Link angemeldet haben. Ich sehe nur die Zahl, keine Namen.
+Losgezogen
+★ P.S.: Kennst du Eltern, die noch eine Idee fürs Wochenende suchen? Schick ihnen Losgezogen weiter. Jeden Donnerstag kommen fünf Tipps für Köln und Umland, wo Kinder was anfassen, ausprobieren und lernen können.
+★ [Losgezogen per WhatsApp empfehlen](https://wa.me/?text=Losgezogen%20schickt%20jeden%20Donnerstag%20f%C3%BCnf%20Ideen%20f%C3%BCrs%20Wochenende%20mit%20Kindern%20in%20K%C3%B6ln%20und%20Umland.%20Hier%20kannst%20du%20kostenlos%20mitlesen%3A%20https%3A%2F%2Fwww.wirsindlosgezogen.de%2Fanmelden%2F%3Futm_source%3Dweiterleiten%26utm_campaign%3D2026-12-10&ref=wirsindlosgezogen.de)
+[Kostenlos anmelden](https://www.wirsindlosgezogen.de/anmelden/?utm_source=weiterleiten&utm_campaign=2026-12-10)
+Losgezogen bleibt kostenlos. Wenn dir die Tipps etwas bringen, kannst du freiwillig mithelfen, die laufenden Kosten zu tragen: [Freiwillig unterstützen, Betrag frei wählbar](https://www.wirsindlosgezogen.de/?utm_source=kaffeekasse&utm_campaign=2026-12-10)
 
 ## Quelle: https://www.wirsindlosgezogen.de/raetselweg-papierschoepfen-und-eine-druckwerkstatt/
 ★ Zirkus-Tickets für die Familie zu gewinnen + 5 Ideen fürs Wochenende
@@ -82,152 +127,3 @@ Losgezogen
 ★ [Losgezogen per WhatsApp empfehlen](https://wa.me/?text=Losgezogen%20schickt%20jeden%20Donnerstag%20f%C3%BCnf%20Ideen%20f%C3%BCrs%20Wochenende%20mit%20Kindern%20in%20K%C3%B6ln%20und%20Umland.%20Hier%20kannst%20du%20kostenlos%20mitlesen%3A%20https%3A%2F%2Fwww.wirsindlosgezogen.de%2Fanmelden%2F%3Futm_source%3Dweiterleiten%26utm_campaign%3D2026-12-03&ref=wirsindlosgezogen.de)
 [Kostenlos anmelden](https://www.wirsindlosgezogen.de/anmelden/?utm_source=weiterleiten&utm_campaign=2026-12-03)
 Losgezogen bleibt kostenlos. Wenn dir die Tipps etwas bringen, kannst du freiwillig mithelfen, die laufenden Kosten zu tragen: [Freiwillig unterstützen, Betrag frei wählbar](https://www.wirsindlosgezogen.de/?utm_source=kaffeekasse&utm_campaign=2026-12-03)
-
-## Quelle: https://www.wirsindlosgezogen.de/winter-guide-drinnen-mit-kindern-koeln/
-Der Winter-Guide: 32 Ideen für drinnen in Köln und Umland
-Der Winter-Guide: 32 Ideen für drinnen in Köln und Umland, nach Gegend sortiert, mit Preisen und Schließtagen.
-Jeden Donnerstag schicke ich euch fünf Ideen fürs Wochenende. Für die nassen und kalten Monate wollte ich einmal alles an einem Ort sammeln, damit ihr nicht jedes Wochenende neu suchen müsst.
-★ Hier sind 32 Orte drinnen in Köln und Umland: Museen, in denen Kinder keinen Eintritt zahlen, Kindertheater, Werkstätten und Spielräume. Sortiert ist nach Gegend, damit ihr schnell seht, was in eurer Nähe liegt. Zu jedem Ort stehen Öffnungszeiten, Preise und Schließtage über Weihnachten und Neujahr, soweit der Veranstalter sie nennt. Bei den meisten Orten steht auch, wie ihr mit Bahn oder Auto hinkommt. Vier Kästen sind als Sponsor gekennzeichnet. Den ganzen Guide findet ihr auch jederzeit auf [wirsindlosgezogen.de/drinnen-mit-kindern-koeln](https://www.wirsindlosgezogen.de/drinnen-mit-kindern …
-Nach Gegend
-Köln: Innenstadt und linksrheinisch (12)
-Köln rechtsrheinisch (4)
-Bergisch Gladbach, Leverkusen, Solingen und Remscheid (7)
-Westlich von Köln: Pulheim und Kerpen (3)
-Richtung Bonn und Eifel: Troisdorf und Euskirchen (4)
-Richtung Düsseldorf: Mettmann und Erkrath (2)
-Schnell nach Alter sortiert
-★ Mit Kleinkind: WuselWerk (ab 6 Monaten bis etwa 4 Jahre), SandGlück, die Kinderbibliothek in der Zentralbibliothek, das Sonntags-Atelier der Villa Zanders (ab 3)
-★ Ab 4 oder 5 Jahren: Kinderführungen im Bilderbuchmuseum (ab 4), das Märchen im Metropol Theater (ab 5), die Familienführung im Museum Ludwig am 27. Dezember (ab 5)
-★ Ab 6 Jahren: SPACE4KIDS, Kinderoper, Dom für Spürnasen (6 bis 13), COMEDIA, MutReiferei (6 bis 12, Sponsor)
-★ Ab 8 Jahren: Abtei Brauweiler, Familienführungen im Museum Ludwig am 13. Dezember und 10. Januar
-★ Kinder ohne Eintritt: Papiermühle, Gesenkschmiede, Tuchfabrik, Röntgen-Museum, Museum Ludwig, MAKK (Sammlungen), Abtei Brauweiler. Für alle kostenlos: SPACE4KIDS und das Kinderprogramm der Zentralbibliothek
-★ Ohne Anmeldung: WuselWerk (täglich), Familiensonntag im Schulmuseum Katterbach am 6. Dezember
-★ Den Guide gibt es auch auf unserer Website, dort könnt ihr direkt zu eurer Gegend springen: [Winter-Guide auf wirsindlosgezogen.de](https://www.wirsindlosgezogen.de/drinnen-mit-kindern-koeln/?utm_source=newsletter&utm_campaign=winterguide-2026-11-29)
-Köln: Innenstadt und linksrheinisch
-Deutsches Sport & Olympia Museum, Köln-Rheinauhafen
-★ Kinder probieren an Mitmachstationen Sportarten aus, vergleichen Rekorde und sehen Muhammad Alis Boxhandschuhe und Michael Schumachers Formel-1-Auto. Geöffnet ist Dienstag bis Sonntag von 10 bis 18 Uhr, am 26. Dezember von 12 bis 18 Uhr. Geschlossen ist am 24. und 25. Dezember, an Silvester und Neujahr. Mit dem Familienticket zahlen Erwachsene 9,50 Euro und Kinder 6,50 Euro, unter 6 Jahren ist der Eintritt frei. [Besuch planen](https://sportmuseum.de/besuch/besuch-planen?ref=wirsindlosgezogen.de).
-Anfahrt: KVB-Bus 133 bis Schokoladenmuseum oder Linien 1, 5, 7, 9 bis Heumarkt; zu Fuß ab Dom/Hbf rund 20 Minuten am Rhein entlang.
-Museum Ludwig, Köln-Innenstadt
-★ Das Kunstmuseum liegt gegenüber dem Hauptbahnhof. Kinder und Jugendliche bis 18 Jahre zahlen keinen Eintritt, Erwachsene 15,40 Euro. Die kostenlosen Familienführungen dauern 60 Minuten: am 13. Dezember 2026 um 15 Uhr (ab 8), am 27. Dezember um 11 Uhr (ab 5) und am 10. Januar 2027 um 11 Uhr (ab 8, Anmeldung bis 10. Januar). Geschlossen am 24., 25. und 31. Dezember sowie am 1. Januar. [Besuch planen](https://www.museum-ludwig.de/de/besuch/informationen/tickets-oeffnungszeiten?ref=wirsindlosgezogen.de).
-★ Anfahrt: Haltestelle Hauptbahnhof für Bahn, U-Bahn und S-Bahn; Parkhaus Dom, Tiefgarage Rheingarten und Parkhaus Groß St. Martin liegen in der Nähe.
-Sponsor
-Samstags mit Ton, Stein und Mosaik in Frechen
-Foto: Bildhauerei Köln
-Mit dem Gutscheincode LOSGEZOGEN bekommt ihr 10 % Rabatt.
-★ Bei Bildhauerei Köln könnt ihr freihand mit Ton arbeiten. Am Samstag, 5. Dezember 2026, gibt es von 15 bis 19 Uhr einen eigenen Schnitzkurs mit Holz, ab acht Jahren. Am Sonntag, 6. Dezember 2026, ist das Atelier von 16 bis 20 Uhr geöffnet. Am Samstag, 12. Dezember 2026, läuft Freihandtöpfern von 10 bis 14 Uhr; Buchbinden ist von 16 bis 20 Uhr und ab 12 Jahren. Die genaue Uhrzeit der übrigen Samstagstermine steht beim jeweiligen Workshop.
-In den Winterferien gibt es außerdem Atelierzeit mit Ton, Mosaik, Speckstein und Batik. Ende Dezember 2026 und vom 2. bis 7. Januar 2027 arbeitet ihr jeweils von 10 bis 14 Uhr. Das Atelier liegt am Gut Neuenhof, Bonnstraße 90 d in Frechen.
-[Samstagstermine ansehen](https://www.bildhauerei-koeln.de/workshops?ref=wirsindlosgezogen.de) · [Ferienprogramm und Anmeldung](https://www.bildhauerei-koeln.de/ferienprogramm?ref=wirsindlosgezogen.de)
-SPACE4KIDS im Rautenstrauch-Joest-Museum, Köln
-★ Fische für einen Fluss zeichnen, mit Bausteinen Welten bauen oder im Schattenspiel einen Wald entstehen lassen: Im SPACE4KIDS arbeiten Kinder ab sechs Jahren mit Material und Ideen rund um Natur. Der Raum ist samstags und sonntags von 11 bis 17 Uhr geöffnet, der Eintritt ist frei. Die Aufsicht bleibt bei der Begleitperson. Seit dem 20. September 2026 ist der Raum nach der Wiedereröffnung des Museums wieder offen. [SPACE4KIDS beim Museum](https://rautenstrauch-joest-museum.de/Space4Kids?ref=wirsindlosgezogen.de).
-Anfahrt: Mit Bus, U-Bahn oder Straßenbahn bis Neumarkt, dann 5 Minuten zu Fuß.
-★ Kinderoper Köln, Offenbachplatz
-★ „Der König verschenkt was“ ist eine Kinderoper für alle ab 6 Jahren, 70 Minuten ohne Pause. An Wochenenden und Feiertagen läuft sie am Samstag, 19. Dezember um 15 Uhr, am Samstag, 26., und Sonntag, 27. Dezember um 11:30 Uhr, am Freitag, 1. Januar um 15 Uhr und am Samstag, 2. Januar um 11:30 Uhr. Karten kosten laut Theaterkasse 22 Euro für Erwachsene und 8 Euro für Kinder. [Termine ansehen](https://www.oper.koeln/produktion/der-koenig-verschenkt-was?ref=wirsindlosgezogen.de).
-Anfahrt: Stadtbahn bis Appellhofplatz oder Neumarkt (rund 5 Minuten zu Fuß) oder Bus 171 bis Offenbachplatz.
-MAKK, Köln-Innenstadt
-★ Das Museum für Angewandte Kunst zeigt Kunst, Design und Schmuck. Kinder und Jugendliche bis 18 Jahre haben in den Sammlungen freien Eintritt, Erwachsene zahlen 6 Euro. Am 6. Dezember 2026 um 11 Uhr läuft die „Rallye durch das Design“, am 31. Januar 2027 um 11 Uhr die „Rallye durch 100 Jahre Design“. Geöffnet ist Dienstag bis Sonntag von 10 bis 18 Uhr, geschlossen am 24., 25. und 31. Dezember sowie am 1. Januar. In Sonderausstellungen gilt der freie Eintritt bis 18 Jahre nur mit Wohnsitz in Köln. [Besuch planen](https://makk.de/besuchen/besuch-vorbereiten/oeffnungszeiten-und-preise?ref=wirsindl …
-Anfahrt: Haltestelle Dom/Hauptbahnhof.
-★ Dom für Spürnasen: Kinderführung im Kölner Dom
-★ Die öffentliche Kinderführung im Kölner Dom richtet sich an Kinder von 6 bis 13 Jahren und dauert 60 Minuten. Sie findet sonntags um 14:30 Uhr statt. Bis 31. Dezember 2026 kostet sie 6 Euro für Kinder und 8 Euro für Erwachsene (höchstens zwei), ab 1. Januar 2027 8 und 16 Euro. Bis Ende 2026 braucht dazu jede Person ein Besichtigungs-Ticket. [Führung buchen](https://www.domfuehrungen-koeln.de/fuehrung-durch-den-innenraum/fuer-kinder?ref=wirsindlosgezogen.de).
-Anfahrt: Haltestelle Dom/Hbf.
-MutReiferei in Leverkusen: 25 % auf den Eintritt mit dem Code LOSGEZOGEN
-Foto: NaturGut Ophoven
-Mit dem Gutscheincode LOSGEZOGEN bekommt ihr im Dezember und Januar 25 % Rabatt auf den Eintritt in die MutReiferei. Die Gastronomie ist davon ausgenommen.
-★ Die MutReiferei ist das Kindermuseum im NaturGut Ophoven, gedacht für Kinder von 6 bis 12 Jahren. Erwachsene kommen nur mit Kind hinein. Geöffnet ist samstags und sonntags von 11 bis 18 Uhr, vom 24. Dezember 2026 bis 4. Januar 2027 ist Weihnachtspause. Kinder zahlen 6 Euro, Erwachsene 7 Euro, unter 4 Jahren ist der Eintritt frei.
-Die MutReiferei liegt in der Stauffenbergstraße 17 in Leverkusen-Opladen, zu Fuß vom Bahnhof Opladen.
-[Zur MutReiferei](https://naturgut-ophoven.de/naturgut-entdecken/mutreiferei/?utm_source=losgezogen&utm_medium=newsletter&utm_campaign=sponsor-mutreiferei-winterguide)
-Zentralbibliothek im Interim, Köln-Innenstadt
-★ Die Zentralbibliothek ist bis Mitte 2028 wegen Sanierung im Interim an der Hohe Straße. Im ersten Obergeschoss liegt die Kinderbibliothek mit Tonie-Figuren zum Ausleihen und einer Nintendo Switch zum Ausprobieren. An den Sonntagen im Dezember läuft ein Kinderprogramm, Eintritt frei: Clown Marco am 6., „Lotta kann fast alles“ am 13., „Fang den Bösen!“ am 20. Dezember. Sonntags ist von 13 bis 18 Uhr geöffnet, an Feiertagen geschlossen. [Besuch planen](https://www.stadt-koeln.de/leben-in-koeln/stadtbibliothek/interim-der-zentralbibliothek?ref=wirsindlosgezogen.de).
-Adresse: Hohe Straße 68-82, Ecke Schildergasse.
-Kollwitz Museum Köln: offene Druckwerkstatt
-Am Samstag, 5. Dezember 2026, von 14 bis 17 Uhr könnt ihr in der Werkstatt Drucktechniken ausprobieren. Der Termin „Druck mich mal!“ richtet sich an alle Altersgruppen und kostet 2 Euro Materialkosten. Das Museum ist dienstags bis sonntags von 11 bis 18 Uhr geöffnet. Am 24., 25., 26. und 31. Dezember 2026 bleibt es geschlossen. [Druckwerkstatt im Kollwitz Museum](https://www.kollwitz.de/kalender/termin?vt_id=215&ref=wirsindlosgezogen.de).
-Anfahrt: Haltestelle Neumarkt, U-Bahn-Linien 1, 3, 4, 7, 9, 16 und 18.
-COMEDIA Theater, Köln-Südstadt
-★ Im Dezember 2026 steht „Was für ein Chaos“ auf dem Spielplan, eine Geschichte über all das, was Kindern im Kopf und im Alltag durcheinandergerät. Die Vorstellung am Samstag, 5. Dezember 2026, beginnt um 14 Uhr und ist ab sechs Jahren angekündigt. Ticketpreis und freie Plätze zeigt die Buchung beim Theater. [Stück und Termine der COMEDIA](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/was-fuer-ein-chaos/?ref=wirsindlosgezogen.de).
-Metropol Theater: Die Schöne und das Biest, Köln
-★ Das Märchen über Anabelle und das verwandelte Biest wird für Kinder ab fünf Jahren empfohlen. Laut Spielplan läuft es am Dienstag, 15. Dezember, um 11 Uhr, am Sonntag, 20. Dezember, um 14 Uhr und vom 27. bis 30. Dezember 2026 jeweils um 14 Uhr. Kinderkarten kosten 10 Euro, Erwachsenenkarten 15 Euro, für zwei Erwachsene mit zwei Kindern sind das 50 Euro. Prüft die Plätze beim verlinkten Vorverkauf. [Stück und Tickets beim Metropol Theater](https://www.metropol-theater-koeln.de/spielplan/die-sch%C3%B6ne-und-das-biest/?ref=wirsindlosgezogen.de).
-„Harmonia“: Weihnachtszirkus in der Kirche St. Michael
-Foto: JMSchlorke / Cirque Bouffon
-★ Cirque Bouffon zeigt vom 2. Dezember 2026 bis 3. Januar 2027 seine Weihnachtsshow „Harmonia“ in der Kirche St. Michael am Brüsseler Platz in Köln. Es gibt Akrobatik, Clowns und Musik, laut Veranstalter für die ganze Familie. Samstags beginnen die Vorstellungen um 15:30 und 19:30 Uhr, sonntags und an Feiertagen um 14:30 und 17:30 Uhr.
-Karten gibt es bei Kölnticket oder ohne Vorverkaufsgebühr an der Kasse in St. Michael, ab zwei Stunden vor jeder Vorstellung. Am 24. Dezember ist der Eintritt laut Veranstalter kostenlos, die Plätze bucht ihr dann über „Kirche für Köln“.
-[Zu „Harmonia“ und den Karten](https://www.cirque-bouffon.com/xmas_2026/?utm_source=losgezogen&utm_medium=newsletter&utm_campaign=sponsor-cirque-bouffon-winterguide)
-Sponsor · Cirque Bouffon stiftet die Karte
-★ Verlosung: eine Familienkarte für „Harmonia“
-★ Mit der Ausgabe am Donnerstag, 3. Dezember 2026, startet unsere Verlosung. Zu gewinnen ist eine Familienkarte für zwei Erwachsene und zwei Kinder für „Harmonia“, die Weihnachtsshow von Cirque Bouffon.
-Die Vorstellung: Samstag, 12. Dezember 2026, 15:30 Uhr, Kirche St. Michael am Brüsseler Platz in Köln.
-★ Mitmachen könnt ihr von Donnerstag, 3. Dezember, bis Sonntag, 6. Dezember 2026, 23:59 Uhr. Wie es geht und alle Bedingungen stehen in der Ausgabe am Donnerstag.
-Spielewerkstatt Köln, Nippes
-★ Ein Kursort mit festen Terminen, ohne offene Zeiten. Am Sonntag, 13. Dezember 2026, beginnt um 11 Uhr das FamilienAtelier „Geschenke (ver)packen“ für Kinder ab fünf Jahren und Erwachsene. Es kostet 45 Euro, eine Anmeldung ist möglich. [Besuch planen](https://spielewerkstatt.de/angebote/workshops?ref=wirsindlosgezogen.de).
-★ Anfahrt: Bus 140 bis Köln Niehler Straße, U16 bis Riehl Kinderkrankenhaus oder U12, U13, U15 bis Amsterdamer Straße/Gürtel; im Clouth Quartier gibt es wenig öffentliche Parkplätze.
-Römergrab Weiden, Köln
-★ Eine Treppe führt hinunter in eine römische Grabkammer, die ihr nur in Begleitung des Servicepersonals besichtigt. Geöffnet ist donnerstags und samstags von 10 bis 13 Uhr, sonntags von 14 bis 17 Uhr. Erwachsene zahlen 5 Euro, Kinder ab fünf Jahren ermäßigt 3,50 Euro. An Feiertagen ist geschlossen, also auch am 25. und 26. Dezember 2026 und am 1. Januar 2027. Die historische Treppe ist nicht barrierefrei. [Besucherinfos des Römergrabs](https://www.roemergrab.de/besucherinfo?ref=wirsindlosgezogen.de).
-Anfahrt: Mit der Linie 1 ab Neumarkt Richtung Weiden West bis Haltestelle Weiden Römergrab. Die Parkmöglichkeiten sind begrenzt, der Park+Ride-Parkplatz Weiden West liegt etwa 800 Meter entfernt.
-Köln rechtsrheinisch
-Lichtspiele Kalk, Köln
-★ Das Stadtteilkino führt ein eigenes Kinder- und Jugendprogramm, darunter kurze Filmreihen. Welcher Film zu eurem Kind passt, steht im aktuellen Spielplan mit Altersfreigabe. Kinder und Jugendliche bis 18 Jahre zahlen für dieses Programm 4,50 Euro, erwachsene Begleitpersonen 6,50 Euro. [Kinderprogramm und Preise der Lichtspiele Kalk](https://www.lichtspiele-kalk.de/preise/?ref=wirsindlosgezogen.de).
-Anfahrt: S-Bahn-Haltestelle Trimbornstraße (S12, S13, S19, RB 25) oder U-Bahn-Haltestelle Kalk Post oder Kalk Kapelle (Linien 1 und 9). Parken könnt ihr im Parkhaus der Köln Arcaden.
-Straßenbahn-Museum Thielenbruch, Köln-Dellbrück
-★ Im Museum stehen historische Kölner Straßenbahnen, es gibt bedienbare Führerstände und eine Modelleisenbahn. Im Dezember ist am Sonntag, 13. Dezember 2026, von 11 bis 17 Uhr geöffnet. Von 11:30 bis 15:30 Uhr gibt es stündlich kostenlose Führungen. Kinder von 6 bis 14 Jahren zahlen 1,50 Euro, Erwachsene 2 Euro. Im Januar und Februar ist zu. [Besuch planen](https://hsk.koeln/events/oeffnungstage-im-museum?ref=wirsindlosgezogen.de).
-Anfahrt: KVB-Linie 3 oder 13 bis Haltestelle Thielenbruch, Eingang Gemarkenstraße 173.
-Gut Leidenhausen, Köln-Porz-Eil
-Im Heideportal läuft die Ausstellung „Natur ist anders“, täglich von 11 bis 17 Uhr, samstags fällt sie gelegentlich wegen Veranstaltungen aus. Das Haus des Waldes zeigt sonntags von 11 bis 16 Uhr eine Ausstellung zum Schutz des Waldes, der Eintritt ist frei. Das Wildgehege ist ganzjährig offen. [Besuch planen](https://www.gut-leidenhausen.de/oeffnungszeiten/heideportal/?ref=wirsindlosgezogen.de).
-Anfahrt: Linie 9 bis Königsforst, dann Bus 423 bis Gut Leidenhausen. Auf dem Gut gibt es keine Parkplätze, geparkt wird am Hirschgraben.
-WuselWerk, Köln-Zündorf
-★ Ein Spielraum auf zwei Etagen für Kinder ab sechs Monaten bis ungefähr vier Jahre, mit einem Krabbelbereich auf weichen Matten für die Kleinsten. Ihr könnt täglich von 9:30 bis 18 Uhr ohne Reservierung kommen. Der Spielraum kostet 7,90 Euro pro Person, Babys unter sechs Monaten sind frei. Zu den Feiertagen kann es Abweichungen geben, die aktuellen Zeiten stehen auf dem Instagram-Kanal des WuselWerks. Der Spielraum liegt oben und ist nur über eine Treppe erreichbar. [Fragen und Antworten des WuselWerks](https://wuselwerk-koeln.de/faq/?ref=wirsindlosgezogen.de).
-★ Anfahrt: Mit der Linie 7 bis Endhaltestelle Zündorf, dann etwa 5 Minuten zu Fuß. Vor dem Haus gibt es Parkplätze und Stellplätze für Kinderwagen.
-Bergisch Gladbach, Leverkusen, Solingen und Remscheid
-Papiermühle Alte Dombach, Bergisch Gladbach
-★ Hier sehen Kinder, wie aus Fasern Papier wird. Zum Museum gehören Vorführungen und Angebote zum Papierschöpfen. Prüft für die Mitmachaktion den aktuellen Veranstaltungskalender. Das Museum ist dienstags bis sonntags geöffnet. Erwachsene zahlen 6 Euro, unter 18 Jahren ist der Museumseintritt frei. Vom 23. Dezember 2026 bis 1. Januar 2027 bleibt das LVR-Industriemuseum geschlossen. [Besuch und Programm bei der Papiermühle](https://www.lvr.de/industriemuseum/de/die_museen/bergisch_gladbach/besucherinfos_4/Ihr_Besuch_10.html?ref=wirsindlosgezogen.de).
-Anfahrt: Mit Bus und Bahn bis Haltestelle Dombach. Am Museum gibt es einen offiziellen Parkplatz.
-Sonntags-Atelier in der Villa Zanders, Bergisch Gladbach
-★ Erst Kunst anschauen, dann selbst mit Material arbeiten. Das Sonntags-Atelier für Kinder ab drei Jahren läuft am 6. Dezember 2026 und am 3. Januar 2027 jeweils von 11:30 bis 13:30 Uhr. Die Anmeldung ist erforderlich und verbindlich; Erwachsene zahlen 10 Euro, Kinder 5 Euro inklusive Material, bezahlt wird bar. [Sonntags-Atelier der Villa Zanders](https://villa-zanders.de/bildung-und-vermittlung/vermittlungsformate/sonntags-atelier/?ref=wirsindlosgezogen.de).
-Anfahrt: Mit der S11 ab Köln Hauptbahnhof bis Bergisch Gladbach (20 Minuten), dann etwa 10 Minuten zu Fuß durch die Fußgängerzone. Parken könnt ihr auf dem Parkplatz Schnabelsmühle.
-Schulmuseum Katterbach, Bergisch Gladbach
-★ Einmal Unterricht wie früher: Beim Familiensonntag gibt es um 14:30 Uhr eine historische Schulstunde. Der nächste angekündigte Termin ist der 6. Dezember 2026 von 14 bis 17 Uhr. Der Eintritt ist dann frei, eine Voranmeldung ist laut Museum nicht nötig. [Aktueller Familiensonntag im Schulmuseum](https://www.das-schulmuseum.de/?ref=wirsindlosgezogen.de).
-Freudenthaler Sensenhammer, Leverkusen
-★ Das Industriemuseum ist am Wochenende von 12 bis 17 Uhr geöffnet. Der Eintritt kostet Erwachsene 5 Euro, Kinder von 6 bis 16 Jahren 3 Euro, die Familienkarte 10 Euro. Am 5. und 6. Dezember 2026 gibt es einen Weihnachtsbasar mit kostenlosen Bastelaktionen für Kinder, Erwachsene zahlen dort 2 Euro. Die Mitmach-Ausstellung „Geflügelte Worte“ läuft bis 17. Januar 2027. [Besuch planen](https://www.sensenhammer.de/?ref=wirsindlosgezogen.de).
-Adresse: Freudenthal 68, 51375 Leverkusen.
-Gesenkschmiede Hendrichs, Solingen
-★ In der ehemaligen Scherenfabrik geht es um Maschinen, Metall und die Menschen am Werk. Ein guter Ort für Kinder, die wissen wollen, wie Alltagsdinge entstehen. Geöffnet ist dienstags bis sonntags, am Wochenende von 11 bis 18 Uhr. Erwachsene zahlen 7 Euro, unter 18 Jahren ist der Eintritt frei. Vom 23. Dezember 2026 bis 1. Januar 2027 ist Betriebspause. [Besuch der Gesenkschmiede planen](https://www.lvr.de/industriemuseum/de/die_museen/solingen/besucherinfos_6/Ihr_Besuch_9.html?ref=wirsindlosgezogen.de).
-Anfahrt: Mit Bus und Bahn bis Haltestelle Industriemuseum. Der Parkplatz ist kostenfrei, die Zufahrt führt über die Straße Bäckershof.
-Flippermuseum Solingen
-★ Hier darf gespielt werden: Die Spielkarte für die Automaten kostet 14 Euro. Wer nur schauen möchte, zahlt als erwachsene Person 4 Euro, als Kind bis 14 Jahre 2 Euro. Das Museum öffnet regulär freitags von 15 bis 20 Uhr und nimmt nur Bargeld. Ob am 25. Dezember und am 1. Januar geöffnet ist, steht nicht auf der Seite. [Öffnungszeiten und Eintritt im Flippermuseum](https://flippermuseum-solingen.de/oeffnungszeiten-eintrittspreise/?ref=wirsindlosgezogen.de).
-Anfahrt: Parkmöglichkeiten gibt es nach Angabe des Museums in der Nähe, zum Beispiel im Parkhaus Bachtorcenter. Ein großer Parkplatz liegt höchstens 3 Minuten zu Fuß entfernt.
-Deutsches Röntgen-Museum, Remscheid-Lennep
-★ Was macht unsichtbare Strahlung sichtbar? Das Museum zeigt die Geschichte der Röntgentechnik. Für Kinder gibt es eigene Angebote, deren Termine ihr vor dem Besuch im Programm prüfen solltet. Erwachsene zahlen 5 Euro, Kinder und Jugendliche bis 18 Jahre kommen kostenlos hinein. Geschlossen ist am 24., 25., 26. und 31. Dezember 2026 sowie am 1. Januar 2027. [Besucherinfos des Röntgen-Museums](https://roentgenmuseum.de/info-service/?ref=wirsindlosgezogen.de).
-Anfahrt: Mit der Buslinie 655 ab Bahnhof Lennep. Die museumseigenen Parkplätze an der Hardtstraße sind laut Museum derzeit wegen Bauarbeiten nicht zugänglich.
-Westlich von Köln: Pulheim und Kerpen
-Abtei Brauweiler, Pulheim
-★ Die Dauerausstellung erzählt 1000 Jahre an einem Ort, mit Tastmodellen, Hörstationen, Comics und einer Duftstation, für Besucher ab 8 Jahren. Geöffnet ist Dienstag bis Sonntag von 11 bis 17 Uhr. Erwachsene zahlen 5 Euro, Kinder unter 18 Jahren nichts. Am ersten Sonntag im Monat ist der Eintritt frei, also am 6. Dezember und am 3. Januar. Zu ist am 24., 25. und 31. Dezember und an Neujahr. [Besuch planen](https://www.lvr.de/abtei-brauweiler/besuch/oeffnungszeiten-preise-und-anfahrt/?ref=wirsindlosgezogen.de).
-Anfahrt: Bushaltestelle „Abtei Brauweiler“ (Linien 961, 980, 949), dann 100 bis 200 Meter zu Fuß; der LVR-Parkplatz an der Von-Werth-Straße 11 ist kostenlos.
-Theater im Walzwerk, Pulheim
-★ Am Mittwoch, 23. Dezember 2026, 11 Uhr, spielt das Theater „Tobis kleines Weihnachtswunder“, die Tickets sind im Verkauf. Am Sonntag, 17. Januar 2027, 11 Uhr, folgt „Ein Koffer voll Dornröschen“, auch dafür gibt es noch Tickets. [Familienprogramm des Walzwerks](https://theaterimwalzwerk.de/familienprogramm/?ref=wirsindlosgezogen.de).
-SandGlück, Kerpen
-★ Hier spielen Kinder mit Sand und Stroh in Innenräumen. Besuche laufen über feste Termine mit zwei Stunden Spielzeit, die ihr per WhatsApp, Telefon, Facebook, Instagram oder Mail anfragt. Die Seite nennt 13 Euro für eine erwachsene Person mit einem Kind und 4 Euro für jede weitere Person. Diese Preisliste trägt den Stand Januar 2024. Welche Zeiten frei sind, steht nicht auf der Seite. [Zeiten und Buchung bei SandGlück](https://sandglueck-kerpen.de/?ref=wirsindlosgezogen.de).
-Anfahrt: Die Bushaltestelle erreicht ihr von der Hahnenstraße und von der Kölner Straße aus in etwa 5 Minuten zu Fuß. Die Parkmöglichkeiten sind begrenzt.
-Richtung Bonn und Eifel: Troisdorf und Euskirchen
-★ Bilderbuchmuseum Burg Wissem, Troisdorf
-★ Ein Haus voller Bildergeschichten. Die Kinderführungen richten sich an Vier- bis Vierzehnjährige; für Workshops gelten eigene Termine und Kosten. Die Stadt nennt für die Kombikarte mit dem Museum für Stadt- und Industriegeschichte 5 Euro für Erwachsene, 2 Euro für Kinder von 3 bis 14 Jahren und 12 Euro für Familien. Vom 30. November bis einschließlich 3. Dezember 2026 ist das Erdgeschoss geschlossen. Die Ausstellung im ersten Obergeschoss bleibt zugänglich. Zwei Erwachsene mit zwei Kindern zahlen einzeln 14 Euro, mit der Familienkarte 12 Euro. Am 24., 25., 26. und 31. Dezember 2026 sowie am 1. …
-Anfahrt: Bis Bahnhof Troisdorf, dann mit dem Bus 501, 503 oder 508 Richtung Siegburg bis Ursulaplatz (2 Haltestellen). Zu Fuß vom Bahnhof sind es etwa 15 Minuten.
-Fischereimuseum Bergheim an der Sieg, Troisdorf
-★ Wie lebten die Menschen an der Sieg vom Fluss? Das kleine Museum verbindet Fischerei, Handwerk und Natur. Von November bis März ist es samstags von 14 bis 17 Uhr und sonntags von 12 bis 17 Uhr geöffnet. Erwachsene ab 16 Jahren zahlen 2,50 Euro, Kinder von 6 bis 15 Jahren 1,50 Euro, die Familienkarte für bis zu zwei Erwachsene und drei Kinder kostet 7 Euro. Vom 21. Dezember 2026 bis 9. Januar 2027 ist das Museum geschlossen. [Eintritt und Zeiten des Fischereimuseums](https://fischereimuseum-bergheim.de/tickets/?ref=wirsindlosgezogen.de).
-Anfahrt: Mit der Linie 164 oder 501 ab Troisdorf Richtung Wahn S-Bahn bis Bergheim Kirche. Es gibt einen Wanderparkplatz Siegaue.
-Tuchfabrik Müller, Euskirchen-Kuchenheim
-★ Die alten Textilmaschinen seht ihr bei einer Führung durch die Fabrik. Ein Besuch der Dauerausstellung kostet für Erwachsene 8 Euro inklusive Führung; Kinder und Jugendliche unter 18 Jahren haben freien Eintritt. Die Führungszeiten stehen auf der Museumsseite. Vom 23. Dezember 2026 bis 1. Januar 2027 bleibt das Haus geschlossen. [Führungszeiten der Tuchfabrik](https://www.lvr.de/industriemuseum/tuchfabrik-mueller/besuch/?ref=wirsindlosgezogen.de).
-Anfahrt: Montag bis Samstag mit der Buslinie 874 bis Händelstraße oder Kuchenheim Markt, mit der Buslinie 876 bis Rheinisches Industriemuseum. Sonntags und an Feiertagen fährt die Buslinie 870. Am Museum gibt es einen Parkplatz.
-Stadtmuseum Euskirchen, Euskirchen
-★ Im Stadtmuseum läuft bis zum 30. Mai 2027 die Ausstellung „Mach‘ dir ein Bild! Kunst entdecken und mitmachen“. Kinder bekommen eine KunstMappe zum Malen, Zeichnen und Schreiben und finden Rätsel auf sechs Themeninseln. Samstags ist von 11 bis 15 Uhr geöffnet, sonntags von 11 bis 18 Uhr. Erwachsene zahlen 2 Euro, die Familienkarte kostet 4 Euro. Zu ist vom 24. bis 26. Dezember und am 31. Dezember. [Besuch planen](https://www.kulturhof.de/museum/besuch?ref=wirsindlosgezogen.de).
-Anfahrt: Vom Hauptbahnhof Euskirchen sind es etwa fünf Minuten zu Fuß, Parkhäuser gibt es Am Entenpfuhl, in der Veybachstraße und an der Spiegelstraße.
-Richtung Düsseldorf: Mettmann und Erkrath
-Neanderthal Museum, Mettmann
-★ Kinder finden hier eine PLAYMOBIL-Welt mit großem Spielbereich, einen Klettertunnel auf 20 Metern Höhe im Erlebnisturm und gegenüber vom Museum einen Steinzeitspielplatz. Geöffnet ist Dienstag bis Sonntag von 10 bis 18 Uhr. Am 24., 25. und 31. Dezember bleibt es zu, an Neujahr öffnet es um 13 Uhr. Im Familientarif zahlen Erwachsene 11,90 Euro, Kinder von 6 bis 16 Jahren 8,08 Euro, Kinder bis 3 Jahre nichts. [Besuch planen](https://neanderthal.de/de/dein-besuch?ref=wirsindlosgezogen.de).
-Anfahrt: Regiobahn S 28 bis Haltestelle Neanderthal (800 Meter zu Fuß) oder Bus 741 und 743 bis Neanderthal/Museum; Parkplatz P2 ist kostenlos, 5 bis 10 Minuten zu Fuß.
-Planetarium Stellarium Erkrath
-★ Unter der Kuppel laufen auch Vorstellungen für Kinder. Welche Geschichte gerade im Programm steht und ab welchem Alter sie empfohlen wird, zeigt der Spielplan. Die Familienkarte kostet 30 Euro, regulär zahlen Erwachsene 10 Euro und Kinder ermäßigt 7 Euro. Uhrzeit und verfügbare Plätze wählt ihr dort. [Kinderprogramm des Planetariums](https://tickets.snh.nrw/?style=list&ref=wirsindlosgezogen.de).
-Anfahrt: Mit der S8 bis Hochdahl-Millrath, dann etwa 20 Minuten zu Fuß oder mit dem Bus O6 bis Haltestelle Bürgerhaus / Planetarium. Am Bürgerhaus gibt es einen Parkplatz.
-Geprüft am 27. November 2026. Spielpläne, Preise und freie Plätze können sich ändern. Schaut vor der Fahrt beim jeweiligen Veranstalter nach.
-Losgezogen
-★ P.S.: Kennst du Eltern, die noch eine Idee fürs Wochenende suchen? Schick ihnen Losgezogen weiter. Jeden Donnerstag kommen fünf Tipps für Köln und Umland, wo Kinder was anfassen, ausprobieren und lernen können.
-★ [Losgezogen per WhatsApp empfehlen](https://wa.me/?text=Losgezogen%20schickt%20jeden%20Donnerstag%20f%C3%BCnf%20Ideen%20f%C3%BCrs%20Wochenende%20mit%20Kindern%20in%20K%C3%B6ln%20und%20Umland.%20Hier%20kannst%20du%20kostenlos%20mitlesen%3A%20https%3A%2F%2Fwww.wirsindlosgezogen.de%2Fanmelden%2F%3Futm_source%3Dweiterleiten%26utm_campaign%3D2026-11-29&ref=wirsindlosgezogen.de)
-[Kostenlos anmelden](https://www.wirsindlosgezogen.de/anmelden/?utm_source=weiterleiten&utm_campaign=2026-11-29)
-★ Den Guide könnt ihr auch einzeln weitergeben, mit dem Link https://www.wirsindlosgezogen.de/drinnen-mit-kindern-koeln/ und einem Satz wie: „Falls ihr was für Regentage sucht: 32 Orte in Köln und Umland, nach Gegend sortiert, mit Preisen und Schließtagen.“ Losgezogen ist kostenlos, abmelden geht mit einem Klick unten in jeder Mail.
-Losgezogen bleibt kostenlos. Wenn dir die Tipps etwas bringen, kannst du freiwillig mithelfen, die laufenden Kosten zu tragen: [Freiwillig unterstützen, Betrag frei wählbar](https://www.wirsindlosgezogen.de/?utm_source=kaffeekasse&utm_campaign=2026-11-29)

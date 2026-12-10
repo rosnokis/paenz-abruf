@@ -3,9 +3,11 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
+[Köln plant neues Konzert-Highlight am Dom – dafür fällt kostenloses Festival weg](https://verliebtinkoeln.com/gamescom-2027-konzerte-roncalliplatz-koeln/)
+Zur Gamescom im kommenden Sommer soll es in Köln ein neues Konzert-Highlight direkt am Dom geben. An drei Abenden im August 2027 sollen auf dem Roncalliplatz große Konzerte stattfinden. Für zwei der drei Abende ist der Auftritt einer international bekannten deutschen Elektro-Band…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 10.12.2026 • 3 Min. Lesedauer
 [Erkennst du die Unterschiede zwischen Kölsch, Bönnsch und Öcher Platt? Mach den Test](https://verliebtinkoeln.com/koelsch-boennsch-oecher-platt-quiz/)
-Wer gut Kölsch versteht, dürfte auch in Bonn oder Aachen viele Wörter wiedererkennen. Doch manchmal sind es nur ein oder zwei Buchstaben, die den Unterschied zwischen den rheinischen Mundarten ausmachen. Andere Wörter wiederum klingen so unterschiedlich, dass selbst eingefleischte Kölner ins Grübeln…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 09.12.2026 • 4 Min. Lesedauer
+09.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Kennst du den Unterschied zwischen Köbes und Zappes?](https://verliebtinkoeln.com/koebes-zappes-unterschied/)
 09.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
 [9 kölsche Sprüche über die Liebe, mit denen man Herzen erobert](https://verliebtinkoeln.com/flirt-sprueche-op-koelsch/)
@@ -16,11 +18,10 @@ Wer gut Kölsch versteht, dürfte auch in Bonn oder Aachen viele Wörter wiedere
 09.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/)
 [36 Kölner-Weihnachtskonzerte und Mitsing-Veranstaltungen im Advent](https://verliebtinkoeln.com/weihnachtskonzerte-koeln/)
 09.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-[Diese neuen Züge ab Köln gibt es im Winterfahrplan ab dem 13. Dezember](https://verliebtinkoeln.com/verliebtinkoeln-com-bahn-winterfahrplan-2027-neue-zugverbindungen-koeln/)
+Wer gut Kölsch versteht, dürfte auch in Bonn oder Aachen viele Wörter wiedererkennen. Doch manchmal sind es nur ein oder zwei Buchstaben, die den Unterschied…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 09.12.2026 • 4 Min. Lesedauer
 Wer im Kölner Brauhaus ein Kölsch bestellt, hat es meist mit dem Köbes zu tun. Der Zappes hat das Glas vorher gefüllt. Wie die beiden…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 09.12.2026 • 2 Min. Lesedauer
-Wie sagt man eigentlich einem Menschen op Kölsch, dass man ihn liebt? Und welche kölschen Sprüche eignen sich, wenn man jemandem ein besonders schönes Kompliment…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 09.12.2026 • 3 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
 Wer im Kölner Brauhaus ein Kölsch bestellt, hat es meist mit dem Köbes zu tun. Der Zappes hat das Glas vorher gefüllt. Wie…
 [Das Reissdorf-Männchen am Rudolfplatz: 7 Fakten zur legendären Leuchtreklame](https://verliebtinkoeln.com/7-fakten-zur-legendaeren-reissdorf-reklame-am-rudolfplatz/)
@@ -34,6 +35,7 @@ In Köln sind die Heinzelmännchen zurückgekehrt: An Hausfassaden, vor Brauhäu
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 06.12.2026 • 7 Min. Lesedauer
 [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/)
 Wie sagt man eigentlich einem Menschen op Kölsch, dass man ihn liebt? Und welche kölschen Sprüche eignen sich, wenn man jemandem ein besonders…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 09.12.2026 • 3 Min. Lesedauer
 Der Huusmeister ist der Hausmeister, der Blöh ist der Polizist. Und im Brauhaus bringt der Köbes das Bier an den Tisch, das der…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 09.12.2026 • 2 Min. Lesedauer
 [Bönnsch und Kölsch: So unterscheidet sich der Bonner Dialekt vom Kölner](https://verliebtinkoeln.com/spricht-man-in-bonn-noch-koelsch-eine-erklaerung/)
@@ -45,6 +47,7 @@ Unsere kölsche Sprache zeichnet es ja aus, dass wir so manche Eigenart haben, d
 [Ausflugstipps Köln](https://stage.verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/)
 Gemeinsam Weihnachtslieder singen, einem Chor in einer der historischen Kölner Kirchen lauschen oder bei einem Orgelkonzert eine kleine Auszeit vom vorweihnachtlichen Trubel nehmen:…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 09.12.2026 • 6 Min. Lesedauer
+[Diese neuen Züge ab Köln gibt es im Winterfahrplan ab dem 13. Dezember](https://verliebtinkoeln.com/verliebtinkoeln-com-bahn-winterfahrplan-2027-neue-zugverbindungen-koeln/)
 Am Sonntag, 13. Dezember 2026, tritt der neue Winterfahrplan der Deutschen Bahn in Kraft. Für Reisende aus Köln bringt der Fahrplanwechsel einige neue…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 09.12.2026 • 3 Min. Lesedauer
 [7 außergewöhnliche Orte, um in Köln und Umgebung zu übernachten](https://verliebtinkoeln.com/7-aussergewoehnliche-orte-um-in-koeln-und-umgebung-zu-uebernachten/)

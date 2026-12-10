@@ -5,6 +5,7 @@ Filter nach:
 Dezember 2026
 Alle
 Erwachsene
+Erzieher*innen
 ★ Familien
 Fremdsprachige Angebote
 ★ Jugendliche ab 12 Jahren
@@ -32,9 +33,11 @@ Rautenstrauch-Joest-Museum - Kulturen der Welt
 Römisch-Germanisches Museum
 Skulpturenpark Köln
 Tanzmuseum des Deutschen Tanzarchivs Köln
+Eröffnung
 Event
 Exkursion
 Film
+Finissage
 Führung
 Gespräch
 Konzert

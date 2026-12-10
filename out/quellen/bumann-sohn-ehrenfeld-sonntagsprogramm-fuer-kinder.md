@@ -1,26 +1,14 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 9 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
-[Event](https://www.bumannundsohn.de/programm?category=Event)
-[Concert: IEDEREEN](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
-Wednesday, December 9, 2026
-7:00 PM
-10:00 PM
-19:00
-22:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20IEDEREEN&dates=20261209T180000Z/20261209T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/09/iedereen?format=ical)
-MITTWOCH / 09.12.26 / 19:00 - 22:00
-IEDEREEN
-[TICKETS](https://popanz.ticket.io/J22vMs6m/)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
 [Dec 10 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
 Thursday, December 10, 2026
 6:30 PM
+10:00 PM
 18:30
+22:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261210T173000Z/20261210T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo?format=ical)
 DONNERSTAG / 10.12.26 / 18:30 - 22:00
@@ -44,6 +32,7 @@ Music: Hits x Hits x Hits
 FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
 ★ [Dec 12 12:00 PM 12:00](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
+[Event](https://www.bumannundsohn.de/programm?category=Event)
 ★ [Charity-Winterflohmarkt](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
 Saturday, December 12, 2026
 12:00 PM
@@ -110,6 +99,8 @@ Eine Show der Freudentränen & Wunder✨
 [Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
 Mon, Dec 14, 2026
+7:00 PM
+19:00
 Tue, Dec 15, 2026
 1:00 AM
 01:00
@@ -232,26 +223,32 @@ Mon, Dec 28, 2026
 [ICS](https://www.bumannundsohn.de/programm/2026/12/27/karaoke?format=ical)
 SONNTAG / 27.12.26 / 19:00
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
+[Dec 28 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
+[Konzert](https://www.bumannundsohn.de/programm?category=Konzert)
+[OK KID Jahresabschluss-Zusatzkonzert](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
+Monday, December 28, 2026
+9:00 PM
+21:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=OK%20KID%20Jahresabschluss-Zusatzkonzert&dates=20261228T173000Z/20261228T200000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert?format=ical)
+MONTAG / 28.12.26 / 18:30 - 21:00
+Einlass: 18:30 Uhr
+Beginn: 19:00 Uhr
+[TICKETS](https://www.okkidmusik.de)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
 [Dec 28 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
-Monday, December 28, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261228T173000Z/20261228T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo?format=ical)
 MONTAG / 28.12.26 / 18:30 - 22:00
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-11)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
 [Dec 29 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
-[Konzert](https://www.bumannundsohn.de/programm?category=Konzert)
 [OK KID Jahresabschluss-Konzert](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
 Tuesday, December 29, 2026
-9:00 PM
-21:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=OK%20KID%20Jahresabschluss-Konzert&dates=20261229T173000Z/20261229T200000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert?format=ical)
 DIENSTAG / 29.12.26 / 18:30 - 21:00
-Einlass: 18:30 Uhr
-Beginn: 19:00 Uhr
-[TICKETS](https://www.okkidmusik.de)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
 [Dec 31 to Jan 1](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
 [SILVESTER PARTY // LIBERTÉ - Die schönste Party der Welt!](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
@@ -268,6 +265,15 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 9 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
+[Concert: IEDEREEN](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
+Wednesday, December 9, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20IEDEREEN&dates=20261209T180000Z/20261209T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/09/iedereen?format=ical)
+MITTWOCH / 09.12.26 / 19:00 - 22:00
+IEDEREEN
+[TICKETS](https://popanz.ticket.io/J22vMs6m/)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
 [Dec 7 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
 [Concert: EBBB](https://www.bumannundsohn.de/programm/2026/12/07/ebbb)
 Monday, December 7, 2026
@@ -547,11 +553,3 @@ DIENSTAG / 17.10.26 / 17:00 - 21:00
 Second Hand, Drinks & Freunde!
 [STANDPLATZ BUCHEN](https://t.rausgegangen.de/tickets/flohmi-im-bumi-4)
 ★ [View Event →](https://www.bumannundsohn.de/programm/2026/11/17/flohmarkt)
-[Nov 16 to Nov 17](https://www.bumannundsohn.de/programm/2026/11/16/karaoke)
-[KARAOKE](https://www.bumannundsohn.de/programm/2026/11/16/karaoke)
-Mon, Nov 16, 2026
-Tue, Nov 17, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261116T180000Z/20261117T000000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/16/karaoke?format=ical)
-MONTAG / 16.11.26 / 19:00
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/16/karaoke)

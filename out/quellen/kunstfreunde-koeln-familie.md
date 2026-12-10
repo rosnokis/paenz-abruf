@@ -71,6 +71,13 @@ links: Man Ray, Kiki, 1926, Gelatinesilberpapier 23,2 x 17,9 cm, Ankauf Gruber 1
 rechts: Man Ray, Kiki, Violon d’Ingres, 1924, Gelatinesilberpapier, Montage 38,6 x 30 cm, Museum Ludwig, Köln, Repro: Historisches Archiv der Stadt Köln mit Rheinischem Bildarchiv, © Man Ray 2015 Trust / VG Bild-Kunst, 2026.
 ★ Was steckt wirklich hinter der Le Violon d’Ingres? Wer ist diese Frau, die Man Ray in seinen Arbeiten als Model dient. Lasst es uns bei dieser Kunst+Kind Führung entdecken!
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/kiki-kuenstlerin-muse-ikone/)
+17.02.27
+Schokoladenmuseum Köln
+[Oh là là, Chocolat! – Eine Bohne schreibt Geschichte](https://kunstfreunde.koeln/events/oh-la-la-chocolat-eine-bohne-schreibt-geschichte/)
+★ [Kunst+Kind. Mit Baby ins Schokoladenmuseum Köln](https://kunstfreunde.koeln/events/oh-la-la-chocolat-eine-bohne-schreibt-geschichte/)
+© Schokoladenmuseum Köln
+Wie wurde aus der kleinen Kakaobohne unsere liebste süße Versuchung? Entdecke mit uns im Schokoladenmuseum Köln die spannende Geschichte der Schokolade – von ihren Ursprüngen bis zur heutigen Herstellung.
+[→ Weitere Informationen](https://kunstfreunde.koeln/events/oh-la-la-chocolat-eine-bohne-schreibt-geschichte/)
 03.03.27
 [Möglichkeitsräume – andere Welten denken](https://kunstfreunde.koeln/events/moeglichkeitsraeume-andere-welten-denken/)
 ★ [Kunst+Kind. Mit Baby ins Museum Ludwig](https://kunstfreunde.koeln/events/moeglichkeitsraeume-andere-welten-denken/)
@@ -78,12 +85,26 @@ Installationsansicht Along the Color Line – Spuren einer transatlantischen Mod
 Lasst uns gemeinsam utopische neue Welten erkunden.
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/moeglichkeitsraeume-andere-welten-denken/)
 17.03.27
-Museum für Angewandte Kunst, Unterwegs
+Unterwegs, Museum für Angewandte Kunst
 [Pop Art und Postmoderne – Wege durchs Design](https://kunstfreunde.koeln/events/pop-art-und-postmoderne-wege-durchs-design/)
 ★ [Kunst+Kind. Mit Baby ins Museum für Angewandte Kunst Köln](https://kunstfreunde.koeln/events/pop-art-und-postmoderne-wege-durchs-design/)
 Dauerausstellung Kunst + Design im Dialog c DetlefSchumacher.com lr
 ★ Lasst Euch bei dieser Kunst+Kind Führung mitreißen von schrillen Farben und ungewöhnlichen Formen!
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/pop-art-und-postmoderne-wege-durchs-design/)
+07.04.27
+[Yves Klein – Im Blau versinken](https://kunstfreunde.koeln/events/yves-klein-im-blau-versinken/)
+★ [Kunst+Kind. Mit Baby ins Museum Ludwig](https://kunstfreunde.koeln/events/yves-klein-im-blau-versinken/)
+Yves Klein, Blaues Schwammrelief: RE 19, 1958, 200 x 165 cm, Pigment in Kunstharz auf Schwämmen, Kieselsteinen und Pressspanplatte, Museum Ludwig, Inv.-Nr. ML 01068, Köln, rba_c022169, © VG Bild-Kunst, Bonn 2026
+Yves Klein, Monochrome bleu: IKB 73, 1961, 194 x 140,5 cm, Pigment in Kunstharz auf Nessel und Pressspanplatte, Museum Ludwig, Inv.-Nr. ML 01071, Köln, rba_d002502, © VG Bild-Kunst, Bonn 2026
+Tauche ein in die faszinierende Welt des Yves Klein und entdecke die besondere Magie seines berühmten Blaus. Gemeinsam mit Birgit Lloyd-Jones erkunden wir, wie eine einzige Farbe zum grenzenlosen Kunsterlebnis werden kann.
+[→ Weitere Informationen](https://kunstfreunde.koeln/events/yves-klein-im-blau-versinken/)
+21.04.27
+Unterwegs
+[Nice Nippes – Veedel Vibes](https://kunstfreunde.koeln/events/nice-nippes-veedel-vibes/)
+★ [Kunst+Kind. Mit Baby on Tour](https://kunstfreunde.koeln/events/nice-nippes-veedel-vibes/)
+© Katja Zakharova
+★ Von Kappesfeldern zum angesagten Familienveedel: Entdecke mit uns das bunte Nippes mit seinen charmanten Straßen, kleinen Läden und spannender Geschichte.
+[→ Weitere Informationen](https://kunstfreunde.koeln/events/nice-nippes-veedel-vibes/)
 25.04.27
 So 10:30
 Museum Schnütgen, Unterwegs
@@ -102,6 +123,19 @@ Vielschichtig und voller Gegensätze, kommt mit zu einer Führung über Max Beck
 ★ [Kunst+Kind. Mit Baby ins Museum Ludwig](https://kunstfreunde.koeln/events/close-up-august-sander/)
 Wie porträtiert man die Gesellschaft? August Sander schuf über 600 sorgfältig sortierte Porträts in fast 50 Mappen bis zu seinem Tod, trotzdem blieb sein Panorama von Menschen unvollendet.
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/close-up-august-sander/)
+16.06.27
+[Explore Ehrenfeld – Street Art & Co.](https://kunstfreunde.koeln/events/explore-ehrenfeld-street-art-co/)
+★ [Kunst+Kind. Mit Baby on Tour](https://kunstfreunde.koeln/events/explore-ehrenfeld-street-art-co/)
+Die Anmeldefunktion wird ca. vier Wochen vor dem Veranstaltungstermin freigeschaltet. Die Teilnahmebestätigung wird eine Woche vor der Veranstaltung per E-Mail versendet.
+Kosten: 5,- Euro für Mitglieder der freunde / 15,- Euro für Gäste
+Dauer: ca. 1 – 1,5 Std.
+mit Katja Zakharova
+Mehr Infos in Kürze…
+★ KUNST+KIND bietet jungen Eltern mit Babys im ersten Lebensjahr die Gelegenheit, an jedem 1. und 3. Mittwoch im Monat um 11:00 Uhr für 45 Minuten den Babyalltag hinter sich zu lassen.
+★ In themenbezogenen Museumsführungen stellen Kunstkenner*innen abwechselnd Highlights aus dem Museum Ludwig und anderen Museen und Kulturorten vor. Das Beste daran: Das Baby ist einfach mit dabei!
+★ Im Anschluss besteht die Möglichkeit, sich bei einem Kaffee über das Erlebte auszutauschen und neue Kontakte zu knüpfen. Besonders kunsthungrige Eltern können anschließend mit ihrem Tagesticket das Museum weiter erkunden.
+Wir weisen ausdrücklich darauf hin, dass im Rahmen unserer Veranstaltungen Fotos für Social Media gemacht werden. Falls Du nicht fotografiert werden möchtest, sprich uns bitte direkt an oder erhebe nachträglich Einspruch via E-Mail an: [E-Mail]
+[→ Weitere Informationen](https://kunstfreunde.koeln/events/explore-ehrenfeld-street-art-co/)
 [→ alle Veranstaltungen](https://kunstfreunde.koeln/alle-termine/)
 → Bildcredits
 ★ Die Reihenfolge der Bilder kann variieren: Foyer im Wallraf-Richartz-Museum, Köln, 2022, Foto: Alexandra Peter, Kunst+Kind im Museum Ludwig, Köln 2021, Foto: Katja Zakharova, Familientag im Wallraf, Köln 2022, Foto: Anika Lecomte

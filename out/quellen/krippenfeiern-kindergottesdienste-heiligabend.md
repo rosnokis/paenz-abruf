@@ -110,9 +110,16 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+★ [Kinder in Trennungsprozessen stärken: Diakoniespende 2026/2027 baut Kindergruppe KiT aus](https://www.kirche-koeln.de/kinder-in-trennungsprozessen-staerken-diakoniespende-2026-2027-baut-kindergruppe-kit-aus/)
+10. Dezember 2026
+★ Wenn sich Eltern trennen, verändert sich die Familie. Für die Kinder ist das oft besonders belastend. Die Evangelische Beratungsstelle des Evangelischen Kirchenverbandes Köln und Region unterstützt Kinder und Eltern in …
+★ [weiterlesen](https://www.kirche-koeln.de/kinder-in-trennungsprozessen-staerken-diakoniespende-2026-2027-baut-kindergruppe-kit-aus/)
+[Wiedereröffnung in Porz: Die Lukaskirche öffnet als „Dorf in der Stadt“](https://www.kirche-koeln.de/wiedereroeffnung-in-porz-die-lukaskirche-oeffnet-als-dorf-in-der-stadt/)
+Ein dörfliches Miteinander kann Menschen Sicherheit bieten und Grenzen überwinden. Das soll das „Dorf in der Stadt“ in der Porzer …
+[weiterlesen](https://www.kirche-koeln.de/wiedereroeffnung-in-porz-die-lukaskirche-oeffnet-als-dorf-in-der-stadt/)
 [Unsere Wochentipps: Kölsche Weihnacht, Weihnachtskonzert und vegetarischer Weihnachtsmarkt](https://www.kirche-koeln.de/unsere-wochentipps-koelsche-weihnacht-weihnachtskonzert-und-vegetarischer-weihnachtsmarkt/)
 9. Dezember 2026
-Unsere Wochentipps bieten wieder ein vielfältiges Veranstaltungsprogramm in Köln und der Region. Dazu gehören der nachhaltige Weihnachtsmarkt in Nippes, „Kölsche Weihnacht & mehr“ in Sindorf, das Weihnachtskonzert der Chorgemeinschaft Cäcilia …
+Unsere Wochentipps bieten wieder ein vielfältiges Veranstaltungsprogramm in Köln und der Region. Dazu gehören der nachhaltige Weihnachtsmarkt in Nippes, „Kölsche …
 [weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-koelsche-weihnacht-weihnachtskonzert-und-vegetarischer-weihnachtsmarkt/)
 [Kölner Krippenweg 2026 „Folget dem Stern“ ist eröffnet. Die Weihnachtsbotschaft mitten im Alltag entdecken](https://www.kirche-koeln.de/koelner-krippenweg-2026-folget-dem-stern-ist-eroeffnet-die-weihnachtsbotschaft-mitten-im-alltag-entdecken/)
 Wer in diesen Wochen durch Köln geht, entdeckt sie fast überall: Krippen im Kirchenschiff, im Schaufenster, zwischen Weihnachtsmarktbuden. Der 31. …
@@ -125,16 +132,9 @@ Wer in diesen Wochen durch Köln geht, entdeckt sie fast überall: Krippen im Ki
 7. Dezember 2026
 ★ In der Christuskirche, Dorothee-Sölle-Platz 5, findet am Sonntag, 13. Dezember, 18 Uhr, ein Gottesdienst im Gedenken an Kinder, die vor, …
 ★ [weiterlesen](https://www.kirche-koeln.de/wie-sterne-so-klein-so-leuchtend-gottesdienst-im-gedenken-an-verstorbene-kinder/)
-[Weihnachtszauber verschicken: Nächstenliebe geht bei uns auch digital](https://www.kirche-koeln.de/weihnachtszauber-verschicken-naechstenliebe-geht-bei-uns-auch-digital/)
-Advent, Advent, ein Pixel brennt! Oh Tannenbaum, oh Tannenbaum – dich gibt’s jetzt auch in digital. Hier können Sie Ihren eigenen …
-[weiterlesen](https://www.kirche-koeln.de/weihnachtszauber-verschicken-naechstenliebe-geht-bei-uns-auch-digital/)
 [Sterben ist mehr als Medizin: Wie Würde am Lebensende gelingt](https://www.kirche-koeln.de/sterben-ist-mehr-als-medizin-wie-wuerde-am-lebensende-gelingt/)
 Der Umgang mit dem Tod war Thema beim Jahresempfang des Evangelischen Kirchenverbandes Köln und Region. Unter dem Motto „Würde und …
 [weiterlesen](https://www.kirche-koeln.de/sterben-ist-mehr-als-medizin-wie-wuerde-am-lebensende-gelingt/)
-[Das perfekte Fest? Warum Weihnachten nicht perfekt sein muss](https://www.kirche-koeln.de/das-perfekte-fest-warum-weihnachten-nicht-perfekt-sein-muss/)
-6. Dezember 2026
-Alle Jahre wieder nehmen wir es uns vor: Dieses Jahr wird Weihnachten perfekt. Die Tafel ist festlich gedeckt, das Essen …
-[weiterlesen](https://www.kirche-koeln.de/das-perfekte-fest-warum-weihnachten-nicht-perfekt-sein-muss/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

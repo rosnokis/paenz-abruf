@@ -5,11 +5,10 @@ Herzlich willkommen!
 Liebes Publikum,
 wenn es draußen kalt ist, macht ein Besuch in unserem Theater besonders viel Spaß! Im Café könnt ihr vor und nach der Vorstellung heißen Kaffee und Kakao ☕️ genießen, dazu leckere Muffins oder Donuts 🍩.
 Jetzt in der Adventszeit 🕯️ spielen wir unsere beliebten Weihnachtsstücke.
-Udine und Paul machen sich mutig auf den Weg ins wundersame Land Pherasekeas im [Winternachtstraum](https://k-k-t.de/stuecke/winternachtstraum). Sie lösen das Rätsel um die Königsgeschwister und Knollentrolle 🧌, Linge und Elfen 🧝🏼‍♀️ helfen ihnen dabei.
 ★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/ganzjungestheater) bringt die bekannte Geschichte über den geizigen Mr. Scrooge 🎩 auf die Bühne. Schauspiel mit Figurentheater
 nimmt euch mit auf eine ganz besondere Reise und zeigt, was Weihnachten 🎄 bedeuten kann.
 ★ Was braucht man eigentlich alles für Weihnachten? 💫 Das erfahrt ihr in [Das kleine Zottel Mottel feiert Weihnachten](https://www.k-k-t.de/ganzjungestheater). Die Kinder fiebern mit und werden zum Mitsingen von Weihnachtsliedern 🎵🎵 eingeladen.
-Und noch ein besonderer Tipp: Am 4. Dezember um 19 Uhr kommen fünf Künstler:innen zum [Wortcafé](https://www.k-k-t.de/stuecke/wortcafe) zusammen. Sie bringen ihre Texte, Musik und ganz eigenen Perspektiven mit. Poetry Texte treffen auf Comedy und Live Musik und machen den Abend zu einem bunten Potpourri ganz unterschiedlicher künstlerischer Stimmen. Nicht verpassen!
+Im Rahmen unserer TOGETHER UNIQUE Reihe erwartet euch am Freitag, den 11. Dezember um 20 Uhr das Gesprächskonzert [Alina Manoukian - Na Mi Naz Ouni](https://k-k-t.de/stuecke/na-mi-naz-ouni). Die Schauspielerin und Sängerin Alina Manoukian singt neu arrangierte armenische Lieder und erzählt von ihrer persönlichen Suche nach Heimat und den eigenen Wurzeln.
 Weitere Termine für die Spielzeit 26/27 findet ihr in unserem [SPIELPLAN](https://www.k-k-t.de/spielplan).
 Wir freuen uns auf euch! 🧡
 Euer KKT - das Theater der Vielfalt in Ehrenfeld
@@ -27,12 +26,12 @@ Unsere nächsten Aufführungen
 ★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
 Mr. Scrooge und eine Weihnachtsnacht voller Geister
 Nächste Termine
-Donnerstag, 10. Dezember 2026
+Freitag, 11. Dezember 2026
 10:00 Uhr
 fällt leider aus!
-Freitag, 11. Dezember 2026
 Mittwoch, 16. Dezember 2026
 Bitte vorab reservieren
+Donnerstag, 17. Dezember 2026
 Erwachsenentheater
 [Alina Manoukian - Na Mi Naz Ouni](https://www.k-k-t.de/stuecke/na-mi-naz-ouni)
 Alina Manoukian - Na Mi Naz Ouni - Mit dem Tonbandgerät nach Armenien

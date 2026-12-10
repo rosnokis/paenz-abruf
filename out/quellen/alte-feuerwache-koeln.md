@@ -12,19 +12,6 @@ MO
 25
 26
 28
-MI 09.12.
-[MI 09.12. DAKO | Yoga für Frauen 08:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/yoga-fuer-frauen-dako-e-v-221/)
-[MI 09.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-65/)
-★ [MI 09.12. Eltern-Kind-Gruppe 09:30 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/eltern-kind-gruppe-6/)
-[MI 09.12. DAKO | Seniorinnen-Treff 09:30 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/seniorinnen-treff-dako-e-v-10/)
-[MI 09.12. Neue Energie Tanken durch Freien Tanz 10:00 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-3/)
-[MI 09.12. Neue Energie Tanken durch Freien Tanz | 60+ 11:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-111/)
-★ [MI 09.12. Sprachförderung 14:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/sprachfoerderung-10/)
-★ [MI 09.12. Lernförderung 15:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/lernfoerderung-11/)
-[MI 09.12. Nähen mit Paula 18:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/naehen-mit-paula-10/)
-[MI 09.12. Living Colours | Musicalgruppe 19:30 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/living-colours-13/)
-[MI 09.12. Chorillas | Chor 20:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chorillas-13/)
-[MI 09.12. Anonyme Alkoholiker | englisch 20:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-englisch-13/)
 DO 10.12.
 [Politik & Gesellschaft Menschrechte für alle? 18:00 · Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/menschrechte-fuer-alle/)
 [Kultur Amusing Ourselves to Death 20:00 · Halle](https://altefeuerwachekoeln.de/programm/amusing-ourselves-to-death/)
