@@ -2,6 +2,12 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
+- place: Domforum, Domkloster 3, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Geisselmarkt, Venloer Straße, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
