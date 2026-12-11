@@ -2,12 +2,6 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Domforum, Domkloster 3, Altstadt
-  veedel: Altstadt
-  versuche: 0
-- place: Geisselmarkt, Venloer Straße, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -182,6 +176,12 @@ orte:
   lon: 6.86954
   quelle: osm
   stand: '2026-12-07'
+- place: Domforum, Domkloster 3, Altstadt
+  veedel: Altstadt
+  lat: 50.94098
+  lon: 6.95634
+  quelle: osm
+  stand: '2026-12-11'
 - place: Ehrenfeld
   veedel: Ehrenfeld
   lat: 50.94886
@@ -242,6 +242,12 @@ orte:
   lon: 6.92138
   quelle: osm
   stand: '2026-12-07'
+- place: Geisselmarkt, Venloer Straße, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.94525
+  lon: 6.92845
+  quelle: osm
+  stand: '2026-12-11'
 - place: Gemeindehaus Auferstehungskirche, Haager Weg 40, Bonn-Venusberg
   veedel: Bonn
   lat: 50.69964
