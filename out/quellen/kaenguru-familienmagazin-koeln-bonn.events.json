@@ -4,7 +4,25 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/einmal-nordpol-und-zurueck/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/einmal-nordpol-und-zurueck/2026-12-11",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Frühstückstreff für Schwangere und frisch gebackene Eltern",
+  "location": {
+   "name": "Hennef"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/fruehstueckstreff-fuer-schwangere-und-frisch-gebackene-eltern-1/2026-12-11",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Hürther Wintercircus",
+  "location": {
+   "name": "Hürth"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -13,26 +31,44 @@
   "location": {
    "name": "Siegburg"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Plätzchen backen im Nachbarschaftshaus",
+  "name": "Steinofenbrot",
   "location": {
-   "name": "Köln"
+   "name": "Königswinter"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/plaetzchen-backen-im-nachbarschaftshaus/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/museum/steinofenbrot/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Stockpuppen Hänneschen und Bärbelchen",
+  "name": "Weihnachtsmarkt",
+  "location": {
+   "name": "Düsseldorf"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-2/2026-12-11",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Weihnachtsmarkt am Alten Flughafen Butzweilerhof",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/stockpuppen-haenneschen-und-baerbelchen/2026-12-10",
-  "kinder": true,
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-am-alten-flughafen-butzweilerhof/2026-12-11",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Weihnachtsmarkt auf Schloss Lüntenbeck",
+  "location": {
+   "name": "Wuppertal"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-auf-schloss-luentenbeck/2026-12-11",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -40,34 +76,25 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/33-frauen/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/33-frauen/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Asterix und das Königreich Nubien“",
+  "name": "„Das Schäfchen und der Stern\"",
+  "location": {
+   "name": "Frechen"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern-2/2026-12-11",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Dear Evan Hansen\"",
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/asterix-und-das-koenigreich-nubien-2/2026-12-10",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Come a little closer“",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/come-a-little-closer/2026-12-10",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Der Kater mit Hut“",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/kino/der-kater-mit-hut-2/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/dear-evan-hansen/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -76,7 +103,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -85,7 +112,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-1/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-5/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -94,25 +121,25 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/der-zauber-von-oz/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/theater/der-zauber-von-oz/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Der satanarchäolügenialkohöllische Wunschpunsch“",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/der-satanarchaeoluegenialkohoellische-wunschpunsch/2026-12-10",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„E Leech zom Chressfess\"",
+  "name": "„Der kleine Weihnachtsbaum\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/e-leech-zom-chressfess/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/theater/der-kleine-weihnachtsbaum/2026-12-11",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Die Schneekönigin“",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/theater/die-schneekoenigin-3/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -121,43 +148,25 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/ein-weihnachtsmaerchen/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/theater/ein-weihnachtsmaerchen/2026-12-11",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Kasperle und der Weihnachtsroboter\"",
+  "name": "„Shaun das Schaf - Spuk im Kürbisfeld“",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kasperle-und-der-weihnachtsroboter/2026-12-10",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Mary, Happy und der Weihnachtsmann\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/mary-happy-und-der-weihnachtsmann/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/kino/shaun-das-schaf-spuk-im-kuerbisfeld-5/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Pippi Langstrumpf\"",
+  "name": "„Summ und Brumm\"",
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/pippi-langstrumpf-2/2026-12-10",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Plitsch Platsch Forever!“",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/kino/plitsch-platsch-forever/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/theater/summ-und-brumm/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -166,16 +175,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext/2026-12-10",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Wie verhext“",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext-1/2026-12-10",
+  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext-3/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  }

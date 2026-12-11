@@ -1,10 +1,10 @@
 # KÄNGURU – Märkte-Kalender (Kinderflohmärkte & Basare) (kaenguru-maerkte-kalender-kinderflohmaerkte-basare)
 
 ## Quelle: https://www.kaenguru-online.de/kalender/maerkte
-★ Kinderflohmärkte, Babybasare [&] mehr
+★ Kinderflohmärkte, Babybasare & mehr
 © DEFOTO Dirk Ellmer/AdobeStock
 ★ Vom Kinderflohmarkt über den Gebrauchtfahrradmarkt bis zum Garagen-Trödel und Hofflohmarkt – in Köln, Bonn und der Region wird rege Handel getrieben. Hier findet ihr alle zukünftigen Termine.
-★ Wenn ihr hier nicht fündig werdet, schaut doch mal in unsere [Übersicht der Baby (&) Kinder Second Hand Läden in Köln und Bonn](https://www.kaenguru-online.de/themen/familienleben/secondhand-kaufen). Auch hier gibt es tolle Secondhand Sachen und das fast jeden Tag.
+★ Wenn ihr hier nicht fündig werdet, schaut doch mal in unsere [Übersicht der Baby & Kinder Second Hand Läden in Köln und Bonn](https://www.kaenguru-online.de/themen/familienleben/secondhand-kaufen). Auch hier gibt es tolle Secondhand Sachen und das fast jeden Tag.
 Trödelmarkt-Termine in Köln, Bonn und der Region:
 [Flohmärkte](https://www.kaenguru-online.de/kalender/maerkte)
 [Modellspielzeug-Markt](https://www.kaenguru-online.de/kalender/maerkte/7-modellspielzeug-markt/2026-12-13)

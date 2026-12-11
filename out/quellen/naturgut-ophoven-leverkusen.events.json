@@ -1,20 +1,5 @@
 [
  {
-  "name": "Tierisches im Winter (6-10 J.)",
-  "startDate": "2026-12-11T16:00:00+01:00",
-  "endDate": "2026-12-11T18:00:00+01:00",
-  "offers": [
-   {
-    "price": "0",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://naturgut-ophoven.de/events/kleine-gespenster-machen-ferien-kursnr-67-538-942-164-922-658-281-330-985-555-637-613-290-187-376-162-704-963-264-351-596-731-891-531-218-677-722-854-806-301-808-231/",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://naturgut-ophoven.de/"
- },
- {
   "name": "Waldweihnacht (Fam.)",
   "startDate": "2026-12-12T15:00:00+01:00",
   "endDate": "2026-12-12T18:00:00+01:00",
@@ -57,6 +42,21 @@
   "url": "https://naturgut-ophoven.de/events/neujahrsempfang/",
   "eventStatus": "EventScheduled",
   "kinder": true,
+  "quelle": "https://naturgut-ophoven.de/"
+ },
+ {
+  "name": "Machen Sie Ihre Schule zur „Schule der Zukunft“ &#8211; jetzt informieren! (Kursnr. 2F)",
+  "startDate": "2027-01-18T15:00:00+01:00",
+  "endDate": "2027-01-18T16:30:00+01:00",
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://naturgut-ophoven.de/events/kleine-gespenster-machen-ferien-kursnr-67-538-942-164-922-658-281-330-610-932-428-867-143-853-589-221-989-520-711-281-995-295-987-710-284-990-823-747-129-947-285-931-364-626-246-978-955-984-297-535-10/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
   "quelle": "https://naturgut-ophoven.de/"
  }
 ]

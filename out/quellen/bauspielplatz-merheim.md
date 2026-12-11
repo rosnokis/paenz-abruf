@@ -4,7 +4,6 @@
 Veranstaltungskalender
 Laden…
 Alle zukünftigen Termine auf einen Blick:
-[Time for Kids](https://bauspielplatz-merheim.de/events/event/time-for-kids-6/) am 10.12.2026 16:30
 [Creativ Clübchen](https://bauspielplatz-merheim.de/events/event/creativ-cluebchen-6/) am 14.12.2026 16:30
 [Die Fahrradwerkstatt](https://bauspielplatz-merheim.de/events/event/die-fahrradwerkstatt-7/) am 16.12.2026 14:00
 [Time for Kids](https://bauspielplatz-merheim.de/events/event/time-for-kids-6/) am 17.12.2026 16:30

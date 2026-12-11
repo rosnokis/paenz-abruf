@@ -1,26 +1,12 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 10 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
-[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
-Thursday, December 10, 2026
-6:30 PM
-10:00 PM
-18:30
-22:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261210T173000Z/20261210T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo?format=ical)
-DONNERSTAG / 10.12.26 / 18:30 - 22:00
-★ Bringt gerne eure eigenen Tassen & Stifte mit – so seid ihr bestens vorbereitet. Für Tassen von uns verlangen wir 2,50€ Pfand pro Tasse. Teilnahme ab 18 Jahren.
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-8)
-Auch ohne Reservierung dürft ihr mitspielen.
-Eintritt ist frei.
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
 [Dec 11 to Dec 12](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // HITS DON'T LIE](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
 Fri, Dec 11, 2026
+10:00 PM
+22:00
 Sat, Dec 12, 2026
 5:00 AM
 05:00
@@ -61,15 +47,17 @@ LIVE im Backyard
 Auch ohne Reservierung dürft ihr das Spiel bei uns gucken.
 Eintritt ist frei
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
-[Dec 12 6:00 PM 18:00](https://www.bumannundsohn.de/programm/2026/12/12/bumitango)
+[Dec 12 6:00 PM 18:00](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
 [Party](https://www.bumannundsohn.de/programm?category=Party)
-[PARTY // BUMITANGO (INDOOR)](https://www.bumannundsohn.de/programm/2026/12/12/bumitango)
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BUMITANGO%20%28INDOOR%29&dates=20261212T170000Z/20261212T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/12/bumitango?format=ical)
+[PARTY // FELIZ BUMIDAD (indoor)](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD%20%28indoor%29&dates=20261212T170000Z/20261212T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad?format=ical)
 SAMSTAG / 12.12.26 / 18:00 - 22:00
-BUMITANGO (INDOOR)
-MUSIC: CUMBIA x REGGAETON
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/12/bumitango)
+FELIZ BUMIDAD
+BUMITANGO CHRISTMAS SPECIAL
+PERREO x CUMBIA x REGGAETON x BAILE
+FREE ENTRY - INDOOR
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
 [Dec 12 to Dec 13](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
 [PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
 Sun, Dec 13, 2026
@@ -124,12 +112,18 @@ MITTWOCH / 16.12.26 / 18:00
 [TICKETS](https://t.rausgegangen.de/tickets/tiel-friends-alternative-rock-shoegaze-alternative-pop)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
 [Dec 17 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
 Thursday, December 17, 2026
+6:30 PM
+18:30
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261217T173000Z/20261217T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo?format=ical)
 DONNERSTAG / 17.12.26 / 18:30 - 22:00
+★ Bringt gerne eure eigenen Tassen & Stifte mit – so seid ihr bestens vorbereitet. Für Tassen von uns verlangen wir 2,50€ Pfand pro Tasse. Teilnahme ab 18 Jahren.
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-9)
+Auch ohne Reservierung dürft ihr mitspielen.
+Eintritt ist frei.
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
 [Dec 18 to Dec 19](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
 [PARTY // SAY LESS](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
@@ -215,6 +209,14 @@ TOO HOT
 DJ: JULES MILANO
 MUSIC: HIPHOP x R&B x HOUSE x LATE 90s x EARLY 00s
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
+[Dec 26 6:00 PM 18:00](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
+[PARTY // FELIZ BUMIDAD (indoor)](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
+Saturday, December 26, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD%20%28indoor%29&dates=20261226T170000Z/20261226T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2?format=ical)
+SAMSTAG / 26.12.26 / 18:00 - 05:00
+FELIZ BUMIDAD VOL. 2
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
 [Dec 27 to Dec 28](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
 Sun, Dec 27, 2026
@@ -265,6 +267,14 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 10 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
+[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
+Thursday, December 10, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261210T173000Z/20261210T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo?format=ical)
+DONNERSTAG / 10.12.26 / 18:30 - 22:00
+[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-8)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
 [Dec 9 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
 [Concert: IEDEREEN](https://www.bumannundsohn.de/programm/2026/12/09/iedereen)
 Wednesday, December 9, 2026
@@ -543,13 +553,3 @@ MITTWOCH / 18.11.26 / 19:00
 Ein Abend zum Mitsingen!
 [TICKETS](https://t.rausgegangen.de/tickets/singmittwoch-ein-abend-zum-mitsingen-5)
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/18/singmittwoch)
-★ [Nov 17 5:00 PM 17:00](https://www.bumannundsohn.de/programm/2026/11/17/flohmarkt)
-★ [Flohmi im Bumi](https://www.bumannundsohn.de/programm/2026/11/17/flohmarkt)
-Tuesday, November 17, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Flohmi%20im%20Bumi&dates=20261117T160000Z/20261117T200000Z)
-★ [ICS](https://www.bumannundsohn.de/programm/2026/11/17/flohmarkt?format=ical)
-DIENSTAG / 17.10.26 / 17:00 - 21:00
-★ FLOHMARKT
-Second Hand, Drinks & Freunde!
-[STANDPLATZ BUCHEN](https://t.rausgegangen.de/tickets/flohmi-im-bumi-4)
-★ [View Event →](https://www.bumannundsohn.de/programm/2026/11/17/flohmarkt)

@@ -1,86 +1,37 @@
 [
  {
-  "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2026-12-10T12:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-532",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Bilderbuchkreativzeit",
-  "endDate": "2026-12-10T17:30:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/bilderbuchkreativzeit-13",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Wir zünden eine Kerze an",
-  "endDate": "2026-12-10T17:30:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/wir-zuenden-eine-kerze-3",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Bücherbande-Treff",
-  "endDate": "2026-12-10T18:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbande-treff-1",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Code and Create",
-  "endDate": "2026-12-10T18:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/code-and-create-14",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Kreativ-Tag",
-  "endDate": "2026-12-10T18:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/kreativ-tag-44",
-  "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Offener Spieletreff",
-  "endDate": "2026-12-10T18:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/offener-spieletreff-6",
-  "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Jolaboka",
-  "endDate": "2026-12-11T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/jolaboka",
-  "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "LeseWelten",
-  "endDate": "2026-12-11T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-543",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Vorlesezeit",
-  "endDate": "2026-12-11T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-308",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
   "name": "Abgesagt – MINT-Vorlesen",
-  "endDate": "2026-12-11T:00+01:00",
+  "endDate": "2026-12-11T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-41",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
+  "name": "LeseWelten",
+  "endDate": "2026-12-11T17:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-543",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
   "name": "MINT-Vorlesen",
-  "endDate": "2026-12-11T:00+01:00",
+  "endDate": "2026-12-11T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-43",
   "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Vorlesezeit",
+  "endDate": "2026-12-11T17:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-308",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Jolaboka",
+  "endDate": "2026-12-11T17:30:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/jolaboka",
+  "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
@@ -98,16 +49,16 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Vorlesezeit",
+  "name": "Ratoncitos de biblioteca",
   "endDate": "2026-12-12T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-306",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/ratoncitos-de-biblioteca-23",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Ratoncitos de biblioteca",
-  "endDate": "2026-12-12T:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/ratoncitos-de-biblioteca-23",
+  "name": "Vorlesezeit",
+  "endDate": "2026-12-12T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-306",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -161,27 +112,6 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "LeseWelten",
-  "endDate": "2026-12-16T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-548",
-  "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Let's Quiz! – Weihnachtsedition",
-  "endDate": "2026-12-16T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lets-quiz-weihnachtsedition",
-  "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "MINT-Vorlesen und Experimentieren",
-  "endDate": "2026-12-16T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-und-experimentieren-65",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
   "name": "Vorlesezeit für Vorschulkinder",
   "endDate": "2026-12-16T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-fuer-vorschulkinder-5",
@@ -189,79 +119,93 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2026-12-17T12:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-528",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Bilderbuchkino",
-  "endDate": "2026-12-17T17:30:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/bilderbuchkino-54",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Winterliche Druckwerkstatt",
-  "endDate": "2026-12-17T17:30:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/winterliche-druckwerkstatt",
-  "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Wir zünden eine Kerze an",
-  "endDate": "2026-12-17T17:30:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/wir-zuenden-eine-kerze-2",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Kleines Adventskonzert des Chor \"Kanti\"",
-  "endDate": "2026-12-17T18:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/kleines-adventskonzert-des-chor-kanti-2",
-  "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2026-12-18T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-523",
+  "name": "MINT-Vorlesen und Experimentieren",
+  "endDate": "2026-12-16T17:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-und-experimentieren-65",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "LeseWelten",
-  "endDate": "2026-12-18T00:00:00+01:00",
+  "endDate": "2026-12-16T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-548",
+  "kinder": false,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Let's Quiz! – Weihnachtsedition",
+  "endDate": "2026-12-16T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lets-quiz-weihnachtsedition",
+  "kinder": false,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Bilderbuchkino",
+  "endDate": "2026-12-17T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/bilderbuchkino-54",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Bücherbabys – die literarische Krabbelgruppe",
+  "endDate": "2026-12-17T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-528",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Kleines Adventskonzert des Chor \"Kanti\"",
+  "endDate": "2026-12-17T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/kleines-adventskonzert-des-chor-kanti-2",
+  "kinder": false,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Wir zünden eine Kerze an",
+  "endDate": "2026-12-17T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/wir-zuenden-eine-kerze-2",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Winterliche Druckwerkstatt",
+  "endDate": "2026-12-17T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/winterliche-druckwerkstatt",
+  "kinder": false,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Bücherbabys – die literarische Krabbelgruppe",
+  "endDate": "2026-12-18T11:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-523",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Abgesagt – MINT-Vorlesen",
+  "endDate": "2026-12-18T17:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-42",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "LeseWelten",
+  "endDate": "2026-12-18T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-544",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Schere, Stift, Papier",
-  "endDate": "2026-12-18T00:00:00+01:00",
+  "endDate": "2026-12-18T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/schere-stift-papier-34",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Vorlesezeit auf Türkisch",
-  "endDate": "2026-12-18T00:00:00+01:00",
+  "endDate": "2026-12-18T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-auf-tuerkisch-10",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Abgesagt – MINT-Vorlesen",
-  "endDate": "2026-12-18T:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-42",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2026-12-19T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-533",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -283,6 +227,13 @@
   "name": "Vorlesezeit",
   "endDate": "2026-12-19T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-307",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Bücherbabys – die literarische Krabbelgruppe",
+  "endDate": "2026-12-19T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-533",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -316,7 +267,7 @@
  },
  {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2026-12-23T00:00:00+01:00",
+  "endDate": "2026-12-23T:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-531",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -351,7 +302,7 @@
  },
  {
   "name": "Wir spielen Schach",
-  "endDate": "2027-01-05T00:00:00+01:00",
+  "endDate": "2027-01-05T:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/wir-spielen-schach-8",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -365,64 +316,64 @@
  },
  {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-07T10:45:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-534",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-07T12:00:00+01:00",
+  "endDate": "2027-01-07T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-281",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Storytime at the Library",
-  "endDate": "2027-01-07T16:00:00+01:00",
+  "endDate": "2027-01-07T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/storytime-library-11",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Vorlesen mit dem Kamishibai – Erzähltheater",
-  "endDate": "2027-01-07T17:00:00+01:00",
+  "endDate": "2027-01-07T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesen-mit-dem-kamishibai-erzaehltheater-152",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-08T00:00:00+01:00",
+  "endDate": "2027-01-07T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-534",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Bücherbabys – die literarische Krabbelgruppe",
+  "endDate": "2027-01-08T11:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-536",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "LeseWelten",
-  "endDate": "2027-01-08T00:00:00+01:00",
+  "endDate": "2027-01-08T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-549",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Vorlesezeit",
-  "endDate": "2027-01-08T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-316",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
   "name": "MINT-Vorlesen",
-  "endDate": "2027-01-08T:00+01:00",
+  "endDate": "2027-01-08T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-44",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "MINT-Vorlesen",
-  "endDate": "2027-01-08T:00+01:00",
+  "endDate": "2027-01-08T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-51",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Vorlesezeit",
+  "endDate": "2027-01-08T17:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-316",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -469,58 +420,51 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-14T12:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-537",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
   "name": "Bilderbuchkreativzeit",
-  "endDate": "2027-01-14T17:30:00+01:00",
+  "endDate": "2027-01-14T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/bilderbuchkreativzeit-14",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "LEVEL UP!",
-  "endDate": "2027-01-14T17:30:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/level-15",
+  "name": "Bücherbabys – die literarische Krabbelgruppe",
+  "endDate": "2027-01-14T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-537",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Bücherbande-Treff",
-  "endDate": "2027-01-14T18:00:00+01:00",
+  "endDate": "2027-01-14T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbande-treff-2",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
+  "name": "LEVEL UP!",
+  "endDate": "2027-01-14T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/level-15",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
   "name": "LeseWelten",
-  "endDate": "2027-01-15T00:00:00+01:00",
+  "endDate": "2027-01-15T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-550",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "MINT-Vorlesen und Experimentieren",
-  "endDate": "2027-01-15T00:00:00+01:00",
+  "endDate": "2027-01-15T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-und-experimentieren-66",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Vorlesezeit auf Türkisch",
-  "endDate": "2027-01-15T00:00:00+01:00",
+  "endDate": "2027-01-15T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-auf-tuerkisch-11",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-16T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-538",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -539,6 +483,13 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
+  "name": "Bücherbabys – die literarische Krabbelgruppe",
+  "endDate": "2027-01-16T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-538",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
   "name": "MINT-Workshop am Sonntag",
   "endDate": "2027-01-17T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-workshop-am-sonntag-180",
@@ -553,13 +504,6 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "SchachXperten",
-  "endDate": "2027-01-19T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/schachxperten-34",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
   "name": "Vorlesen mit dem Kamishibai – Erzähltheater",
   "endDate": "2027-01-19T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesen-mit-dem-kamishibai-erzaehltheater-154",
@@ -567,10 +511,17 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "LeseWelten",
+  "name": "SchachXperten",
+  "endDate": "2027-01-19T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/schachxperten-34",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Vorlesezeit",
   "endDate": "2027-01-20T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-553",
-  "kinder": false,
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-317",
+  "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
@@ -581,10 +532,10 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Vorlesezeit",
-  "endDate": "2027-01-20T17:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-317",
-  "kinder": true,
+  "name": "LeseWelten",
+  "endDate": "2027-01-20T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-553",
+  "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
@@ -610,49 +561,49 @@
  },
  {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-21T10:45:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-535",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-21T12:00:00+01:00",
+  "endDate": "2027-01-21T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-282",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Kreativ-Tag",
-  "endDate": "2027-01-21T18:00:00+01:00",
+  "endDate": "2027-01-21T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/kreativ-tag-46",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
+  "name": "Bücherbabys – die literarische Krabbelgruppe",
+  "endDate": "2027-01-21T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-535",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
   "name": "LeseWelten",
-  "endDate": "2027-01-22T00:00:00+01:00",
+  "endDate": "2027-01-22T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-551",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Schere, Stift, Papier",
-  "endDate": "2027-01-22T00:00:00+01:00",
+  "endDate": "2027-01-22T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/schere-stift-papier-35",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Vorlesezeit",
-  "endDate": "2027-01-22T00:00:00+01:00",
+  "endDate": "2027-01-22T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-318",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Nippes spielt!",
-  "endDate": "2027-01-22T:00+01:00",
+  "endDate": "2027-01-22T18:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/nippes-spielt-30",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -694,35 +645,35 @@
  },
  {
   "name": "Bilderbuchkino",
-  "endDate": "2027-01-28T17:30:00+01:00",
+  "endDate": "2027-01-28T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/bilderbuchkino-55",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Code and Create",
-  "endDate": "2027-01-28T18:00:00+01:00",
+  "endDate": "2027-01-28T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/code-and-create-16",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Match nach Mittag",
-  "endDate": "2027-01-28T18:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/match-nach-mittag-36",
-  "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
   "name": "Comic Lounge 69",
-  "endDate": "2027-01-28T18:45:00+01:00",
+  "endDate": "2027-01-28T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/comic-lounge-69",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
+  "name": "Match nach Mittag",
+  "endDate": "2027-01-28T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/match-nach-mittag-36",
+  "kinder": false,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
   "name": "LeseWelten",
-  "endDate": "2027-01-29T00:00:00+01:00",
+  "endDate": "2027-01-29T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-552",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -757,23 +708,16 @@
  },
  {
   "name": "SchachXperten",
-  "endDate": "2027-02-02T00:00:00+01:00",
+  "endDate": "2027-02-02T:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/schachxperten-35",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Wir spielen Schach",
-  "endDate": "2027-02-02T00:00:00+01:00",
+  "endDate": "2027-02-02T:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/wir-spielen-schach-9",
   "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "LeseWelten",
-  "endDate": "2027-02-03T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-554",
-  "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
@@ -785,14 +729,21 @@
  },
  {
   "name": "LeseWelten",
-  "endDate": "2027-02-05T00:00:00+01:00",
+  "endDate": "2027-02-03T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-554",
+  "kinder": false,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "LeseWelten",
+  "endDate": "2027-02-05T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-555",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "MINT-Vorlesen",
-  "endDate": "2027-02-05T:00+01:00",
+  "endDate": "2027-02-05T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-52",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -813,7 +764,7 @@
  },
  {
   "name": "LeseWelten",
-  "endDate": "2027-02-12T00:00:00+01:00",
+  "endDate": "2027-02-12T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-556",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -841,7 +792,7 @@
  },
  {
   "name": "LeseWelten",
-  "endDate": "2027-02-19T00:00:00+01:00",
+  "endDate": "2027-02-19T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-557",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -869,7 +820,7 @@
  },
  {
   "name": "LeseWelten",
-  "endDate": "2027-02-26T00:00:00+01:00",
+  "endDate": "2027-02-26T17:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-558",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"

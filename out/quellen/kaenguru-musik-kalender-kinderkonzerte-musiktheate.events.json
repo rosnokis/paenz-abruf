@@ -18,6 +18,15 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
+  "name": "Weihnachtliches Kinderkonzert",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/weihnachtliches-kinderkonzert/2026-12-19",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
   "name": "Winterfestival 2026",
   "location": {
    "name": "Köln"
@@ -68,15 +77,6 @@
    "name": "Bergheim"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern/2026-12-16",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Der König verschenkt was\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-10",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },

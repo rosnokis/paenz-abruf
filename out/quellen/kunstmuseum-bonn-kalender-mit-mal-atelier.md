@@ -63,8 +63,6 @@ März 2027
 April 2027
 Mai 2027
 [Zurücksetzen](https://www.kunstmuseum-bonn.de/de/besuch/kalender/)
-[Fr. 11.12.2026, 11:30 Uhr KUNST-ZEIT Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kunst-zeit-47/)
-[Fr. 11.12.2026, 16:15 Uhr Philosophie und Kunst Vorlesung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/philosophie-und-kunst-12/)
 [Sa. 12.12.2026, 14:30 Uhr CAFÉ FARBE Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/cafe-farbe-46/)
 [Sa. 12.12.2026, 15:00 Uhr Menschen und Geschichten Ehrenamtliche Arbeitskreisführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/menschen-und-geschichten-50/)
 [So. 13.12.2026, 11:00 Uhr Kraftfelder Kurator:innenführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kraftfelder-18/)
@@ -83,8 +81,8 @@ Mai 2027
 [Sa. 09.01.2027, 15:00 Uhr MAL-ATELIER Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/mal-atelier-47/)
 [So. 10.01.2027, 11:15 Uhr Atelier am Sonntag Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/atelier-am-sonntag-162/)
 [Di. 12.01.2027, 15:30 Uhr KUNST SPUREN SUCHE Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kunst-spuren-suche-38/)
-[Mi. 13.01.2027, 17:30 Uhr TRAUER UND KUNST Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/trauer-und-kunst-46/)
 [Mi. 13.01.2027, 17:30 Uhr AFTER WORK WEDNESDAY Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/after-work-wednesday-16/)
+[Mi. 13.01.2027, 17:30 Uhr TRAUER UND KUNST Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/trauer-und-kunst-46/)
 [Do. 14.01.2027, 15:00 Uhr PFLEGENDE!MALEN Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/pflegendemalen-48/)
 [Fr. 15.01.2027, 11:30 Uhr KUNST-ZEIT Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kunst-zeit-48/)
 [So. 17.01.2027, 11:15 Uhr Atelier am Sonntag Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/atelier-am-sonntag-163/)
@@ -112,8 +110,8 @@ Mai 2027
 [So. 07.03.2027, 11:00 Uhr Museumssonntag Freier Eintritt](https://www.kunstmuseum-bonn.de/de/besuch/kalender/museumssonntag-35/)
 [So. 07.03.2027, 11:15 Uhr Atelier am Sonntag Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/atelier-am-sonntag-170/)
 [So. 07.03.2027, 13:00 Uhr GESPRÄCHSANGEBOT IM FOYER Freier Eintritt, Gespräch](https://www.kunstmuseum-bonn.de/de/besuch/kalender/eintrittsfreie-sonntage-mit-gespraechsangeboten-im-foyer-3/)
-[Mi. 10.03.2027, 17:30 Uhr TRAUER UND KUNST Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/trauer-und-kunst-48/)
 [Mi. 10.03.2027, 17:30 Uhr AFTER WORK WEDNESDAY Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/after-work-wednesday-18/)
+[Mi. 10.03.2027, 17:30 Uhr TRAUER UND KUNST Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/trauer-und-kunst-48/)
 [Do. 11.03.2027, 15:00 Uhr PFLEGENDE!MALEN Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/pflegendemalen-50/)
 [Fr. 12.03.2027, 11:30 Uhr KUNST-ZEIT Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kunst-zeit-50/)
 [So. 14.03.2027, 11:15 Uhr Atelier am Sonntag Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/atelier-am-sonntag-169/)

@@ -13,11 +13,25 @@ Reihe
 Sonderausstellung
 Zeitraum
 DEZEMBER 2026
-Donnerstag
-10
+Freitag
+11
 Dez
+★ Multisensorische Führung mit Mini-Workshop
+16:00 – 17:30
+Kollwitz mit allen Sinnen entdecken!
+KÄTHE KOLLWITZ – Werkschau
+Der Geruch von Tinte, das Kratzen der Feder über Papier, die Kühle der Bronze, der pudrige Film von Kohle an den Fingern… Bei diesem Rundgang durch die Ausstellung setzen wir all unsere Sinne ein, spüren den Entstehungsprozessen nach und weiten unseren Blick auf das Kollwitz-Werk. Das macht Lust, selbst kreativ zu werden! Angeregt und voller Tatendrang probieren wir darum im Anschluss einzelne Techniken in unserer Kreativ-Werkstatt aus!
+Dauer: 90 Minuten
+Treffpunkt: Museumskasse
+Zielgruppe: Erwachsene
+Kosten: 8,00 € / erm. 4,00 € zzgl. 2,00 € Materialkosten
+Rahmenprogramm zu: KÄTHE KOLLWITZ – Werkschau
+Ohne Anmeldung. Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
+[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=216) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
+Sonntag
+13
 Öffentliche Führung
-17:00 – 18:00
+15:00 – 16:00
 Hanna Nagel
 Einblicke und Hintergründe
 Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
@@ -27,37 +41,6 @@ Zielgruppe: Alle
 Kosten: nur Eintritt
 Rahmenprogramm zu: Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 Ohne Anmeldung, Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
-[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=205) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
-TALK IM KOLLWITZ
-18:30 – 19:30
-Käthe Kollwitz und die Berliner Sezession
-Vortrag von Miriam Stauder
-KÄTHE KOLLWITZ – Werkschau
-Käthe Kollwitz vor ihrer Radierung Carmagnole, 1906, Fotograf: Philipp Kester, Reproabzug, Nachlass Kollwitz, Kollwitz Museum Köln, Archiv, Inv.-Nr. F-01.a-06.
-Um 1900 erlebte Käthe Kollwitz (1867–1945) in Berlin eine Kunstszene im Wandel. Neue Perspektiven – insbesondere die Begegnung mit den Werken der französischen Moderne in der Berliner Secession – verliehen der Künstlerin nachhaltige Impulse für ihr eigenes Schaffen. In ihrem Vortrag zeigt Miriam Stauder, wie diese Eindrücke Kollwitz' Bildsprache prägten und welche Bedeutung die alternative Berliner Kunstszene für die Entwicklung ihres Werks hatte.
-Mit der Berliner Secession, die 1899 als Abspaltung vom konservativen Akademiebetrieb gegründet wurde, entstand ein neuer Raum für moderne Kunst und innovative Ausdrucksformen. Käthe Kollwitz beteiligte sich regelmäßig an den Ausstellungen der Künstlervereinigung, bei der Frauen erstmals von Beginn an dazugehörten. Die Beschäftigung mit den Arbeiten ihrer Zeitgenoss:innen erweiterte ihren Blick auf die Möglichkeiten ihres künstlerischen Ausdrucks und gab ihr wichtige Anregungen. Die Secession wurde damit zu einem prägenden Umfeld, das Kollwitz’ künstlerische Position innerhalb der Moderne nach …
-Kosten: 5,00 € / erm. 3,00 € (Eintritt frei für Mitglieder der Freunde)
-Rahmenprogramm zu: KÄTHE KOLLWITZ – Werkschau
-Eine Veranstaltung der Reihe KunstBewusst in Zusammenarbeit mit den Freunden des Wallraf-Richartz-Museum uns des Museum Ludwig e.V. im Rahmen von »kunstfreunde besuchen«
-[Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=182&vt=180) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=180) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
-In Kooperation mit:
-[(öffnet in neuem Fenster)](https://kunstfreunde.koeln/)
-[(öffnet in neuem Fenster)](https://kunstfreunde.koeln/kooperationen/)
-Freitag
-11
-★ Multisensorische Führung mit Mini-Workshop
-16:00 – 17:30
-Kollwitz mit allen Sinnen entdecken!
-Der Geruch von Tinte, das Kratzen der Feder über Papier, die Kühle der Bronze, der pudrige Film von Kohle an den Fingern… Bei diesem Rundgang durch die Ausstellung setzen wir all unsere Sinne ein, spüren den Entstehungsprozessen nach und weiten unseren Blick auf das Kollwitz-Werk. Das macht Lust, selbst kreativ zu werden! Angeregt und voller Tatendrang probieren wir darum im Anschluss einzelne Techniken in unserer Kreativ-Werkstatt aus!
-Dauer: 90 Minuten
-Treffpunkt: Museumskasse
-Zielgruppe: Erwachsene
-Kosten: 8,00 € / erm. 4,00 € zzgl. 2,00 € Materialkosten
-Ohne Anmeldung. Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
-[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=216) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
-Sonntag
-13
-15:00 – 16:00
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=193) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Montag
 14
@@ -70,7 +53,9 @@ Kosten: 10,00 € / erm. 7,00 € (inkl. Eintritt)
 Anmeldeschluss: 10.12.2026
 Anmeldung bis vier Tage vorher unter [E-Mail]
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=224) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+Donnerstag
 17
+17:00 – 18:00
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=206) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Samstag
 19
@@ -125,6 +110,10 @@ Kosten: kostenlos!
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=222) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 08
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=217) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
+10
+[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=197) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+Anmeldeschluss: 07.01.2027
+[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=225) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Kontakt
 Kollwitz Museum Köln
 Kreissparkasse Köln

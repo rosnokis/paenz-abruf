@@ -1,17 +1,11 @@
 # KÄNGURU – Musik-Kalender (Kinderkonzerte & Musiktheater) (kaenguru-musik-kalender-kinderkonzerte-musiktheate)
 
 ## Quelle: https://www.kaenguru-online.de/kalender/musik
-★ Kinderkonzerte [&] Musikveranstaltungen für die Familie
+★ Kinderkonzerte & Musikveranstaltungen für die Familie
 © Arkady Chubykin /AdobeStock
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
-★ Musikveranstaltungen für Kinder in Köln, Bonn [&] der Region
+★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-10)
-★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
-10.12.2026
-11:30 Uhr
-★ Kinderoper Köln
-Köln
 [„Das Schäfchen und der Stern"](https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern-2/2026-12-11)
 ★ Musikalische Weihnachtsgeschichte für Kinder mit klassischer Musik und gemeinsamem Singen
 11.12.2026
@@ -19,6 +13,10 @@ Köln
 Stadtsaal Frechen
 Frechen
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-11)
+★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
+11:30 Uhr
+★ Kinderoper Köln
+Köln
 [„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-12)
 ★ Kinderkonzert mit Musik aus Tschaikowskis Ballett „Der Nussknacker“ für Grundschulkinder
 12.12.2026
@@ -67,3 +65,7 @@ Bergheim
 [Winterfestival 2026](https://www.kaenguru-online.de/kalender/musik/winterfestival-2026-1/2026-12-19)
 ★ Konzerte mit Kinder- und Jugendbands, Bigbands, Chören und Erwachsenenbands der Offenen Jazz Haus Schule
 19.12.2026
+★ [Weihnachtliches Kinderkonzert](https://www.kaenguru-online.de/kalender/musik/weihnachtliches-kinderkonzert/2026-12-19)
+★ Weihnachtliches Mitmachkonzert mit Blasorchester für die ganze Familie
+11:00 - 12:00 Uhr
+St. Karl Borromäus Sülz

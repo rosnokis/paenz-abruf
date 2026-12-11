@@ -25,21 +25,11 @@ Pädagogische Programme
 [Fortbildungen](https://naturgut-ophoven.de/kurse-buchen/fortbildungen/)
 ★ [Kindergeburtstage](https://naturgut-ophoven.de/kurse-buchen/kindergeburtstage/)
 Veranstaltungen
-Freitag 11. Dezember
-16:00 - 18:00
-Tierisches im Winter (6-10 J.)
-Ausgebucht!
-Kategorie
-★ [Kinder von 6-10 Jahren](https://naturgut-ophoven.de/mec-category/kinder-von-6-10-jahren/)
-Winterschlaf, Winterruhe oder weite Reise? Wir schlüpfen in die Rolle verschiedener Tiere und erleben, wie sie den Winter meistern. Anschließend gestalten wir eine Futterstation für unsere tierischen Nachbarn.
-★ Für Kinder im Grundschulalter.
-Treffpunkt: Talstraße 62, 51379 Leverkusen
-Der Kurs ist leider schon ausgebucht!
-★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Tierisches+im+Winter+%286-10+J.%29&dates=20261211T150000Z/20261211T170000Z&details=Winterschlaf%2C+Winterruhe+oder+weite+Reise%3F+Wir+schl%C3%BCpfen+in+die+Rolle+verschiedener+Tiere+und+erleben%2C+wie+sie+den+Winter+meistern.+Anschlie%C3%9Fend+gestalten+wir+eine+Futterstation+f%C3%BCr+unsere+tierischen+Nachbarn.%0D%0A%0D%0AF%C3%BCr+Kinder+im+Grundschulalter.%0D%0A%0D%0ATreffpunkt%3A+Talstra%C3%9Fe+62%2C+51379+Leverkusen%0D%0A%0D%0ADer+Kurs+ist+leider+schon+ausgebucht%21%0D%0A%0D%0A%26nbsp%3B%0D%0A …
-[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20120)
 Samstag 12. Dezember
 15:00 - 18:00
 Waldweihnacht (Fam.)
+Ausgebucht!
+Kategorie
 ★ [Kinder mit Erwachsenen](https://naturgut-ophoven.de/mec-category/kinder-mit-erwachsenen/)
 Der Winterwald wartet mit weihnachtlich funkelnden traumhaften Aktionen und Entdeckungen auf euch – seid dabei und macht euch auf den Weg, die Spuren der Weihnacht für Mensch und Tier zu finden.
 ★ Für Kinder von 3-10 Jahren mit Erwachsenen.
@@ -73,6 +63,13 @@ kostenfrei
 Keine Anmeldung erforderlich.
 ★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Neujahrsempfang&dates=20270117T100000Z/20270117T130000Z&details=Gemeinsam+ins+neue+Jahr+starten%21+Wir+laden+alle+Mitglieder+des+F%C3%B6rdervereins+und+ihre+Familien+herzlich+zu+unserem+Traditionellen+Neujahrsempfang+ein%3A+Auf+ein+neues+Jahr+voller+Ideen+f%C3%BCr+eine+nachhaltige+Zukunft%21%0D%0A%0D%0ATreffpunkt%3A+Stauffenbergstr.+17%0D%0A%0D%0Akostenfrei%0D%0A%0D%0AKeine+Anmeldung+erforderlich.)
 [iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20533)
+Montag 18. Januar
+15:00 - 16:30
+Machen Sie Ihre Schule zur „Schule der Zukunft“ – jetzt informieren! (Kursnr. 2F)
+Wie gelingt es, Bildung für nachhaltige Entwicklung (BNE) dauerhaft in der Schule zu verankern und sich dafür vom Land auszeichnen zu lassen? In dieser Online-Infoveranstaltung stellen wir das Landesprogramm „Schule der Zukunft“ (SdZ) vor und zeigen, wie Schulen teilnehmen, ihre BNE-Arbeit weiterentwickeln und sich zertifizieren lassen können. Das Programm ist eine gemeinsame Initiative des Schul- und des Umweltministeriums NRW. Es unterstützt Schulen dabei, Nachhaltigkeit als durchgängiges Prinzip im Unterricht, im Schulleben und in der Zusammenarbeit mit Partnern zu etablieren.
+[Hier zur Buchung](https://ophoven.recras.nl/onlineboeking?package=2136)
+[Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Machen+Sie+Ihre+Schule+zur+%E2%80%9ESchule+der+Zukunft%E2%80%9C+-+jetzt+informieren%21+%28Kursnr.+2F%29&dates=20270118T140000Z/20270118T153000Z&details=Wie+gelingt+es%2C+Bildung+f%C3%BCr+nachhaltige+Entwicklung+%28BNE%29+dauerhaft+in+der+Schule+zu+verankern+und+sich+daf%C3%BCr+vom+Land+auszeichnen+zu+lassen%3F+In+dieser+Online-Infoveranstaltung+stellen+wir+das+Landesprogramm+%E2%80%9ESchule+der+Zukunft%E2%80%9C+%28SdZ%29+vor+und+zeigen%2C+wie+Schulen+teilnehmen%2C+ihre+BNE-Arbeit+weiterentwickeln+ …
+[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20566)
 Keine Veranstaltung gefunden
 [weitere Veranstaltungen](https://naturgut-ophoven.de/kurse-buchen/veranstaltungsprogramm/)
 NaturGut entdecken
