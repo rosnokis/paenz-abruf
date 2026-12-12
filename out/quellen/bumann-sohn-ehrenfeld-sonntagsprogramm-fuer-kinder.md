@@ -1,22 +1,6 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 11 to Dec 12](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[PARTY // HITS DON'T LIE](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
-Fri, Dec 11, 2026
-10:00 PM
-22:00
-Sat, Dec 12, 2026
-5:00 AM
-05:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HITS%20DON%27T%20LIE&dates=20261211T210000Z/20261212T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie?format=ical)
-FREITAG / 11.12.26 / 22:00 - 05:00
-DJs: Quartett der Liebe
-Music: Hits x Hits x Hits
-FREE ENTRY
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
 ★ [Dec 12 12:00 PM 12:00](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
 [Event](https://www.bumannundsohn.de/programm?category=Event)
 ★ [Charity-Winterflohmarkt](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
@@ -50,6 +34,8 @@ Eintritt ist frei
 [Dec 12 6:00 PM 18:00](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
 [Party](https://www.bumannundsohn.de/programm?category=Party)
 [PARTY // FELIZ BUMIDAD (indoor)](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
+10:00 PM
+22:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD%20%28indoor%29&dates=20261212T170000Z/20261212T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad?format=ical)
 SAMSTAG / 12.12.26 / 18:00 - 22:00
@@ -59,14 +45,19 @@ PERREO x CUMBIA x REGGAETON x BAILE
 FREE ENTRY - INDOOR
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
 [Dec 12 to Dec 13](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
+Sat, Dec 12, 2026
 Sun, Dec 13, 2026
+5:00 AM
+05:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HOUSEGEMACHT&dates=20261212T210000Z/20261213T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht?format=ical)
 SAMSTAG / 12.12.26 / 22:00 - 05:00
 HOUSEGEMACHT
 DJ: LEON HAGEN
 MUSIC: HOUSE
+FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
 [Dec 13 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
 ★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
@@ -267,6 +258,15 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 11 to Dec 12](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
+[PARTY // HITS DON'T LIE](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
+Fri, Dec 11, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HITS%20DON%27T%20LIE&dates=20261211T210000Z/20261212T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie?format=ical)
+FREITAG / 11.12.26 / 22:00 - 05:00
+DJs: Quartett der Liebe
+Music: Hits x Hits x Hits
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
 [Dec 10 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
 Thursday, December 10, 2026
@@ -544,12 +544,3 @@ Thursday, November 19, 2026
 DONNERSTAG / 19.11.26 / 18:30 - 22:00
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/bingo-176)
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/19/bingo)
-[Nov 18 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/11/18/singmittwoch)
-[SINGMITTWOCH - Ein Abend zum Mitsingen!](https://www.bumannundsohn.de/programm/2026/11/18/singmittwoch)
-Wednesday, November 18, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=SINGMITTWOCH%20-%20Ein%20Abend%20zum%20Mitsingen%21&dates=20261118T180000Z/20261118T220000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/18/singmittwoch?format=ical)
-MITTWOCH / 18.11.26 / 19:00
-Ein Abend zum Mitsingen!
-[TICKETS](https://t.rausgegangen.de/tickets/singmittwoch-ein-abend-zum-mitsingen-5)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/18/singmittwoch)

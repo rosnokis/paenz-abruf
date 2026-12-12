@@ -3,25 +3,27 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
-[Mann (38) soll Anschlag auf Kölner Weihnachtsmarkt geplant haben](https://verliebtinkoeln.com/koeln-weihnachtsmarkt-anschlag-hinweis-polizei-gefahrenlage/)
-Die Polizei Köln hat einen 38 Jahre alten Mann in Gewahrsam genommen, der an der Planung eines Anschlags auf einen Kölner Weihnachtsmarkt beteiligt gewesen sein soll. Das teilte die Polizei am Freitag (11. Dezember) mit. Ob es tatsächlich entsprechende Anschlagspläne gegeben hat,…
-[Köln](https://verliebtinkoeln.com/category/koeln/) • 11.12.2026 • 2 Min. Lesedauer
-[Wie lautet deine wahre kölsche Lieblingsband? Mach den Test!](https://verliebtinkoeln.com/welche-koelsche-band-passt-zu-dir-test/)
+[Köln erhöht die Parkgebühren: 30 statt 5 Euro für ein Tagesticket](https://verliebtinkoeln.com/parkgebuehren-koeln-erhoehung/)
+Der Kölner Stadtrat hat höhere Parkgebühren beschlossen: 5 Euro pro Stunde in der Innenstadt, 30 Euro für 24 Stunden auf Langzeitparkplätzen. Was sich ändert und wann die neuen Preise gelten.
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 12.12.2026 • 5 Min. Lesedauer
+[Welcher kölsche Beruf passt wirklich zu dir? Mach den Test!](https://verliebtinkoeln.com/fuer-welchen-koelschen-beruf-wurdest-du-geboren-mach-den-test/)
 11.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+[Mann (38) soll Anschlag auf Kölner Weihnachtsmarkt geplant haben](https://verliebtinkoeln.com/koeln-weihnachtsmarkt-anschlag-hinweis-polizei-gefahrenlage/)
+11.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/)
+[Weihnachtsmarkt Siegburg: Der Mittelalter-Markt im Fackelschein](https://verliebtinkoeln.com/mittelalter-weihnachtsmarkt-siegburg/)
+11.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/)
+[Wie lautet deine wahre kölsche Lieblingsband? Mach den Test!](https://verliebtinkoeln.com/welche-koelsche-band-passt-zu-dir-test/)
+[Veganes Mett aus Reiswaffeln: Rezept und ehrlicher Geschmackstest](https://verliebtinkoeln.com/veganes-mettbroetchen/)
+11.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
 [Kölns Hochwasserschutz könnte künftig nicht mehr ausreichen](https://verliebtinkoeln.com/koeln-rhein-hochwasserschutz-klimawandel/)
 11.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-[Kölsche Sudoku am Freitag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/sudoku-koeln/)
-[Köln plant neues Konzert-Highlight am Dom – dafür fällt kostenloses Festival weg](https://verliebtinkoeln.com/gamescom-2027-konzerte-roncalliplatz-koeln/)
-10.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-[China Lights im Kölner Zoo: Erster Blick auf die neuen Lichtfiguren](https://verliebtinkoeln.com/china-lights-koelner-zoo-2026-2027/)
-10.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/)
-[Erkennst du die Unterschiede zwischen Kölsch, Bönnsch und Öcher Platt? Mach den Test](https://verliebtinkoeln.com/koelsch-boennsch-oecher-platt-quiz/)
-09.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-Bei welchen kölschen Liedern bekommst du Gänsehaut? Bei welchen Songs kannst du einfach nicht stillstehen? Und was macht für dich das kölsche Lebensgefühl aus? Jede…
+Du hast immer einen flotten Spruch auf den Lippen? Oder bist du der Mensch, der anpackt, während die anderen noch diskutieren? Vielleicht merkst du auch…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 11.12.2026 • 2 Min. Lesedauer
-Seit den beiden großen Rhein-Hochwassern in den Jahren 1993 und 1995 hat die Stadt Köln ihren Hochwasserschutz erheblich ausgebaut. Die Kölner Altstadt ist mittlerweile bis…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 11.12.2026 • 3 Min. Lesedauer
+Die Polizei Köln hat einen 38 Jahre alten Mann in Gewahrsam genommen, der an der Planung eines Anschlags auf einen Kölner Weihnachtsmarkt beteiligt gewesen sein…
+[Köln](https://verliebtinkoeln.com/category/koeln/) • 11.12.2026 • 2 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
+Veganes Mett lässt sich aus Reiswaffeln, Tomatenmark und Zwiebeln selbst machen. Die Zutaten sind einfach – aber schmeckt das Ergebnis auch auf einem…
+[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 11.12.2026 • 2 Min. Lesedauer
 [Kennst du den Unterschied zwischen Köbes und Zappes?](https://verliebtinkoeln.com/koebes-zappes-unterschied/)
 Wer im Kölner Brauhaus ein Kölsch bestellt, hat es meist mit dem Köbes zu tun. Der Zappes hat das Glas vorher gefüllt. Wie…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 09.12.2026 • 2 Min. Lesedauer
@@ -31,9 +33,6 @@ Seit Generationen schauen die Kölner dabei zu, wie sich zwei Figuren an einer H
 ★ [Warum steht eine Nikolausfigur am Kölner Rheinauhafen?](https://verliebtinkoeln.com/warum-steht-ein-nikolaus-am-eingang-des-rheinauhafens/)
 ★ An der nördlichen Spitze des Kölner Rheinauhafens, unmittelbar neben dem Schokoladenmuseum, steht seit 1955 eine Statue des heiligen Nikolaus. Sie erinnert an die…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 06.12.2026 • 3 Min. Lesedauer
-[22 Standorte: Hier findet man Heinzelmännchen-Figuren in der Kölner City](https://verliebtinkoeln.com/heinzelmaennchen/)
-In Köln sind die Heinzelmännchen zurückgekehrt: An Hausfassaden, vor Brauhäusern und in Schaufenstern verstecken sich in der ganzen Stadt kleine Bronzefiguren, die an…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 06.12.2026 • 7 Min. Lesedauer
 [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/)
 [9 kölsche Sprüche über die Liebe, mit denen man Herzen erobert](https://verliebtinkoeln.com/flirt-sprueche-op-koelsch/)
 Wie sagt man eigentlich einem Menschen op Kölsch, dass man ihn liebt? Und welche kölschen Sprüche eignen sich, wenn man jemandem ein besonders…
@@ -48,6 +47,9 @@ Spricht man in Bonn eigentlich noch Kölsch? Auch wenn Kölner viele Wörter wie
 Unsere kölsche Sprache zeichnet es ja aus, dass wir so manche Eigenart haben, die uns vom Rest der Welt unterscheidet. Unter anderem haben…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 05.12.2026 • 2 Min. Lesedauer
 [Ausflugstipps Köln](https://stage.verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/)
+Hölzerne Marktstände, Gaukler, historische Handwerkskunst und eine Beleuchtung mit Kerzen und Fackeln: In Siegburg findet jedes Jahr einer der außergewöhnlichsten Weihnachtsmärkte im Rheinland…
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 11.12.2026 • 3 Min. Lesedauer
+[China Lights im Kölner Zoo: Erster Blick auf die neuen Lichtfiguren](https://verliebtinkoeln.com/china-lights-koelner-zoo-2026-2027/)
 Einmal um die Welt reisen, ohne Köln zu verlassen: Die China Lights kehren am 11. Dezember 2026 in den Kölner Zoo zurück. Die…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 10.12.2026 • 4 Min. Lesedauer
 [36 Kölner-Weihnachtskonzerte und Mitsing-Veranstaltungen im Advent](https://verliebtinkoeln.com/weihnachtskonzerte-koeln/)
@@ -56,18 +58,15 @@ Gemeinsam Weihnachtslieder singen, einem Chor in einer der historischen Kölner 
 [Diese neuen Züge ab Köln gibt es im Winterfahrplan ab dem 13. Dezember](https://verliebtinkoeln.com/verliebtinkoeln-com-bahn-winterfahrplan-2027-neue-zugverbindungen-koeln/)
 Am Sonntag, 13. Dezember 2026, tritt der neue Winterfahrplan der Deutschen Bahn in Kraft. Für Reisende aus Köln bringt der Fahrplanwechsel einige neue…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 09.12.2026 • 3 Min. Lesedauer
-[7 außergewöhnliche Orte, um in Köln und Umgebung zu übernachten](https://verliebtinkoeln.com/7-aussergewoehnliche-orte-um-in-koeln-und-umgebung-zu-uebernachten/)
-In einem Zirkuswagen im Pfarrgarten, in einem Baumhaus mit Kamin oder mitten auf einer Alpaka-Weide: Wer nach einer besonderen Unterkunft sucht, findet rund…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 07.12.2026 • 3 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+Du hast immer einen flotten Spruch auf den Lippen? Oder bist du der Mensch, der anpackt, während die anderen noch diskutieren? Vielleicht merkst…
 Bei welchen kölschen Liedern bekommst du Gänsehaut? Bei welchen Songs kannst du einfach nicht stillstehen? Und was macht für dich das kölsche Lebensgefühl…
+[Kölsche Sudoku am Freitag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/sudoku-koeln/)
 Willkommen beim kölschen Sudoku am Freitag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 11.12.2026 • 3 Min. Lesedauer
+[Erkennst du die Unterschiede zwischen Kölsch, Bönnsch und Öcher Platt? Mach den Test](https://verliebtinkoeln.com/koelsch-boennsch-oecher-platt-quiz/)
 Wer gut Kölsch versteht, dürfte auch in Bonn oder Aachen viele Wörter wiedererkennen. Doch manchmal sind es nur ein oder zwei Buchstaben, die…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 09.12.2026 • 4 Min. Lesedauer
-[Kölsche Sudoku am Mittwoch: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-mittwoch-hier-kostenlos-am-handy-oder-computer-spielen/)
-Willkommen beim kölschen Sudoku am Mittwoch und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 09.12.2026 • 2, 2, 2 Min. Lesedauer
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/)
 [1. FC Köln nach Augsburg: „Wir haben das Folklore-Deppen-Gen“](https://verliebtinkoeln.com/1-fc-koeln-nach-augsburg-wir-haben-das-folklore-deppen-gen/)
 Erst das 2:5 im DFB-Pokal bei Holstein Kiel, dann die 0:2-Niederlage beim FC Augsburg: Hinter dem 1. FC Köln liegt eine Woche zum…

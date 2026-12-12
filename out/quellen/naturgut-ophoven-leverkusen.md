@@ -25,23 +25,11 @@ Pädagogische Programme
 [Fortbildungen](https://naturgut-ophoven.de/kurse-buchen/fortbildungen/)
 ★ [Kindergeburtstage](https://naturgut-ophoven.de/kurse-buchen/kindergeburtstage/)
 Veranstaltungen
-Samstag 12. Dezember
-15:00 - 18:00
-Waldweihnacht (Fam.)
-Ausgebucht!
-Kategorie
-★ [Kinder mit Erwachsenen](https://naturgut-ophoven.de/mec-category/kinder-mit-erwachsenen/)
-Der Winterwald wartet mit weihnachtlich funkelnden traumhaften Aktionen und Entdeckungen auf euch – seid dabei und macht euch auf den Weg, die Spuren der Weihnacht für Mensch und Tier zu finden.
-★ Für Kinder von 3-10 Jahren mit Erwachsenen.
-Treffpunkt: Talstraße 62, 51379 Leverkusen.
-★ Erwachsene 9,00 €, Kinder: 6,00 €
-Der Kurs ist leider ausgebucht.
-★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Waldweihnacht+%28Fam.%29&dates=20261212T140000Z/20261212T170000Z&details=Der+Winterwald+wartet+mit+weihnachtlich+funkelnden+traumhaften+Aktionen+und+Entdeckungen+auf+euch+-+seid+dabei+und+macht+euch+auf+den+Weg%2C+die+Spuren+der+Weihnacht+f%C3%BCr+Mensch+und+Tier+zu+finden.%0D%0A%0D%0AF%C3%BCr+Kinder+von+3-10+Jahren+mit+Erwachsenen.%0D%0A%0D%0ATreffpunkt%3A+Talstra%C3%9Fe+62%2C+51379+Leverkusen.%0D%0A%0D%0AErwachsene+9%2C00+%E2%82%AC%2C+Kinder%3A+6%2C00+%E2%82%AC%0D%0A%0D%0A%26nbsp%3B%0D%0A%0D%0AD …
-[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20122)
 Mittwoch 13. Januar
 9:00 - 12:00
 ★ Die Glücksbande – Nachhaltigkeit in Kita und Grundschule leicht gemacht (Kursnr. 1F)
 Freie Plätze
+Kategorie
 [Fortbildungen](https://naturgut-ophoven.de/mec-category/fortbildungen/)
 ★ In turbulenten Zeiten fällt es Kindern nicht immer leicht, mit Zuversicht in die Zukunft zu blicken. Das neue Praxisbuch „Die GlücksBande“ zeigt, wie Glück und Nachhaltigkeit Hand in Hand gehen und erlebbar gemacht werden können.
 ★ Auf Grundlage des Handbuchs vermitteln wir praxisnahe Ideen um Kinder im Alter von vier bis acht Jahren dazu einladen zu können, die großen Themen unserer Welt mit Freude, Neugier und Selbstwirksamkeit zu erforschen. Zusätzlich wird Fachwissen zu Nachhaltigkeit und Bildung für nachhaltige Entwicklung vermittelt und erfahrbar gemacht, wie diese Themen den Alltag von Kindern beeinflussen.
@@ -70,6 +58,17 @@ Wie gelingt es, Bildung für nachhaltige Entwicklung (BNE) dauerhaft in der Schu
 [Hier zur Buchung](https://ophoven.recras.nl/onlineboeking?package=2136)
 [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Machen+Sie+Ihre+Schule+zur+%E2%80%9ESchule+der+Zukunft%E2%80%9C+-+jetzt+informieren%21+%28Kursnr.+2F%29&dates=20270118T140000Z/20270118T153000Z&details=Wie+gelingt+es%2C+Bildung+f%C3%BCr+nachhaltige+Entwicklung+%28BNE%29+dauerhaft+in+der+Schule+zu+verankern+und+sich+daf%C3%BCr+vom+Land+auszeichnen+zu+lassen%3F+In+dieser+Online-Infoveranstaltung+stellen+wir+das+Landesprogramm+%E2%80%9ESchule+der+Zukunft%E2%80%9C+%28SdZ%29+vor+und+zeigen%2C+wie+Schulen+teilnehmen%2C+ihre+BNE-Arbeit+weiterentwickeln+ …
 [iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20566)
+Freitag 22. Januar
+16:00 - 18:00
+Eisvergnügen für coole Socken (6-10J.)
+★ [Kinder von 6-10 Jahren](https://naturgut-ophoven.de/mec-category/kinder-von-6-10-jahren/)
+Hui, wie frostig! Wir lassen Eis knacken, knistern und klirren, erforschen die Geheimnisse des Wassers und bauen eigene Handwärmer. Dabei entdecken wir, wie wir Wärme clever nutzen können.
+★ Für Kinder im Grundschulalter.
+Treffpunkt: Talstraße 62
+★ Kinder 6 Euro
+[Hier anmelden](https://ophoven.recras.nl/onlineboeking?package=1563)
+★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Eisvergn%C3%BCgen+f%C3%BCr+coole+Socken+%286-10J.%29&dates=20270122T150000Z/20270122T170000Z&details=Hui%2C+wie+frostig%21+Wir+lassen+Eis+knacken%2C+knistern+und+klirren%2C+erforschen+die+Geheimnisse+des+Wassers+und+bauen+eigene+Handw%C3%A4rmer.+Dabei+entdecken+wir%2C+wie+wir+W%C3%A4rme+clever+nutzen+k%C3%B6nnen.%0D%0A%0D%0A%26nbsp%3B%0D%0A%0D%0AF%C3%BCr+Kinder+im+Grundschulalter.%0D%0A%0D%0ATreffpunkt%3A+Talstra%C3%9Fe+62%0D%0A%0D%0AKinder+6+Euro%0D%0A%0D%0AHier+anmelden+%28+https%3A%2F%2Fophoven …
+[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20504)
 Keine Veranstaltung gefunden
 [weitere Veranstaltungen](https://naturgut-ophoven.de/kurse-buchen/veranstaltungsprogramm/)
 NaturGut entdecken

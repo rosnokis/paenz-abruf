@@ -18,6 +18,15 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
+  "name": "Mitsingkonzert in der Philippus-Kirche",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/mitsingkonzert-in-der-philippus-kirche/2026-12-19",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
   "name": "Weihnachtliches Kinderkonzert",
   "location": {
    "name": "Köln"
@@ -65,27 +74,9 @@
  {
   "name": "„Das Schäfchen und der Stern\"",
   "location": {
-   "name": "Frechen"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern-2/2026-12-11",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Das Schäfchen und der Stern\"",
-  "location": {
    "name": "Bergheim"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern/2026-12-16",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Der König verschenkt was\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-11",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
@@ -122,6 +113,15 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-18",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "„Der König verschenkt was\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-19",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },

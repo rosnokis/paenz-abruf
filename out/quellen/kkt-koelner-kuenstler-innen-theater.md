@@ -22,26 +22,25 @@ Lia. L. Shoshann: „Ihr schafft es, einen sehr warmen, respektvollen und aufmer
 Wir werden gefördert von der Stadt Köln
 ★ sowie von weiteren [Förderern](https://www.k-k-t.de/mitmachen/foerderer).
 Unsere nächsten Aufführungen
-Erwachsenentheater
-[Alina Manoukian - Na Mi Naz Ouni](https://www.k-k-t.de/stuecke/na-mi-naz-ouni)
-Alina Manoukian - Na Mi Naz Ouni - Mit dem Tonbandgerät nach Armenien
-Nächste Termine
-Freitag, 11. Dezember 2026
-20:00 Uhr
-Gesprächskonzert
 ★ Kindertheater
 [Das kleine Zottel Mottel feiert Weihnachten](https://www.k-k-t.de/stuecke/das-kleine-zottel-mottel-feiert-weihnachten)
 Das kleine Zottel Mottel erlebt sein erstes Weihnachtsfest
-Samstag, 12. Dezember 2026
-16:00 Uhr
+Nächste Termine
 Sonntag, 13. Dezember 2026
 15:00 Uhr
 Montag, 14. Dezember 2026
 10:00 Uhr
 Ausverkauft
+Dienstag, 15. Dezember 2026
+Bitte vorab reservieren
 ★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
 Mr. Scrooge und eine Weihnachtsnacht voller Geister
 Mittwoch, 16. Dezember 2026
-Bitte vorab reservieren
 Donnerstag, 17. Dezember 2026
 Freitag, 18. Dezember 2026
+[Der kleine Eisbär](https://www.k-k-t.de/stuecke/der-kleine-eisbaer)
+Ein kleiner Eisbär trifft auf eine Bärin, die Eis verkauft
+Donnerstag, 31. Dezember 2026
+Samstag, 02. Januar 2027
+16:00 Uhr
+Sonntag, 03. Januar 2027

@@ -6,22 +6,12 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Das Schäfchen und der Stern"](https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern-2/2026-12-11)
-★ Musikalische Weihnachtsgeschichte für Kinder mit klassischer Musik und gemeinsamem Singen
-11.12.2026
-10:30 Uhr
-Stadtsaal Frechen
-Frechen
-[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-11)
-★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
-11:30 Uhr
-★ Kinderoper Köln
-Köln
 [„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-12)
 ★ Kinderkonzert mit Musik aus Tschaikowskis Ballett „Der Nussknacker“ für Grundschulkinder
 12.12.2026
 16:00 Uhr
 Bürgerzentrum Nippes/Altenberger Hof
+Köln
 [Winterfestival 2026](https://www.kaenguru-online.de/kalender/musik/winterfestival-2026/2026-12-13)
 ★ Konzerte junger Kinder- und Jugendbands zum Jahresabschluss
 13.12.2026
@@ -42,7 +32,10 @@ Rochus-Musikschule
 Brückenforum Bonn
 Bonn
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-14)
+★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
 14.12.2026
+11:30 Uhr
+★ Kinderoper Köln
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-15)
 15.12.2026
 [„Schwanensee"](https://www.kaenguru-online.de/kalender/musik/schwanensee/2026-12-15)
@@ -50,6 +43,7 @@ Bonn
 19:00 Uhr
 Maritim Hotel Köln
 [„Das Schäfchen und der Stern"](https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern/2026-12-16)
+★ Musikalische Weihnachtsgeschichte für Kinder mit klassischer Musik und gemeinsamem Singen
 16.12.2026
 MEDIO.RHEIN.ERFT
 Bergheim
@@ -69,3 +63,8 @@ Bergheim
 ★ Weihnachtliches Mitmachkonzert mit Blasorchester für die ganze Familie
 11:00 - 12:00 Uhr
 St. Karl Borromäus Sülz
+[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-19)
+[Mitsingkonzert in der Philippus-Kirche](https://www.kaenguru-online.de/kalender/musik/mitsingkonzert-in-der-philippus-kirche/2026-12-19)
+Weihnachtliches Mitsingkonzert mit Band und Projektchor
+19:30 Uhr
+Ev. Philippus-Gemeinde Raderthal

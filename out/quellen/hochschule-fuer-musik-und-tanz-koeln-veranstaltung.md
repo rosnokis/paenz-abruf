@@ -2,22 +2,12 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-12-2026-klavierabend/)
-11.12.2026
-19:00
-Uhr
-Konzertsaal
-Aachen
-Klavierabend
-[Die Zauberflöte - W. A. Mozart](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-12-2026-die-zauberfloete-w-a-mozart-1/)
-Köln
-Die Zauberflöte - W. A. Mozart
-[Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-12-2026-klavierabend-1/)
-19:30
-Kammermusiksaal
 [Cello Matinée](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-cello-matinee/)
 12.12.2026
 11:00
+Uhr
+Kammermusiksaal
+Köln
 Cello Matinée
 [Kontrabasskonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-kontrabassabend-der-klasse-robert-grondzel/)
 15:00
@@ -27,9 +17,14 @@ Kontrabasskonzert
 Studiotheater ZZT
 Bodies / Between / Beyond
 [Violinabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-violinabend/)
+19:00
+Konzertsaal
+Aachen
 Violinabend
 [Die Zauberflöte - W. A. Mozart](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-12-2026-die-zauberfloete-w-a-mozart/)
+Die Zauberflöte - W. A. Mozart
 [Klangwelten](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-05-2026-carte-de-tendre-1/)
+19:30
 Konzertsaal Wuppertal
 Wuppertal
 Klangwelten
@@ -72,6 +67,7 @@ Jazzlines – Songlines
 St. Kunibert
 Lunchtime-Konzerte in St. Kunibert
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/27-06-2025-klavierabend-1-2-3/)
+Klavierabend
 [Fagottissimo – Musik aus 4 Jahrhunderten für 2-20 Fagotte](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-ensembleabend-fagott/)
 Fagottissimo – Musik aus 4 Jahrhunderten für 2-20 Fagotte
 [Fortepiano-Abend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-fortepiano-abend/)

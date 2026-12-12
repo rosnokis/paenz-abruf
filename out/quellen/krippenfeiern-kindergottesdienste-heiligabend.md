@@ -110,9 +110,20 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Kirche in Bewegung: Rückblick auf ein vielfältiges Jahr 2026 in Köln und der Region](https://www.kirche-koeln.de/kirche-in-bewegung-rueckblick-auf-ein-vielfaeltiges-jahr-2026-in-koeln-und-der-region/)
+12. Dezember 2026
+Ein Jahr voller Begegnungen, bewegender Momente und neuer Wege liegt hinter uns. Wir haben gemeinsam gefeiert, gebetet und gelacht, einander Mut gemacht und Zeichen für Frieden, Vielfalt und Zusammenhalt gesetzt. …
+[weiterlesen](https://www.kirche-koeln.de/kirche-in-bewegung-rueckblick-auf-ein-vielfaeltiges-jahr-2026-in-koeln-und-der-region/)
+★ [Zollstock feiert Karneval: Kölsche Party in der Melanchthonarena mit Kinderdreigestirn](https://www.kirche-koeln.de/zollstock-feiert-karneval-koelsche-party-in-der-melanchthonarena-mit-kinderdreigestirn/)
+11. Dezember 2026
+Am Freitag, 29. Januar 2027, heißt es in der Melanchthonarena wieder: Kostüm an, Alltag aus und gemeinsam Fastelovend feiern! Die …
+★ [weiterlesen](https://www.kirche-koeln.de/zollstock-feiert-karneval-koelsche-party-in-der-melanchthonarena-mit-kinderdreigestirn/)
+[„Ein König, dem geholfen wird“: Nils Lombardo in Brauweiler als Pfarrer eingeführt](https://www.kirche-koeln.de/ein-koenig-dem-geholfen-wird-nils-lombardo-in-brauweiler-als-pfarrer-eingefuehrt/)
+Auf dem Adventskranz in der Gnadenkirche brannte die erste Kerze. Große und kleine Menschen warteten auf das „Christkind“. Im Gottesdienst …
+[weiterlesen](https://www.kirche-koeln.de/ein-koenig-dem-geholfen-wird-nils-lombardo-in-brauweiler-als-pfarrer-eingefuehrt/)
 ★ [Kinder in Trennungsprozessen stärken: Diakoniespende 2026/2027 baut Kindergruppe KiT aus](https://www.kirche-koeln.de/kinder-in-trennungsprozessen-staerken-diakoniespende-2026-2027-baut-kindergruppe-kit-aus/)
 10. Dezember 2026
-★ Wenn sich Eltern trennen, verändert sich die Familie. Für die Kinder ist das oft besonders belastend. Die Evangelische Beratungsstelle des Evangelischen Kirchenverbandes Köln und Region unterstützt Kinder und Eltern in …
+★ Wenn sich Eltern trennen, verändert sich die Familie. Für die Kinder ist das oft besonders belastend. Die Evangelische Beratungsstelle des …
 ★ [weiterlesen](https://www.kirche-koeln.de/kinder-in-trennungsprozessen-staerken-diakoniespende-2026-2027-baut-kindergruppe-kit-aus/)
 [Wiedereröffnung in Porz: Die Lukaskirche öffnet als „Dorf in der Stadt“](https://www.kirche-koeln.de/wiedereroeffnung-in-porz-die-lukaskirche-oeffnet-als-dorf-in-der-stadt/)
 Ein dörfliches Miteinander kann Menschen Sicherheit bieten und Grenzen überwinden. Das soll das „Dorf in der Stadt“ in der Porzer …
@@ -124,17 +135,6 @@ Unsere Wochentipps bieten wieder ein vielfältiges Veranstaltungsprogramm in Kö
 [Kölner Krippenweg 2026 „Folget dem Stern“ ist eröffnet. Die Weihnachtsbotschaft mitten im Alltag entdecken](https://www.kirche-koeln.de/koelner-krippenweg-2026-folget-dem-stern-ist-eroeffnet-die-weihnachtsbotschaft-mitten-im-alltag-entdecken/)
 Wer in diesen Wochen durch Köln geht, entdeckt sie fast überall: Krippen im Kirchenschiff, im Schaufenster, zwischen Weihnachtsmarktbuden. Der 31. …
 [weiterlesen](https://www.kirche-koeln.de/koelner-krippenweg-2026-folget-dem-stern-ist-eroeffnet-die-weihnachtsbotschaft-mitten-im-alltag-entdecken/)
-★ [Gemeinsam wachsen, kreativ werden: Neue FBS-Angebote für Väter und Familien entdecken und Kursplätze sichern](https://www.kirche-koeln.de/gemeinsam-wachsen-kreativ-werden-neue-fbs-angebote-fuer-vaeter-und-familien-entdecken-und-kursplaetze-sichern/)
-8. Dezember 2026
-★ Schnippeln, brutzeln, drucken, spielen und dabei ganz nebenbei Zeit mit deinem Kind verbringen und andere Väter kennenlernen: Die Familienbildungsstätte Köln …
-★ [weiterlesen](https://www.kirche-koeln.de/gemeinsam-wachsen-kreativ-werden-neue-fbs-angebote-fuer-vaeter-und-familien-entdecken-und-kursplaetze-sichern/)
-★ [Gottesdienste im Gedenken an verstorbene Kinder](https://www.kirche-koeln.de/wie-sterne-so-klein-so-leuchtend-gottesdienst-im-gedenken-an-verstorbene-kinder/)
-7. Dezember 2026
-★ In der Christuskirche, Dorothee-Sölle-Platz 5, findet am Sonntag, 13. Dezember, 18 Uhr, ein Gottesdienst im Gedenken an Kinder, die vor, …
-★ [weiterlesen](https://www.kirche-koeln.de/wie-sterne-so-klein-so-leuchtend-gottesdienst-im-gedenken-an-verstorbene-kinder/)
-[Sterben ist mehr als Medizin: Wie Würde am Lebensende gelingt](https://www.kirche-koeln.de/sterben-ist-mehr-als-medizin-wie-wuerde-am-lebensende-gelingt/)
-Der Umgang mit dem Tod war Thema beim Jahresempfang des Evangelischen Kirchenverbandes Köln und Region. Unter dem Motto „Würde und …
-[weiterlesen](https://www.kirche-koeln.de/sterben-ist-mehr-als-medizin-wie-wuerde-am-lebensende-gelingt/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

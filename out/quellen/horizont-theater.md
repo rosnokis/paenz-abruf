@@ -11,6 +11,7 @@ Spenden-Überweisungen würden uns helfen! Oder der Kauf von Gutscheinen! Wir si
 Wenn Sie unsere Arbeit für wichtig und sinnvoll halten, können Sie uns gerne mit einer Spende unterstützen. Sie nutzen eine Banking-App? Dann scannen Sie den folgenden QR-Code:
 Christos Nicopoulos
 Intendant
+Gutscheine gelten nur für Hausproduktionen
 Dort, wo Himmel und Erde einander berühren,
 liegt bekanntlich der Horizont....
 Abendtheater: 20 € ermäßigt 15,00 €
@@ -30,7 +31,6 @@ Gastspiel: ["Kidaš, Irena"](https://www.horizont-theater.de/produktionen/kidasi
 Gastspiel: ["The Messiah"](https://www.horizont-theater.de/produktionen/messiah.html) Mo, 21. Dezember um 20 Uhr
 Gastspiel: ["Nordic AF"](https://www.horizont-theater.de/produktionen/nordicaf.html) So, 17. Januar um 18 Uhr
 PREMIERE: ["Die Räuber"](https://www.horizont-theater.de/produktionen/dieraeuber.html) Mi, 20. Januar um 20 Uhr
-PREMIERE: ["The Messiah"](https://www.horizont-theater.de/produktionen/messiah.html) Sa 23. Januar um 10 Uhr
 Gastspiel: ["Aranyalkony"](https://www.horizont-theater.de/produktionen/aranyalkony.html) S0 24. Januar um 19:30 Uhr
 [Karten bestellen](https://www.horizont-theater.de/kartenbestellung/karten.html)
 PREMIERE am 28.10.26 um 20 Uhr "Der Apfel"

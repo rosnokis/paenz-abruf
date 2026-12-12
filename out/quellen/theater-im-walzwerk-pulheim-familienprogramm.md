@@ -15,6 +15,7 @@ Dez.
 11:00
 ★ [Familien Weihnachtsspecial – Tobis kleines Weihnachtswunder](https://www.eventbrite.de/e/1100-familien-weihnachtsspecial-tobis-kleines-weihnachtswunder-tickets-2002282891027)
 Eine kleine Geschichte zur Weihnachtszeit! Neu im Programm des Seifenblasen-Figurentheaters.Der kleine Hund Tobi ist…
+Nur noch wenige Karten
 ★ [Tickets](https://www.eventbrite.de/e/1100-familien-weihnachtsspecial-tobis-kleines-weihnachtswunder-tickets-2002282891027)
 Januar 2027
 So.

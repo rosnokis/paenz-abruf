@@ -85,7 +85,7 @@ Installationsansicht Along the Color Line – Spuren einer transatlantischen Mod
 Lasst uns gemeinsam utopische neue Welten erkunden.
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/moeglichkeitsraeume-andere-welten-denken/)
 17.03.27
-Unterwegs, Museum für Angewandte Kunst
+Museum für Angewandte Kunst, Unterwegs
 [Pop Art und Postmoderne – Wege durchs Design](https://kunstfreunde.koeln/events/pop-art-und-postmoderne-wege-durchs-design/)
 ★ [Kunst+Kind. Mit Baby ins Museum für Angewandte Kunst Köln](https://kunstfreunde.koeln/events/pop-art-und-postmoderne-wege-durchs-design/)
 Dauerausstellung Kunst + Design im Dialog c DetlefSchumacher.com lr

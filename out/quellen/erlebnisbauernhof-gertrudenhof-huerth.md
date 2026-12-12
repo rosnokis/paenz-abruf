@@ -24,11 +24,11 @@ vorbestellen
 Weihnachtsbaum
 Verkauf ab dem 19.11.26
 Heutige Öffnungszeiten
-Freitag, 11.12.2026
+Samstag, 12.12.2026
 Erlebnisgelände
-10.00 – 21.00 Uhr
+10.00 – 22.00 Uhr
 Bauernmarktgelände
-9.30 – 18.30 Uhr
+9.30 – 18.00 Uhr
 Erlebnis-Gelände auf dem Gertrudenhof
 Geländebereich A
 Gertrudenhof Weihnachts-Park 2026

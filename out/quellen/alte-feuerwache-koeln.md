@@ -9,39 +9,11 @@ FR
 SA
 SO
 MO
+10
+11
 25
 26
 28
-DO 10.12.
-[Politik & Gesellschaft Menschrechte für alle? 18:00 · Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/menschrechte-fuer-alle/)
-[Kultur Amusing Ourselves to Death 20:00 · Halle](https://altefeuerwachekoeln.de/programm/amusing-ourselves-to-death/)
-[Kultur Ensemble S201: Wenn die Nacht das Denken überkommt 20:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/ensemble-s201-wenn-die-nacht-das-denken-ueberkommt/)
-[DO 10.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-66/)
-★ [DO 10.12. Sprachförderung 14:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/sprachfoerderung-11/)
-[DO 10.12. Lernförderung 15:00 Konferenzraum | Steigeturm](https://altefeuerwachekoeln.de/programm/lernfoerderung-19/)
-[DO 10.12. DAKO | BeratungsCafé 15:30 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/cafefamilia-5/)
-[DO 10.12. Saz spielen lernen 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/saz-spielen-lernen-7/)
-[DO 10.12. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-23/)
-[DO 10.12. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-12/)
-[DO 10.12. Good Vibes | Chor 17:40 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-good-vibes-14/)
-[DO 10.12. SHGD Hansaring | Selbsthilfe Depressionen 18:00 Alte Feuerwache Köln](https://altefeuerwachekoeln.de/programm/shgd-hansaring-selbsthilfe-depressionen-14/)
-[DO 10.12. DJ-Angebot 18:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/dj-angebot-6/)
-[DO 10.12. Himmel un Ääd | Angehörige von Bipolar Erkrankten 18:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/himmel-un-aad-angehoerige-von-bipolar-erkrankten-4/)
-[DO 10.12. QUEER BIPOC SPACE 18:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/queer-bipoc-space-15/)
-[DO 10.12. Brasilianische Tänze | Samba de Gafieira 19:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/brasilianische-tanze-samba-de-gafieira-2/)
-[DO 10.12. Der Chor der Donnerstags probt 19:15 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/der-chor-der-donnerstags-probt-15/)
-[DO 10.12. Antons Erben | Improvisationstheater 19:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/antons-erben-improvisationstheater-14/)
-[DO 10.12. Anonyme Alkoholiker | lesbisch/schwul 19:30 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-lesbisch-schwul-14/)
-[DO 10.12. Folklore Balkan-Tänze 20:15 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/folklore-balkan-taenze-11/)
-FR 11.12.
-[Märkte Wintermarkt 16:00 · Hof](https://altefeuerwachekoeln.de/programm/wintermarkt/)
-[Kultur What a Feeling #4: Neugier 18:30 · Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/what-a-feeling-4-neugier/)
-[FR 11.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-67/)
-[FR 11.12. Psychologische Beratung 09:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/psychologische-beratung-11/)
-★ [FR 11.12. Offener Kindertreff 15:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/offener-kindertreff-3/)
-[FR 11.12. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-16/)
-[FR 11.12. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-24/)
-[FR 11.12. Write & Sing Your Song 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/write-sing-your-song-8/)
 SA 12.12.
 [Bildung Gewaltfreie Kommunikation: Grundlagenseminar 10:00 · Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/gewaltfreie-kommunikation-grundlagenseminar/)
 [Kultur Amusing Ourselves to Death 20:00 · Halle](https://altefeuerwachekoeln.de/programm/amusing-ourselves-to-death-2/)

@@ -37,15 +37,12 @@ Di 28
 Mi 29
 Do 30
 Fr 31
-10.12.2026
-Do, 19:30 Uhr
-Lesungs- und Gesprächsreihe für queer-feministische, intersektionale Inhalte. Neue und bisher noch wenig bekannte Stimmen kommen hier zu Wort – ohne Gattungsbeschränkung. Am 10. Dezember 2026, 19:30 Uhr: SANFTE MÄNNLICHKEITEN
 13.12.2026
 So, 18:00 Uhr
 Schauspiel | Sivan Ben Yishais Stück ist ein radikaler, krasser und zugleich komischer Selbstversuch über die Liebe. Darüber, wie sich Jedefrau (und Jedermann) darin verändert. Heute zum letzten Mal!
 NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2022
 AUTORIN SIVAN BEN YISHAI AUSGEZEICHNET MIT DEM MÜLHEIMER DRAMATIKPREIS 2024
-[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-09&tx_calendarize_calendar%5BstartDate%5D=2026-12-10&cHash=e0963777c22c31c5a96baa2adb9e35f3)
+[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-10&tx_calendarize_calendar%5BstartDate%5D=2026-12-11&cHash=b8dfd17c422848b6c40dc589676e0855)
 [Tickets](https://tickets.qultor.de/event/liebe-eine-argumentative-uebung/liebe-eine-argumentative-uebung-2026-12-13-1800)
 14.12.2026
 Mo, 16:00 Uhr
@@ -54,11 +51,14 @@ Kostüme, Kleidung, Stehrümmchen und sonstige Requisiten. Am Montag, 14. Dezemb
 Mi, 11:00 Uhr
 ★ Theater für die Allerkleinsten | Babys erforschen ihre Umwelt mit allen Sinnen. Kunst spielend erfahren: Für Babys im Alter von 0-14 Monaten und ihre Eltern. Koproduktion wehrli-theater/andrea bleikamp & FWT
 Seit 13 Jahren auf der FWT-Bühne!
-[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2027-01-09&tx_calendarize_calendar%5BstartDate%5D=2026-12-10&cHash=e0963777c22c31c5a96baa2adb9e35f3)
+[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2027-01-10&tx_calendarize_calendar%5BstartDate%5D=2026-12-11&cHash=b8dfd17c422848b6c40dc589676e0855)
 ★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-16-1100)
 Mi, 20:00 Uhr
 Von Leo Meier. Inszenierung: Produktionsbüro Petra P. | Komödie über eine Gesellschaft, die nichts mehr zu sagen hat, aber einfach nicht die Klappe halten kann. Drei Personen möchten der Stille lauschen und zu sich selbst finden – könnten sie doch nur für fünf Minuten schweigen.
 NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2025
-[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-09&tx_calendarize_calendar%5BstartDate%5D=2026-12-10&cHash=e0963777c22c31c5a96baa2adb9e35f3)
+[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-10&tx_calendarize_calendar%5BstartDate%5D=2026-12-11&cHash=b8dfd17c422848b6c40dc589676e0855)
 [Tickets](https://tickets.qultor.de/event/fuenf-minuten-stille/fuenf-minuten-stille-2026-12-16-2000)
+17.12.2026
+Do, 11:00 Uhr
+★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-17-1100)
 [Gesamter Spielplan](https://www.fwt-koeln.de/spielplan)

@@ -25,25 +25,10 @@ Veranstaltungen
 ★ So bunt & divers das Veedel, so unterschiedlich sind auch unsere Veranstaltungen. Einiges organisiert das Team des Bürgerzentrums, anderes wird von externen Veranstaltern angeboten… Von Kabarett, Lesungen, Podiumsdiskussionen, Kindertheater, (Open-Air-) Konzerten über Tischtennis-Rundlauf-Turnieren bis hin zu den mitreißenden Sinfonie-Konzerten des Flora Sinfonie Orchesters…
 Alle zwei Monate erscheint hier auch der Veranstaltungskalender als PDF zum Download.
 [Mehr erfahren](https://buergerzentrum-nippes.de/veranstaltungen/)
-Mi. 09
-Dezember
-10:30 - 11:15
-Scheune
-★ [Kindertheater – Die Weihnachtsgeschichte](https://buergerzentrum-nippes.de/events/kindertheater-die-weihnachtsgeschichte/?occurrence=2026-12-09&time=1796812200)
-★ Dennis Nahke spielt und erzählt die Weihnachtsgeschichte. Die Kinder können aktiv mitspielen, tanzen und singen und werden Teil der Geschichte um die Geburt Jesus Christus. In diesem Theaterstück wird die biblische Geschichte der Geburt Jesu mit sehr viel Humor dargestellt: Die Verkündigung des Engels, die Herbergssuche von Maria und Josef, die bei den Menschen keinen […]...
-★ [Details anzeigen](https://buergerzentrum-nippes.de/events/kindertheater-die-weihnachtsgeschichte/?occurrence=2026-12-09&time=1796812200)
-Do. 10
-10:00 - 12:00
-Herrenhaus
-[„Offener Treff“ – Das SeniorenNetzwerk Nippes lädt ein](https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-881/?occurrence=2026-12-10&time=1796896800)
-Sie möchten neue Kontakte in Ihrem Viertel knüpfen, Ihren Ruhestand aktiv gestalten, Informationen und Angebote für unsere Generation erhalten? Dann kommen Sie zum Kennenlernen zu unserem „Offenen Treff“. Eine Anmeldung ist notwendig. Mail: [E-Mail] oder Tel.: 0157 – 55718091 Neuinteressierte begrüßen wir ab 09:45 Uhr im Foyer für eine Vorabinformation.Beim „Offenen Treff“ frühstücken wir gemeinsam, […]...
-[Details anzeigen](https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-881/?occurrence=2026-12-10&time=1796896800)
 Sa. 12
-16:00 - 17:00
-★ [Flora Sinfonie Orchester – Kinderkonzert: Der Nussknacker](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker/?occurrence=2026-12-12)
-★ Dirigent: Sejoon Park Erzähler: Lukas Winterberger Geeignet für Kinder im Grundschulalter Einlass ab 15:30 Uhr...
-★ [Details anzeigen](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker/?occurrence=2026-12-12)
+Dezember
 20:00 - 22:00
+Scheune
 [Flora Sinfonie Orchester -Sinfoniekonzert](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-sinfoniekonzert-3/?occurrence=2026-12-12)
 Das Flora Sinfonie Orchester gibt unter der Leitung seines Dirigenten Sejoon Park ein Sinfoniekonzert. RICHARD WAGNER „Die Walküre“, 1.Akt Sänger: Siegmund: Tobias Haaks, Sieglinde: Monica Mascus, Hunding: Ulrich SchneiderEinlass ab 19:00 Uhr EIN WORT ZU RICHARD WAGNER:Richard Wagner war nicht nur ein bedeutender Komponist, sondern auch ein überzeugter Antisemit. Seine judenfeindlichen Schriften und Äußerungen waren […]...
 [Details anzeigen](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-sinfoniekonzert-3/?occurrence=2026-12-12)
@@ -52,6 +37,22 @@ So. 13
 ★ [Flora Sinfonie Orchester – Kinderkonzert: Der Nussknacker](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker-277/?occurrence=2026-12-13)
 ★ Dirigent: Sejoon Park Erzähler: Lukas Winterberger Geeignet für Kinder im Grundschulalter Einlass ab 10:30 Uhr...
 ★ [Details anzeigen](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker-277/?occurrence=2026-12-13)
+Di. 15
+19:00 - 21:00
+Feierraum
+[Forumtheater „Gemeinsam Haltung zeigen“](https://buergerzentrum-nippes.de/events/forumtheater-gemeinsam-haltung-zeigen/?occurrence=2026-12-15&time=1797361200)
+Jeder Mensch ist einzigartig und hat seinen Platz in der Welt.Solidarität, Gerechtigkeit, freie Persönlichkeitsentfaltung und ein lebensfrohes Miteinander sind Werte, die wir uns für unser Leben wünschen.Dennoch erleben wir immer wieder Diskriminierung im Alltag. Manchmal sind wir selbst betroffen, manchmal andere.Oft sind wir in den Situationen sprachlos, ärgern uns noch lange über unsere Reaktionen oder […]...
+[Details anzeigen](https://buergerzentrum-nippes.de/events/forumtheater-gemeinsam-haltung-zeigen/?occurrence=2026-12-15&time=1797361200)
+Mi. 16
+16:00 - 17:00
+[OHRENschmausen](https://buergerzentrum-nippes.de/events/ohrenschmausen-4-704-807-484-185-180-647-148-557-779-580-109-959-616-884-103-226-975/?occurrence=2026-12-16&time=1797436800)
+Michael Hübner singt mit Zwergen und Riesen.Wer nicht bis vier zählen kann, klopft intuitive Beats mit dem Keks, schüttelt triolisch die Rassel bis zur Ekstase oder Hirsebrei auf den Boden. Erwachsene Chorsänger brillieren mit Variationen von „Nananünü“ bis „Lüllüleilu“ und fühlen sich hörbar wohl. Spenden erwünscht! Einlass ab 15:30 Uhr....
+[Details anzeigen](https://buergerzentrum-nippes.de/events/ohrenschmausen-4-704-807-484-185-180-647-148-557-779-580-109-959-616-884-103-226-975/?occurrence=2026-12-16&time=1797436800)
+Do. 24
+11:00 - 14:00
+[Weihnachten für ALLE](https://buergerzentrum-nippes.de/events/weihnachten-fuer-alle-2/?occurrence=2026-12-24)
+An Heiligabend möchten wir gemeinsam brunchen also – zusammensitzen, essen und begegnen. Eingeladen sind dazu alle, die Lust und Zeit haben! Die Veranstaltung wird im Bürgerzentrum Nippes Altenberger Hof, in der Mauenheimer Straße 92, stattfinden. Damit wir die Räumlichkeiten, das Essen, die Getränke und alles andere etwas besser planen können, bitten wir euch/Sie um eine […]...
+[Details anzeigen](https://buergerzentrum-nippes.de/events/weihnachten-fuer-alle-2/?occurrence=2026-12-24)
 [Aktuelles – der Bürgerzentrum Blog](https://buergerzentrum-nippes.de/aktuelles/)
 [30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/) 14. August 2026
 Unglaublich aber war – das Bürgerzentrum Nippes gibt es schon seit 30 Jahren im Altenberger Hof – Zeit sich einmal… [Weiterlesen: 30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/)

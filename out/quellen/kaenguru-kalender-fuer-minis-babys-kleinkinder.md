@@ -6,12 +6,6 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [Frühstückstreff für Schwangere und frisch gebackene Eltern](https://www.kaenguru-online.de/kalender/fuer-minis/fruehstueckstreff-fuer-schwangere-und-frisch-gebackene-eltern-1/2026-12-11)
-★ Kostenfreier Austausch für Schwangere und frisch gebackene Eltern
-11.12.2026
-10:00 - 11:30 Uhr
-Generationenhaus Hennef
-Hennef
 ★ [„BlubberBlasen SeifenZauber"](https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-12-12)
 ★ Krabbeltheater für die Kleinsten ab 2 Jahren
 12.12.2026
@@ -24,8 +18,8 @@ Köln
 Tante Astrid e.V.
 ★ [„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel"](https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-1/2026-12-12)
 ★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
-14:00 Uhr
 16:00 Uhr
+14:00 Uhr
 Haus der Springmaus
 Bonn
 ★ [„Kleiner Drache, wünsch dir was"](https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-12)
@@ -54,6 +48,8 @@ Theater Wolkenstein bei Barnes Crossing
 14.12.2026
 ★ [Baby-Massage](https://www.kaenguru-online.de/kalender/fuer-minis/baby-massage/2026-12-14)
 Kostenfreier Kurs im Rahmen der „Frühen HIlfen"
+Generationenhaus Hennef
+Hennef
 ★ [Elternzeit](https://www.kaenguru-online.de/kalender/fuer-minis/elternzeit/2026-12-14)
 ★ Führung für Eltern mit Baby
 11:00 - 12:30 Uhr
@@ -76,3 +72,6 @@ Leverkusen
 ★ [BabyBühne](https://www.kaenguru-online.de/kalender/fuer-minis/babybuehne/2026-12-16)
 ★ Theater für die Allerkleinsten, eine Staunstunde für Babys von 1 bis 14 Monaten und ihre Eltern
 Freies Werkstatt Theater
+★ [KUNST+KIND: Mit Baby ins Ludwig](https://www.kaenguru-online.de/kalender/fuer-minis/kunstkind-mit-baby-ins-ludwig-2/2026-12-16)
+★ Junge Eltern haben die Gelegenheit, den Babyalltag hinter sich zu lassen
+Freunde des Wallraf-Richartz-Museum und des Museum Ludwig

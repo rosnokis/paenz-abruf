@@ -1,20 +1,5 @@
 [
  {
-  "name": "Waldweihnacht (Fam.)",
-  "startDate": "2026-12-12T15:00:00+01:00",
-  "endDate": "2026-12-12T18:00:00+01:00",
-  "offers": [
-   {
-    "price": "0",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://naturgut-ophoven.de/events/kleine-gespenster-machen-ferien-kursnr-67-538-942-164-922-658-281-330-985-555-848-826-786-411-142-997-603-756-522-179-273-492-308-565-285-556-287-690-706-462-128-605-589-492-340-810-659-647-438-965-72/",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://naturgut-ophoven.de/"
- },
- {
   "name": "Die Glücksbande &#8211; Nachhaltigkeit in Kita und Grundschule leicht gemacht (Kursnr. 1F)",
   "startDate": "2027-01-13T09:00:00+01:00",
   "endDate": "2027-01-13T12:00:00+01:00",
@@ -57,6 +42,21 @@
   "url": "https://naturgut-ophoven.de/events/kleine-gespenster-machen-ferien-kursnr-67-538-942-164-922-658-281-330-610-932-428-867-143-853-589-221-989-520-711-281-995-295-987-710-284-990-823-747-129-947-285-931-364-626-246-978-955-984-297-535-10/",
   "eventStatus": "EventScheduled",
   "kinder": false,
+  "quelle": "https://naturgut-ophoven.de/"
+ },
+ {
+  "name": "Eisvergnügen für coole Socken (6-10J.)",
+  "startDate": "2027-01-22T16:00:00+01:00",
+  "endDate": "2027-01-22T18:00:00+01:00",
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://naturgut-ophoven.de/events/kleine-gespenster-machen-ferien-kursnr-67-538-942-164-922-658-281-330-985-555-637-613-290-187-376-162-704-963-264-351-596-731-891-531-218-677-722-854-806-301-808-231-199/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
   "quelle": "https://naturgut-ophoven.de/"
  }
 ]

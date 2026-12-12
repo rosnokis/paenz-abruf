@@ -10,7 +10,7 @@
   "url": "https://in-gl.de/events/buergermeister-marcel-kreutz-liest-kindern-vor/",
   "eventStatus": "EventScheduled",
   "kinder": true,
-  "quelle": "https://in-gl.de/event-type/kinder-familie/"
+  "quelle": "https://in-gl.de/event-type/kinder/"
  },
  {
   "name": "Puppentheater: Jonas und die Weihnachtsuhr",
@@ -23,7 +23,7 @@
   "url": "https://in-gl.de/events/puppentheater-jonas-und-die-weihnachtsuhr/",
   "eventStatus": "EventScheduled",
   "kinder": true,
-  "quelle": "https://in-gl.de/event-type/kinder-familie/"
+  "quelle": "https://in-gl.de/event-type/kinder/"
  },
  {
   "name": "Eintrittsfreier Museums-Tag für Alle!",
@@ -32,7 +32,7 @@
   "url": "https://in-gl.de/events/eintrittsfreier-museums-tag-fuer-alle-17/",
   "eventStatus": "EventScheduled",
   "kinder": false,
-  "quelle": "https://in-gl.de/event-type/kinder-familie/"
+  "quelle": "https://in-gl.de/event-type/kinder/"
  },
  {
   "name": "Nikolaus-Turnen und Parkour",
@@ -45,6 +45,24 @@
   "url": "https://in-gl.de/events/nikolaus-turnen-und-parkour/",
   "eventStatus": "EventScheduled",
   "kinder": true,
-  "quelle": "https://in-gl.de/event-type/kinder-familie/"
+  "quelle": "https://in-gl.de/event-type/kinder/"
+ },
+ {
+  "name": "Kinderführung \"Kindheit in der Alten Dombach um 1850 \"",
+  "startDate": "2027-1-3T14:00+1:00",
+  "endDate": "2027-1-3T23:50+1:00",
+  "url": "https://in-gl.de/events/kinderfuehrung-kindheit-in-der-alten-dombach-um-1850-30/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://in-gl.de/event-type/kinder/"
+ },
+ {
+  "name": "Ausstellungseröffnung \"Probiert? Kapiert!",
+  "startDate": "2027-1-8T12:00+1:00",
+  "endDate": "2027-1-9T00:50+1:00",
+  "url": "https://in-gl.de/events/ausstellungseroeffnung-probiert-kapiert/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://in-gl.de/event-type/kinder/"
  }
 ]

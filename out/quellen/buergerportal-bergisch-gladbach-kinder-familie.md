@@ -1,23 +1,25 @@
 # Bürgerportal Bergisch Gladbach – Kinder & Familie (buergerportal-bergisch-gladbach-kinder-familie)
 
-## Quelle: https://in-gl.de/event-type/kinder-familie/
+## Quelle: https://in-gl.de/event-type/kinder/
 Kategorie
-★ Kinder - Familie
+★ Kinder
 Aktueller Monat
 Datum
 Alle
 Beratung - Info
 Bildung - Wissenschaft
-Essen und Trinken
 Feste - Märkte
+Film
 Gesundheit
 Jugend
 Karneval
 Kultur
 Kunst
+Literatur
 Musik
 Politik
 Sport
+Theather
 Ort
 Abenteuerspielplatz
 ADTV-Tanzschule Osetrov
@@ -37,7 +39,6 @@ AWO Bildungswerk
 ★ Barber‘s Puppentheater
 Basement 16
 BASt Bundesanstalt für Straßen- und Verkehrswesen
-Begegnungsstätte Mittendrin
 Belkaw Arena
 Bensberger Bank
 Bergischer Naturschutzverein (RBN)
@@ -131,6 +132,7 @@ Friedhof Bensberg
 Fußgängerzone Bensberg
 Fußgängerzone Bergisch Gladbach
 Galerie Schröder und Dörr
+Ganey Tikva Platz
 Garage hinter dem Stadthaus
 Garten der Begegnung
 Garten der Begegnung, an der Herz-Jesu-Kirche Schildgen
@@ -443,6 +445,7 @@ Barbara Steinrück - Bauernhof im Koffer
 Bärbroicher Allerlei GbR
 Basta-Theater
 BDH Bundesverband Rehabilitation
+Begegnungsstätte Mittendrin
 Begegnungsstätte PRO Treff
 Beit Jala e.V.
 Belkaw
@@ -939,9 +942,12 @@ Sa. 19.12.2026 | 15 Uhr
 Do. 24.12.2026 | 11 Uhr
 ★ Eine poetische Inszenierung mit Tischfiguren nach der alten Nikolauslegende “Der unschuldige Diener”.
 Darin geht es um den kleinen Jonas, der bei einem reichen Herrn als Diener arbeitet. Damit ist Jonas sehr glücklich, denn der Reiche ist ein guter und freundlicher Mann: Die Arbeit ist nicht zu schwer, und Jonas darf sogar seinen kleinen Hund mit im Haus wohnen lassen. Doch eines Tages geschieht etwas Sonderbares: Die wertvolle Uhr, die der reiche Herr eben erst von einem Händler gekauft hat, ist plötzlich spurlos verschwunden. Ein Dieb? Ein Einbrecher? Außer Jonas war doch niemand im Haus! Also fällt der Verdacht auf den unschuldigen Diener. Und der muss seine Koffer packen und zusammen mit s …
+Kartenreservierungen sind erforderlich und erst nach Bestätigung gültig. Bitte reservieren Sie nach Möglichkeit frühzeitig und nicht erst am Tag der Veranstaltung:
+Telefon: 0172 / 245 67 69 oder per E-Mail unter [E-Mail]
+★ Das im Spielplan genannte Mindestalter bei den Kindervorstellungen ist unbedingt zu beachten – jüngere Kinder können an den Vorstellungen nicht teilnehmen.
 ★ Das Stück eignet sich für Kinder ab drei Jahre; jüngere Kinder können die Vorstellungen nicht besuchen.
-★ Der Eintritt beträgt 9,00 € für Kinder und 11,00 € für Erwachsene. Kartenreservierungen sind erforderlich und erst nach Bestätigung gültig.
-Tel. 0172 / 245 67 69 oder per E-Mail unter [E-Mail].
+Programmänderungen bleiben vorbehalten.
+★ Eintrittspreise bei Kindervorstellungen: 9,- € (Kinder) und 11,- € (Erwachsene); bargeldloses Bezahlen ist an unserer Theaterkasse leider noch nicht möglich.
 ★ Den Spielplan 2026/2027 des Theaters im Puppenpavillon können Sie unter [www.theater-im-puppenpavillon.de/](https://www.theater-im-puppenpavillon.de/) herunterladen.
 12. Dezember 2026 15:00 (GMT+00:00)
 ★ [Ort](https://in-gl.de/event-location/theater-im-puppenpavillon/)
@@ -949,3 +955,19 @@ Tel. 0172 / 245 67 69 oder per E-Mail unter [E-Mail].
 ★ [Kaule 21, Bergisch Gladbach](https://in-gl.de/event-location/theater-im-puppenpavillon/)
 ★ [Theater im Puppenpavillon](https://in-gl.de/event-organizer/theater-im-puppenpavillon/)
 ★ [Kalender](https://in-gl.de/export-events/385484_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Puppentheater%3A++Jonas+und+die+Weihnachtsuhr&dates=20261212T150000Z/20261212T235000Z&ctz=UTC&details=Puppentheater%3A++Jonas+und+die+Weihnachtsuhr&location=Theater+im+PuppenpavillonKaule+21%2C+Bergisch+Gladbach)
+Januar
+★ 03 Jan 13:00 Kinderführung "Kindheit in der Alten Dombach um 1850 "
+Die Führung erzählt aus dem Leben von Johann und Gertrud Berg, die in der Alten Dombach wohnten und arbeiteten. Im Anschluss an die Führung kann jede*r einen Bogen
+Die Führung erzählt aus dem Leben von Johann und Gertrud Berg, die in der Alten Dombach wohnten und arbeiteten. Im Anschluss an die Führung kann jede*r einen Bogen Papier schöpfen.
+★ Kosten: Erwachsene 5,50 €, ermäßigt 4,00 €, Kinder und Jugendliche 2 €, inkl. Museumseintritt.
+Anmeldung erwünscht im Ticketshop – [www.shop.industriemuseum.lvr.de](https://www.ui-deref.de/r/?to=http://www.shop.industriemuseum.lvr.de/&tt1=9COPQlxzp0nR34UlF3iU58DGQx8HtNBfefBdFZyshni86w1qPFwOarfICyd2YXCyXFDK3r8mwmUvOsNamVkLAEDCMAGeLbQzyxQ2KKybbeu) oder bei Kulturinfo Rheinland: [E-Mail], 02234 – 9921 555
+3. Januar 2027 13:00 (GMT+00:00)
+[Papiermuseum Alte Dombach](https://in-gl.de/event-organizer/papiermuseum-alte-dombach/)
+★ [Kalender](https://in-gl.de/export-events/385987_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Kinderf%C3%BChrung+%22Kindheit+in+der+Alten+Dombach+um+1850+%22&dates=20270103T130000Z/20270103T225000Z&ctz=UTC&details=Kinderf%C3%BChrung+%22Kindheit+in+der+Alten+Dombach+um+1850+%22&location=Papiermuseum+Alte+Dombach)
+08 Jan 11:00 Ausstellungseröffnung "Probiert? Kapiert!
+Mit moderiertem Gespräch.Es werden Schüler*Innen einer Schulklasse vom OHG da sein, die am Tag zuvor eine besondere Kettenreaktion aufgebaut haben. Wie gut das funktioniert, erlet das Publikum live
+Mit moderiertem Gespräch.
+Es werden Schüler*Innen einer Schulklasse vom OHG da sein, die am Tag zuvor eine besondere Kettenreaktion aufgebaut haben. Wie gut das funktioniert, erlet das Publikum live am Eröffnungstag.
+Eintritt frei, Anmeldung erwünscht über [E-Mail]
+8. Januar 2027 11:00 (GMT+00:00)
+[Kalender](https://in-gl.de/export-events/386415_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Ausstellungser%C3%B6ffnung+%22Probiert%3F+Kapiert%21&dates=20270108T110000Z/20270108T235000Z&ctz=UTC&details=Ausstellungser%C3%B6ffnung+%22Probiert%3F+Kapiert%21&location=Papiermuseum+Alte+Dombach)

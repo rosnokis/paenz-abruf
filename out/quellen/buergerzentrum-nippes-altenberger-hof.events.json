@@ -1,59 +1,5 @@
 [
  {
-  "name": "Kindertheater &#8211; Die Weihnachtsgeschichte",
-  "startDate": "2026-12-09",
-  "endDate": "2026-12-09",
-  "location": {
-   "name": "Scheune"
-  },
-  "offers": [
-   {
-    "price": "8€/ erm. 6€",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/kindertheater-die-weihnachtsgeschichte/?occurrence=2026-12-09&",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
-  "name": "„Offener Treff“ – Das SeniorenNetzwerk Nippes lädt ein",
-  "startDate": "2026-12-10",
-  "endDate": "2026-12-10",
-  "location": {
-   "name": "Herrenhaus"
-  },
-  "offers": [
-   {
-    "price": "Eintritt frei!",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-881/?occurrence=2026-12-10&",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
-  "name": "Flora Sinfonie Orchester &#8211; Kinderkonzert: Der Nussknacker",
-  "startDate": "2026-12-12",
-  "endDate": "2026-12-12",
-  "location": {
-   "name": "Scheune"
-  },
-  "offers": [
-   {
-    "price": "10€",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker/?occurrence=2026-12-12",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
   "name": "Flora Sinfonie Orchester -Sinfoniekonzert",
   "startDate": "2026-12-12",
   "endDate": "2026-12-12",
@@ -87,6 +33,60 @@
   "url": "https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker-277/?occurrence=2026-12-13",
   "eventStatus": "EventScheduled",
   "kinder": true,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "Forumtheater &#8222;Gemeinsam Haltung zeigen&#8220;",
+  "startDate": "2026-12-15",
+  "endDate": "2026-12-15",
+  "location": {
+   "name": "Feierraum"
+  },
+  "offers": [
+   {
+    "price": "kostenlos",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/forumtheater-gemeinsam-haltung-zeigen/?occurrence=2026-12-15&",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "OHRENschmausen",
+  "startDate": "2026-12-16",
+  "endDate": "2026-12-16",
+  "location": {
+   "name": "Scheune"
+  },
+  "offers": [
+   {
+    "price": "Eintritt frei - Spenden sind herzlich willkommen!",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/ohrenschmausen-4-704-807-484-185-180-647-148-557-779-580-109-959-616-884-103-226-975/?occurrence=2026-12-16&",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "Weihnachten für ALLE",
+  "startDate": "2026-12-24",
+  "endDate": "2026-12-24",
+  "location": {
+   "name": "Scheune"
+  },
+  "offers": [
+   {
+    "price": "Eintritt frei!",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/weihnachten-fuer-alle-2/?occurrence=2026-12-24",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
   "quelle": "https://www.buergerzentrum-nippes.de"
  }
 ]
