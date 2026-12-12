@@ -2,9 +2,6 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: KreisMuseum Zons, Schloßstr. 1, Zons
-  veedel: Dormagen
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -467,6 +464,12 @@ orte:
   lon: 6.94616
   quelle: osm
   stand: '2026-12-07'
+- place: KreisMuseum Zons, Schloßstr. 1, Zons
+  veedel: Dormagen
+  lat: 51.12041
+  lon: 6.85111
+  quelle: osm
+  stand: '2026-12-12'
 - place: Kunstmuseum Bonn, Helmut-Kohl-Allee 2, Bonn
   veedel: Bonn
   lat: 50.71523
