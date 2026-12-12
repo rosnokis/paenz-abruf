@@ -233,7 +233,7 @@ quellen:
   harvest: true
   name: Bürgerportal Bergisch Gladbach – Kinder & Familie
   group: Übersichten
-  url: https://in-gl.de/event-type/kinder-familie/
+  url: https://in-gl.de/event-type/kinder/
   note: 'Termine in Bergisch Gladbach: Papiermühle Alte Dombach (freier Museumstag am ersten Freitag), Kita-Flohmärkte,
     Eishalle.'
 - id: kaenguru-kalender-fuer-minis-babys-kleinkinder
