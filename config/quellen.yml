@@ -619,3 +619,9 @@ quellen:
   url: https://www.rochusmusikschule.de/ueber-uns/termine-und-veranstaltungen/termine/
   note: Konzerte, Musiknest für Babys und Früherziehung
   seit: '2026-12-08'
+- id: freie-waldorfschule-koeln-aktuelles
+  name: Freie Waldorfschule Köln – Aktuelles
+  group: Musik & Bühne
+  url: https://www.waldorfschule-koeln.de/aktuelles/
+  note: Schulkonzerte, Basare, Feste und Aufführungen, oft offen für Familien. Termine stehen unter Aktuelles.
+  seit: '2026-12-13'
