@@ -2,15 +2,10 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Bürgerzentrum Nippes Altenberger Hof, Mauenheimer Str. 92, Nippes
-  veedel: Nippes
-  lat: 50.96874
-  lon: 6.94882
-  quelle: hand
-  stand: '2026-12-13'
 - place: MAKK – Museum für Angewandte Kunst, An der Rechtschule, Altstadt
   veedel: Altstadt
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Altstadt
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -113,6 +108,12 @@ orte:
   lon: 7.02132
   quelle: osm
   stand: '2026-12-07'
+- place: Bürgerzentrum Nippes Altenberger Hof, Mauenheimer Str. 92, Nippes
+  veedel: Nippes
+  lat: 50.96874
+  lon: 6.94882
+  quelle: hand
+  stand: '2026-12-13'
 - place: Bürgerzentrum Nippes, Altenberger Hof
   veedel: Nippes
   lat: 50.96874
