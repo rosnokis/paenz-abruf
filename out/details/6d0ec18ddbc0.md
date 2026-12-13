@@ -1,5 +1,5 @@
 URL: https://www.koelner-karneval.org/author/peter-schwegmann/
-ABGERUFEN: 2026-12-09T04:40
+ABGERUFEN: 2026-12-13T18:29
 VON: koelner-karneval-kinderkarneval
 
 Peter Schwegmann
@@ -14,7 +14,6 @@ Kontakt
 Wer aus einem Verein, einem Veedel oder von einer Bühne etwas beizutragen hat, ist eingeladen, sich zu melden: [E-Mail]
 Verantwortung
 Jeder Beitrag wird vor der Veröffentlichung redaktionell geprüft. Presserechtlich verantwortlich ist Thomas Stollenwerk. Es gelten die Redaktionsrichtlinien von koelner-karneval.org.
-[Als bevorzugte Quelle bei Google merken](https://www.google.com/preferences/source?q=koelner-karneval.org)
 Beiträge von Peter Schwegmann
 [„Ne Spätzünder“ gewinnt den Hans-Süper-Preis 2026](https://www.koelner-karneval.org/redner/hans-sueper-preis-2026-ne-spaetzuender/)
 [Kölsche Plätzchen – Wenn Karneval auf das Backblech kommt](https://www.koelner-karneval.org/service/koelsche-plaetzchen-wenn-karneval-auf-das-backblech-kommt/)

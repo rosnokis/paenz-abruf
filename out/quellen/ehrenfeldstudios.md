@@ -2,15 +2,16 @@
 
 ## Quelle: https://www.ehrenfeldstudios.de
 [Hier findet ihr unser aktuelles Programm im PDF Format](https://www.ehrenfeldstudios.de/wp-content/uploads/2026/07/Broschuere_efs_SeptDez_26_DRUCK.pdf)
-[dernière | von Caroline Simon](https://www.ehrenfeldstudios.de/derniere-von-caroline-simon/)
-Fr, 11.12.2026 | 20 Uhr (in deutscher Sprache)
-Sa, 12.12.2026 | 20 Uhr (in englischer Sprache)
-[mehr lesen](https://www.ehrenfeldstudios.de/derniere-von-caroline-simon/)
 [OPEN MOVEMENT | mit Natalia Kozakiewicz](https://www.ehrenfeldstudios.de/open-movement-mit-natalia-kozakiewicz/)
 ★ Tanz-Jam für Tänzer:innen und alle Tanzbegeisterten ab 16 Jahren
 monatlich
 So, 13.12.2026 | 15 – 18 Uhr
 [mehr lesen](https://www.ehrenfeldstudios.de/open-movement-mit-natalia-kozakiewicz/)
+[APOKALVPSE 4 BEGINNERS | VünF](https://www.ehrenfeldstudios.de/apokalvpse-4-beginners-vuenf/)
+Fr, 26.02.2026 | 20h
+Sa, 27.02.2026 | 20h
+So, 28.02.2026 | 18h
+[mehr lesen](https://www.ehrenfeldstudios.de/apokalvpse-4-beginners-vuenf/)
 Tickets
 [Jetzt Tickets reservieren!](https://rausgegangen.de/locations/ehrenfeldstudios-ev-2/)
 Unsere Ticketpreise gestalten sich als Sliding Scale. Das bedeutet, die Preise gehen von 10 bis 22 € für Erwachsene. Innerhalb dieser Spannbreite gibst Du, was Du möchtest.

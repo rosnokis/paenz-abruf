@@ -41,32 +41,23 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-12.12.
-Sa 17:00 Uhr
-[LAB FREItag Extended mit Catu Diosis und Julie über Upcycling/Recyceln von Musik und Mode/Kleidung »](https://comedia-koeln.de/ueber-uns/510-comedia-in-koeln-muelheim/lab-freitag-in-der-510-comedia/)
-In der 510 Comedia in Köln- Mühlheim
 13.12.
-So 14:00 Uhr
-[Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
-★ von Sergej Gößner, für alle ab 5 Jahren
-Comedia Theater (Roter Saal)
-[Tickets](https://api.qultor.de/der-zauber-von-oz/der-zauber-von-oz-2026-12-13-1400/tickets)
 So 15:00 Uhr
 [Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
 Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
 bis 22:00 Uhr
-So 16:00 Uhr
-Relaxed Performance
-[Tickets](https://api.qultor.de/der-zauber-von-oz/der-zauber-von-oz-2026-12-13-1600/tickets)
 So 19:00 Uhr
 Letzte Vorstellung
 [33 Frauen »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/33-frauen/)
 Fem-Fame Night
+Comedia Theater (Roter Saal)
 UA
 14+
 [Tickets](https://api.qultor.de/33-frauen/33-frauen-2026-12-13-1900/tickets)
 16.12.
 Mi 09:00 Uhr
+[Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
+★ von Sergej Gößner, für alle ab 5 Jahren
 [Tickets](https://comedia-koeln.de/schulvorstellungen/)
 Mi 11:00 Uhr
 Mi 16:00 Uhr
@@ -103,5 +94,10 @@ in einer Bearbeitung von Riccarda Russo und Ben Denke nach Annie Ernaux
 Comedia Theater (Studio)
 13+
 [Tickets](https://api.qultor.de/erinnerung-eines-maedchens/erinnerung-eines-maedchens-2026-12-19-1900/tickets)
+Sa 20:00 Uhr
+[Jürgen Becker: Deine Disco »](https://comedia-koeln.de/programm/unsere-gaeste/juergen-becker-deine-disco/)
+[Hinweis](https://qultor.de/veranstaltungshinweis)
+20.12.
+So 15:15 Uhr
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

@@ -1,9 +1,6 @@
 # Käthe Kollwitz Museum Köln – Kalender (kaethe-kollwitz-museum-koeln-kalender)
 
 ## Quelle: https://www.kollwitz.de/kalender
-Heute geschlossen
-[Warenkorb 0](https://www.kollwitz.de/default.aspx?s=5746)
-[EN](https://www.kollwitz.de/kalender?s=4007)
 Programm
 Was findet wann im Kollwitz statt?
 Auf einen Blick: Unser Programm in der Kalender–Übersicht
@@ -13,23 +10,9 @@ Reihe
 Sonderausstellung
 Zeitraum
 DEZEMBER 2026
-Freitag
-11
-Dez
-★ Multisensorische Führung mit Mini-Workshop
-16:00 – 17:30
-Kollwitz mit allen Sinnen entdecken!
-KÄTHE KOLLWITZ – Werkschau
-Der Geruch von Tinte, das Kratzen der Feder über Papier, die Kühle der Bronze, der pudrige Film von Kohle an den Fingern… Bei diesem Rundgang durch die Ausstellung setzen wir all unsere Sinne ein, spüren den Entstehungsprozessen nach und weiten unseren Blick auf das Kollwitz-Werk. Das macht Lust, selbst kreativ zu werden! Angeregt und voller Tatendrang probieren wir darum im Anschluss einzelne Techniken in unserer Kreativ-Werkstatt aus!
-Dauer: 90 Minuten
-Treffpunkt: Museumskasse
-Zielgruppe: Erwachsene
-Kosten: 8,00 € / erm. 4,00 € zzgl. 2,00 € Materialkosten
-Rahmenprogramm zu: KÄTHE KOLLWITZ – Werkschau
-Ohne Anmeldung. Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
-[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=216) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
 Sonntag
 13
+Dez
 Öffentliche Führung
 15:00 – 16:00
 Hanna Nagel
@@ -48,6 +31,8 @@ Montag
 11:00 – 12:30
 ★ Elternzeit
 ★ Immer am zweiten Montag im Monat laden wir ein zu einer Kunstpause für Eltern mit Baby. Gemeinsam sehen wir uns die jeweils aktuelle Ausstellung an. Ganz in Ruhe, ganz unter uns. Wir nehmen uns die Zeit, die Sie und Ihr Kind brauchen – auch zum Stillen, Weinen oder Wickeln. Eine Tragehilfe während des Rundgangs ist von Vorteil, aber kein Muss. Es ist auch genügend Platz für den Kinderwagen.
+Dauer: 90 Minuten
+Treffpunkt: Museumskasse
 ★ Zielgruppe: Eltern + Baby
 Kosten: 10,00 € / erm. 7,00 € (inkl. Eintritt)
 Anmeldeschluss: 10.12.2026
@@ -63,10 +48,12 @@ Samstag
 14:00 – 17:00
 In der Weihnachtsdruckerei
 Willkommen in der Kollwitz-Werkstatt
+KÄTHE KOLLWITZ – Werkschau
 Brauchst du noch eine Weihnachtskarte zum Verschicken oder möchtest du deine Geschenke in diesem Jahr mit selbstgedruckten Karten verzieren? Dann komm zu uns in die Weihnachtsdruckerei und lass deiner künstlerischen Ader freien Lauf. Ob Sterne, Tannenbaum oder Glöckchen, bunt, einfarbig oder glitzernd, oder doch ein eigenes Kunstwerk zum Verschenken – gemeinsam machen wir es möglich!
 ★ Zielgruppe: Kinder
 Kosten: 10,00 € (inkl. Material)
 Anmeldeschluss: 16.12.2026
+Rahmenprogramm zu: KÄTHE KOLLWITZ – Werkschau
 Termin und Warteliste ausgebucht.
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=142) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
 DRUCKEN IM KOLLWITZ — Tiefdruckworkshop für Erwachsene 19.+20.12.26
@@ -76,6 +63,7 @@ Hanna Nagel (1907–1975), Ohne Titel (Selbstbildnis mit Brille), 1928, Radierun
 Wir kratzen an der Oberfläche und zwar wortwörtlich. Bei diesem Workshop steht der Tiefdruck im Mittelpunkt: Eine Technik mit der sowohl Hanna Nagel als auch Käthe Kollwitz meisterhafte Kunstwerke geschaffen haben. In ihrer Tradition wollen wir uns an den Druck wagen und ausgehend von Werken in der Ausstellung eigene Motive entwerfen. Ausführlichen Vorzeichnungen, die in den Werkstatträumen des Museums entstehen, folgt die Umsetzung im Tiefdruck in der Grafikwerkstatt in der Kölner Südstadt am zweiten Workshoptag.
 Dauer: jeweils 4 Stunden
 Treffpunkt: Kollwitz Werkstatt im Kollwitz Forum
+Zielgruppe: Erwachsene
 Kosten: 95,00 € (zzgl. Materialkosten nach Verbrauch)
 In Kooperation mit der Kölner Grafikwerkstatt
 Anmeldung unter [E-Mail]
@@ -107,28 +95,29 @@ Feierabend!
 ★ Führung mit Mini-Workshop am »Langen Donnerstag«
 Wer war Hanna Nagel und woher stammen ihre Bildideen? Was hat sie beeinflusst, inspiriert und begeistert? Bei unserer Feierabend-Führung am »Langen Donnerstag« gibt es Antworten auf diese Fragen – und die Gelegenheit, in unserem neuen Kreativraum selbst künstlerisch tätig zu werden.
 Kosten: kostenlos!
+Ohne Anmeldung. Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=222) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+Freitag
 08
+★ Multisensorische Führung mit Mini-Workshop
+16:00 – 17:30
+Kollwitz mit allen Sinnen entdecken!
+Der Geruch von Tinte, das Kratzen der Feder über Papier, die Kühle der Bronze, der pudrige Film von Kohle an den Fingern… Bei diesem Rundgang durch die Ausstellung setzen wir all unsere Sinne ein, spüren den Entstehungsprozessen nach und weiten unseren Blick auf das Kollwitz-Werk. Das macht Lust, selbst kreativ zu werden! Angeregt und voller Tatendrang probieren wir darum im Anschluss einzelne Techniken in unserer Kreativ-Werkstatt aus!
+Kosten: 8,00 € / erm. 4,00 € zzgl. 2,00 € Materialkosten
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=217) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
 10
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=197) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+11
 Anmeldeschluss: 07.01.2027
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=225) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
-Kontakt
-Kollwitz Museum Köln
-Kreissparkasse Köln
-Kollwitz Forum | Neumarkt 18—24
-50667 Köln
-+49 (0)221 227 2899
-+49 (0)221 227 2602
-[E-Mail]
-Öffnungszeiten
-Di bis So 11 – 18 Uhr
-Feiertage 11 – 18 Uhr
-Erster Do im Monat 11 – 21 Uhr
-Montags geschlossen
-Entdecken
-Käthe Kollwitz — Engagement und Politik, emotionale Schlagkraft, unverwechselbar eindringliche Kunst. Entdecken Sie im Kollwitz Museum Köln die weltweit umfangreichste Sammlung ihrer zeitlos aktuellen Werke. Nirgends kann man Kollwitz näher kommen.
-[Presse](https://www.kollwitz.de/default.aspx?s=2283) [Hausordnung](https://www.kollwitz.de/default.aspx?s=1063) [Netiquette](https://www.kollwitz.de/default.aspx?s=1498) [AGB](https://www.kollwitz.de/default.aspx?s=5760) [Impressum](https://www.kollwitz.de/default.aspx?s=1059) [Datenschutz](https://www.kollwitz.de/default.aspx?s=1061) [Sitemap](https://www.kollwitz.de/default.aspx?s=6924)
-[Erklärung zur Barrierefreiheit](https://www.kollwitz.de/default.aspx?s=1065) [Leichte Sprache](https://www.kollwitz.de/default.aspx?s=7242) [Gebärdensprache](https://www.kollwitz.de/default.aspx?s=7337)
-© Kollwitz Museum Köln 2026
+Mittwoch
+TALK IM KOLLWITZ
+18:30 – 20:00
+Vom Funkturm springen?
+Machtstrukturen und Diskriminierung an künstlerischen Hochschulen
+Hanna Nagel (1907–1975), Hundertmal Isai, 1929, Lithokreide, Tusche, laviert, Aquarell, 357 × 275 mm, Kunsthalle Mannheim, Schenkung Irene Fischer-Nagel © VG Bild-Kunst, Bonn 2026
+Wo ist hier die Grenze? Von wem wird sie überschritten und wie häufig? Wir blicken auf Geschlechter- und Machtverhältnisse an Kunsthochschulen und schließen damit an die Beobachtungen an, die Hanna Nagel schon vor rund 100 Jahren gemacht hat. In zahlreichen Werken thematisiert sie die ungleiche Position von Lehrer und vor allem Studentin. Inwieweit sehen sich die ausbildenden Institutionen bis heute damit konfrontiert? Wie steht es um die Lehre, das Machtgefälle und die Repräsentanz von Künstlerinnen? Diese und weitere Fragen möchten wir gemeinsam mit unseren Podiumsgästen und dem Publikum dis …
+Kosten: 15,00 € / erm. 10,00 €
+Ein Diskussionsabend mit Evamaria Schaller, Künstlerin und Lehrende an der Muthesius Kunsthochschule und der Alanus Hochschule, Köln, Marina Fischer, Psychologin bei der Themis Vertrauensstelle, Berlin, und Lynn Busch, Kuratorin im Kollwitz Museum Köln
+Ohne Anmeldung
+[Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=183&vt=219) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=219) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)

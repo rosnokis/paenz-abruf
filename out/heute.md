@@ -1,243 +1,123 @@
-STAND: 2026-12-13T06:55
-# Pänz-Quellen – Abruf 13.12.2026 06:55
+STAND: 2026-12-13T18:29
+# Pänz-Quellen – Abruf 13.12.2026 18:29
 
-Quellen: 99 | ok: 95 | geändert: 31 | Fehler: 1 | blockiert: 0 | übersprungen: 3
+Quellen: 99 | ok: 94 | geändert: 16 | Fehler: 2 | blockiert: 0 | übersprungen: 3
 Wetter: ok (out/wetter.json)
 Legende: ★ = Kleinkind-Stichwort gefunden (nur Markierung, nichts gefiltert). Volltext je Quelle: out/quellen/<id>.md, Termine: out/quellen/<id>.events.json
-Detailseiten: 89 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 235 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 0 neu (out/kandidaten.md)
+Detailseiten: 54 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 241 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 0 neu (out/kandidaten.md)
 
 ## Geändert (nur neue Zeilen/Termine gegenüber dem letzten erfolgreichen Abruf)
-Nur Zeilen entfallen oder umsortiert, nichts Neues: stadtbibliothek-koeln-nippes-chorweiler, mit-vergnuegen-koeln-familien-events, haenneschen-puppenspiele-der-stadt-koeln, hochschule-fuer-musik-und-tanz-koeln-veranstaltung, bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder
+Nur Zeilen entfallen oder umsortiert, nichts Neues: koelner-philharmonie-philharmonieveedel-baby-paenz, kunstmuseum-bonn-kalender-mit-mal-atelier
 
-### Kölner Philharmonie – PhilharmonieVeedel Baby & Pänz (`koelner-philharmonie-philharmonieveedel-baby-paenz`)
+### KKT Kölner Künstler:innen Theater (`kkt-koelner-kuenstler-innen-theater`)
+Neue Zeilen (2, davon 0 ★):
+  Montag, 21. Dezember 2026
+  nur noch Restkarten
+
+### ehrenfeldstudios (`ehrenfeldstudios`)
+Neue Zeilen (5, davon 0 ★):
+  [APOKALVPSE 4 BEGINNERS | VünF](https://www.ehrenfeldstudios.de/apokalvpse-4-beginners-vuenf/)
+  Fr, 26.02.2026 | 20h
+  Sa, 27.02.2026 | 20h
+  So, 28.02.2026 | 18h
+  [mehr lesen](https://www.ehrenfeldstudios.de/apokalvpse-4-beginners-vuenf/)
+
+### Gut Leidenhausen (`gut-leidenhausen`)
+Neue Zeilen (2, davon 0 ★):
+  [Termin: Fr., 22.01.2027, 15:00 - 17:00 Uhr Kreativkurs: Malen auf Holzscheiten In diesem besonderen Malkurs entstehen farbenfrohe Bilder auf ungewöhnlichem Untergrund: Holzscheite. Mit Acrylfarben gestalten die Teilnehmenden ihre eigenen Kunstwerke. Farben und Holz... mehr](https://www.gut-leidenhausen.de/aktuelles/kreativkurs-malen-auf-holzscheiten-13/)
+  [Termin: Fr., 22.01.2027, 17:00 - 19:30 Uhr Grüne Farbenwerkstatt: Nachhaltig malen mit der Kraft der Pflanzen Das Sammeln von Färberpflanzen in der Natur und im eigenen Garten eröffnet eine unendliche Vielfalt an Möglichkeiten. Dieser Prozess inspiriert die eigene... mehr](https://www.gut-leidenhausen.de/aktuelles/gruene-farbenwerkstatt-nachhaltig-malen-mit-der-kraft-der-pflanzen/)
+
+### Erlebnisbauernhof Gertrudenhof (Hürth) (`erlebnisbauernhof-gertrudenhof-huerth`)
+Neue Zeilen (3, davon 0 ★):
+  Sonntag, 13.12.2026
+  10.00 – 19.00 Uhr
+  11.00 – 16.00 Uhr
+
+### koeln.de Tageskalender & Kinderflohmärkte (`koeln-de-tageskalender-kinderflohmaerkte`)
 Neue Zeilen (1, davon 0 ★):
-  Bitte warte einen Moment...
-
-### Gürzenich-Orchester – Angebote für Familien (`guerzenich-orchester-angebote-fuer-familien`)
-Neue Zeilen (1, davon 0 ★):
-  Heute
-
-### Freies Werkstatt Theater (BabyBühne) (`freies-werkstatt-theater-babybuehne`)
-Neue Zeilen (34, davon 0 ★):
-  Di 01
-  Mi [02](https://www.fwt-koeln.de/spielplan/tag/2026/12/2)
-  Do [03](https://www.fwt-koeln.de/spielplan/tag/2026/12/3)
-  Fr [04](https://www.fwt-koeln.de/spielplan/tag/2026/12/4)
-  Sa [05](https://www.fwt-koeln.de/spielplan/tag/2026/12/5)
-  So [06](https://www.fwt-koeln.de/spielplan/tag/2026/12/6)
-  Mo 07
-  Di 08
-  Mi [09](https://www.fwt-koeln.de/spielplan/tag/2026/12/9)
-  Do [10](https://www.fwt-koeln.de/spielplan/tag/2026/12/10)
-  Fr 11
-  Sa 12
-  So [13](https://www.fwt-koeln.de/spielplan/tag/2026/12/13)
-  Mo [14](https://www.fwt-koeln.de/spielplan/tag/2026/12/14)
-  Di 15
-  Mi [16](https://www.fwt-koeln.de/spielplan/tag/2026/12/16)
-  Do [17](https://www.fwt-koeln.de/spielplan/tag/2026/12/17)
-  Fr [18](https://www.fwt-koeln.de/spielplan/tag/2026/12/18)
-  Sa [19](https://www.fwt-koeln.de/spielplan/tag/2026/12/19)
-  So [20](https://www.fwt-koeln.de/spielplan/tag/2026/12/20)
-  Mo 21
-  Di 22
-  Mi 23
-  Do 24
-  Fr 25
-  Sa 26
-  So 27
-  Mo 28
-  Di 29
-  Mi 30
-  Do 31
-  … +3 weitere (davon 0 ★), siehe out/quellen/freies-werkstatt-theater-babybuehne.md
-
-### Familienhopper Köln (`familienhopper-koeln`)
-Neue Zeilen (60, davon 32 ★):
-  ★ [Winterland am Blackfoot Beach am Fühlinger See](https://familienhopper.de/events/winterland-am-blackfoot-beach-am-fuehlinger-see-koeln-2026-12-13)
-  ★ [Heinzels Wintermärchen](https://familienhopper.de/events/heinzels-wintermaerchen-koeln-2026-11-23)
-  ★ [Schokoladig, bunt und lecker](https://familienhopper.de/events/schokoladig-bunt-und-lecker-koeln-2026-12-13)
-  ★ [Kleiner Drache, wünsch dir was!](https://familienhopper.de/events/kleiner-drache-wuensch-dir-was-koeln-2026-12-13)
-  ★ [Das kleine Zottel Mottel feiert Weihnachten](https://familienhopper.de/events/das-kleine-zottel-mottel-feiert-weihnachten-koeln-2026-12-13)
-  ★ [Auf der Suche nach der Weihnachtswerkstatt](https://familienhopper.de/events/auf-der-suche-nach-der-weihnachtswerkstatt-koeln-2026-12-20)
-  ★ ab 6 Jahren Anmeldung
-  ★ [Tanztheater-Clowneske „Peppa feiert Weihnachten“ vom disdance project in der Alten Wursterei](https://familienhopper.de/events/tanztheater-clowneske-peppa-feiert-weihnachten-vom-disdance-project-in-der-alten-wursterei-koeln-2026-12-13)
-  … +52 weitere (davon 24 ★), siehe out/quellen/familienhopper-koeln.md
-
-### KÄNGURU Familienmagazin Köln/Bonn (`kaenguru-familienmagazin-koeln-bonn`)
-Neue Termine (20):
-- ? – Advent im Museum – Lindlar – [Details](https://www.kaenguru-online.de/kalender/feste-und-maerkte/advent-im-museum/2026-12-13)
-- ? – Adventsfahrten mit der Kölner Seilbahn – Köln – [Details](https://www.kaenguru-online.de/kalender/dies-und-das/adventsfahrten-mit-der-koelner-seilbahn/2026-12-13)
-- ? – Adventsmarkt – Dormagen-Zons – [Details](https://www.kaenguru-online.de/kalender/feste-und-maerkte/adventsmarkt-1/2026-12-13)
-- ? – Armstrong – Die abenteuerliche Reise einer Maus zum Mond – Erkrath – [Details](https://www.kaenguru-online.de/kalender/natur-und-umwelt/armstrong-die-abenteuerliche-reise-einer-maus-zum-mond/2026-12-13)
-- ? – Die große Schoko-Schule – Köln – [Details](https://www.kaenguru-online.de/kalender/museum/die-grosse-schoko-schule/2026-12-13)
-- ? – Die kleine Schoko-Schule – Köln – [Details](https://www.kaenguru-online.de/kalender/museum/die-kleine-schoko-schule-1/2026-12-13)
-- ? – Figuren-Werkstatt – Köln – [Details](https://www.kaenguru-online.de/kalender/museum/figuren-werkstatt/2026-12-13)
-  … +64 weitere (davon 8 ★), siehe out/quellen/kaenguru-familienmagazin-koeln-bonn.md
-
-### Kindaling Köln (`kindaling-koeln`)
-Neue Zeilen (9, davon 4 ★):
-  ★ [13:00 Familientag im AQUALAND Köln Köln Chorweiler](https://www.kindaling.de/sonstige-veranstaltungen/familientag-im-aqualand-koeln/koeln-chorweiler)
-  ★ [14:00 Kölsche Tön för Pänz -,,LUPO" in der Zirkusfabrik Köln Dellbrück](https://www.kindaling.de/kinderkonzerte/koelsche-toen-foer-paenz-lupo-in-der-zirkusfabrik/koeln-dellbrueck)
-  ★ [19:00 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
-  ★ [16:00 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
-  Sonntag, 20. Dezember
-  Dienstag, 22. Dezember
-  Mittwoch, 23. Dezember
-  Freitag, 25. Dezember
-  Samstag, 26. Dezember
-
-### mvp.de – Kinder-Events Köln (`mvp-de-kinder-events-koeln`)
-Neue Zeilen (5, davon 1 ★):
-  ★ Montag, 14. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
-  [Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-14&checkout=2026-12-18&q=koeln&label=ms4)
-  14.12. bis 18.12.26
-  [Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-14&checkout=2026-12-18&q=koeln&label=ms4)
-  13.12. bis 20.12.26
-
-### verliebtinkoeln – Wochenendtipps (`verliebtinkoeln-wochenendtipps`)
-Neue Zeilen (11, davon 0 ★):
-  [Wo ein Motor die Welt veränderte, entstehen 2500 jetzt Wohnungen](https://verliebtinkoeln.com/deutz-areal-koeln-muelheim/)
-  An der Deutz-Mülheimer Straße steht auf einem alten Backsteingiebel noch immer „Gasmotoren-Fabrik Deutz“. Wer dort vorbeikommt, sieht eine Spur jener Fabrik, in der 1876 ein Motor zum Laufen kam, dessen Prinzip bis heute in vielen Autos steckt. 150 Jahre später hat Köln…
-  [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 13.12.2026 • 4 Min. Lesedauer
-  [Kölsche Sudoku am Sonntag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-sonntag-hier-kostenlos-am-handy-oder-computer-spielen/)
-  12.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-  … +6 weitere (davon 0 ★), siehe out/quellen/verliebtinkoeln-wochenendtipps.md
+  Es sind keine anstehenden Veranstaltungen vorhanden.
 
 ### Lust auf Leverkusen – Familie & Kinder (`lust-auf-leverkusen-familie-kinder`)
-Neue Zeilen (3, davon 0 ★):
-  92 kommende Veranstaltungen in dieser Kategorie
-  (92)
-  [Programmieren mit dem Elefanten](https://lust-auf-leverkusen.de/veranstaltung/programmieren-mit-dem-elefanten/2027-01-20-15-30/)
-
-### KÄNGURU – Kalender „Für Minis“ (Babys & Kleinkinder) (`kaenguru-kalender-fuer-minis-babys-kleinkinder`)
-Neue Termine (5):
-- ★ ? – BabyBühne – Köln – [Details](https://www.kaenguru-online.de/kalender/fuer-minis/babybuehne/2026-12-17)
-- ★ ? – Kinderwagen-Kino „Sinn und Sinnlichkeit" – Bonn – [Details](https://www.kaenguru-online.de/kalender/fuer-minis/kinderwagen-kinosinn-und-sinnlichkeit/2026-12-16)
-- ★ ? – Kunst und Kinderwagen – Wuppertal – [Details](https://www.kaenguru-online.de/kalender/fuer-minis/kunst-und-kinderwagen/2026-12-18)
-- ? – Ohrenschmausen – Köln – [Details](https://www.kaenguru-online.de/kalender/fuer-minis/3-ohrenschmausen/2026-12-16)
-- ? – „Die Kuh Swantje" – Köln – [Details](https://www.kaenguru-online.de/kalender/fuer-minis/die-kuh-swantje/2026-12-19)
-Neue Zeilen (16, davon 8 ★):
-  ★ [Kinderwagen-Kino „Sinn und Sinnlichkeit"](https://www.kaenguru-online.de/kalender/fuer-minis/kinderwagen-kinosinn-und-sinnlichkeit/2026-12-16)
-  ★ Matinee-Vorstellung mit einem aktuellen Film für Eltern mit einem Säugling bis zu 18 Monaten
-  ★ [Ohrenschmausen](https://www.kaenguru-online.de/kalender/fuer-minis/3-ohrenschmausen/2026-12-16)
-  ★ Musik zum Mitmachen für Eltern mit Kleinstkindern
-  … +12 weitere (davon 4 ★), siehe out/quellen/kaenguru-kalender-fuer-minis-babys-kleinkinder.md
-
-### KÄNGURU – Musik-Kalender (Kinderkonzerte & Musiktheater) (`kaenguru-musik-kalender-kinderkonzerte-musiktheate`)
-Neue Termine (1):
-- ? – „Kling, Glöckchen, kling" – Bonn – [Details](https://www.kaenguru-online.de/kalender/musik/kling-gloeckchen-kling/2026-12-20)
-Neue Zeilen (4, davon 1 ★):
-  ★ Kinderkonzert mit Werken von Leopold Mozart, Arvo Pärt, Gustav Holst u. a. für Kinder von 5 bis 7 Jahren
-  [„Kling, Glöckchen, kling"](https://www.kaenguru-online.de/kalender/musik/kling-gloeckchen-kling/2026-12-20)
-  20.12.2026
-  Beethovenhalle Bonn
+Neue Zeilen (6, davon 0 ★):
+  90 kommende Veranstaltungen in dieser Kategorie
+  (90)
+  21
+  [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-21-16-00/)
+  28
+  [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-28-16-00/)
 
 ### Rodenkirchen.de – Veranstaltungskalender (Kinder & Familie) (`rodenkirchen-de-veranstaltungskalender-kinder-fami`)
 Neue Zeilen (2, davon 1 ★):
-  ★ [Markt 62](https://www.rodenkirchen.de/kalender/markt) [Kultur 6](https://www.rodenkirchen.de/kalender/kultur) [Musik 6](https://www.rodenkirchen.de/kalender/musik) [Kinder 2](https://www.rodenkirchen.de/kalender/kinder) [Senioren 17](https://www.rodenkirchen.de/kalender/senioren) [Karneval 25](https://www.rodenkirchen.de/kalender/karneval) [Workshop 1](https://www.rodenkirchen.de/kalender/workshop) [Sonstiges 19](https://www.rodenkirchen.de/kalender/sonstiges)
-  [Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Rodenkirchen 58](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 25](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 34](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 19](https://www.rodenkirchen.de/kalender/zollstock)
+  ★ [Markt 62](https://www.rodenkirchen.de/kalender/markt) [Kultur 6](https://www.rodenkirchen.de/kalender/kultur) [Musik 5](https://www.rodenkirchen.de/kalender/musik) [Kinder 2](https://www.rodenkirchen.de/kalender/kinder) [Senioren 17](https://www.rodenkirchen.de/kalender/senioren) [Karneval 25](https://www.rodenkirchen.de/kalender/karneval) [Workshop 1](https://www.rodenkirchen.de/kalender/workshop) [Sonstiges 18](https://www.rodenkirchen.de/kalender/sonstiges)
+  [Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Rodenkirchen 57](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 24](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 34](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 19](https://www.rodenkirchen.de/kalender/zollstock)
 
 ### Mülheimer Freiheit – Termine (`muelheimer-freiheit-termine`)
-Neue Zeilen (13, davon 0 ★):
-  Der Circus Düxerelli (Bild Bürgerhaus Deutz)
-  [Aktuelle Termine](http://www.buergerhauskalk.de/veranstaltungen/)
-  [Bürgerhaus Kalk](http://www.buergerhauskalk.de/herzlich-willkommen-im-buergerhaus-kalk/)
-  Bürgerhaus Kalk - Kölner Wintervarieté
-  Kalk - Am Samstag, den 12. Dezember um 16:00 Uhr und am Sonntag, den 13. Dezember 2026, um 11:00 Uhr, heißt es im Bürgerhaus Kalk wieder "Bühne frei für den Circus Düxerelli & Friends".
-  Traditionell vor Weihnachten lädt der Circus Düxerelli mit den ManegenZwergen ins Bürgerhaus Kalk zum Kölner Wintervarieté ein" dieses Jahr ist es bereits das 25. Mal! Freut euch auf ein stimmungsvolles Programm für Groß und Klein. Vorhang auf und Bühne frei!
-  Das Bürgerhaus Kalk ist ein Kultur- und Freizeitzentrum der Stadt Köln. In den Schwerpunkten Freizeit und Theater, Musik, Stadtteilkultur und Projekten gibt es viele verschiedene Angebote und Veranstaltungen. Bürgerhaus Kalk, Kalk-Mülheimer Straße 58, 51103 Köln, Tel: 0221 / 9876020. (Bürgerhaus Kalk)
-  Waldschwimmbad Dünnwald, Peter-Baum-Weg 20, 51069 Köln-Dünnwald (© rb/MF)
-  … +5 weitere (davon 0 ★), siehe out/quellen/muelheimer-freiheit-termine.md
-
-### Weisshaus Kino – KidsKino (`weisshaus-kino-kidskino`)
-Neue Zeilen (25, davon 3 ★):
-  ★ Philipp, ein Schriftsteller aus wohlhabender Familie, begleitet seine schwerkranke, alkoholkranke Mutter Helene auf einer Reise durch die Schweiz. Sie wollen ihr Vermögen unter fremden Menschen verteilen.
-  ★ [Jackpot - Bei Geld hört die Familie auf](https://www.weisshaus-kino.de/event/128966)
-  ★ Monika und Alfred laden ihre drei erwachsenen Kinder zu einer dringenden Familienbesprechung, doch die Geschwister erfahren dort überraschend: Die Eltern haben im Lotto gewonnen und wollen das Geld nicht teilen.
-  [13:30](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F2A681000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B), [19:15](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F4A681000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true …
-  … +21 weitere (davon 0 ★), siehe out/quellen/weisshaus-kino-kidskino.md
+Neue Zeilen (1, davon 0 ★):
+  Schloss Benrath (© Bild Uwe Barghaan, CC BY-SA 3.0, Wikipedia)
 
 ### Eventfrog Köln – Kinder & Familie (`eventfrog-koeln-kinder-familie`)
-Neue Zeilen (4, davon 4 ★):
-  ★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 279 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
-  ★ [Ausverkauft Jan 30 Tages-Workshop Luftakrobatik in der Zirkusfabrik Samstag, 30. Januar, 10:00 Zirkusfabrik Köln Dellbrück, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/konzert/tages-workshop-luftakrobatik-in-der-zirkusfabrik-koeln-7530643462154132679.html)
-  ★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 279 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
-  ★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 279 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+Neue Zeilen (8, davon 5 ★):
+  ★ [Eventgruppe bis Dez 23 „Peppa feiert Weihnachten“ – Tanztheater Clowneske ab 3 Jahr 8 Events Alte Wursterei, Köln (DE)](https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html)
+  ★ [Eventgruppe bis Dez 23 „Peppa feiert Weihnachten“ – Tanztheater Clowneske ab 3 Jahr 8 Events Alte Wursterei, Köln (DE)](https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html)
+  ★ [Online-Verkauf beendet Dez 13 Advent-Mittelalter-Krimi: Das magische Schwert des Ritters Hat bereits begonnen Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/advent-mittelalter-krimi-das-magische-schwert-des-ritters-koeln-7532016336211331801.html)
+  ★ [Online-Verkauf beendet Dez 13 Warten auf das Christkind Kindertheater Zauberflöckchen Hat bereits begonnen JuZi Sülz, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/puppentheater/warten-auf-das-christkind-kindertheater-zauberfloeckchen-koeln-7512530605977946251.html)
+  ★ [Online-Verkauf beendet Dez 13 KLAMAUK - Kinder- und Jugendzirkus Hat bereits begonnen Zirkusfabrik Köln Dellbrück, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/kinderzirkus/klamauk-kinder-und-jugendzirkus-koeln-7435670043994649978.html)
+  Keine Events gefunden
+  Deine Suche ergab leider keinen Treffer. Passe deine Suche an.
+  Suche zurücksetzen
 
 ### COMEDIA Theater (Kinder- und Jugendtheater) (`comedia-theater`)
 Neue Termine (1):
-- Sa 19.12.2026 19:00 – Erinnerung eines Mädchens – Comedia Theater (Studio), Vondelstraße 4-8, 50677 Köln – 5.00 EUR – [Details](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/erinnerung-eines-maedchens/)
-Neue Zeilen (6, davon 0 ★):
-  Sa 19:00 Uhr
-  [Erinnerung eines Mädchens »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/erinnerung-eines-maedchens/)
-  in einer Bearbeitung von Riccarda Russo und Ben Denke nach Annie Ernaux
-  Comedia Theater (Studio)
-  13+
-  [Tickets](https://api.qultor.de/erinnerung-eines-maedchens/erinnerung-eines-maedchens-2026-12-19-1900/tickets)
-
-### Volksbühne am Rudolfplatz (`volksbuehne-am-rudolfplatz`)
-Neue Zeilen (1, davon 0 ★):
-  [So. 13.12.26 11:00 Uhr Die Weihnachtsgeschichte erzählt vom Engel und vom Esel](https://volksbuehne-rudolfplatz.de/programm/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-2026-12-13/) [So. 13.12.26 14.00 Uhr Himmel und Kölle Das Comedy-Musical (Nachmittagsveranstaltung)](https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-nachmittagsveranstaltung-2026-12-13/) [So. 13.12.26 18.00 Uhr Himmel und Kölle Das Comedy-Musical](https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-2026-12-13/) [Mo. 14.12.26 15:00 Uhr Weihnachtszigg 2026 …
+- Sa 19.12.2026 20:00 – Jürgen Becker: Deine Disco – Comedia Theater (Roter Saal), Vondelstraße 4–8, 50677 Köln – 17.00 EUR – [Details](https://comedia-koeln.de/programm/unsere-gaeste/juergen-becker-deine-disco/)
+Neue Zeilen (5, davon 0 ★):
+  Sa 20:00 Uhr
+  [Jürgen Becker: Deine Disco »](https://comedia-koeln.de/programm/unsere-gaeste/juergen-becker-deine-disco/)
+  [Hinweis](https://qultor.de/veranstaltungshinweis)
+  20.12.
+  So 15:15 Uhr
 
 ### Qultor – Kölner Kulturportal (freie Szene) (`qultor-kinder`)
-Neue Zeilen (16, davon 3 ★):
-  ★ [KKT Kölner Künstler:innen Theater 3+ Kinder Theater Das kleine Zottel Mottel feiert Weihnachten Das kleine Zottel Mottel erlebt sein erstes Weihnachtsfest – Gemeinsam mit den Rüsselbohnen entdeckt das kleine Zottel Mottel, was Weihnachten bedeuten kann mit Weihnachtsliedern zum Mitsingen und viel Spaß beim Mitmachen. 10:00 Uhr KKT Kölner Künstler:innen Theater | Köln](https://www.qultor.de/veranstaltungen/das-kleine-zottel-mottel-feiert-weihnachten)
-  ★ [Horizont Theater 4+ Kinder Schauspiel Mary, Happy und der Weihnachtsmann von Andreas Strigl – Die Weihnachtskomödie für die ganze Familie! 10:00 Uhr ab 11,50 € Horizont Theater | Köln](https://www.qultor.de/veranstaltungen/mary-happy-und-der-weihnachtsmann)
-  ★ [FWT: Köln Flohmarkt Fundus-Flohmarkt Kostüme, Kleidung, Stehrümmchen und sonstige Requisiten – Wir brauchen Platz für Neues! Darum veranstalten wir einen Fundus-Flohmarkt. Kommt vorbei und bringt Stöber-Laune und Eure friends mit! Eintritt frei 16:00 Uhr FWT: Köln | Köln](https://www.qultor.de/veranstaltungen/fundus-flohmarkt)
-  … +13 weitere (davon 0 ★), siehe out/quellen/qultor-kinder.md
-
-### Kunstfreunde Köln – Kunst+Kind (`kunstfreunde-koeln-familie`)
-Neue Zeilen (2, davon 0 ★):
-  Unterwegs, Museum für Angewandte Kunst
-  Unterwegs, Museum Schnütgen
+Neue Zeilen (26, davon 5 ★):
+  ★ [metropol Theater 5+ Kinder Theater Die Schöne und das Biest Ein zauberhaftes Kinderstück ab 5 Jahren –...über Mut, Freundschaft und die Frage, was wahre Schönheit eigentlich ausmacht. 11:00 Uhr ab 10,00 € Metropol Theater | Köln](https://www.qultor.de/veranstaltungen/die-schoene-und-das-biest)
+  ★ [5+ Theater Der Zauber von Oz von Sergej Gößner, für alle ab 5 Jahren – THEATER | Eines Nachts erscheint ein riesiger, grüner Heißluftballon vor Doros Fenster und trägt sie weg aus ihrer grauen Welt. Nach Oz, in ein fabelhaftes Land, bunt und wunderschön. Sergej Gößner schafft auf der Grundlage von Lyman Frank Baums “Zauberer vo… 09:00 Uhr Comedia Theater (Roter Saal) | Köln](https://www.qultor.de/veranstaltungen/der-zauber-von-oz)
+  ★ [KKT Kölner Künstler:innen Theater 5+ Kinder Theater Ein Weihnachtsmärchen Mr. Scrooge und eine Weihnachtsnacht voller Geister – Drei Geister helfen dem geizigen Scrooge sein Leben zu ändern. Eine feinfühlige und tiefe Erzählung mit einer Prise Heiterkeit zur Weihnachtszeit. 10:00 Uhr KKT Kölner Künstler:innen Theater | Köln](https://www.qultor.de/veranstaltungen/ein-weihnachtsmaerchen)
+  ★ [FWT: Köln 0+ Kinder Theater BabyBühne Für Babys im Alter von 0-14 Monaten Eine Feder, die kitzelt, eine Seifenblase, die zu Boden sinkt, funkelndes Licht, das den Raum in weiche Schatten taucht: für Babys ist die Welt voller Wunder! 11:00 Uhr ab 7,10 € FWT: Köln Bühne Erdgeschoss | Köln](https://www.qultor.de/veranstaltungen/babybuehne)
+  … +22 weitere (davon 1 ★), siehe out/quellen/qultor-kinder.md
 
 ### Wildpark Dünnwald (`wildpark-duennwald`)
 Neue Zeilen (5, davon 0 ★):
-  [2](https://www.wildpark-duennwald.de/?ved=2ahUKEwjUhIqWob6VAxWPRvEDHansLj0QgU96BAgcEAM&start=10)
-  [3](https://www.wildpark-duennwald.de/?ved=2ahUKEwjUhIqWob6VAxWPRvEDHansLj0QgU96BAgcEAM&start=20)
-  [4](https://www.wildpark-duennwald.de/?ved=2ahUKEwjUhIqWob6VAxWPRvEDHansLj0QgU96BAgcEAM&start=30)
-  [Weiter](https://www.wildpark-duennwald.de/?ved=2ahUKEwjUhIqWob6VAxWPRvEDHansLj0QgU96BAgcEAM&start=10)
-  [Ende](https://www.wildpark-duennwald.de/?ved=2ahUKEwjUhIqWob6VAxWPRvEDHansLj0QgU96BAgcEAM&start=30)
-
-### Alte Feuerwache (Agnesviertel) (`alte-feuerwache-koeln`)
-Neue Zeilen (1, davon 0 ★):
-  12
-
-### Lutherkirche Nippes – Termine (`lutherkirche-nippes`)
-Neue Zeilen (3, davon 0 ★):
-  Do.., 11:00 Uhr | [Heiligabend – Weihnachten für Alle](https://www.lutherkirche-nippes.de/termin/heiligabend2026-brunch/)
-  Altenberger Hof
-  Begegnung | Fest | Hilfe | Kooperation
+  [2](https://www.wildpark-duennwald.de/?start=10)
+  [3](https://www.wildpark-duennwald.de/?start=20)
+  [4](https://www.wildpark-duennwald.de/?start=30)
+  [Weiter](https://www.wildpark-duennwald.de/?start=10)
+  [Ende](https://www.wildpark-duennwald.de/?start=30)
 
 ### Kölner Karneval – Kinderkarneval (`koelner-karneval-kinderkarneval`)
 Neue Zeilen (2, davon 0 ★):
-  [Peter Schwegmann](https://www.koelner-karneval.org/author/peter-schwegmann/) • 7. Okt. 2026, 22:27 • aktualisiert am 11. Okt. 2026 • 203 Aufrufe • 0 Kommentare
-  203 Aufrufe
+  [Peter Schwegmann](https://www.koelner-karneval.org/author/peter-schwegmann/) • 7. Okt. 2026, 22:27 • aktualisiert am 11. Okt. 2026 • 204 Aufrufe • 0 Kommentare
+  204 Aufrufe
 
-### Museum Ludwig Familienprogramm (`museum-ludwig-familienprogramm`)
-Neue Zeilen (10, davon 10 ★):
-  ★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/54981-familienfuehrungen-voller-staunen-familien-mit-kindern-ab-8-jahren-teilnahme-kostenlos.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=2&cHash=24c17c82699a0d44f8f9716c7bf88d593182f4d000ab3c188aba647510670ae3)
-  ★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/54262-kunst-kindsurrealismus-traumhaft-verrueckt.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=3&cHash=be0f4722daa2addb5f7235feaaa60aa5d340620c22e6ba8646ee17c74bee823c)
-  … +8 weitere (davon 8 ★), siehe out/quellen/museum-ludwig-familienprogramm.md
-
-### Krippenfeiern und Kindergottesdienste an Heiligabend (`krippenfeiern-kindergottesdienste-heiligabend`)
-Neue Zeilen (5, davon 0 ★):
-  [Wohin mit der Trauer an Weihnachten?](https://www.kirche-koeln.de/wohin-mit-der-trauer-an-weihnachten/)
-  13. Dezember 2026
-  Glitzernde Dekoration, Lichterketten und Weihnachtsmusik, festlich geschmückte Weihnachtsbäume: In den Schaufenstern reiht sich eine perfekte Weihnachtswelt an die nächste. Überall wird vermittelt, wie schön und glücklich diese Zeit sein soll. …
-  [weiterlesen](https://www.kirche-koeln.de/wohin-mit-der-trauer-an-weihnachten/)
-  Ein Jahr voller Begegnungen, bewegender Momente und neuer Wege liegt hinter uns. Wir haben gemeinsam gefeiert, gebetet und gelacht, einander …
-
-### Freie Waldorfschule Köln – Aktuelles (`freie-waldorfschule-koeln-aktuelles`)
-Erstabruf: 2 Zeilen, 0 Termine (kein Vergleich möglich).
+### Käthe Kollwitz Museum Köln – Kalender (`kaethe-kollwitz-museum-koeln-kalender`)
+Neue Zeilen (11, davon 0 ★):
+  Mittwoch
+  TALK IM KOLLWITZ
+  18:30 – 20:00
+  Vom Funkturm springen?
+  Machtstrukturen und Diskriminierung an künstlerischen Hochschulen
+  Hanna Nagel (1907–1975), Hundertmal Isai, 1929, Lithokreide, Tusche, laviert, Aquarell, 357 × 275 mm, Kunsthalle Mannheim, Schenkung Irene Fischer-Nagel © VG Bild-Kunst, Bonn 2026
+  Wo ist hier die Grenze? Von wem wird sie überschritten und wie häufig? Wir blicken auf Geschlechter- und Machtverhältnisse an Kunsthochschulen und schließen damit an die Beobachtungen an, die Hanna Nagel schon vor rund 100 Jahren gemacht hat. In zahlreichen Werken thematisiert sie die ungleiche Position von Lehrer und vor allem Studentin. Inwieweit sehen sich die ausbildenden Institutionen bis heute damit konfrontiert? Wie steht es um die Lehre, das Machtgefälle und die Repräsentanz von Künstlerinnen? Diese und weitere Fragen möchten wir gemeinsam mit unseren Podiumsgästen und dem Publikum dis …
+  Kosten: 15,00 € / erm. 10,00 €
+  Ein Diskussionsabend mit Evamaria Schaller, Künstlerin und Lehrende an der Muthesius Kunsthochschule und der Alanus Hochschule, Köln, Marina Fischer, Psychologin bei der Themis Vertrauensstelle, Berlin, und Lynn Busch, Kuratorin im Kollwitz Museum Köln
+  Ohne Anmeldung
+  [Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=183&vt=219) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=219) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 
 ## Unverändert
-freizeitkalender-bezirk-nippes-woechentliches-pdf, buergerzentrum-nippes-altenberger-hof, verein-klug-nippes, programmheft-katholische-familienzentren-koeln-mit, martinszuege-nach-stadtbezirk-koeln-de-stadt-koeln, kkt-koelner-kuenstler-innen-theater, horizont-theater, ehrenfeldstudios, stadthalle-koeln-muelheim, tante-astrid-e-v-ehrenfeld, gut-leidenhausen, krewelshof-lohmar-eifel, erlebnisbauernhof-gertrudenhof-huerth, koeln-de-tageskalender-kinderflohmaerkte, cassiopeia-buehne-holweide, museen-koeln-veranstaltungskalender, stadt-koeln-veranstaltungskalender, koeln-interaktiv-weihnachtsmaerkte-koeln, kaenguru-maerkte-kalender-kinderflohmaerkte-basare, kinderbasar-online-de-koeln-20-km, kinderflohmarkt-com-koeln, barber-s-puppentheater-fuer-kinder-tourneetheater, theater-im-walzwerk-pulheim-familienprogramm, buergerportal-bergisch-gladbach-kinder-familie, kath-familienzentrum-nippes-bilderstoeckchen-progr, kath-familienzentrum-mauenheim-niehl-weidenpesch, weihnachtsmarkt-stadtgarten-kinderprogramm, disdance-project-tanztheater-fuer-familien-alte-wu, buergerhaus-kalk-programm-fuer-kinder, familienhopper-st-martin-koeln, foerderverein-kirchenmusik-in-porz-angebote-fuer-k, losgezogen-newsletter-und-blog-wirsindlosgezogen-d, metropol-theater-koeln, zirkusfabrik-dellbrueck, casamax-theater, kinderoper-koeln, cinenova-kinderkino, koelner-dommusik, koelner-zoo-veranstaltungen, schokoladenmuseum, finkens-garten, querwaldein, glessener-muehlenhof, bueze-ehrenfeld, buergerzentrum-chorweiler, koeln-deutz-de-events, theater-wolkenstein, barnes-crossing-kunstzentrum-wachsfabrik-rodenkirc, max-ernst-museum-bruehl-familienworkshops, maerchenwald-altenberg-odenthal-winterzauber, koelner-seilbahn, porzer-rheinkirchen-katholische-gemeinden-porz, bauspielplatz-merheim, buergerzentrum-engelshof-porz-westhoven, katholische-familienbildung-koeln, theater-im-puppenpavillon-bergisch-gladbach-bensbe, kammerpuppenspiele-koeln-klettenberg, haus-der-familie-e-v-rondorf, kunstmuseum-bonn-kalender-mit-mal-atelier, kammeroper-koeln-spieltermine-huerth, babykonzert-bonn, naturgut-ophoven-leverkusen, domforum-familienzeit, rochus-musikschule-bickendorf
+freizeitkalender-bezirk-nippes-woechentliches-pdf, buergerzentrum-nippes-altenberger-hof, verein-klug-nippes, stadtbibliothek-koeln-nippes-chorweiler, programmheft-katholische-familienzentren-koeln-mit, martinszuege-nach-stadtbezirk-koeln-de-stadt-koeln, guerzenich-orchester-angebote-fuer-familien, horizont-theater, freies-werkstatt-theater-babybuehne, stadthalle-koeln-muelheim, tante-astrid-e-v-ehrenfeld, krewelshof-lohmar-eifel, familienhopper-koeln, kaenguru-familienmagazin-koeln-bonn, kindaling-koeln, mvp-de-kinder-events-koeln, mit-vergnuegen-koeln-familien-events, verliebtinkoeln-wochenendtipps, haenneschen-puppenspiele-der-stadt-koeln, cassiopeia-buehne-holweide, museen-koeln-veranstaltungskalender, stadt-koeln-veranstaltungskalender, koeln-interaktiv-weihnachtsmaerkte-koeln, kaenguru-maerkte-kalender-kinderflohmaerkte-basare, kinderbasar-online-de-koeln-20-km, kinderflohmarkt-com-koeln, barber-s-puppentheater-fuer-kinder-tourneetheater, theater-im-walzwerk-pulheim-familienprogramm, buergerportal-bergisch-gladbach-kinder-familie, kaenguru-kalender-fuer-minis-babys-kleinkinder, kath-familienzentrum-nippes-bilderstoeckchen-progr, kath-familienzentrum-mauenheim-niehl-weidenpesch, weihnachtsmarkt-stadtgarten-kinderprogramm, disdance-project-tanztheater-fuer-familien-alte-wu, buergerhaus-kalk-programm-fuer-kinder, hochschule-fuer-musik-und-tanz-koeln-veranstaltung, familienhopper-st-martin-koeln, kaenguru-musik-kalender-kinderkonzerte-musiktheate, foerderverein-kirchenmusik-in-porz-angebote-fuer-k, losgezogen-newsletter-und-blog-wirsindlosgezogen-d, metropol-theater-koeln, zirkusfabrik-dellbrueck, casamax-theater, kinderoper-koeln, volksbuehne-am-rudolfplatz, cinenova-kinderkino, koelner-dommusik, kunstfreunde-koeln-familie, koelner-zoo-veranstaltungen, schokoladenmuseum, querwaldein, glessener-muehlenhof, bueze-ehrenfeld, buergerzentrum-chorweiler, alte-feuerwache-koeln, lutherkirche-nippes, koeln-deutz-de-events, theater-wolkenstein, museum-ludwig-familienprogramm, barnes-crossing-kunstzentrum-wachsfabrik-rodenkirc, bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder, max-ernst-museum-bruehl-familienworkshops, maerchenwald-altenberg-odenthal-winterzauber, koelner-seilbahn, porzer-rheinkirchen-katholische-gemeinden-porz, bauspielplatz-merheim, buergerzentrum-engelshof-porz-westhoven, katholische-familienbildung-koeln, theater-im-puppenpavillon-bergisch-gladbach-bensbe, kammerpuppenspiele-koeln-klettenberg, haus-der-familie-e-v-rondorf, kammeroper-koeln-spieltermine-huerth, babykonzert-bonn, naturgut-ophoven-leverkusen, domforum-familienzeit, krippenfeiern-kindergottesdienste-heiligabend, rochus-musikschule-bickendorf, freie-waldorfschule-koeln-aktuelles
 
 ## Fehler, Sperren, Hinweise
 - `rausgegangen-koeln`: skip – robots.txt verbietet den Abruf; wird montags erneut geprüft
 - `tus-koeln-nippes-1919-eltern-kind-turnen`: skip – Seite sperrt automatische Abrufe (HTTP 403); wird montags erneut geprüft
+- `weisshaus-kino-kidskino`: fehler (seit 2026-12-13) – https://www.weisshaus-kino.de/: robots.txt nicht erreichbar (Timeout)
 - `odysseum-museum-mit-der-maus`: skip – Seite antwortet nicht auf automatische Abrufe; wird montags erneut geprüft
-- `kaethe-kollwitz-museum-koeln-kalender`: fehler (seit 2026-12-12) – https://www.kollwitz.de/kalender: robots.txt nicht erreichbar (HTTP 503)
+- `finkens-garten`: fehler (seit 2026-12-13) – http://www.finkensgarten.org: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)
 - `freizeitkalender-bezirk-nippes-woechentliches-pdf`: Hinweis – keine aktuelle Ausgabe gefunden (geprüft: Freizeitkalender_07_Dezember_2026.pdf, Freizeitkalender_14_Dezember_2026.pdf)
