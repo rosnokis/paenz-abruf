@@ -4,7 +4,7 @@
 Kursangebote / [Bildungsbereiche](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [BW](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&katid=606&katvaterid=0&katname=BW) / [Familie / Leben mit Kindern](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&katid=464&katvaterid=606&katname=Familie+Leben+mit+Kindern) / Eltern-Kind-Kurse
 ★ Eltern-Kind-Kurse
-1 bis 19 von 19
+1 bis 20 von 20
 Vorherige Seite
 Nächste Seite
 ★ Eltern-Kind-Kurse
@@ -232,6 +232,23 @@ bei Nadine Dirscherl per Telefon
 keine Online-Anmeldung
 ★ Eltern-Kind-Kurse
 13.01.2027
+★ Eltern-Kind-Kurs (Mi. 09:00)
+Mi. 13.01.2027 - Mi. 30.06.2027
+20x | 9.00 - 10.30 Uhr | 40 Unterrichtsstunden
+Referent/in
+Melanie Twele
+Ort
+St.-Tönnis-Haus,
+Sankt-Tönnis-Straße 37,
+50769 Köln
+Gebühr
+gebührenfrei
+Kursnummer
+2711620035
+[zur Detailseite](https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620035)
+keine Online-Anmeldung
+★ Eltern-Kind-Kurse
+13.01.2027
 ★ Eltern-Kind-Kurse in Orientierung an Emmi Pikler
 9-11 Monate
 Mi. 13.01.2027 - Mi. 14.07.2027
@@ -361,7 +378,7 @@ Anmeldung
 ★ Bei Interesse wenden Sie sich bitte an das Pfarrbüro St. Nikolaus und Karl Borromäus.
 [zur Detailseite](https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620018)
 keine Online-Anmeldung
-1 bis 19 von 19
+1 bis 20 von 20
 Vorherige Seite
 Nächste Seite
 [Neue Suche starten](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=6&suchformular=true)
