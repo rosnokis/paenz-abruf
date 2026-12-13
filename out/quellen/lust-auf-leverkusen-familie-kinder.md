@@ -3,25 +3,22 @@
 ## Quelle: https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/
 ★ Veranstaltungskalender Familie & Kinder in Leverkusen.
 ★ Finde die besten Events und Tickets für Familie & Kinder.
-93 kommende Veranstaltungen in dieser Kategorie
+92 kommende Veranstaltungen in dieser Kategorie
 Große Abenteuer für kleine Entdecker in ganz Leverkusen
 ★ Das Beste für die Kleinen! Vom Puppentheater über Kinderfeste bis hin zu Ferienangeboten – wir zeigen dir die familienfreundlichsten Events in Leverkusen.
 Aktuell laufend (0)
 Veranstaltungen
-(93)
-12
+(92)
+13
 Dez
 [Theater & Schauspiel](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/theater-schauspiel/)
 ★ [Familie & Kinder](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/)
 ★ [Tickets](https://vbnlev.de/maerchen)
-Sa
-17:00 Uhr
-[Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-12-17-00/)
-[Erholungshaus](https://lust-auf-leverkusen.de/veranstaltungsort/erholungshaus/)
-13
 So
 14:00 Uhr
 [Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-13-14-00/)
+[Erholungshaus](https://lust-auf-leverkusen.de/veranstaltungsort/erholungshaus/)
+17:00 Uhr
 [Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-13-17-00/)
 15
 [Kostenlos](https://lust-auf-leverkusen.de/veranstaltungen/?kostenlos=1)
@@ -47,6 +44,7 @@ Do
 [Lesungen & Literatur](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/lesungen-literatur/)
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2026-12-17-16-00/)
 19
+Sa
 [Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-19-14-00/)
 [Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-19-17-00/)
 20
@@ -63,3 +61,4 @@ Jan
 [Forum Leverkusen](https://lust-auf-leverkusen.de/veranstaltungsort/forum/)
 11:00 Uhr
 ★ [Von den Socken. Ein Waschmaschinenmärchen.](https://lust-auf-leverkusen.de/veranstaltung/von-den-socken/2027-01-19-11-00/)
+[Programmieren mit dem Elefanten](https://lust-auf-leverkusen.de/veranstaltung/programmieren-mit-dem-elefanten/2027-01-20-15-30/)

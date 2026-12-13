@@ -14,8 +14,7 @@ Mai
 Juni
 Juli
 13.12.2026
-13.12.
-2026
+Heute
 So., 11:00
 Kölner Philharmonie
 ★ Familienkonzert
@@ -27,6 +26,7 @@ So., 14:00
 [Restkarten](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26350&language=de)
 14.12.2026
 14.12.
+2026
 Mo., 09:30
 Schulkonzert
 [Das Geheimnis der Weihnachtswichtel](https://www.guerzenich-orchester.de/de/event-detail/das-geheimnis-der-weihnachtswichtel-schulkonzerte)

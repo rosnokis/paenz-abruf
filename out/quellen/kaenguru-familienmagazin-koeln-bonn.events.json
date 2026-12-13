@@ -1,10 +1,19 @@
 [
  {
+  "name": "Advent im Museum",
+  "location": {
+   "name": "Lindlar"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/advent-im-museum/2026-12-13",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
   "name": "Adventsfahrten mit der Kölner Seilbahn",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/adventsfahrten-mit-der-koelner-seilbahn/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/adventsfahrten-mit-der-koelner-seilbahn/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -13,7 +22,16 @@
   "location": {
    "name": "Dormagen-Zons"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/adventsmarkt-1/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/adventsmarkt-1/2026-12-13",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Armstrong – Die abenteuerliche Reise einer Maus zum Mond",
+  "location": {
+   "name": "Erkrath"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/armstrong-die-abenteuerliche-reise-einer-maus-zum-mond/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -22,7 +40,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/die-grosse-schoko-schule/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/museum/die-grosse-schoko-schule/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -31,17 +49,8 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/die-kleine-schoko-schule-1/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/museum/die-kleine-schoko-schule-1/2026-12-13",
   "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Familienbacktag an der Gymnicher Mühle",
-  "location": {
-   "name": "Erftstadt"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/familienbacktag-an-der-gymnicher-muehle/2026-12-12",
-  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -49,26 +58,17 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/figuren-werkstatt/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/museum/figuren-werkstatt/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Lars – Der kleine Eisbär",
-  "location": {
-   "name": "Erkrath"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/lars-der-kleine-eisbaer-1/2026-12-12",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Mitmach-Rallye für Familien",
+  "name": "Kunstzwerge",
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-12",
-  "kinder": true,
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kunstzwerge/2026-12-13",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -76,7 +76,25 @@
   "location": {
    "name": "Siegburg"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-13",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Modellspielzeug-Markt",
+  "location": {
+   "name": "Troisdorf"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/maerkte/7-modellspielzeug-markt/2026-12-13",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Nordischer Weihnachtsmarkt",
+  "location": {
+   "name": "Leverkusen"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/nordischer-weihnachtsmarkt-1/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -85,34 +103,16 @@
   "location": {
    "name": "Jüchen"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/2-schlossweihnacht/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/2-schlossweihnacht/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Tannenbaumverkauf & Weihnachtsmarkt",
+  "name": "Weihnachtliches Adenauerhaus",
   "location": {
-   "name": "Köln"
+   "name": "Rhöndorf"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/tannenbaumverkauf-weihnachtsmarkt/2026-12-12",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Was duftet denn da?",
-  "location": {
-   "name": "Dortmund"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/museum/was-duftet-denn-da/2026-12-12",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Weihnachtsmarkt",
-  "location": {
-   "name": "Düsseldorf"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-2/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/museum/weihnachtliches-adenauerhaus/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -121,43 +121,43 @@
   "location": {
    "name": "Wuppertal"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-auf-schloss-luentenbeck/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-auf-schloss-luentenbeck/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Weihnachtsmarkt in der Bauernscheune",
-  "location": {
-   "name": "Erftstadt"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-in-der-bauernscheune-1/2026-12-12",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„BlubberBlasen SeifenZauber\"",
+  "name": "Winterfestival 2026",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/musik/winterfestival-2026/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Der frechste Troll der Welt\"",
+  "name": "„Die Froschkönigin\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/der-frechste-troll-der-welt/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/theater/die-froschkoenigin/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Der kleine Drache Kokosnuss feiert Weihnachten\"",
+  "name": "„Die Kuh Swantje\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/der-kleine-drache-kokosnuss-feiert-weihnachten/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-kuh-swantje/2026-12-13",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Pettersson und Findus\"",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/theater/1-pettersson-und-findus/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -166,7 +166,7 @@
   "location": {
    "name": "Brühl"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/shaun-das-schaf-spuk-im-kuerbisfeld-7/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/kino/shaun-das-schaf-spuk-im-kuerbisfeld-7/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -175,7 +175,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/weihnachtsbaumverkauf/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/weihnachtsbaumverkauf/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  }

@@ -3,9 +3,13 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
+[Wo ein Motor die Welt veränderte, entstehen 2500 jetzt Wohnungen](https://verliebtinkoeln.com/deutz-areal-koeln-muelheim/)
+An der Deutz-Mülheimer Straße steht auf einem alten Backsteingiebel noch immer „Gasmotoren-Fabrik Deutz“. Wer dort vorbeikommt, sieht eine Spur jener Fabrik, in der 1876 ein Motor zum Laufen kam, dessen Prinzip bis heute in vielen Autos steckt. 150 Jahre später hat Köln…
+[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 13.12.2026 • 4 Min. Lesedauer
+[Kölsche Sudoku am Sonntag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-sonntag-hier-kostenlos-am-handy-oder-computer-spielen/)
+12.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Köln erhöht die Parkgebühren: 30 statt 5 Euro für ein Tagesticket](https://verliebtinkoeln.com/parkgebuehren-koeln-erhoehung/)
-Der Kölner Stadtrat hat höhere Parkgebühren beschlossen: 5 Euro pro Stunde in der Innenstadt, 30 Euro für 24 Stunden auf Langzeitparkplätzen. Was sich ändert und wann die neuen Preise gelten.
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 12.12.2026 • 5 Min. Lesedauer
+12.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
 [Welcher kölsche Beruf passt wirklich zu dir? Mach den Test!](https://verliebtinkoeln.com/fuer-welchen-koelschen-beruf-wurdest-du-geboren-mach-den-test/)
 11.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Mann (38) soll Anschlag auf Kölner Weihnachtsmarkt geplant haben](https://verliebtinkoeln.com/koeln-weihnachtsmarkt-anschlag-hinweis-polizei-gefahrenlage/)
@@ -13,15 +17,13 @@ Der Kölner Stadtrat hat höhere Parkgebühren beschlossen: 5 Euro pro Stunde in
 [Weihnachtsmarkt Siegburg: Der Mittelalter-Markt im Fackelschein](https://verliebtinkoeln.com/mittelalter-weihnachtsmarkt-siegburg/)
 11.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/)
 [Wie lautet deine wahre kölsche Lieblingsband? Mach den Test!](https://verliebtinkoeln.com/welche-koelsche-band-passt-zu-dir-test/)
-[Veganes Mett aus Reiswaffeln: Rezept und ehrlicher Geschmackstest](https://verliebtinkoeln.com/veganes-mettbroetchen/)
-11.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
-[Kölns Hochwasserschutz könnte künftig nicht mehr ausreichen](https://verliebtinkoeln.com/koeln-rhein-hochwasserschutz-klimawandel/)
-11.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-Du hast immer einen flotten Spruch auf den Lippen? Oder bist du der Mensch, der anpackt, während die anderen noch diskutieren? Vielleicht merkst du auch…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 11.12.2026 • 2 Min. Lesedauer
-Die Polizei Köln hat einen 38 Jahre alten Mann in Gewahrsam genommen, der an der Planung eines Anschlags auf einen Kölner Weihnachtsmarkt beteiligt gewesen sein…
-[Köln](https://verliebtinkoeln.com/category/koeln/) • 11.12.2026 • 2 Min. Lesedauer
+Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder direkt auf…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 12.12.2026 • 3, 3 Min. Lesedauer
+Der Kölner Stadtrat hat höhere Parkgebühren beschlossen: 5 Euro pro Stunde in der Innenstadt, 30 Euro für 24 Stunden auf Langzeitparkplätzen. Was sich ändert und…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 12.12.2026 • 5 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
+An der Deutz-Mülheimer Straße steht auf einem alten Backsteingiebel noch immer „Gasmotoren-Fabrik Deutz“. Wer dort vorbeikommt, sieht eine Spur jener Fabrik, in der…
+[Veganes Mett aus Reiswaffeln: Rezept und ehrlicher Geschmackstest](https://verliebtinkoeln.com/veganes-mettbroetchen/)
 Veganes Mett lässt sich aus Reiswaffeln, Tomatenmark und Zwiebeln selbst machen. Die Zutaten sind einfach – aber schmeckt das Ergebnis auch auf einem…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 11.12.2026 • 2 Min. Lesedauer
 [Kennst du den Unterschied zwischen Köbes und Zappes?](https://verliebtinkoeln.com/koebes-zappes-unterschied/)
@@ -30,9 +32,6 @@ Wer im Kölner Brauhaus ein Kölsch bestellt, hat es meist mit dem Köbes zu tun
 [Das Reissdorf-Männchen am Rudolfplatz: 7 Fakten zur legendären Leuchtreklame](https://verliebtinkoeln.com/7-fakten-zur-legendaeren-reissdorf-reklame-am-rudolfplatz/)
 Seit Generationen schauen die Kölner dabei zu, wie sich zwei Figuren an einer Hauswand am Rudolfplatz immer wieder ein Kölsch genehmigen. Und das,…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 07.12.2026 • 3 Min. Lesedauer
-★ [Warum steht eine Nikolausfigur am Kölner Rheinauhafen?](https://verliebtinkoeln.com/warum-steht-ein-nikolaus-am-eingang-des-rheinauhafens/)
-★ An der nördlichen Spitze des Kölner Rheinauhafens, unmittelbar neben dem Schokoladenmuseum, steht seit 1955 eine Statue des heiligen Nikolaus. Sie erinnert an die…
-[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 06.12.2026 • 3 Min. Lesedauer
 [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/)
 [9 kölsche Sprüche über die Liebe, mit denen man Herzen erobert](https://verliebtinkoeln.com/flirt-sprueche-op-koelsch/)
 Wie sagt man eigentlich einem Menschen op Kölsch, dass man ihn liebt? Und welche kölschen Sprüche eignen sich, wenn man jemandem ein besonders…
@@ -59,14 +58,13 @@ Gemeinsam Weihnachtslieder singen, einem Chor in einer der historischen Kölner 
 Am Sonntag, 13. Dezember 2026, tritt der neue Winterfahrplan der Deutschen Bahn in Kraft. Für Reisende aus Köln bringt der Fahrplanwechsel einige neue…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 09.12.2026 • 3 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
 Du hast immer einen flotten Spruch auf den Lippen? Oder bist du der Mensch, der anpackt, während die anderen noch diskutieren? Vielleicht merkst…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 11.12.2026 • 2 Min. Lesedauer
 Bei welchen kölschen Liedern bekommst du Gänsehaut? Bei welchen Songs kannst du einfach nicht stillstehen? Und was macht für dich das kölsche Lebensgefühl…
 [Kölsche Sudoku am Freitag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/sudoku-koeln/)
 Willkommen beim kölschen Sudoku am Freitag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 11.12.2026 • 3 Min. Lesedauer
-[Erkennst du die Unterschiede zwischen Kölsch, Bönnsch und Öcher Platt? Mach den Test](https://verliebtinkoeln.com/koelsch-boennsch-oecher-platt-quiz/)
-Wer gut Kölsch versteht, dürfte auch in Bonn oder Aachen viele Wörter wiedererkennen. Doch manchmal sind es nur ein oder zwei Buchstaben, die…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 09.12.2026 • 4 Min. Lesedauer
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/)
 [1. FC Köln nach Augsburg: „Wir haben das Folklore-Deppen-Gen“](https://verliebtinkoeln.com/1-fc-koeln-nach-augsburg-wir-haben-das-folklore-deppen-gen/)
 Erst das 2:5 im DFB-Pokal bei Holstein Kiel, dann die 0:2-Niederlage beim FC Augsburg: Hinter dem 1. FC Köln liegt eine Woche zum…

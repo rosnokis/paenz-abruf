@@ -18,6 +18,15 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
+  "name": "BabyBühne",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/babybuehne/2026-12-17",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
   "name": "Elternzeit",
   "location": {
    "name": "Köln"
@@ -32,6 +41,24 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kunstkind-mit-baby-ins-ludwig-2/2026-12-16",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
+  "name": "Kinderwagen-Kino „Sinn und Sinnlichkeit\"",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kinderwagen-kinosinn-und-sinnlichkeit/2026-12-16",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
+  "name": "Kunst und Kinderwagen",
+  "location": {
+   "name": "Wuppertal"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kunst-und-kinderwagen/2026-12-18",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
@@ -54,29 +81,20 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
+  "name": "Ohrenschmausen",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/3-ohrenschmausen/2026-12-16",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
   "name": "Spieletreff",
   "location": {
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/spieletreff-1/2026-12-15",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
-  "name": "„BlubberBlasen SeifenZauber\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-12-12",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
-  "name": "„Das kleine Zottel Mottel feiert Weihnachten\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-12",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
@@ -108,15 +126,6 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "„Der gestiefelte Kater“",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/der-gestiefelte-kater-1/2026-12-12",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
   "name": "„Die Kuh Swantje\"",
   "location": {
    "name": "Köln"
@@ -126,11 +135,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel\"",
+  "name": "„Die Kuh Swantje\"",
   "location": {
-   "name": "Bonn"
+   "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-1/2026-12-12",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-kuh-swantje/2026-12-19",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
@@ -150,15 +159,6 @@
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kasperle-und-der-weihnachtsroboter-1/2026-12-15",
   "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
-  "name": "„Kleiner Drache, wünsch dir was\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-12",
-  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {

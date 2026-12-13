@@ -6,43 +6,43 @@
 Wir gratulieren S. Rudat zum Kölner Darsteller:innenpreis 2026! Zu sehen in [DIE KATZE ELEONORE](https://www.fwt-koeln.de/veranstaltung/die-katze-eleonore-20270219) wieder am 19. und 20. Februar, 20 Uhr
 Weihnachtsgeschenk gesucht? Verschenke einen Theaterabend! [Hier geht's zu den FWT-Gutscheinen.](https://www.qultor.de/gutscheine?haus=freies-werkstatt-theater&typ=default)
 [Vorheriger Monat «](https://www.fwt-koeln.de/spielplan/monat/2026/11) Dezember 2026 [Nächster Monat »](https://www.fwt-koeln.de/spielplan/monat/2027/1)
-Mi 01
-Do [02](https://www.fwt-koeln.de/spielplan/tag/2026/12/2)
-Fr [03](https://www.fwt-koeln.de/spielplan/tag/2026/12/3)
-Sa [04](https://www.fwt-koeln.de/spielplan/tag/2026/12/4)
-So [05](https://www.fwt-koeln.de/spielplan/tag/2026/12/5)
-Mo [06](https://www.fwt-koeln.de/spielplan/tag/2026/12/6)
-Di 07
-Mi 08
-Do [09](https://www.fwt-koeln.de/spielplan/tag/2026/12/9)
-Fr [10](https://www.fwt-koeln.de/spielplan/tag/2026/12/10)
-Sa 11
-So 12
-Mo [13](https://www.fwt-koeln.de/spielplan/tag/2026/12/13)
-Di [14](https://www.fwt-koeln.de/spielplan/tag/2026/12/14)
-Mi 15
-Do [16](https://www.fwt-koeln.de/spielplan/tag/2026/12/16)
-Fr [17](https://www.fwt-koeln.de/spielplan/tag/2026/12/17)
-Sa [18](https://www.fwt-koeln.de/spielplan/tag/2026/12/18)
-So [19](https://www.fwt-koeln.de/spielplan/tag/2026/12/19)
-Mo [20](https://www.fwt-koeln.de/spielplan/tag/2026/12/20)
-Di 21
-Mi 22
-Do 23
-Fr 24
-Sa 25
-So 26
-Mo 27
-Di 28
-Mi 29
-Do 30
-Fr 31
+Di 01
+Mi [02](https://www.fwt-koeln.de/spielplan/tag/2026/12/2)
+Do [03](https://www.fwt-koeln.de/spielplan/tag/2026/12/3)
+Fr [04](https://www.fwt-koeln.de/spielplan/tag/2026/12/4)
+Sa [05](https://www.fwt-koeln.de/spielplan/tag/2026/12/5)
+So [06](https://www.fwt-koeln.de/spielplan/tag/2026/12/6)
+Mo 07
+Di 08
+Mi [09](https://www.fwt-koeln.de/spielplan/tag/2026/12/9)
+Do [10](https://www.fwt-koeln.de/spielplan/tag/2026/12/10)
+Fr 11
+Sa 12
+So [13](https://www.fwt-koeln.de/spielplan/tag/2026/12/13)
+Mo [14](https://www.fwt-koeln.de/spielplan/tag/2026/12/14)
+Di 15
+Mi [16](https://www.fwt-koeln.de/spielplan/tag/2026/12/16)
+Do [17](https://www.fwt-koeln.de/spielplan/tag/2026/12/17)
+Fr [18](https://www.fwt-koeln.de/spielplan/tag/2026/12/18)
+Sa [19](https://www.fwt-koeln.de/spielplan/tag/2026/12/19)
+So [20](https://www.fwt-koeln.de/spielplan/tag/2026/12/20)
+Mo 21
+Di 22
+Mi 23
+Do 24
+Fr 25
+Sa 26
+So 27
+Mo 28
+Di 29
+Mi 30
+Do 31
 13.12.2026
 So, 18:00 Uhr
 Schauspiel | Sivan Ben Yishais Stück ist ein radikaler, krasser und zugleich komischer Selbstversuch über die Liebe. Darüber, wie sich Jedefrau (und Jedermann) darin verändert. Heute zum letzten Mal!
 NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2022
 AUTORIN SIVAN BEN YISHAI AUSGEZEICHNET MIT DEM MÜLHEIMER DRAMATIKPREIS 2024
-[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-10&tx_calendarize_calendar%5BstartDate%5D=2026-12-11&cHash=b8dfd17c422848b6c40dc589676e0855)
+[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-11&tx_calendarize_calendar%5BstartDate%5D=2026-12-12&cHash=f7c3f8ed61ec76a1d8a1577e608eba2e)
 [Tickets](https://tickets.qultor.de/event/liebe-eine-argumentative-uebung/liebe-eine-argumentative-uebung-2026-12-13-1800)
 14.12.2026
 Mo, 16:00 Uhr
@@ -51,12 +51,12 @@ Kostüme, Kleidung, Stehrümmchen und sonstige Requisiten. Am Montag, 14. Dezemb
 Mi, 11:00 Uhr
 ★ Theater für die Allerkleinsten | Babys erforschen ihre Umwelt mit allen Sinnen. Kunst spielend erfahren: Für Babys im Alter von 0-14 Monaten und ihre Eltern. Koproduktion wehrli-theater/andrea bleikamp & FWT
 Seit 13 Jahren auf der FWT-Bühne!
-[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2027-01-10&tx_calendarize_calendar%5BstartDate%5D=2026-12-11&cHash=b8dfd17c422848b6c40dc589676e0855)
+[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2027-01-11&tx_calendarize_calendar%5BstartDate%5D=2026-12-12&cHash=f7c3f8ed61ec76a1d8a1577e608eba2e)
 ★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-16-1100)
 Mi, 20:00 Uhr
 Von Leo Meier. Inszenierung: Produktionsbüro Petra P. | Komödie über eine Gesellschaft, die nichts mehr zu sagen hat, aber einfach nicht die Klappe halten kann. Drei Personen möchten der Stille lauschen und zu sich selbst finden – könnten sie doch nur für fünf Minuten schweigen.
 NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2025
-[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-10&tx_calendarize_calendar%5BstartDate%5D=2026-12-11&cHash=b8dfd17c422848b6c40dc589676e0855)
+[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-11&tx_calendarize_calendar%5BstartDate%5D=2026-12-12&cHash=f7c3f8ed61ec76a1d8a1577e608eba2e)
 [Tickets](https://tickets.qultor.de/event/fuenf-minuten-stille/fuenf-minuten-stille-2026-12-16-2000)
 17.12.2026
 Do, 11:00 Uhr

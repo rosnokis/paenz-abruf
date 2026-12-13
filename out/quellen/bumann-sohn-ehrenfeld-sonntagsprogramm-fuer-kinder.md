@@ -1,64 +1,6 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-★ [Dec 12 12:00 PM 12:00](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
-[Event](https://www.bumannundsohn.de/programm?category=Event)
-★ [Charity-Winterflohmarkt](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
-Saturday, December 12, 2026
-12:00 PM
-6:00 PM
-12:00
-18:00
-★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Charity-Winterflohmarkt&dates=20261212T110000Z/20261212T170000Z)
-★ [ICS](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur?format=ical)
-pres. by Kramkultur
-[STANDANMELDUNG](https://kramkultur.de/stand-anmelden.php)
-★ [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
-[Dec 12 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
-[Sport](https://www.bumannundsohn.de/programm?category=Sport)
-[1. FC Köln - Leipzig](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
-2:00 PM
-5:30 PM
-14:00
-17:30
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=1.%20FC%20K%C3%B6ln%20-%20Leipzig&dates=20261212T130000Z/20261212T163000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig?format=ical)
-SAMSTAG / 12.12.26 / 14:00 - 17:30
-1. Bundesliga
-1. FC Köln - Leipzig (Anstoß: 15:30 Uhr)
-LIVE im Backyard
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/1-bundesliga-1-fc-koln-leipzig-2)
-Auch ohne Reservierung dürft ihr das Spiel bei uns gucken.
-Eintritt ist frei
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
-[Dec 12 6:00 PM 18:00](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
-[Party](https://www.bumannundsohn.de/programm?category=Party)
-[PARTY // FELIZ BUMIDAD (indoor)](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
-10:00 PM
-22:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD%20%28indoor%29&dates=20261212T170000Z/20261212T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad?format=ical)
-SAMSTAG / 12.12.26 / 18:00 - 22:00
-FELIZ BUMIDAD
-BUMITANGO CHRISTMAS SPECIAL
-PERREO x CUMBIA x REGGAETON x BAILE
-FREE ENTRY - INDOOR
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
-[Dec 12 to Dec 13](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
-Sat, Dec 12, 2026
-Sun, Dec 13, 2026
-5:00 AM
-05:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HOUSEGEMACHT&dates=20261212T210000Z/20261213T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht?format=ical)
-SAMSTAG / 12.12.26 / 22:00 - 05:00
-HOUSEGEMACHT
-DJ: LEON HAGEN
-MUSIC: HOUSE
-FREE ENTRY
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
 [Dec 13 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
 ★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
 ★ [ZAUBEREI & CLOWNERIE FÜR KINDER](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
@@ -88,11 +30,14 @@ Tue, Dec 15, 2026
 MONTAG / 14.12.26 / 19:00
 KARAOKE
 BRING YOUR FAVOURITE SONGS & FRIENDS!
+FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
 [Dec 16 to Dec 17](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
 [Konzert](https://www.bumannundsohn.de/programm?category=Konzert), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [TIEL & FRIENDS](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
 Wed, Dec 16, 2026
+6:00 PM
+18:00
 Thu, Dec 17, 2026
 3:00 AM
 03:00
@@ -107,7 +52,9 @@ MITTWOCH / 16.12.26 / 18:00
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
 Thursday, December 17, 2026
 6:30 PM
+10:00 PM
 18:30
+22:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261217T173000Z/20261217T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo?format=ical)
 DONNERSTAG / 17.12.26 / 18:30 - 22:00
@@ -117,9 +64,12 @@ Auch ohne Reservierung dürft ihr mitspielen.
 Eintritt ist frei.
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
 [Dec 18 to Dec 19](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // SAY LESS](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
 Fri, Dec 18, 2026
 Sat, Dec 19, 2026
+5:00 AM
+05:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20SAY%20LESS&dates=20261218T210000Z/20261219T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/18/sayless?format=ical)
 FREITAG / 18.12.26 / 22:00 - 05:00
@@ -130,20 +80,27 @@ MUSIC: HIPHOP x AFROBEATS x DANCEHALL
 [Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [Retro Ragazzi - Christmas Special](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
 Saturday, December 19, 2026
+2:00 PM
+14:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Retro%20Ragazzi%20-%20Christmas%20Special&dates=20261219T130000Z/20261219T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial?format=ical)
 SAMSTAG / 19.12.26 / 14:00 - 22:00
 [TICKETS](https://t.rausgegangen.de/tickets/retro-ragazzi-christmas-special)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
 [Dec 19 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
+[Sport](https://www.bumannundsohn.de/programm?category=Sport)
 [Mainz - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
 3:30 PM
+5:30 PM
 15:30
+17:30
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Mainz%20-%201.%20FC%20K%C3%B6ln&dates=20261219T143000Z/20261219T163000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln?format=ical)
 SAMSTAG / 19.12.26 / 15:30 - 17:30
+1. Bundesliga
 Mainz - 1. FC Köln
 LIVE auf dem Ehrenfelder Weihnachtsmarkt
+Eintritt ist frei
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
 [Dec 19 to Dec 20](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
 [PARTY // BEST FOOT FORWARD](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
@@ -152,6 +109,7 @@ Sun, Dec 20, 2026
 [ICS](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward?format=ical)
 SAMSTAG / 19.12.26 / 22:00 - 05:00
 BEST FOOT FORWARD
+MUSIC: HOUSE
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
 [Dec 20 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
 ★ [FIGURENTHEATER FÜR KINDER](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
@@ -164,6 +122,7 @@ Ich mach dich gesund, sagte der Bär - THEATER ROSENFISCH
 ★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/ich-mach-dich-gesund-sagte-der-bar-figurentheater-fur-kinder)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
 [Dec 21 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
+[Event](https://www.bumannundsohn.de/programm?category=Event)
 [Kölschmas Club - Mitsingkonzert](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
 Monday, December 21, 2026
 11:00 PM
@@ -201,12 +160,16 @@ DJ: JULES MILANO
 MUSIC: HIPHOP x R&B x HOUSE x LATE 90s x EARLY 00s
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
 [Dec 26 6:00 PM 18:00](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
+[Party](https://www.bumannundsohn.de/programm?category=Party)
 [PARTY // FELIZ BUMIDAD (indoor)](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
 Saturday, December 26, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD%20%28indoor%29&dates=20261226T170000Z/20261226T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2?format=ical)
 SAMSTAG / 26.12.26 / 18:00 - 05:00
 FELIZ BUMIDAD VOL. 2
+BUMITANGO CHRISTMAS SPECIAL
+PERREO x CUMBIA x REGGAETON x BAILE
+FREE ENTRY - INDOOR
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
 [Dec 27 to Dec 28](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
@@ -258,6 +221,43 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 12 to Dec 13](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
+[PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
+Sat, Dec 12, 2026
+Sun, Dec 13, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HOUSEGEMACHT&dates=20261212T210000Z/20261213T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht?format=ical)
+SAMSTAG / 12.12.26 / 22:00 - 05:00
+HOUSEGEMACHT
+DJ: LEON HAGEN
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
+[Dec 12 6:00 PM 18:00](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
+[PARTY // FELIZ BUMIDAD (indoor)](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
+Saturday, December 12, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD%20%28indoor%29&dates=20261212T170000Z/20261212T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad?format=ical)
+SAMSTAG / 12.12.26 / 18:00 - 22:00
+FELIZ BUMIDAD
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
+[Dec 12 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
+[1. FC Köln - Leipzig](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=1.%20FC%20K%C3%B6ln%20-%20Leipzig&dates=20261212T130000Z/20261212T163000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig?format=ical)
+SAMSTAG / 12.12.26 / 14:00 - 17:30
+1. FC Köln - Leipzig (Anstoß: 15:30 Uhr)
+LIVE im Backyard
+[RESERVIERUNG](https://t.rausgegangen.de/tickets/1-bundesliga-1-fc-koln-leipzig-2)
+Auch ohne Reservierung dürft ihr das Spiel bei uns gucken.
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
+★ [Dec 12 12:00 PM 12:00](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
+★ [Charity-Winterflohmarkt](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
+12:00 PM
+12:00
+★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Charity-Winterflohmarkt&dates=20261212T110000Z/20261212T170000Z)
+★ [ICS](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur?format=ical)
+pres. by Kramkultur
+[STANDANMELDUNG](https://kramkultur.de/stand-anmelden.php)
+★ [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/charity-winterflohmarkt-kramkultur)
 [Dec 11 to Dec 12](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
 [PARTY // HITS DON'T LIE](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
 Fri, Dec 11, 2026
@@ -505,42 +505,3 @@ SAMSTAG / 21.11.26 / 22:00 - 05:00
 LEKKER NIGHT
 pres. by Lekker Records
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/21/lekkernight)
-[Nov 21 4:00 PM 16:00](https://www.bumannundsohn.de/programm/2026/11/21/bumitangoeneltropisohn)
-[BUMI&TANGO en el TROPI&SOHN](https://www.bumannundsohn.de/programm/2026/11/21/bumitangoeneltropisohn)
-Saturday, November 21, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=BUMI%26amp%3BTANGO%20en%20el%20TROPI%26amp%3BSOHN&dates=20261121T150000Z/20261121T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/21/bumitangoeneltropisohn?format=ical)
-SAMSTAG / 21.11.26 / 16:00 - 22:00
-ASADO - BAILE - PERREO
-¡El verano se va, viva el verano! ☀️
-Este sábado a las 16:00: asado argentino y baile latino.
-¡La entrada es gratuita!
-[PROMO](https://t.rausgegangen.de/tickets/bumitango-en-el-tropisohn-1)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/21/bumitangoeneltropisohn)
-[Nov 20 to Nov 21](https://www.bumannundsohn.de/programm/2026/11/20/hitsdontlie)
-[PARTY // HITS DON'T LIE](https://www.bumannundsohn.de/programm/2026/11/20/hitsdontlie)
-Fri, Nov 20, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HITS%20DON%27T%20LIE&dates=20261120T210000Z/20261121T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/20/hitsdontlie?format=ical)
-FREITAG / 20.11.26 / 22:00 - 05:00
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/20/hitsdontlie)
-[Nov 20 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/11/20/bayern-koeln)
-[1. FC Köln - Bayern](https://www.bumannundsohn.de/programm/2026/11/20/bayern-koeln)
-Friday, November 20, 2026
-10:30 PM
-22:30
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=1.%20FC%20K%C3%B6ln%20-%20Bayern&dates=20261120T180000Z/20261120T213000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/20/bayern-koeln?format=ical)
-FREITAG / 20.11.26 / 19:00 - 20:30
-Bayern - 1. FC Köln (Anstoß: 20:30 Uhr)
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/1-bundesliga-bayern-1-fc-koln)
-Backyard öffnet um 19 Uhr
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/20/bayern-koeln)
-[Nov 19 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/11/19/bingo)
-[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/11/19/bingo)
-Thursday, November 19, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261119T173000Z/20261119T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/19/bingo?format=ical)
-DONNERSTAG / 19.11.26 / 18:30 - 22:00
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/bingo-176)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/19/bingo)

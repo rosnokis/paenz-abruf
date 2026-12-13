@@ -130,15 +130,6 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-12",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Der Nussknacker\"",
-  "location": {
-   "name": "Köln"
-  },
   "url": "https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-13",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
@@ -167,6 +158,15 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/der-nussknacker-1/2026-12-18",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "„Kling, Glöckchen, kling\"",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/kling-gloeckchen-kling/2026-12-20",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },

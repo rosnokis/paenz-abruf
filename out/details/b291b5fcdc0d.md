@@ -1,6 +1,6 @@
 URL: https://www.kaenguru-online.de/kalender/maerkte/7-modellspielzeug-markt/2026-12-13
-ABGERUFEN: 2026-12-01T04:39
-VON: kaenguru-maerkte-kalender-kinderflohmaerkte-basare
+ABGERUFEN: 2026-12-13T06:55
+VON: kaenguru-familienmagazin-koeln-bonn
 
 Flohmärkte
 Modellspielzeug-Markt
@@ -34,5 +34,4 @@ Telleringstr. 14
 [Auf Google Maps anzeigen](https://www.google.de/maps?q=Telleringstr. 14+40721+Hilden)
 [www.adler-maerkte.de](http://www.adler-maerkte.de)
 [Auf Google Maps anzeigen](https://www.google.de/maps?q=Kölnerstr. 167+53840+Troisdorf)
-[vorherige Veranstaltung Nordischer Weihnachtsmarkt](https://www.kaenguru-online.de/kalender/feste-und-maerkte/nordischer-weihnachtsmarkt-1/2026-12-12)
 ★ [nächste Veranstaltung Elternzeit](https://www.kaenguru-online.de/kalender/fuer-minis/elternzeit/2026-12-14)

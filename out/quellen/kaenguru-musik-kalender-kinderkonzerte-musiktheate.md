@@ -6,19 +6,16 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-12)
-★ Kinderkonzert mit Musik aus Tschaikowskis Ballett „Der Nussknacker“ für Grundschulkinder
-12.12.2026
-16:00 Uhr
-Bürgerzentrum Nippes/Altenberger Hof
-Köln
 [Winterfestival 2026](https://www.kaenguru-online.de/kalender/musik/winterfestival-2026/2026-12-13)
 ★ Konzerte junger Kinder- und Jugendbands zum Jahresabschluss
 13.12.2026
 Uhr
 Offene Jazz Haus Schule e.V.
+Köln
 [„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker/2026-12-13)
+★ Kinderkonzert mit Musik aus Tschaikowskis Ballett „Der Nussknacker“ für Grundschulkinder
 11:00 Uhr
+Bürgerzentrum Nippes/Altenberger Hof
 [„Das Geheimnis der Weihnachtswichtel"](https://www.kaenguru-online.de/kalender/musik/das-geheimnis-der-weihnachtswichtel/2026-12-13)
 ★ Weihnachtskonzert nach einer Geschichte von Sven Nordqvist für Kinder ab 5 Jahren
 14:00 Uhr
@@ -45,6 +42,7 @@ Maritim Hotel Köln
 [„Das Schäfchen und der Stern"](https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern/2026-12-16)
 ★ Musikalische Weihnachtsgeschichte für Kinder mit klassischer Musik und gemeinsamem Singen
 16.12.2026
+16:00 Uhr
 MEDIO.RHEIN.ERFT
 Bergheim
 [„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker-1/2026-12-16)
@@ -68,3 +66,7 @@ St. Karl Borromäus Sülz
 Weihnachtliches Mitsingkonzert mit Band und Projektchor
 19:30 Uhr
 Ev. Philippus-Gemeinde Raderthal
+[„Kling, Glöckchen, kling"](https://www.kaenguru-online.de/kalender/musik/kling-gloeckchen-kling/2026-12-20)
+★ Kinderkonzert mit Werken von Leopold Mozart, Arvo Pärt, Gustav Holst u. a. für Kinder von 5 bis 7 Jahren
+20.12.2026
+Beethovenhalle Bonn

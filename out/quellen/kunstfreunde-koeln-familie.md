@@ -85,7 +85,7 @@ Installationsansicht Along the Color Line – Spuren einer transatlantischen Mod
 Lasst uns gemeinsam utopische neue Welten erkunden.
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/moeglichkeitsraeume-andere-welten-denken/)
 17.03.27
-Museum für Angewandte Kunst, Unterwegs
+Unterwegs, Museum für Angewandte Kunst
 [Pop Art und Postmoderne – Wege durchs Design](https://kunstfreunde.koeln/events/pop-art-und-postmoderne-wege-durchs-design/)
 ★ [Kunst+Kind. Mit Baby ins Museum für Angewandte Kunst Köln](https://kunstfreunde.koeln/events/pop-art-und-postmoderne-wege-durchs-design/)
 Dauerausstellung Kunst + Design im Dialog c DetlefSchumacher.com lr
@@ -107,7 +107,7 @@ Unterwegs
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/nice-nippes-veedel-vibes/)
 25.04.27
 So 10:30
-Museum Schnütgen, Unterwegs
+Unterwegs, Museum Schnütgen
 ★ [Familientag. Drachenstark!](https://kunstfreunde.koeln/events/familientag-drachenstark/)
 ★ [Monster, Mythen und magische Wesen](https://kunstfreunde.koeln/events/familientag-drachenstark/)
 Crossover, Führung, Workshop

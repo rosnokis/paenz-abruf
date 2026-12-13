@@ -54,40 +54,13 @@ Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Kartenausschnitt geändert.
-★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
-★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
-★ Puppenspiele der Stadt Köln, KÖLN
-★ bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech zom Chressfess | Puppenspiele...
-12.12. bis 20.12.26
-(heute)
-ab
-17,50 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
-[Drache Kokosnuss feiert Weihnachten - KÖLN-KLETTENBERG](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
-★ Kinderfreundliches Event
-Brunosaal, KÖLN-KLETTENBERG
-★ bis Sonntag, 13. Dezember 2026 - Brunosaal - KÖLN-KLETTENBERG - Drache Kokosnuss feiert Weihnachten - Drache Kokosnuss feiert Weihnachten - Kammerpuppenspiele Bielefeld
-12.12. bis 13.12.26
-22,56 €
-[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
-Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-13&checkout=2026-12-17&q=koeln&label=ms4)
-freie Objekte in Köln bei casamundo.de
-Reisedaten:
-13.12. bis 17.12.26
-ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-13&checkout=2026-12-17&q=koeln&label=ms4)
-Hier ist noch ein Plätzchen frei
-So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
-aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
-Anzeigen zu einer Pause.
-[Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
-Anzeigen finanzieren dieses Portal.
 [Der kleine Drache Kokosnuss - reist um die Welt - Ingo Siegner - BERGISCH GLADBACH](https://www.mvp.de/bergisch-gladbach/veranstaltungen/ingo-siegner-der-kleine-drache-kokosnuss-bergisch-gladbach/)
+★ Kinderfreundliches Event
 Bürgerhaus Bergischer Löwe, BERGISCH GLADBACH
 Sonntag, 13. Dezember 2026 - Bürgerhaus Bergischer Löwe - BERGISCH GLADBACH - Der kleine Drache Kokosnuss - reist um die Welt - Ingo Siegner
 13.12.2026
-(morgen)
+(heute)
+ab
 36,55 €
 [zur Veranstaltung](https://www.mvp.de/bergisch-gladbach/veranstaltungen/ingo-siegner-der-kleine-drache-kokosnuss-bergisch-gladbach/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21377458/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
@@ -96,17 +69,27 @@ Kölner Philharmonie, KÖLN
 ★ Sonntag, 13. Dezember 2026 und Sonntag, 13. Dezember 2026 - Kölner Philharmonie - Das Geheimnis der Weihnachtswichtel - Für alle - Familienkonzerte | Gürzenich Orchester
 25 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/das-geheimnis-der-weihnachtswichtel-koelner-philharmonie/)
+Anzeige
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-14&checkout=2026-12-18&q=koeln&label=ms4)
+freie Objekte in Köln bei casamundo.de
+Reisedaten:
+14.12. bis 18.12.26
+ändern
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-14&checkout=2026-12-18&q=koeln&label=ms4)
+Hier ist noch ein Plätzchen frei
+So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
+aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
+Anzeigen zu einer Pause.
+[Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
+Anzeigen finanzieren dieses Portal.
 [Die Weihnachtsgeschichte erzählt vom Engel und vom Esel](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
 Volksbühne am Rudolfplatz, KÖLN
 Sonntag, 13. Dezember 2026 bis Donnerstag, 24. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
 13.12. bis 24.12.26
 12 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 [Aladin - das Musical - KÖLN (DEUTZ)](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-theater-am-tanzbrunnen-koeln-deutz/)
+★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
 Theater am Tanzbrunnen, KÖLN (DEUTZ)
 Sonntag, 13. Dezember 2026 und Sonntag, 13. Dezember 2026 - Theater am Tanzbrunnen - KÖLN (DEUTZ) - Aladin - das Musical - Aladin - das Musical | Theater Liberi
 30 €
@@ -118,10 +101,26 @@ Sonntag, 13. Dezember 2026 - Bürgerhaus Hürth - Pippi Langstrumpf - Pippi Lang
 23,50 €
 [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/pippi-langstrumpf-buergerhaus-huerth-huerth/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/20914613/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
+★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
+★ Puppenspiele der Stadt Köln, KÖLN
+★ bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech zom Chressfess | Puppenspiele...
+13.12. bis 20.12.26
+17,50 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
+[Drache Kokosnuss feiert Weihnachten - KÖLN-KLETTENBERG](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
+Brunosaal, KÖLN-KLETTENBERG
+★ bis Sonntag, 13. Dezember 2026 - Brunosaal - KÖLN-KLETTENBERG - Drache Kokosnuss feiert Weihnachten - Drache Kokosnuss feiert Weihnachten - Kammerpuppenspiele Bielefeld
+22,56 €
+[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/)
 ★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 ★ Kinderoper, KÖLN
-★ bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
+★ Montag, 14. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
 14.12.26 - 02.01.27
+(morgen)
 26,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 ★ [Kokosnuss feiert Weihnachten - Familientag](https://www.mvp.de/koeln/veranstaltungen/kokosnuss-feiert-weihnachten-familientag-brunosaal-koeln-klettenberg/)

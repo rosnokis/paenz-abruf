@@ -2,49 +2,31 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Cello Matinée](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-cello-matinee/)
-12.12.2026
-11:00
-Uhr
-Kammermusiksaal
-Köln
-Cello Matinée
-[Kontrabasskonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-kontrabassabend-der-klasse-robert-grondzel/)
-15:00
-Kontrabasskonzert
-[Bodies / Between / Beyond](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-bodies-/-between-/-beyond/)
-18:00
-Studiotheater ZZT
-Bodies / Between / Beyond
-[Violinabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-violinabend/)
-19:00
-Konzertsaal
-Aachen
-Violinabend
-[Die Zauberflöte - W. A. Mozart](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-12-2026-die-zauberfloete-w-a-mozart/)
-Die Zauberflöte - W. A. Mozart
-[Klangwelten](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-05-2026-carte-de-tendre-1/)
-19:30
-Konzertsaal Wuppertal
-Wuppertal
-Klangwelten
-[Violinenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-12-2026-violinenabend/)
-Violinenabend
 [Vorweihnachtliche Lesung mit Esther Schweins](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-vorweihnachtliche-lesung-mit-esther-schweins/)
 13.12.2026
+11:00
+Uhr
+Konzertsaal
+Aachen
 Vorweihnachtliche Lesung mit Esther Schweins
 [Tubakonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-klassenabend-der-tubaklasse-von-prof-frederik-bauersfeld/)
+15:00
+Kammermusiksaal
+Köln
 Tubakonzert
 [Musikalische Kaffeetafel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-01-2024-musikalische-kaffeetafel-1-1-1-2-2-1/)
 15:30
 Mendelssohn-Saal, Historische Stadthalle
+Wuppertal
 Musikalische Kaffeetafel
 [Konzert der Rheinischen Musikschule Köln](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-konzert-des-jugendsinfonieorchesters-der-rheinischen-musikschule-koeln/)
+18:00
 Konzert der Rheinischen Musikschule Köln
 [Gesangsabend zum 3. Advent](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-gesangsabend-zum-3-advent-der-klasse-von-prof-viktor-rud/)
 18:30
 Gesangsabend zum 3. Advent
 [Violaabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-12-2026-bratschenabend/)
+19:00
 Violaabend
 [Abschlusskonzert Master Lied­gestaltung Klavier und Master Gesang Lied/Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-abschlusskonzert-master-liedgestaltung-klavier-und-master-gesang-lied/konzert/)
 14.12.2026
@@ -53,6 +35,7 @@ Abschlusskonzert Master Lied­gestaltung Klavier und Master Gesang Lied/Konzert
 [FAGOTTISSIMO](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-fagottissimo/)
 FAGOTTISSIMO
 [WDR3 CAMPUS KONZERT](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-wdr3-campus-konzert/)
+19:30
 Konzertsaal Neubau
 WDR3 CAMPUS KONZERT
 [Vortragsabend der Trompetenklasse](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-vortragsabend-der-trompetenklasse/)
@@ -67,6 +50,7 @@ Jazzlines – Songlines
 St. Kunibert
 Lunchtime-Konzerte in St. Kunibert
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/27-06-2025-klavierabend-1-2-3/)
+Konzertsaal Wuppertal
 Klavierabend
 [Fagottissimo – Musik aus 4 Jahrhunderten für 2-20 Fagotte](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-ensembleabend-fagott/)
 Fagottissimo – Musik aus 4 Jahrhunderten für 2-20 Fagotte
@@ -146,6 +130,7 @@ Klassenabend Master Neue Musik
 [JOIN US](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-join-us/)
 09.01.2027
 08:45
+Studiotheater ZZT
 JOIN US
 [Harfenmatinee](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-harfenmatinee/)
 Harfenmatinee
@@ -185,6 +170,7 @@ Quintessenz
 [Fagottabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-01-2027-fagottabend/)
 Fagottabend
 [Violinabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/24-11-2023-violinabend-1-3-2-1-1-1-1/)
+Violinabend
 [Ensemble Arabesques](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-01-2027-ensemble-arabesque/)
 14.01.2027
 Ensemble Arabesques

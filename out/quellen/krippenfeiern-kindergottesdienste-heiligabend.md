@@ -110,9 +110,13 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Wohin mit der Trauer an Weihnachten?](https://www.kirche-koeln.de/wohin-mit-der-trauer-an-weihnachten/)
+13. Dezember 2026
+Glitzernde Dekoration, Lichterketten und Weihnachtsmusik, festlich geschmückte Weihnachtsbäume: In den Schaufenstern reiht sich eine perfekte Weihnachtswelt an die nächste. Überall wird vermittelt, wie schön und glücklich diese Zeit sein soll. …
+[weiterlesen](https://www.kirche-koeln.de/wohin-mit-der-trauer-an-weihnachten/)
 [Kirche in Bewegung: Rückblick auf ein vielfältiges Jahr 2026 in Köln und der Region](https://www.kirche-koeln.de/kirche-in-bewegung-rueckblick-auf-ein-vielfaeltiges-jahr-2026-in-koeln-und-der-region/)
 12. Dezember 2026
-Ein Jahr voller Begegnungen, bewegender Momente und neuer Wege liegt hinter uns. Wir haben gemeinsam gefeiert, gebetet und gelacht, einander Mut gemacht und Zeichen für Frieden, Vielfalt und Zusammenhalt gesetzt. …
+Ein Jahr voller Begegnungen, bewegender Momente und neuer Wege liegt hinter uns. Wir haben gemeinsam gefeiert, gebetet und gelacht, einander …
 [weiterlesen](https://www.kirche-koeln.de/kirche-in-bewegung-rueckblick-auf-ein-vielfaeltiges-jahr-2026-in-koeln-und-der-region/)
 ★ [Zollstock feiert Karneval: Kölsche Party in der Melanchthonarena mit Kinderdreigestirn](https://www.kirche-koeln.de/zollstock-feiert-karneval-koelsche-party-in-der-melanchthonarena-mit-kinderdreigestirn/)
 11. Dezember 2026
@@ -132,9 +136,6 @@ Ein dörfliches Miteinander kann Menschen Sicherheit bieten und Grenzen überwin
 9. Dezember 2026
 Unsere Wochentipps bieten wieder ein vielfältiges Veranstaltungsprogramm in Köln und der Region. Dazu gehören der nachhaltige Weihnachtsmarkt in Nippes, „Kölsche …
 [weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-koelsche-weihnacht-weihnachtskonzert-und-vegetarischer-weihnachtsmarkt/)
-[Kölner Krippenweg 2026 „Folget dem Stern“ ist eröffnet. Die Weihnachtsbotschaft mitten im Alltag entdecken](https://www.kirche-koeln.de/koelner-krippenweg-2026-folget-dem-stern-ist-eroeffnet-die-weihnachtsbotschaft-mitten-im-alltag-entdecken/)
-Wer in diesen Wochen durch Köln geht, entdeckt sie fast überall: Krippen im Kirchenschiff, im Schaufenster, zwischen Weihnachtsmarktbuden. Der 31. …
-[weiterlesen](https://www.kirche-koeln.de/koelner-krippenweg-2026-folget-dem-stern-ist-eroeffnet-die-weihnachtsbotschaft-mitten-im-alltag-entdecken/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

@@ -11,14 +11,10 @@ SO
 MO
 10
 11
+12
 25
 26
 28
-SA 12.12.
-[Bildung Gewaltfreie Kommunikation: Grundlagenseminar 10:00 · Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/gewaltfreie-kommunikation-grundlagenseminar/)
-[Kultur Amusing Ourselves to Death 20:00 · Halle](https://altefeuerwachekoeln.de/programm/amusing-ourselves-to-death-2/)
-[SA 12.12. Griechische Folklore Tanzgruppe | Tanz und Kultur 15:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/griechische-folklore-tanzgruppe-tanz-und-kultur-3/)
-[SA 12.12. Eritreischer Sozial und -Kulturverein | Frauengruppe 16:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/frauengruppe-des-eritreischen-sozial-und-kulturvereins-18/)
 SO 13.12.
 ★ [Kinder & Familie Spiele-Café 14:00 · Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/spiele-cafe-2/)
 [Kultur Amusing Ourselves to Death 18:00 · Halle](https://altefeuerwachekoeln.de/programm/amusing-ourselves-to-death-3/)

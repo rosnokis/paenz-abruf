@@ -45,11 +45,6 @@ Die nächsten Termine
 Sa 17:00 Uhr
 [LAB FREItag Extended mit Catu Diosis und Julie über Upcycling/Recyceln von Musik und Mode/Kleidung »](https://comedia-koeln.de/ueber-uns/510-comedia-in-koeln-muelheim/lab-freitag-in-der-510-comedia/)
 In der 510 Comedia in Köln- Mühlheim
-Sa 20:00 Uhr
-[Köfte & Karaoke »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/koefte-karaoke/)
-Late Night Koch- und Unterhaltugsshow mit Kübra Sekin und Gäst*innen
-Halle
-[Hinweis](https://qultor.de/veranstaltungshinweis)
 13.12.
 So 14:00 Uhr
 [Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
@@ -102,5 +97,11 @@ Sa 14:15 Uhr
 blindengerechte Einführung in das Stück "Träum weiter!"
 Sa 15:00 Uhr
 [Tickets](https://api.qultor.de/traeum-weiter-ua/traeum-weiter-ua-2026-12-19-1500/tickets)
+Sa 19:00 Uhr
+[Erinnerung eines Mädchens »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/erinnerung-eines-maedchens/)
+in einer Bearbeitung von Riccarda Russo und Ben Denke nach Annie Ernaux
+Comedia Theater (Studio)
+13+
+[Tickets](https://api.qultor.de/erinnerung-eines-maedchens/erinnerung-eines-maedchens-2026-12-19-1900/tickets)
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)
