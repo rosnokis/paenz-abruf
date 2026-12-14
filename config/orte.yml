@@ -6,6 +6,9 @@ orte:
   veedel: Altstadt
   versuche: 1
   grund: kein passender Treffer nahe Altstadt
+- place: YUCA im Club Bahnhof Ehrenfeld, Bartholomäus-Schink-Str. 65, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
