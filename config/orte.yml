@@ -4,11 +4,8 @@
 orte:
 - place: MAKK – Museum für Angewandte Kunst, An der Rechtschule, Altstadt
   veedel: Altstadt
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Altstadt
-- place: YUCA im Club Bahnhof Ehrenfeld, Bartholomäus-Schink-Str. 65, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -915,6 +912,12 @@ orte:
   lon: 6.953
   quelle: hand
   stand: '2026-12-07'
+- place: YUCA im Club Bahnhof Ehrenfeld, Bartholomäus-Schink-Str. 65, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.95184
+  lon: 6.91706
+  quelle: osm
+  stand: '2026-12-14'
 - place: Zirkusfabrik, Bergisch Gladbacher Str. 1007a, Dellbrück
   veedel: Dellbrück
   lat: 50.98114
