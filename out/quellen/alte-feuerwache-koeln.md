@@ -12,17 +12,10 @@ MO
 10
 11
 12
+13
 25
 26
 28
-SO 13.12.
-★ [Kinder & Familie Spiele-Café 14:00 · Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/spiele-cafe-2/)
-[Kultur Amusing Ourselves to Death 18:00 · Halle](https://altefeuerwachekoeln.de/programm/amusing-ourselves-to-death-3/)
-[Kultur Ensemble Garage: AUTOPLAY 19:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/ensemble-garage-autoplay/)
-[SO 13.12. Gewaltfreie Kommunikation: Grundlagenseminar 10:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/gewaltfreie-kommunikation-grundlagenseminar-2/)
-[SO 13.12. Verein für deutsch-kurdische Freundschaft 14:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/verein-fuer-deutsch-kurdische-freundschaft-10/)
-[SO 13.12. Narcotics Anonymous | persisch 14:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-persisch-11/)
-[SO 13.12. Narcotics Anonymous 18:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-4/)
 MO 14.12.
 ★ [Kinder & Familie, Kreatives Gemeinsames Kochen und Backen 16:00 · Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/gemeinsames-kochen-und-backen-4/)
 [MO 14.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-387/)

@@ -9,15 +9,6 @@
   "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
  },
  {
-  "name": "Familienflohmarkt",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/maerkte/familienflohmarkt-4/2026-12-13",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
- },
- {
   "name": "Kinderflohmarkt",
   "location": {
    "name": "Bonn"
@@ -27,12 +18,12 @@
   "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
  },
  {
-  "name": "Modellspielzeug-Markt",
+  "name": "Kinderflohmarkt",
   "location": {
-   "name": "Troisdorf"
+   "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/maerkte/7-modellspielzeug-markt/2026-12-13",
-  "kinder": false,
+  "url": "https://www.kaenguru-online.de/kalender/maerkte/kinderflohmarkt-256/2027-02-20",
+  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
  },
  {

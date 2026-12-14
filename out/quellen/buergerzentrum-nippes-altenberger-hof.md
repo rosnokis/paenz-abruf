@@ -25,19 +25,8 @@ Veranstaltungen
 ★ So bunt & divers das Veedel, so unterschiedlich sind auch unsere Veranstaltungen. Einiges organisiert das Team des Bürgerzentrums, anderes wird von externen Veranstaltern angeboten… Von Kabarett, Lesungen, Podiumsdiskussionen, Kindertheater, (Open-Air-) Konzerten über Tischtennis-Rundlauf-Turnieren bis hin zu den mitreißenden Sinfonie-Konzerten des Flora Sinfonie Orchesters…
 Alle zwei Monate erscheint hier auch der Veranstaltungskalender als PDF zum Download.
 [Mehr erfahren](https://buergerzentrum-nippes.de/veranstaltungen/)
-Sa. 12
-Dezember
-20:00 - 22:00
-Scheune
-[Flora Sinfonie Orchester -Sinfoniekonzert](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-sinfoniekonzert-3/?occurrence=2026-12-12)
-Das Flora Sinfonie Orchester gibt unter der Leitung seines Dirigenten Sejoon Park ein Sinfoniekonzert. RICHARD WAGNER „Die Walküre“, 1.Akt Sänger: Siegmund: Tobias Haaks, Sieglinde: Monica Mascus, Hunding: Ulrich SchneiderEinlass ab 19:00 Uhr EIN WORT ZU RICHARD WAGNER:Richard Wagner war nicht nur ein bedeutender Komponist, sondern auch ein überzeugter Antisemit. Seine judenfeindlichen Schriften und Äußerungen waren […]...
-[Details anzeigen](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-sinfoniekonzert-3/?occurrence=2026-12-12)
-So. 13
-11:00 - 12:00
-★ [Flora Sinfonie Orchester – Kinderkonzert: Der Nussknacker](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker-277/?occurrence=2026-12-13)
-★ Dirigent: Sejoon Park Erzähler: Lukas Winterberger Geeignet für Kinder im Grundschulalter Einlass ab 10:30 Uhr...
-★ [Details anzeigen](https://buergerzentrum-nippes.de/events/flora-sinfonie-orchester-kinderkonzert-der-nussknacker-277/?occurrence=2026-12-13)
 Di. 15
+Dezember
 19:00 - 21:00
 Feierraum
 [Forumtheater „Gemeinsam Haltung zeigen“](https://buergerzentrum-nippes.de/events/forumtheater-gemeinsam-haltung-zeigen/?occurrence=2026-12-15&time=1797361200)
@@ -45,6 +34,7 @@ Jeder Mensch ist einzigartig und hat seinen Platz in der Welt.Solidarität, Gere
 [Details anzeigen](https://buergerzentrum-nippes.de/events/forumtheater-gemeinsam-haltung-zeigen/?occurrence=2026-12-15&time=1797361200)
 Mi. 16
 16:00 - 17:00
+Scheune
 [OHRENschmausen](https://buergerzentrum-nippes.de/events/ohrenschmausen-4-704-807-484-185-180-647-148-557-779-580-109-959-616-884-103-226-975/?occurrence=2026-12-16&time=1797436800)
 Michael Hübner singt mit Zwergen und Riesen.Wer nicht bis vier zählen kann, klopft intuitive Beats mit dem Keks, schüttelt triolisch die Rassel bis zur Ekstase oder Hirsebrei auf den Boden. Erwachsene Chorsänger brillieren mit Variationen von „Nananünü“ bis „Lüllüleilu“ und fühlen sich hörbar wohl. Spenden erwünscht! Einlass ab 15:30 Uhr....
 [Details anzeigen](https://buergerzentrum-nippes.de/events/ohrenschmausen-4-704-807-484-185-180-647-148-557-779-580-109-959-616-884-103-226-975/?occurrence=2026-12-16&time=1797436800)
@@ -53,6 +43,18 @@ Do. 24
 [Weihnachten für ALLE](https://buergerzentrum-nippes.de/events/weihnachten-fuer-alle-2/?occurrence=2026-12-24)
 An Heiligabend möchten wir gemeinsam brunchen also – zusammensitzen, essen und begegnen. Eingeladen sind dazu alle, die Lust und Zeit haben! Die Veranstaltung wird im Bürgerzentrum Nippes Altenberger Hof, in der Mauenheimer Straße 92, stattfinden. Damit wir die Räumlichkeiten, das Essen, die Getränke und alles andere etwas besser planen können, bitten wir euch/Sie um eine […]...
 [Details anzeigen](https://buergerzentrum-nippes.de/events/weihnachten-fuer-alle-2/?occurrence=2026-12-24)
+Di. 05
+Januar
+20:00 - 22:00
+Clubraum
+[Offene Worte- Die offene Bühne für Texte, Töne und Zwischentöne](https://buergerzentrum-nippes.de/events/offene-worte-die-offene-buehne-fuer-texte-toene-und-zwischentoene/?occurrence=2027-01-05&time=1799179200)
+Das Leben und die Welt sind bunt. Es gibt so viel darüber zu erzählen. Offene Worte ist die neue Veranstaltungsreihe im Altenberger Hof, die Raum für eigene Lieder und Texte geben möchte. Bei “Offene Worte” bekommen Worte und Kreativität eine Bühne. Ob gesungen oder gesprochen, vorgelesen oder frei erzählt. Ein eigenes Lied, ein eigener Text, […]...
+[Details anzeigen](https://buergerzentrum-nippes.de/events/offene-worte-die-offene-buehne-fuer-texte-toene-und-zwischentoene/?occurrence=2027-01-05&time=1799179200)
+Sa. 09
+18:00 - 0:00
+[47. Jahre Neppeser Schlümpfe von 1980](https://buergerzentrum-nippes.de/events/47-jahre-neppeser-schluempfe-von-1980/?occurrence=2027-01-09)
+★ Kostümfest zugunsten der Allgemeinpädiatrie, der Onkologie, sowie der Spielewelt des Kinderkrankenhauses Amsterdamer Straße.Tickets 20 € bei Mario Kurth unter 0162 1923022....
+[Details anzeigen](https://buergerzentrum-nippes.de/events/47-jahre-neppeser-schluempfe-von-1980/?occurrence=2027-01-09)
 [Aktuelles – der Bürgerzentrum Blog](https://buergerzentrum-nippes.de/aktuelles/)
 [30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/) 14. August 2026
 Unglaublich aber war – das Bürgerzentrum Nippes gibt es schon seit 30 Jahren im Altenberger Hof – Zeit sich einmal… [Weiterlesen: 30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/)

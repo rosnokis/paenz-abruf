@@ -1,21 +1,6 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 13 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
-★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
-★ [ZAUBEREI & CLOWNERIE FÜR KINDER](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
-Sunday, December 13, 2026
-2:45 PM
-4:00 PM
-14:45
-16:00
-★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=ZAUBEREI%20%26amp%3B%20CLOWNERIE%20F%C3%9CR%20KINDER&dates=20261213T134500Z/20261213T150000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco?format=ical)
-SONNTAG / 13.12.26 / 14:45 - 16:00
-Clown Marco - Zauberei & Clownerie 🎄☃️
-Eine Show der Freudentränen & Wunder✨
-★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/clown-marco-zauberei-und-clownerie-fuer-kinder-und-familien-1)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
 [Dec 14 to Dec 15](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
 [Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
@@ -112,8 +97,13 @@ BEST FOOT FORWARD
 MUSIC: HOUSE
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
 [Dec 20 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
+★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
 ★ [FIGURENTHEATER FÜR KINDER](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
 Sunday, December 20, 2026
+2:45 PM
+4:00 PM
+14:45
+16:00
 ★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=FIGURENTHEATER%20F%C3%9CR%20KINDER&dates=20261220T134500Z/20261220T150000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer?format=ical)
 SONNTAG / 20.12.26 / 14:45 - 16:00
@@ -221,6 +211,16 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 13 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
+★ [ZAUBEREI & CLOWNERIE FÜR KINDER](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
+Sunday, December 13, 2026
+★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=ZAUBEREI%20%26amp%3B%20CLOWNERIE%20F%C3%9CR%20KINDER&dates=20261213T134500Z/20261213T150000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco?format=ical)
+SONNTAG / 13.12.26 / 14:45 - 16:00
+Clown Marco - Zauberei & Clownerie 🎄☃️
+Eine Show der Freudentränen & Wunder✨
+★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/clown-marco-zauberei-und-clownerie-fuer-kinder-und-familien-1)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
 [Dec 12 to Dec 13](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
 [PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
 Sat, Dec 12, 2026
@@ -495,13 +495,3 @@ KUCKUCK UND ESEL - THEATER ROSENFISCH
 ★ Für Kinder ab 3 Jahren und Familienpublikum
 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/kuckuck-und-esel-figurentheater-theater-rosenfisch)
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/22/theaterrosenfisch-kuckuckundesel)
-[Nov 21 to Nov 22](https://www.bumannundsohn.de/programm/2026/11/21/lekkernight)
-[PARTY // LEKKER NIGHT](https://www.bumannundsohn.de/programm/2026/11/21/lekkernight)
-Sat, Nov 21, 2026
-Sun, Nov 22, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20LEKKER%20NIGHT&dates=20261121T210000Z/20261122T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/21/lekkernight?format=ical)
-SAMSTAG / 21.11.26 / 22:00 - 05:00
-LEKKER NIGHT
-pres. by Lekker Records
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/21/lekkernight)

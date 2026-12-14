@@ -73,7 +73,7 @@ Mai 2027
 [So. 03.01.2027, 11:00 Uhr Museumssonntag Freier Eintritt](https://www.kunstmuseum-bonn.de/de/besuch/kalender/museumssonntag-33/)
 [So. 03.01.2027, 11:15 Uhr Atelier am Sonntag Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/atelier-am-sonntag-161/)
 [Mi. 06.01.2027, 17:30 Uhr GEM·EINSAM Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/gem%c2%b7einsam-18/)
-[Sa. 09.01.2027, 14:30 Uhr CAFÉ FARBE Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/cafe-farbe-47/)
+[Sa. 09.01.2027, 14:30 Uhr *** AUSGEBUCHT *** CAFÉ FARBE Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/cafe-farbe-47/)
 [Sa. 09.01.2027, 15:00 Uhr MAL-ATELIER Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/mal-atelier-47/)
 [So. 10.01.2027, 11:15 Uhr Atelier am Sonntag Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/atelier-am-sonntag-162/)
 [Di. 12.01.2027, 15:30 Uhr KUNST SPUREN SUCHE Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kunst-spuren-suche-38/)

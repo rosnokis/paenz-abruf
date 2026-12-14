@@ -14,17 +14,9 @@ Barrierefreiheit: Bitte beachten Sie dazu unbedingt unsere entsprechenden Hinwei
 Bitte beachten Sie auch unsere Hinweise unter dem Menuepunkt "Spielregeln & AGBs".
 ★ Zusatzvorstellungen für Kindergartengruppen und Schulklassen sind nach Absprache jederzeit möglich: [E-Mail]
 ★ Soweit nicht anders angegeben finden die Vorstellungen im Puppenpavillon statt. Abweichende Veranstaltungsorte, Eintrittspreise und VVK-Stellen sind in den jeweiligen Programmbeschreibungen genannt.
-FREDERICK
-★ (für Kinder ab 3 Jahre)
-Sa., 28.11., um 15 Uhr
-Sa., 05.12., um 16:30 Uhr
-(Vorstellung am 05.12. um 15 Uhr ausverkauft)
-FREDERICK nach der beliebten Mäusegeschichte von Leo Lionni
-Was braucht maus, um gut über den Winter zu kommen? Nüsse, Kastanien, ein warmes Versteck! All das tragen die fleißigen Mäuse zusammen - nur der kleine Frederick schaut in den Himmel und tut scheinbar gar nichts. Klar, dass sich die anderen Mäuse darüber ärgern - bis sie im dunklen und kalten Winter merken, dass man noch mehr zum Leben braucht als nur eine volle Vorratskammer...
-★ Der amerikanische Kinderbuchautor und Illustrator Leo Lionni (1910-1999) schuf mit "Frederick" eines seiner schönsten Bücher. Wir bringen die Geschichte nun als stimmungsvolles Puppenspiel auf die Bühne.
-Aufführungsrechte: Ann Lionni & NORAELEO, LLC. (USA)
 ★ JONAS UND DIE WEIHNACHTSUHR (für Kinder ab 3 Jahre)
 Sa., 12.12., um 15 Uhr
+(ACHTUNG: Die Vorstellung am 12.12. entfällt!)
 Sa., 19.12., um 15 Uhr
 Heiligabend,
 24.12., um 11 Uhr
@@ -45,6 +37,7 @@ DIE PRINZESSIN IST FUTSCH!
 ★ Ein Klassiker des Kasperspiels: " Die Prinzessin ist futsch!" aus der Feder des bekannten Puppenspielers Otto Schulz-Heising, das auch fast 100 Jahre nach seiner Entstehung nichts von seiner Pfiffigkeit verloren hat. In dem Stück geht es um den verzweifelten König des Märchenlandes - verzweifelt deshalb, weil seine Tochter, die herzallerliebste Prinzessin, spurlos verschwunden ist. Plötzlich war sie weg - einfach futsch! Klar, dass sich Kasper sofort auf den Weg macht, das gar liebliche Königskind zu finden. Allerdings führt ihn die Spur direkt in einen geheimnisvollen Wald, wo sich ein wirkli …
 Aufführungsrechte: Jan F. Schulz-Heising, Zürich
 DAS TRAUMFRESSERCHEN
+★ (für Kinder ab 3 Jahre)
 Sa., 13.02., um 15 Uhr
 Sa, 20.02., um 15 Uhr
 von Michael Ende

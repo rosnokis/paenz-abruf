@@ -11,23 +11,13 @@ Februar
 März
 April
 Mai
+August
 Juni
 Juli
-13.12.2026
-Heute
-So., 11:00
-Kölner Philharmonie
-★ Familienkonzert
-[Das Geheimnis der Weihnachtswichtel](https://www.guerzenich-orchester.de/de/event-detail/das-geheimnis-der-weihnachtswichtel)
-★ Für Familien mit Kindern ab 5 Jahren
-ab 12,50 €
-[Restkarten](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26343&language=de)
-So., 14:00
-[Restkarten](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26350&language=de)
 14.12.2026
-14.12.
-2026
+Heute
 Mo., 09:30
+Kölner Philharmonie
 Schulkonzert
 [Das Geheimnis der Weihnachtswichtel](https://www.guerzenich-orchester.de/de/event-detail/das-geheimnis-der-weihnachtswichtel-schulkonzerte)
 Für Klassen 1–3
@@ -37,10 +27,12 @@ ab 5,00 €
 ★ [Bestellformular](https://www.guerzenich-orchester.de/de/fuer-alle/saison-2026/27/kitas-schulen/formular-schuko-das-geheimnis-der-weihnachtswichtel)
 15.12.2026
 15.12.
+2026
 Di., 09:30
 Di., 11:30
 20.12.2026
 20.12.
+So., 11:00
 Sinfoniekonzert
 [Lichterglanz](https://www.guerzenich-orchester.de/de/event-detail/lichterglanz)
 Werke von Bach, Mozart, Schubert und Berlioz
@@ -89,6 +81,24 @@ Kammerkonzert
 Werke von Ralph Vaughan Williams, Thomas Dunhill und Roger Quilter
 ab 18,00 €
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=370&language=de)
+28.01.2027
+28.01.
+Do., 19:00
+Teatro Metropolitano de Medellín, Medellín, Kolumbien
+[Gastspiel Medellín](https://www.guerzenich-orchester.de/de/event-detail/gastspiel-medellin)
+Werke von Beethoven und Copland
+ab 24,00 €
+[Tickets](https://www.tuboleta.com/es/eventos/concierto-40-anos-teatro-metropolitano-gurzenich-orchester)
+05.02.2027
+05.02.
+Fr., 20:00
+Teatro Mayor Julio Mario Santo Domingo, Bogotá, Kolumbien
+[Gastspiel Bogotá](https://www.guerzenich-orchester.de/de/event-detail/gastspiel-bogota-1)
+Oper von Beethoven
+ab 10,00 €
+[Tickets](https://www.tuboleta.com/es/eventos/fidelio-opera-de-ludwig-van-beethoven)
+07.02.2027
+07.02.
 14.02.2027
 14.02.
 Belgisches Haus, Cäcilienstraße 46, 50667 Köln
@@ -119,8 +129,10 @@ Di., 20:00
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26324&language=de)
 28.02.2027
 28.02.
+★ Familienkonzert
 [Heldinnen!](https://www.guerzenich-orchester.de/de/event-detail/heldinnen)
 ★ Für Familien mit Kindern ab 8 Jahren
+ab 12,50 €
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26355&language=de)
 02.03.2027
 02.03.
@@ -132,6 +144,7 @@ Für Klasse 5–8
 [Verführerisch](https://www.guerzenich-orchester.de/de/event-detail/verfuehrerisch)
 Werke von Hector Berlioz, Jacques Ibert, Camille Saint-Säens, Ian Clarke und Claude Debussy
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=371&language=de)
+So., 14:00
 Rheinische Musikschule Probenaula
 [Schwippschwapp – Wasser marsch!](https://www.guerzenich-orchester.de/de/event-detail/schwippschwapp-wasser-marsch)
 ★ Für Familien mit Kindern von 3 bis 6 Jahren
@@ -173,6 +186,18 @@ Werke von Richard Wagner
 13.04.2027
 13.04.
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26326&language=de)
+29.05.2027
+02.06.
+Do., 110:0
+[Gastspiel Medellín](https://www.guerzenich-orchester.de/de/event-detail/gastspiel-medellin-1)
+ab 0,00 €
+Tickets
+05.09.2027
+12.09.
+So., 170:0
+[Gastspiel Bogotá](https://www.guerzenich-orchester.de/de/event-detail/gastspiel-bogota)
+Werke von Beethoven, Copland und Brahms
+[Tickets](https://www.tuboleta.com/es/eventos/gurzenich-orchester-colonia)
 18.04.2027
 18.04.
 [Pocket Symphonies](https://www.guerzenich-orchester.de/de/event-detail/pocket-symphonies)

@@ -1,57 +1,62 @@
 # Babykonzert (Bonn) (babykonzert-bonn)
 
 ## Quelle: https://babykonzert.de/
-★ WARUM BABYKONZERT?
-★ Unsere Konzertreihe bietet Babys und ihren Eltern einen Event, bei dem sie Kultur gemeinsam und ganz entspannt genießen können.
-EINTRITTSKARTEN
-★ [München](https://babykonzert.de/muenchen/)
-★ [Nürnberg](https://babykonzert.de/nuernberg/)
-★ [Berlin](https://babykonzert.de/berlin/)
-★ [Hannover](https://babykonzert.de/hannover/)
-★ [Stuttgart](https://babykonzert.de/stuttgart/)
-★ [Hamburg](https://babykonzert.de/hamburg/)
-★ [Köln](https://babykonzert.de/home/bonn/)
-★ [Leipzig](https://babykonzert.de/home/leipzig/)
-ANFAHRT
-Eintrittskarten
-1 ERWACHSENER
+Ticketverkauf läuft
+Das erste Konzert
+★ eures Babys.
+★ Echte Musiker, babygetestetes Programm, eigene Krabbeldecke. Weinen, stillen und krabbeln ist hier ausdrücklich erwünscht.
+🎟 Jetzt Tickets sichern
+★ Babys gratis ca. 45 Minuten freie Platzwahl
+Termine & Tickets
+Jeder Termin, ein Klick zum Ticket.
+Stadt wählen, Termin wählen, Karten buchen. Die Konzerte sind oft schnell ausverkauft, deshalb zeigen wir die Verfügbarkeit direkt an.
+Kein passender Termin?
+Neue Termine stehen hier zuerst. Für deine Stadt fragst du am besten kurz per Mail.
+Per Mail nachfragen
+Impressionen
+Große Musik, ganz kleine Zuhörer.
+★ Decken auf dem Boden, Musiker zum Anfassen nah und ein Saal voller staunender Gesichter. So fühlt sich ein Babykonzert an.
+★ Gutschein Babykonzert für 1 oder 2 Erwachsene
+Geschenkidee
+Ein Konzert zur Geburt verschenken.
+🎁 Gutschein bestellen · ab €
+So läuft's ab
+★ Ganz entspannt, vom Kinderwagen bis zum Schlussapplaus.
+Ankommen
+★ Einlass ca. 30 Minuten vorher. Kinderwagen-Parkplatz und Wickeltisch sind vor Ort.
+Decke ausbreiten
+★ Freie Platzwahl auf der mitgebrachten Krabbeldecke, nah an den Musikern.
+Zuhören
+★ Rund 45 Minuten babygetestetes Programm, live gespielt von Profimusikern.
+Bleiben
+Danach Zeit zum Austauschen, für Partnerstände und Goodie Bags.
+Preise & Gutscheine
+★ Babys und Kinder immer gratis.
+Ihr zahlt nur für Erwachsene. Gutscheine gelten ohne Terminbindung in allen Städten.
+1 Erwachsener
 21 €
-★ Babys und Kinder zahlen keinen Eintritt
-★ Freie Platzwahl mit eigener Krabbeldecke
-2 ERWACHSENE
+★ Babys & Kinder frei
+★ Freie Platzwahl mit Krabbeldecke
+Termin wählen
+2 Erwachsene · beliebt
 39 €
-GUTSCHEINE
+3 € gespart
+Gutschein
 ab 21 €
-Sie können Gutscheine ohne Terminbindung in individueller Erwachsenenzahl bestellen.
-Gutscheine bestellen bei [E-Mail]
-Die neuesten Blog-Beiträge
-★ [5. Adventskalender-Türchen](https://babykonzert.de/1tuerchen/)
-Ich bin ein Textblock. Klicken Sie auf den Bearbeiten Button um diesen Text zu ändern. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
-★ [Weiterlesen](https://babykonzert.de/1tuerchen/)
-★ [Nikolaus-Aktion](https://babykonzert.de/nikolaus-aktion/)
-★ Zum Nikolaus verlose ich 3 Doppelkarten-Gutscheine für ein Babykonzert Deiner Wahl in Deiner Stadt. So gehts: * Meinen YouTube-Kanal kostenlos abonnieren: www.youtube.com/saskiaduerr * Screenshot vom Abo * Mail damit an: [E-Mail] * Gutschein im Wert von 33 € gewinnen! Die Gewinner bekommen von mir eine persönliche Mail.
-★ [Weiterlesen](https://babykonzert.de/nikolaus-aktion/)
-★ [2. Adventskerze](https://babykonzert.de/2-adventskerze-5/)
-★ Was hat mir aus der Angst in diesen Zeiten geholfen? Wie kannst auch Du gerade gelassen durch die aktuelle Zeit gehen mit klarem Kopf und in Dir ruhen? Zum 2. Advent schenke ich allen Babykonzert-Freunden ein PDF mit meinen persönlichen 7 ganzheitlichen Helferlein, die mir aus der Panik und der Angst geholfen haben und auch
-★ [Weiterlesen](https://babykonzert.de/2-adventskerze-5/)
-★ [1. Adventskerze](https://babykonzert.de/1-adventskerze-5/)
-★ Mal raus aus dem Babyalltag und mit mehr Energie erfrischt weitermachen: für die Stuttgarter Babyeltern sind unsere Babykonzerte mit babygetesteter Live-Musik eine wundervolle Abwechslung.
-★ [Weiterlesen](https://babykonzert.de/1-adventskerze-5/)
-★ [Wie schön! Die Babykonzerte rollen wieder an!](https://babykonzert.de/wie-schoen-die-babykonzerte-rollen-wieder-an/)
-★ Wie wunderschön! Wir haben wieder Babykonzerte mit freien Karten im normalen Verkauf! Wir freuen uns so sehr!
-★ [Weiterlesen](https://babykonzert.de/wie-schoen-die-babykonzerte-rollen-wieder-an/)
-★ Das nächste Babykonzert
-13. Dezember 2026
-Hamburg, Hannover, Bonn, Stuttgart, Nürnberg, Frankfurt/Main, Leipzig
-★ [Infos und Eintrittskarten](https://babykonzert.de/muenchen/)
-Unsere Partner
-★ Unsere Partner sind wichtiger Bestandteil unserer Babykonzerte. Sie unterstützen unsere kleinen und großen Gäste zum Beispiel am Wickeltisch vor Ort, erfreuen sie mit sinnvollen Goodie Bags und bieten ihre Produkte und Dienstleistungen an Ständen bei unseren Konzerten an. Wir freuen uns über unsere stets sinnvollen und charmanten Kooperationen.
-★ [Familie München](http://www.familie-muenchen.de/) – Das Familienportal in München
-Wir danken für die großzügige Unterstützung der Ingeborg-Fahrenkamp-Schäffler-Stiftung!
-[millemarille](http://www.millemarille.com/) – farbenfrohe, giftstofffreie und praktische Produkte für die Allerkleinsten
-★ [Kindaling](http://www.kindaling.de) – Das Familienportal in Berlin für Events und Tipps mit Kindern
-Kontakt
-★ Die Babykonzert Organisation freut sich über Ihre Fragen und Anregungen:
-Telefon
-+49 8092 862 55 77
-[E-Mail]
+Ohne Terminbindung
+Beliebige Anzahl Erwachsene
+Das Geschenk zur Geburt
+🎁 Gutschein bestellen
+Häufige Fragen
+Gut zu wissen.
+Noch etwas offen? Schreib uns an [E-Mail] oder ruf an: +49 8092 862 55 77
+★ Für welches Alter ist das Babykonzert?
+★ Für Babys von 0 bis ca. 18 Monaten und ihre Eltern. Ältere Geschwister sind willkommen. Für Kleinkinder gibt es zusätzlich das Minikonzert.
+Ist die Musik nicht zu laut?
+★ Nein. Programm und Lautstärke sind babygetestet und auf kleine Ohren abgestimmt.
+Was muss ich mitbringen?
+★ Eine Krabbeldecke, gern ein Kissen für euch, und was euer Baby sonst so braucht.
+Ich habe einen Gutschein. Wie löse ich ihn ein?
+Bitte meldet euch vor eurem Wunschtermin per Mail an [E-Mail], damit wir eure Plätze reservieren.
+Mit freundlicher Unterstützung von
+Tickets

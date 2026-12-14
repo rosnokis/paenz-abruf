@@ -110,9 +110,16 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Liebe als Wagnis: Stadtsuperintendent Bernhard Seiger in Köln-Bayenthal entpflichtet](https://www.kirche-koeln.de/liebe-als-wagnis-stadtsuperintendent-bernhard-seiger-in-koeln-bayenthal-entpflichtet/)
+14. Dezember 2026
+„Liebe und Kontrolle sind Widersprüche. Ja, wer liebt, gibt Kontrolle und Macht ab.“ Es war einer der zentralen Gedanken in der Predigt von Dr. Bernhard Seiger am dritten Advent. Mehrere …
+[weiterlesen](https://www.kirche-koeln.de/liebe-als-wagnis-stadtsuperintendent-bernhard-seiger-in-koeln-bayenthal-entpflichtet/)
+[Diakoniespende 2026/2027 stärkt Beratung: So läuft Hilfe in Krisenzeiten ab](https://www.kirche-koeln.de/diakoniespende-2026-2027-staerkt-beratung-so-laeuft-hilfe-in-krisenzeiten-ab/)
+Die Evangelische Beratungsstelle des Evangelischen Kirchenverbandes Köln und Region ist mit Standorten in Köln, Bensberg und Frechen an der Seite …
+[weiterlesen](https://www.kirche-koeln.de/diakoniespende-2026-2027-staerkt-beratung-so-laeuft-hilfe-in-krisenzeiten-ab/)
 [Wohin mit der Trauer an Weihnachten?](https://www.kirche-koeln.de/wohin-mit-der-trauer-an-weihnachten/)
 13. Dezember 2026
-Glitzernde Dekoration, Lichterketten und Weihnachtsmusik, festlich geschmückte Weihnachtsbäume: In den Schaufenstern reiht sich eine perfekte Weihnachtswelt an die nächste. Überall wird vermittelt, wie schön und glücklich diese Zeit sein soll. …
+Glitzernde Dekoration, Lichterketten und Weihnachtsmusik, festlich geschmückte Weihnachtsbäume: In den Schaufenstern reiht sich eine perfekte Weihnachtswelt an die nächste. Überall …
 [weiterlesen](https://www.kirche-koeln.de/wohin-mit-der-trauer-an-weihnachten/)
 [Kirche in Bewegung: Rückblick auf ein vielfältiges Jahr 2026 in Köln und der Region](https://www.kirche-koeln.de/kirche-in-bewegung-rueckblick-auf-ein-vielfaeltiges-jahr-2026-in-koeln-und-der-region/)
 12. Dezember 2026
@@ -129,13 +136,6 @@ Auf dem Adventskranz in der Gnadenkirche brannte die erste Kerze. Große und kle
 10. Dezember 2026
 ★ Wenn sich Eltern trennen, verändert sich die Familie. Für die Kinder ist das oft besonders belastend. Die Evangelische Beratungsstelle des …
 ★ [weiterlesen](https://www.kirche-koeln.de/kinder-in-trennungsprozessen-staerken-diakoniespende-2026-2027-baut-kindergruppe-kit-aus/)
-[Wiedereröffnung in Porz: Die Lukaskirche öffnet als „Dorf in der Stadt“](https://www.kirche-koeln.de/wiedereroeffnung-in-porz-die-lukaskirche-oeffnet-als-dorf-in-der-stadt/)
-Ein dörfliches Miteinander kann Menschen Sicherheit bieten und Grenzen überwinden. Das soll das „Dorf in der Stadt“ in der Porzer …
-[weiterlesen](https://www.kirche-koeln.de/wiedereroeffnung-in-porz-die-lukaskirche-oeffnet-als-dorf-in-der-stadt/)
-[Unsere Wochentipps: Kölsche Weihnacht, Weihnachtskonzert und vegetarischer Weihnachtsmarkt](https://www.kirche-koeln.de/unsere-wochentipps-koelsche-weihnacht-weihnachtskonzert-und-vegetarischer-weihnachtsmarkt/)
-9. Dezember 2026
-Unsere Wochentipps bieten wieder ein vielfältiges Veranstaltungsprogramm in Köln und der Region. Dazu gehören der nachhaltige Weihnachtsmarkt in Nippes, „Kölsche …
-[weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-koelsche-weihnacht-weihnachtskonzert-und-vegetarischer-weihnachtsmarkt/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

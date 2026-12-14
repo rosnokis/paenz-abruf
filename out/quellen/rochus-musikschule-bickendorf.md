@@ -4,18 +4,12 @@
 Termine [joedoll](https://www.rochusmusikschule.de/author/joedoll/) 2026-09-24T20:43:00+02:00
 [Termine](https://www.rochusmusikschule.de/ueber-uns/termine-und-veranstaltungen/termine/)
 [Archiv](https://www.rochusmusikschule.de/ueber-uns/termine-und-veranstaltungen/archiv/)
-13 Dezember 2026 - Stimmungsvolles Adventskonzert in der Rochuskirche
-Sonntag 13. Dezember 2026 um 15 Uhr
-Stimmungsvolles Adventskonzert
-In der weihnachtlich geschmückten Kirche spielen unsere SchülerInnen die schönsten Advents- und Weihnachtslieder. Im Anschluss singen wir gemeinsam die Smash-Hits der weihnachtlichen Vorsaison bei Plätzchen und Punsch.
-Ort: Rochuskirche
-Eintritt frei
-In der Kirche ist es nur teilbeheizt. Bitte an entsprechende Kleidung denken.
 27 Januar 2027 - Öffentliches Schülervorspiel
 Mittwoch, 27. Januar 2027 18:00 Uhr
 Öffentliches Schülervorspiel
 Schülervorspiele sind viel mehr als kleine Konzerte: Sie sind Momente, in denen aus Üben Aufregung und aus einzelnen Tönen Musik wird. Hier darf man zeigen, was man gelernt hat, über sich hinauswachsen und erleben, wie schön es ist, gemeinsam Musik zu machen. Es wird vielleicht gezittert, manchmal ein Ton verfehlt – aber vor allem wird gestaunt, applaudiert und gemeinsam gefeiert. Denn jeder Auftritt ist ein kleiner großer Erfolg!
 Ort: BiOs Inn Saal
+Eintritt frei
 28 Januar 2027 - Spiel mit!-Konzert und STROM-Vorspiel
 18.00 Uhr | Spiel mit! – Konzert
 ★ Bühne frei für jede Menge Musik und junge Talente! Über 100 Kinder aus den [Spiel mit!](https://www.rochusmusikschule.de/angebote-kurse/musik-fuer-kinder/spielmit/) -Kursen und anderen Ensembles zeigen im BiOs Inn Saal, was in ihnen steckt. Freut Euch auf einen bunten Abend voller Rhythmus, Klang und Spielfreude! Für Eltern, Großeltern, FreundInnen und alle Musikbegeisterten.

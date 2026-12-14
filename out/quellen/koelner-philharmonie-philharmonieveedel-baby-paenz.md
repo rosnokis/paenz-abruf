@@ -67,27 +67,16 @@ Bürgerzentrum Engelshof e. V.
 
 ## Quelle: https://www.koelner-philharmonie.de/en/events?tags=26
 Concerts
-Sun
-13.12.2026
-3. Advent
-11:00
-[6-10 years](https://www.koelner-philharmonie.de/en/events?tags=58)
-[Christmas](https://www.koelner-philharmonie.de/en/events?tags=52)
-[Family](https://www.koelner-philharmonie.de/en/events?tags=26)
-[The Secret of the Christmas Elves – Family concert](https://www.koelner-philharmonie.de/en/events/the-secret-of-the-christmas-elves-family-concert/9372)
-Gürzenich-Orchester Köln
-[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=260&event=26343&language=en)
-14:00
-[#comecloser](https://www.koelner-philharmonie.de/en/events?tags=38)
-[The Secret of the Christmas Elves – Family concert](https://www.koelner-philharmonie.de/en/events/the-secret-of-the-christmas-elves-family-concert/9432)
-[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=260&event=26350&language=en)
 Thu
 24.12.2026
 Heiligabend
 15:00
+[Christmas](https://www.koelner-philharmonie.de/en/events?tags=52)
+[Family](https://www.koelner-philharmonie.de/en/events?tags=26)
 [#festive](https://www.koelner-philharmonie.de/en/events?tags=55)
 [Wir warten aufs Christkind](https://www.koelner-philharmonie.de/en/events/wir-warten-aufs-christkind/9402)
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8055&language=en)
+Sun
 27.12.2026
 [Three Wishes for Cinderella](https://www.koelner-philharmonie.de/en/events/three-wishes-for-cinderella/9190)
 The original film with live orchestra
@@ -115,5 +104,13 @@ Sat
 Bürgerhaus Kalk
 ★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9539)
 14.02.2027
+11:00
 COMEDIA Theater
 ★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9540)
+14:00
+★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9541)
+Mon
+15.02.2027
+Bürgerzentrum Ehrenfeld (BüzE)
+★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9542)
+[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8146&language=en)

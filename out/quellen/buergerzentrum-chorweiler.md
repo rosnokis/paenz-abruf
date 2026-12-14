@@ -41,6 +41,10 @@ Bürgerzentrum Chorweiler
 Pegasus
 Bürgerzentrum
 Willkommen
+Wir wünschen Ihnen friedliche Weihnachtstage
+und einen Guten Rutsch in ein gesundes Neues Jahr.
+Unser Haus ist komplett vom 24.12.26 bis 3.1.27
+Das Bürgercafe vom 18.12.26 bis zum 3.1.27 und die Jugendeinrichtung PEGASUS ist vom 23.12.26 bis zum 6.1.27 geschlossen.
 Das Bürgerzentrum Chorweiler liegt im Herzen des Stadtbezirks Chorweiler und bietet ein vielfältiges Angebot für Menschen jeden Alters.
 ★ Herzlich willkommen sind Kinder und Jugendliche in unsererem "Pegasus" bei der Nachmittagsbetreuung mit Spiel-, Bastel- und Sportangeboten.
 ★ Für Menschen ab 55 Jahren gibt es spezielle Freizeitangebote und organisierte Ausflüge, aber auch Zeit und Raum für eigene Ideen und Engagement.
@@ -73,6 +77,6 @@ Unser Tipp:
 [Chorweiler](https://www.buergerzentrum-chorweiler.de/index.php?id=88)
 [Stadtbezirksfest](https://www.buergerzentrum-chorweiler.de/index.php?id=88)
 [Fotos/Bilder](https://www.buergerzentrum-chorweiler.de/index.php?id=88)
-Nächster Abendfrieden am Sonntag, 6. Dezember 2026 um 17 Uhr
+Nächster Abendfrieden am Samstag, 23. Januar 2027 um 16 Uhr
 [Chorweiler Friedensglocke](https://chorweiler-friedenserklaerung.de/)
 Bürgerzentrum Chorweiler · Pariser Platz 1 · 50765 Köln · Telefon: 0221 221-96410 · [E-Mail] · [Impressum](https://www.buergerzentrum-chorweiler.de/index.php?id=109)

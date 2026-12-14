@@ -3,7 +3,7 @@
 ## Quelle: https://www.koelner-seilbahn.de/fahrten.html
 Öffnungszeiten
 SAISONENDE 2026
-Noch bis 8. November steigt die Seilbahn in die Lüfte. Dann geht sie in die wohlverdiente Winterpause.
+Noch bis 8. November steigt die Seilbahn in die Lüfte. Dann geht sie in die wohlverdiente Winterpause, bevor sie im Frühjahr 2027 wieder öffnet.
 Bis es soweit ist, können Sie noch täglich von 10 - 18 Uhr über den Rhein schweben. Letzter Einstieg in die Gondeln ist um 17:45 Uhr.
 Aber nicht traurig sein!
 Zusätzlich wird es an allen 4 Adventswochenenden wieder Fahrten von 10 - 18 Uhr über den Rhein geben.

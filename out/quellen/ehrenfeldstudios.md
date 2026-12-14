@@ -2,11 +2,6 @@
 
 ## Quelle: https://www.ehrenfeldstudios.de
 [Hier findet ihr unser aktuelles Programm im PDF Format](https://www.ehrenfeldstudios.de/wp-content/uploads/2026/07/Broschuere_efs_SeptDez_26_DRUCK.pdf)
-[OPEN MOVEMENT | mit Natalia Kozakiewicz](https://www.ehrenfeldstudios.de/open-movement-mit-natalia-kozakiewicz/)
-★ Tanz-Jam für Tänzer:innen und alle Tanzbegeisterten ab 16 Jahren
-monatlich
-So, 13.12.2026 | 15 – 18 Uhr
-[mehr lesen](https://www.ehrenfeldstudios.de/open-movement-mit-natalia-kozakiewicz/)
 [APOKALVPSE 4 BEGINNERS | VünF](https://www.ehrenfeldstudios.de/apokalvpse-4-beginners-vuenf/)
 Fr, 26.02.2026 | 20h
 Sa, 27.02.2026 | 20h

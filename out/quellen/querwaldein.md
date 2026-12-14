@@ -23,8 +23,11 @@ Selbsterfahrung und Beratung
 [Hier geht's zu unseren Preisen und Veranstaltungsorten](https://www.querwaldein.de/preise/)
 Anstehende Veranstaltungen
 28. Jan. 2027
-Leverkusen, Naturgut Ophoven
+Köln, Sozialistische Selbsthilfe Mülheim e.V.
 Donnerstag
+[BNE – Modul: Bildung für Nachhaltige Entwicklung (BNE) drinnen und draußen](https://www.querwaldein.de/events/bildung-fuer-nachhaltige-entwicklung-bne-drinnen-und-draussen/)
+[Details](https://www.querwaldein.de/events/bildung-fuer-nachhaltige-entwicklung-bne-drinnen-und-draussen/)
+Leverkusen, Naturgut Ophoven
 ★ [Die GlücksBande – Kinder erleben Nachhaltigkeit](https://www.querwaldein.de/events/die-gluecksbande-kinder-erleben-nachhaltigkeit/)
 Stauffenbergstr. 17, 51379 Leverkusen
 ★ [Details](https://www.querwaldein.de/events/die-gluecksbande-kinder-erleben-nachhaltigkeit/)
@@ -33,12 +36,6 @@ Wird noch bekannt gegeben
 Samstag
 [Fortbildung: Tierspuren und Zeichen lesen](https://www.querwaldein.de/events/tierspuren-und-zeichen-lesen-716-801-596-175/)
 [Details](https://www.querwaldein.de/events/tierspuren-und-zeichen-lesen-716-801-596-175/)
-26 - 27. Feb. 2027
-Bonn, Haus der Natur
-Freitag
-[Fortbildung: Kommunikation und Konfliktlösung in naturpädagogischen Veranstaltungen](https://www.querwaldein.de/events/kommunikation-und-konfliktloesung-in-naturpaedagogischen-veranstaltungen/)
-An der Waldau 48, 53127 Bonn
-[Details](https://www.querwaldein.de/events/kommunikation-und-konfliktloesung-in-naturpaedagogischen-veranstaltungen/)
 Keine Veranstaltung gefunden
 [Weitere Veranstaltungen](https://www.querwaldein.de/kalender/)
 Natur…

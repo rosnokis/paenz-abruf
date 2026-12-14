@@ -36,8 +36,7 @@ Jan. 7, 2025
 Auch im neuen Jahr gibt es wieder viel zu entdecken – für große und kleine Gäste sowie für alle Naturbegeisterten. Freut euch auf spannende Führungen, Workshops und Aktionen in Finkens Garten. Alle Veranstaltungen findet ihr hier. Wir freuen uns auf...
 [mehr lesen](https://www.finkensgarten.org/veranstaltungen-in-2025/)
 Aktuelle Termine
-Dez. 2026
-[Weihnachtsbaumverkauf](https://www.finkensgarten.org/events/weihnachtsbaumverkauf-5/) – 12/12/2026 - 13/12/2026 at 10:00 - 17:00
+Keine Veranstaltungen
 ★ Kostenlose Führungen für Kindergruppen finden montags bis freitags um 10:00 Uhr statt.
 ★ [mehr…](https://www.finkensgarten.org/startseite/kinderfuehrungen/)
 Öffnungszeiten

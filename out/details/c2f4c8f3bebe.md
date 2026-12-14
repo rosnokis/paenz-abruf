@@ -1,5 +1,5 @@
 URL: https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/
-ABGERUFEN: 2026-12-13T18:29
+ABGERUFEN: 2026-12-14T18:41
 VON: tickets.yml
 
 [Urlaub & Freizeit in Deutschland Urlaub & Freizeit](https://www.mvp.de/)
@@ -8,24 +8,20 @@ Reiseziele werden geladen …
 Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
 ★ Kinderfreundliches Event
 KÖLN
-13.12. bis 24.12.2026
+bis 24.12.2026
 ★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie.
 ★ Der kleine freche Esel Fridolin stolpert fast über einen Engel. Doch was macht ein Engel hier auf unserer Erde? Er möchte den Kindern die Weihnachtsgeschichte erzählen, aber leider ist er sehr vergesslich. Glücklicherweise kennt das Eselchen Maria und Josef höchstpersönlich, denn es hat die schwangere Maria nach Bethlehem getragen. Allerdings sieht er manches ein bisschen anders… Mit seiner Hilfe kommt beim Engel die Erinnerung wieder. So erzählen die beiden vom großen Wunder und singen mit uns zusammen fröhlich zur Geburt Christi.
 Dauer (inklusive Weihnachtslieder) ca. 45 Min.
 Mit Jenny Winkler, Thandiwe Braun und Joachim Uerschels.
 Termine Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
 Sonntag
-13.
+20.
 Dez 2026
 Beginn: 11:00 Uhr
-[Apple / Outlook (.ics)](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/kalender.ics?start=2026-12-13T11%3A00)
-[Google Kalender](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Die%20Weihnachtsgeschichte%20erz%C3%A4hlt%20vom%20Engel%20und%20vom%20Esel&dates=20261213T100000Z/20261213T120000Z&details=Alle%20Infos%3A%20https%3A%2F%2Fwww.mvp.de%2Fkoeln%2Fveranstaltungen%2Fdie-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln%2F&location=Volksb%C3%BChne%20am%20Rudolfplatz%2C%20Aachener%20Stra%C3%9Fe%205%2C%2050674%20K%C3%96LN)
-ab
-12 €
-[Tickets kaufen](https://www.eventim.de/noapp/event/21660209/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
-20.
 [Apple / Outlook (.ics)](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/kalender.ics?start=2026-12-20T11%3A00)
 [Google Kalender](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Die%20Weihnachtsgeschichte%20erz%C3%A4hlt%20vom%20Engel%20und%20vom%20Esel&dates=20261220T100000Z/20261220T120000Z&details=Alle%20Infos%3A%20https%3A%2F%2Fwww.mvp.de%2Fkoeln%2Fveranstaltungen%2Fdie-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln%2F&location=Volksb%C3%BChne%20am%20Rudolfplatz%2C%20Aachener%20Stra%C3%9Fe%205%2C%2050674%20K%C3%96LN)
+ab
+12 €
 [Zum Ticketshop](https://www.eventim.de/noapp/event/21660323/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 Mittwoch
 23.
@@ -42,10 +38,6 @@ Schnellsuche
 via booking.com
 Unterkunftsart
 wird geladen
-Empfehlungen
-[Weihnachtsgeschichte - vom Engel und vom Esel](https://www.mvp.de/bonn/veranstaltungen/weihnachtsgeschichte-vom-engel-und-vom-esel-haus-der-springmaus/)
-Samstag, 12. Dezember 2026 und Samstag, 12. Dezember 2026 - Haus der Springmaus - BONN - Weihnachtsgeschichte - vom Engel und vom Esel - Die Weihnachtsgeschichte...
-[zur Veranstaltung](https://www.mvp.de/bonn/veranstaltungen/weihnachtsgeschichte-vom-engel-und-vom-esel-haus-der-springmaus/)
 Karte & Anreise
 Anfahrt
 20 Sehenswürdigkeiten in der Nähe
@@ -89,7 +81,6 @@ Schaltfläche: Reiseziel ändern
 Schaltfläche: In Kalender eintragen
 Schaltfläche: suchen
 Schaltfläche: Jetzt Newsletter abonnieren
-Termin (strukturiert): 2026-12-13T11:00:00+01:00 | Die Weihnachtsgeschichte erzählt vom Engel und vom Esel | Volksbühne am Rudolfplatz | Aachener Straße 5, 50674 KÖLN | 12.0 EUR | EventScheduled
 Termin (strukturiert): 2026-12-20T11:00:00+01:00 | Die Weihnachtsgeschichte erzählt vom Engel und vom Esel | Volksbühne am Rudolfplatz | Aachener Straße 5, 50674 KÖLN | 12.0 EUR | EventScheduled
 Termin (strukturiert): 2026-12-23T11:00:00+01:00 | Die Weihnachtsgeschichte erzählt vom Engel und vom Esel | Volksbühne am Rudolfplatz | Aachener Straße 5, 50674 KÖLN | 12.0 EUR | EventScheduled
 Termin (strukturiert): 2026-12-24T11:00:00+01:00 | Die Weihnachtsgeschichte erzählt vom Engel und vom Esel | Volksbühne am Rudolfplatz | Aachener Straße 5, 50674 KÖLN | 12.0 EUR | EventScheduled

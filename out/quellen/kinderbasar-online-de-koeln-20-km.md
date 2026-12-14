@@ -3,20 +3,13 @@
 ## Quelle: https://www.kinderbasar-online.de/Kinderbasar/Termine/Liste/l-K%C3%B6ln/r-20
 ★ Kinderbasar Termine in der Nähe von
 50667 Köln (Umkreis 20 km)
-In und um 50667 Köln findest du aktuell
-★ 2 Kinderbasar-Termine im Umkreis von 20 km.
+In und um 50667 Köln findest du aktuell einen
+★ Kinderbasar-Termin im Umkreis von 20 km.
 ★ Ob Abgabebasar, Selbstverkäuferbasar oder Babytrödel: Alle Termine werden von
 ★ Veranstaltern und Eltern direkt eingetragen und laufend aktualisiert.
 ★ Du organisierst selbst einen Kinderflohmarkt in der Region? Dann
 ★ [trag deinen Termin kostenlos ein](https://www.kinderbasar-online.de/Kinderbasar/Erstellen), damit
 ★ noch mehr Familien ihn finden.
-13
-Dez
-★ [Kinderflohmarkt Köln Ehrenfeld](https://www.kinderbasar-online.de/Kinderbasar/Termine/Detail/kinderflohmarkt-koeln-ehrenfeld/4oUQ81tA)
-Sonntag, 13.12.2026
-von 11:00 bis 14:00 Uhr
-Tante Astrid e.V.
-Vogelsanger Straße 282, 50825 Köln
 23
 Mai
 ★ [Vorsortierte Kindersachenbasar Familienzentrum Hippolytusgarten](https://www.kinderbasar-online.de/Kinderbasar/Termine/Detail/vorsortierte-kindersachenbasar-familienzentrum-hippolytusgarten-/OmjXno2t)

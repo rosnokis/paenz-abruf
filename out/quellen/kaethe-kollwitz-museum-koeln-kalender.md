@@ -10,37 +10,33 @@ Reihe
 Sonderausstellung
 Zeitraum
 DEZEMBER 2026
-Sonntag
-13
-Dez
-Öffentliche Führung
-15:00 – 16:00
-Hanna Nagel
-Einblicke und Hintergründe
-Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
-Unbequem, scharfsinnig und ihrer Zeit weit voraus: Mit spitzem Griffel entlarvt Hanna Nagel (1907–1975) Geschlechterrollen, Machtmissbrauch und gesellschaftliche Missstände. Ihre feministischen und antidiskriminierenden Positionen kommen erst nach ihrem Tod ans Licht, die politische Sprengkraft dieser Werke entfaltet sich heute in ihrer ganzen Aktualität. Kommen Sie mit unseren Kunstvermittler*innen auf eine Tour durch die Ausstellung!
-Dauer: 45 Minuten
-Zielgruppe: Alle
-Kosten: nur Eintritt
-Rahmenprogramm zu: Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
-Ohne Anmeldung, Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
-[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=193) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Montag
 14
+Dez
 ★ Die Führung für Eltern + Baby
 11:00 – 12:30
 ★ Elternzeit
+Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 ★ Immer am zweiten Montag im Monat laden wir ein zu einer Kunstpause für Eltern mit Baby. Gemeinsam sehen wir uns die jeweils aktuelle Ausstellung an. Ganz in Ruhe, ganz unter uns. Wir nehmen uns die Zeit, die Sie und Ihr Kind brauchen – auch zum Stillen, Weinen oder Wickeln. Eine Tragehilfe während des Rundgangs ist von Vorteil, aber kein Muss. Es ist auch genügend Platz für den Kinderwagen.
 Dauer: 90 Minuten
 Treffpunkt: Museumskasse
 ★ Zielgruppe: Eltern + Baby
 Kosten: 10,00 € / erm. 7,00 € (inkl. Eintritt)
 Anmeldeschluss: 10.12.2026
+Rahmenprogramm zu: Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 Anmeldung bis vier Tage vorher unter [E-Mail]
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=224) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Donnerstag
 17
+Öffentliche Führung
 17:00 – 18:00
+Hanna Nagel
+Einblicke und Hintergründe
+Unbequem, scharfsinnig und ihrer Zeit weit voraus: Mit spitzem Griffel entlarvt Hanna Nagel (1907–1975) Geschlechterrollen, Machtmissbrauch und gesellschaftliche Missstände. Ihre feministischen und antidiskriminierenden Positionen kommen erst nach ihrem Tod ans Licht, die politische Sprengkraft dieser Werke entfaltet sich heute in ihrer ganzen Aktualität. Kommen Sie mit unseren Kunstvermittler*innen auf eine Tour durch die Ausstellung!
+Dauer: 45 Minuten
+Zielgruppe: Alle
+Kosten: nur Eintritt
+Ohne Anmeldung, Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=206) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Samstag
 19
@@ -68,7 +64,9 @@ Kosten: 95,00 € (zzgl. Materialkosten nach Verbrauch)
 In Kooperation mit der Kölner Grafikwerkstatt
 Anmeldung unter [E-Mail]
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=227) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+Sonntag
 20
+15:00 – 16:00
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=194) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 27
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=195) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
@@ -111,6 +109,7 @@ Kosten: 8,00 € / erm. 4,00 € zzgl. 2,00 € Materialkosten
 Anmeldeschluss: 07.01.2027
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=225) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Mittwoch
+13
 TALK IM KOLLWITZ
 18:30 – 20:00
 Vom Funkturm springen?
@@ -121,3 +120,4 @@ Kosten: 15,00 € / erm. 10,00 €
 Ein Diskussionsabend mit Evamaria Schaller, Künstlerin und Lehrende an der Muthesius Kunsthochschule und der Alanus Hochschule, Köln, Marina Fischer, Psychologin bei der Themis Vertrauensstelle, Berlin, und Lynn Busch, Kuratorin im Kollwitz Museum Köln
 Ohne Anmeldung
 [Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=183&vt=219) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=219) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=208) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
