@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-14",
+"stand": "2026-12-15",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
 "Adenauerallee 37, Bonn": [
@@ -154,6 +154,10 @@
 50.94289,
 7.00903
 ],
+"Familienraum St. Anna, Schadowstraße 28, Neuehrenfeld": [
+50.95459,
+6.92608
+],
 "Freies Werkstatt Theater, Zugweg 10, Südstadt": [
 50.91943,
 6.95894
@@ -265,6 +269,10 @@
 "Kinderbibliothek im Interim der Zentralbibliothek, Hohe Str. 68–82, Innenstadt": [
 50.93712,
 6.95656
+],
+"Kindercafé Lollypop, Am Jungholz 6, Dellbrück": [
+51.00387,
+7.04663
 ],
 "Kindernöte e.V., Florenzer Str. 82, Chorweiler": [
 51.02143,
@@ -378,6 +386,10 @@
 51.03613,
 7.03229
 ],
+"Musikhaus Süd, Annostraße 37b, Südstadt": [
+50.92528,
+6.9611
+],
 "Märchenwaldweg 15, Odenthal": [
 51.05975,
 7.1317
@@ -401,6 +413,10 @@
 "Quartier B (ehemaliges 4711-Gelände), Venloer Straße 769": [
 50.957,
 6.898
+],
+"Quartierstreff Q12, Vallendarer Straße 12, Humboldt-Gremberg": [
+50.92916,
+6.9926
 ],
 "Rhein-Center, Aachener Str. 1253, Weiden": [
 50.93797,

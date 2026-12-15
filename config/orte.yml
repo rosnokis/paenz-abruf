@@ -2,25 +2,14 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Familienraum St. Anna, Schadowstraße 28, Neuehrenfeld
-  veedel: Neuehrenfeld
-  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
-  versuche: 0
-- place: Kindercafé Lollypop, Am Jungholz 6, Dellbrück
-  veedel: Dellbrück
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Ehrenfeld
 - place: MAKK – Museum für Angewandte Kunst, An der Rechtschule, Altstadt
   veedel: Altstadt
-  versuche: 2
+  versuche: 3
   grund: kein passender Treffer nahe Altstadt
-- place: Musikhaus Süd, Annostraße 37b, Südstadt
-  veedel: Südstadt
-  versuche: 0
-- place: Quartierstreff Q12, Vallendarer Straße 12, Humboldt-Gremberg
-  veedel: Humboldt-Gremberg
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -249,6 +238,12 @@ orte:
   lon: 7.00903
   quelle: osm
   stand: '2026-12-07'
+- place: Familienraum St. Anna, Schadowstraße 28, Neuehrenfeld
+  veedel: Neuehrenfeld
+  lat: 50.95459
+  lon: 6.92608
+  quelle: osm
+  stand: '2026-12-15'
 - place: Freies Werkstatt Theater, Zugweg 10, Südstadt
   veedel: Südstadt
   lat: 50.91943
@@ -417,6 +412,12 @@ orte:
   lon: 6.95656
   quelle: osm
   stand: '2026-12-07'
+- place: Kindercafé Lollypop, Am Jungholz 6, Dellbrück
+  veedel: Dellbrück
+  lat: 51.00387
+  lon: 7.04663
+  quelle: osm
+  stand: '2026-12-15'
 - place: Kindernöte e.V., Florenzer Str. 82, Chorweiler
   veedel: Chorweiler
   lat: 51.02143
@@ -585,6 +586,12 @@ orte:
   lon: 7.03229
   quelle: osm
   stand: '2026-12-07'
+- place: Musikhaus Süd, Annostraße 37b, Südstadt
+  veedel: Südstadt
+  lat: 50.92528
+  lon: 6.9611
+  quelle: osm
+  stand: '2026-12-15'
 - place: Märchenwaldweg 15, Odenthal
   veedel: Odenthal
   lat: 51.05975
@@ -621,6 +628,12 @@ orte:
   lon: 6.898
   quelle: hand
   stand: '2026-12-07'
+- place: Quartierstreff Q12, Vallendarer Straße 12, Humboldt-Gremberg
+  veedel: Humboldt-Gremberg
+  lat: 50.92916
+  lon: 6.9926
+  quelle: osm
+  stand: '2026-12-15'
 - place: Rhein-Center, Aachener Str. 1253, Weiden
   veedel: Weiden
   lat: 50.93797
