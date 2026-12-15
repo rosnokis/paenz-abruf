@@ -626,6 +626,7 @@ quellen:
   note: Schulkonzerte, Basare, Feste und Aufführungen, oft offen für Familien. Termine stehen unter Aktuelles.
   seit: '2026-12-13'
 - id: eventguide-koeln-mit-kindern
+  harvest: true
   name: Eventguide Köln – Mit Kindern
   group: Übersichten
   url: https://eventguide.ai/de/koeln/mit-kindern

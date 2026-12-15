@@ -19,7 +19,7 @@ Der Morgenlauf des Pänz-Kalenders (geplante Claude-Aufgabe, 06:16 Uhr) liest di
 | `out/wetter.json` | 10-Tage-Vorhersage Köln von MET Norway (yr.no) |
 | `out/details/index.json` + `out/details/<hash>.md` | **Detailseiten.** Die in neuen Zeilen/Terminen verlinkten Veranstaltungsseiten, bereinigt als Text (Kopf: `URL`, `ABGERUFEN`, `VON`). `index.json` ordnet URL → Datei zu. Höchstens 60 pro Nacht, 12 je Quelle, dieselbe Seite frühestens nach 3 Tagen erneut, nach 30 Tagen gelöscht. |
 | `out/tickets.json` | **Ticketstatus** je Seite: `s` = `ausverkauft` / `knapp` / `tageskasse` / `verfuegbar` / `unklar`, `txt` = die Fundzeile, `geprueft`. Geprüft werden jede Nacht die Seiten aus `config/tickets.yml` und nebenbei alle geladenen Detailseiten. Reine Stichwortsuche, also ein Hinweis, kein Beweis. |
-| `out/kandidaten.md` | **Veranstalter-Kandidaten:** Domains, die auf Übersichtsquellen (`harvest: true`) in ★-Zeilen verlinkt sind und noch keine Quelle sind. Jede Domain erscheint einmal (`out/kandidaten-gesehen.json`), höchstens 40 pro Nacht. |
+| `out/kandidaten.md` | **Veranstalter-Kandidaten:** Domains, die auf Übersichtsquellen (`harvest: true`) in ★-Zeilen verlinkt sind und noch keine Quelle sind. Jede Domain erscheint einmal (`out/kandidaten-gesehen.json`), höchstens 10 pro Nacht; seit 15.12.2026 auch aus den vorab geladenen Detailseiten dieser Quellen (Links wie „Quelle öffnen“, „Original bei …“). |
 
 Status je Quelle: `ok`, `teilweise` (eine von mehreren URLs fehlgeschlagen, deren alter Stand bleibt),
 `fehler`, `blocked` (robots.txt, HTTP 401/403/429/451 oder Bot-Schutz; wird nicht umgangen), `skip`.

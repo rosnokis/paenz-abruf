@@ -3,7 +3,8 @@
 - details:    pre-fetch the event pages linked from NEW lines/events, so the morning run can
               confirm date, time, price and age from local files instead of fetching them itself.
 - tickets:    availability keywords on the pages from config/tickets.yml and on all detail pages.
-- kandidaten: organiser domains seen on overview sources that are not a source yet.
+- kandidaten: organiser domains seen on overview sources (and on their pre-fetched detail pages)
+              that are not a source yet.
 
 Everything fetched is untrusted data: parsed to text, never executed.
 """
@@ -25,7 +26,7 @@ MAX_PER_SOURCE = 12
 REFRESH_DAYS = 3          # do not fetch the same detail page again earlier than this
 PRUNE_DAYS = 30
 TICKET_PRUNE_DAYS = 21
-MAX_KANDIDATEN = 40       # listed per night; the rest waits for the next night
+MAX_KANDIDATEN = 10       # listed per night (the morning run checks each one); the rest waits
 MAX_DETAIL_LINES = 400
 
 LINK = re.compile(r"\[([^\]]*)\]\((https?://[^)\s]+)\)")
@@ -36,6 +37,7 @@ SKIP_DOMAINS = (
     "google.com", "google.de", "goo.gl", "maps.app.goo.gl", "apple.com", "spotify.com", "amazon.de",
     "wikipedia.org", "openstreetmap.org", "bit.ly", "linktr.ee", "paypal.com", "vimeo.com",
     "soundcloud.com", "mailchi.mp", "xing.com", "bahn.de", "kvb.koeln", "vrs.de",
+    "wikimedia.org", "creativecommons.org", "unsplash.com", "pixabay.com", "pexels.com", "gravatar.com",
 )
 # Not organisers (ticket shops, city portals, media) -> never a "Kandidat".
 NO_KANDIDAT = (
@@ -283,6 +285,28 @@ def run_kandidaten(sources: dict, out: Path, stand: datetime) -> dict:
                 continue
             c = found.setdefault(dom, {"domain": dom, "url": url, "text": text, "quellen": [], "n": 0,
                                        "zeile": line.removeprefix(extract.MARK)[:200]})
+            c["n"] += 1
+            if sid not in c["quellen"]:
+                c["quellen"].append(sid)
+
+    # Detail pages of event listings (Familienhopper, Eventguide, ...) link the organiser
+    # ("Quelle öffnen", "Original bei ..."): the listing itself only links its own pages.
+    harvest = {sid: domain(src["url"]) for sid, src in sources.items() if src.get("harvest")}
+    for path in sorted((out / "details").glob("*.md")):
+        lines = path.read_text(encoding="utf-8").splitlines()
+        head = dict(l.split(": ", 1) for l in lines[:3] if ": " in l)
+        sid, page = head.get("VON", ""), head.get("URL", "")
+        if sid not in harvest or not any(extract.is_kids(l) for l in lines):
+            continue
+        own = {harvest[sid], domain(page)}
+        title = next((l.removeprefix(extract.MARK) for l in lines[4:] if l.strip() and len(l) > 3), "")[:120]
+        for text, url, _line in links_in(lines[3:]):
+            dom = domain(url)
+            if (not dom or any(dom == o or dom.endswith("." + o) or o.endswith("." + dom) for o in own)
+                    or _in(dom, known) or _in(dom, SKIP_DOMAINS) or _in(dom, NO_KANDIDAT) or dom in seen):
+                continue
+            c = found.setdefault(dom, {"domain": dom, "url": url, "text": text, "quellen": [], "n": 0,
+                                       "zeile": f"Detailseite {page}: {title}"[:200]})
             c["n"] += 1
             if sid not in c["quellen"]:
                 c["quellen"].append(sid)
