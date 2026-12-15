@@ -5,6 +5,7 @@ Filter nach:
 Dezember 2026
 Alle
 Erwachsene
+Erzieher*innen
 ★ Familien
 Fremdsprachige Angebote
 ★ Jugendliche ab 12 Jahren

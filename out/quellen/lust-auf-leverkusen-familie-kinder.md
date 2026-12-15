@@ -3,37 +3,32 @@
 ## Quelle: https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/
 ★ Veranstaltungskalender Familie & Kinder in Leverkusen.
 ★ Finde die besten Events und Tickets für Familie & Kinder.
-90 kommende Veranstaltungen in dieser Kategorie
+89 kommende Veranstaltungen in dieser Kategorie
 Große Abenteuer für kleine Entdecker in ganz Leverkusen
 ★ Das Beste für die Kleinen! Vom Puppentheater über Kinderfeste bis hin zu Ferienangeboten – wir zeigen dir die familienfreundlichsten Events in Leverkusen.
 Aktuell laufend (0)
 Veranstaltungen
-(90)
-15
+(89)
+16
 Dez
 ★ [Familie & Kinder](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/)
 [Kostenlos](https://lust-auf-leverkusen.de/veranstaltungen/?kostenlos=1)
-Di
-16:00 Uhr
-[Lara hört zu!](https://lust-auf-leverkusen.de/veranstaltung/lara-hoert-zu/2026-12-15-16-00/)
-[Stadtbibliothek Leverkusen](https://lust-auf-leverkusen.de/veranstaltungsort/stadtbibliothek/)
-16:30 Uhr
-★ [Die Schlossgespenster. Der Kunstklub für Kinder.](https://lust-auf-leverkusen.de/veranstaltung/schlossgespenster/2026-12-15-16-30/)
-[Museum Morsbroich](https://lust-auf-leverkusen.de/veranstaltungsort/schloss-morsbroich/)
-16
 Mi
 09:30 Uhr
 ★ [Die Museumsflöhe. Mit Kleinkindern ins Museum Morsbroich.](https://lust-auf-leverkusen.de/veranstaltung/museumsfloehe/2026-12-16-09-30/)
+[Museum Morsbroich](https://lust-auf-leverkusen.de/veranstaltungsort/schloss-morsbroich/)
 [Tipps](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/tipps/)
 15:30 Uhr
 Ausverkauft
 [Time for Slime](https://lust-auf-leverkusen.de/veranstaltung/time-for-slime-9-2026-12-16-15-30/)
+[Stadtbibliothek Leverkusen](https://lust-auf-leverkusen.de/veranstaltungsort/stadtbibliothek/)
 17
 [Advent & Weihnachten](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/advent-weihnachten/)
 Do
 14:00 Uhr
 [Kuscheltierparty. Weihnachtsspecial.](https://lust-auf-leverkusen.de/veranstaltung/kuscheltierparty-weihnachtsspecial/)
 [Lesungen & Literatur](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/lesungen-literatur/)
+16:00 Uhr
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2026-12-17-16-00/)
 19
 [Theater & Schauspiel](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/theater-schauspiel/)
@@ -55,6 +50,7 @@ Jan
 [Programmieren mit dem Elefanten](https://lust-auf-leverkusen.de/veranstaltung/programmieren-mit-dem-elefanten/2027-01-13-15-30/)
 14
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-14-16-00/)
+Di
 ★ [Von den Socken. Ein Waschmaschinenmärchen.](https://lust-auf-leverkusen.de/veranstaltung/von-den-socken/2027-01-19-09-30/)
 [Forum Leverkusen](https://lust-auf-leverkusen.de/veranstaltungsort/forum/)
 11:00 Uhr
@@ -64,3 +60,8 @@ Jan
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-21-16-00/)
 28
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-28-16-00/)
+03
+Feb
+[Time for Slime](https://lust-auf-leverkusen.de/veranstaltung/time-for-slime-9/2027-02-03-15-30/)
+04
+[Büchermäuse](https://lust-auf-leverkusen.de/veranstaltung/buechermaeuse/2027-02-04-09-30/)

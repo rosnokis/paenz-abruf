@@ -8,10 +8,9 @@ Foto: IMAGO / Eibner
 ★ Die Kinderflohmärkte und Familienflohmärkte in Köln und Umgebung:
 Es sind keine anstehenden Veranstaltungen vorhanden.
 ★ Ich kenne noch einen Kinderflohmarkt:
-Company
+Name
 Dieses Feld dient zur Validierung und sollte nicht verändert werden.
 Name (erforderlich)
-Name
 Falls wir dir antworten sollen, hinterlasse bitte eine E-Mail-Adresse.
 ★ Name des Flohmarkts (erforderlich)
 Datum (erforderlich)

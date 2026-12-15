@@ -1,14 +1,5 @@
 [
  {
-  "name": "Baby-Massage",
-  "location": {
-   "name": "Hennef"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/baby-massage/2026-12-14",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
   "name": "BabyBühne",
   "location": {
    "name": "Köln"
@@ -23,15 +14,6 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/babybuehne/2026-12-17",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
-  "name": "Elternzeit",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/elternzeit/2026-12-14",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
@@ -90,11 +72,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "„Das kleine Zottel Mottel feiert Weihnachten\"",
+  "name": "„BlubberBlasen SeifenZauber\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-14",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-12-26",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
@@ -171,12 +153,30 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
+  "name": "„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel/2026-12-24",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
   "name": "„Kasperle und der Weihnachtsroboter\"",
   "location": {
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kasperle-und-der-weihnachtsroboter-1/2026-12-15",
   "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
+  "name": "„Moby Dünn\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-26",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  }
 ]

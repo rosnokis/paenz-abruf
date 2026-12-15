@@ -24,7 +24,7 @@ vorbestellen
 Weihnachtsbaum
 Verkauf ab dem 19.11.26
 Heutige Öffnungszeiten
-Montag, 14.12.2026
+Dienstag, 15.12.2026
 Erlebnisgelände
 10.00 – 19.00 Uhr
 Bauernmarktgelände

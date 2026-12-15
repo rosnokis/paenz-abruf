@@ -21,6 +21,19 @@
    "address": "Haager Weg 40, 53127 Bonn"
   },
   "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/bonn/gemeindehaus-auferstehungskirche-bonn-venusberg-53127-bonn-599/",
+  "eventStatus": "EventCancelled",
+  "kinder": true,
+  "quelle": "https://kinderflohmarkt.com/de/koeln/"
+ },
+ {
+  "name": "Von Klein für Klein - der gut sortierte Trödelmarkt, Apostelkirche",
+  "startDate": "2027-03-06T10:30:00+01:00",
+  "endDate": "2027-03-06T13:00:00+01:00",
+  "location": {
+   "name": "Apostelkirche",
+   "address": "Wichernstraße 1, 42549 Velbert"
+  },
+  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/velbert/apostelkirche-42549-velbert-10274/",
   "eventStatus": "EventScheduled",
   "kinder": true,
   "quelle": "https://kinderflohmarkt.com/de/koeln/"

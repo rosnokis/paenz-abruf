@@ -3,9 +3,11 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
+[Welche dieser 7 kölschen Wörter kommen wirklich aus dem Französischen?](https://verliebtinkoeln.com/koelsch-franzoesisch-quiz/)
+In Köln liegt das Plümmo auf dem Bett, in Frankreich wischt man damit Staub. Welche kölschen Wörter haben französische Wurzeln? Teste dein Wissen mit sieben Fragen.
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 15.12.2026 • 2 Min. Lesedauer
 [Diese Geschäfte haben 2026 auf der Hohe Straße in Köln neu eröffnet](https://verliebtinkoeln.com/neue-geschaefte-hohe-strasse-koeln/)
-Bahlsen, Lakrids by Bülow und ONLY haben in diesem Herbst auf der Hohe Straße in Köln eröffnet. Am Dienstag, den 15. Dezember, soll ein Teil des neuen Souvenirladens Muddastadt öffnen. Auch die geplante Starbucks Filiale soll bald öffnen. Hier lest ihr, welche…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 14.12.2026 • 5 Min. Lesedauer
+14.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
 [Historischer Wissenstest: Wie gut kennst du das alte Köln ab 1815?](https://verliebtinkoeln.com/koeln-zur-preussenzeit-wissenstest-mit-7-fragen/)
 13.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Dat kölsche Sudoku am Montag](https://verliebtinkoeln.com/dat-koelsche-sudoku-am-montag/)
@@ -15,12 +17,10 @@ Bahlsen, Lakrids by Bülow und ONLY haben in diesem Herbst auf der Hohe Straße 
 12.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Köln erhöht die Parkgebühren: 30 statt 5 Euro für ein Tagesticket](https://verliebtinkoeln.com/parkgebuehren-koeln-erhoehung/)
 12.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-[Welcher kölsche Beruf passt wirklich zu dir? Mach den Test!](https://verliebtinkoeln.com/fuer-welchen-koelschen-beruf-wurdest-du-geboren-mach-den-test/)
-11.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+Bahlsen, Lakrids by Bülow und ONLY haben in diesem Herbst auf der Hohe Straße in Köln eröffnet. Am Dienstag, den 15. Dezember, soll ein Teil…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 14.12.2026 • 5 Min. Lesedauer
 Wie hat sich Köln eigentlich verändert, als die Preußen Anfang des 19. Jahrhunderts in die Stadt kamen? Hinter dieser Epoche steckt weit mehr als neue…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 13.12.2026 • 3 Min. Lesedauer
-Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn auf Trab,…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 13.12.2026 • 2 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
 An der Deutz-Mülheimer Straße steht auf einem alten Backsteingiebel noch immer „Gasmotoren-Fabrik Deutz“. Wer dort vorbeikommt, sieht eine Spur jener Fabrik, in der…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 13.12.2026 • 4 Min. Lesedauer
@@ -60,12 +60,12 @@ Gemeinsam Weihnachtslieder singen, einem Chor in einer der historischen Kölner 
 Am Sonntag, 13. Dezember 2026, tritt der neue Winterfahrplan der Deutschen Bahn in Kraft. Für Reisende aus Köln bringt der Fahrplanwechsel einige neue…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 09.12.2026 • 3 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+In Köln liegt das Plümmo auf dem Bett, in Frankreich wischt man damit Staub. Welche kölschen Wörter haben französische Wurzeln? Teste dein Wissen…
 Wie hat sich Köln eigentlich verändert, als die Preußen Anfang des 19. Jahrhunderts in die Stadt kamen? Hinter dieser Epoche steckt weit mehr…
 Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 13.12.2026 • 2 Min. Lesedauer
 Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 12.12.2026 • 3, 3 Min. Lesedauer
-Du hast immer einen flotten Spruch auf den Lippen? Oder bist du der Mensch, der anpackt, während die anderen noch diskutieren? Vielleicht merkst…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 11.12.2026 • 2 Min. Lesedauer
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/)
 [1. FC Köln nach Augsburg: „Wir haben das Folklore-Deppen-Gen“](https://verliebtinkoeln.com/1-fc-koeln-nach-augsburg-wir-haben-das-folklore-deppen-gen/)
 Erst das 2:5 im DFB-Pokal bei Holstein Kiel, dann die 0:2-Niederlage beim FC Augsburg: Hinter dem 1. FC Köln liegt eine Woche zum…

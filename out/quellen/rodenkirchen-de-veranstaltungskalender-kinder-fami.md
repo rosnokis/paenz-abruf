@@ -10,12 +10,7 @@ Stadtteil
 ★ [Für Kinder](https://www.rodenkirchen.de/kalender)
 ★ [Jeden Tag einzeln](https://www.rodenkirchen.de/kalender?kinder=1&einzeln=1)
 [Veranstaltungsorte](https://www.rodenkirchen.de/adressen?orte=1)
-Morgen, Dienstag, 15. Dezember 2026
-Di 15 Dez.
-★ Kinder · 16:00 Uhr [Vorlesen mit dem Kamishibai – Erzähltheater](https://www.rodenkirchen.de/termin/28-vorlesen-mit-dem-kamishibai-erzaehltheater)
-Dienstag, 15. Dezember 2026, Stadtteilbibliothek Rodenkirchen, Schillingsrotter Straße 38 · Rodenkirchen · kostenlos
-Seit 17. Nov. · letzter Termin
-Mittwoch, 16. Dezember 2026
+Morgen, Mittwoch, 16. Dezember 2026
 Mi 16 Dez.
 ★ Kinder · 0:00 Uhr [MINT-Vorlesen und Experimentieren](https://www.rodenkirchen.de/termin/29-mint-vorlesen-und-experimentieren)
 Mittwoch, 16. Dezember 2026, Stadtteilbibliothek Rodenkirchen, Schillingsrotter Straße 38 · Rodenkirchen · kostenlos
@@ -60,6 +55,6 @@ Sa 11 Sep.
 Musik · 15:00 Uhr [Ackerparty](https://www.rodenkirchen.de/termin/377-ackerparty)
 Samstag, 11. September 2027, Kapellenstraße 50997 Köln · Rondorf · kostenlos
 Termine nach Veedel
-[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Rodenkirchen 53](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 24](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 34](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 18](https://www.rodenkirchen.de/kalender/zollstock)
+[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Rodenkirchen 52](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 24](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 34](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 17](https://www.rodenkirchen.de/kalender/zollstock)
 Termine nach Thema
-★ [Markt 57](https://www.rodenkirchen.de/kalender/markt) [Kultur 6](https://www.rodenkirchen.de/kalender/kultur) [Musik 5](https://www.rodenkirchen.de/kalender/musik) [Kinder 2](https://www.rodenkirchen.de/kalender/kinder) [Senioren 17](https://www.rodenkirchen.de/kalender/senioren) [Karneval 25](https://www.rodenkirchen.de/kalender/karneval) [Workshop 1](https://www.rodenkirchen.de/kalender/workshop) [Sonstiges 18](https://www.rodenkirchen.de/kalender/sonstiges)
+★ [Markt 55](https://www.rodenkirchen.de/kalender/markt) [Kultur 7](https://www.rodenkirchen.de/kalender/kultur) [Musik 5](https://www.rodenkirchen.de/kalender/musik) [Kinder 1](https://www.rodenkirchen.de/kalender/kinder) [Senioren 17](https://www.rodenkirchen.de/kalender/senioren) [Karneval 25](https://www.rodenkirchen.de/kalender/karneval) [Workshop 1](https://www.rodenkirchen.de/kalender/workshop) [Sonstiges 18](https://www.rodenkirchen.de/kalender/sonstiges)

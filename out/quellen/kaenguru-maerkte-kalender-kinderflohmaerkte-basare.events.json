@@ -18,12 +18,12 @@
   "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
  },
  {
-  "name": "Kinderflohmarkt",
+  "name": "Kostümtausch",
   "location": {
-   "name": "Bonn"
+   "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/maerkte/kinderflohmarkt-256/2027-02-20",
-  "kinder": true,
+  "url": "https://www.kaenguru-online.de/kalender/maerkte/kostuemtausch/2027-01-03",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/maerkte"
  },
  {

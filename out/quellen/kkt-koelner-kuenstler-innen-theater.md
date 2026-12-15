@@ -23,24 +23,25 @@ Wir werden gefördert von der Stadt Köln
 ★ sowie von weiteren [Förderern](https://www.k-k-t.de/mitmachen/foerderer).
 Unsere nächsten Aufführungen
 ★ Kindertheater
+★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
+Mr. Scrooge und eine Weihnachtsnacht voller Geister
+Nächste Termine
+Mittwoch, 16. Dezember 2026
+10:00 Uhr
+Fällt aus!
+Donnerstag, 17. Dezember 2026
+Bitte vorab reservieren
+Freitag, 18. Dezember 2026
 [Das kleine Zottel Mottel feiert Weihnachten](https://www.k-k-t.de/stuecke/das-kleine-zottel-mottel-feiert-weihnachten)
 Das kleine Zottel Mottel erlebt sein erstes Weihnachtsfest
-Nächste Termine
-Dienstag, 15. Dezember 2026
-10:00 Uhr
-Bitte vorab reservieren
 Montag, 21. Dezember 2026
 nur noch Restkarten
 Dienstag, 22. Dezember 2026
-★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
-Mr. Scrooge und eine Weihnachtsnacht voller Geister
-Mittwoch, 16. Dezember 2026
-Donnerstag, 17. Dezember 2026
-Freitag, 18. Dezember 2026
+Mittwoch, 23. Dezember 2026
+15:00 Uhr
 [Der kleine Eisbär](https://www.k-k-t.de/stuecke/der-kleine-eisbaer)
 Ein kleiner Eisbär trifft auf eine Bärin, die Eis verkauft
 Donnerstag, 31. Dezember 2026
-15:00 Uhr
 Samstag, 02. Januar 2027
 16:00 Uhr
 Sonntag, 03. Januar 2027

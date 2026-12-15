@@ -3,7 +3,7 @@
 ## Quelle: https://kinderflohmarkt.com/de/koeln/
 ★ [Kinderflohmärkte Köln](https://kinderflohmarkt.com/de/koeln/) [Nordrhein-Westfalen / NRW, DE](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/)
 ★ Termine für Flohmärkte und Basare in Köln, um gebrauchte Kindersachen zu verkaufen & zu finden
-★ 9 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln
+★ 10 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln
 ★ 🙋🏻‍♀️ Der Kauf von Baby- und Kinder-Ausstattung sowie -bekleidung ist erfahrungsgemäß nicht billig 💸 und
 die lieben Kleinen wachsen schnell heraus, so dass oft schöne und gut erhaltene Teile einfach
 nicht mehr benötigt werden.
@@ -58,6 +58,7 @@ Ich habe die Datenschutzhinweise gelesen und stimme diesen zu *
 ★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/bonn/kath-kita-st-adelheid-puetzchen-53229-bonn-11627/)
 ★ Kinderflohmärkte & Kinderbasare im Februar 2027
 20. Februar 2027
+Der Termin wurde abgesagt.
 ★ Flohmarkt „Rund ums Kind“ – der KiTa Regebogen, Bonn-Venusberg
 Gemeindehaus Auferstehungskirche Bonn Venusberg
 53127 Bonn
@@ -66,6 +67,7 @@ Datum 20.02.2027 Zeit
 findet nicht bei Regen statt
 Haager Weg 40,
 ★ Flohmarkt „Rund ums Kind“ – der KiTa Regebogen, Bonn-Venusberg Samstag, 20 Februar 2027..
+Achtung: Dieser Termin wurde leider abgesagt!
 ★ weitere Informationen Flohmarkt „Rund ums Kind“ – der KiTa Regebogen, Bonn-Venusberg
 Samstag, 20 Februar 2027
 14:00 – 16:30 Uhr
@@ -77,8 +79,7 @@ Einzeltisch 7,50 € / Doppeltisch 12,50 € + eine Kuchenspende
 Infos & Anmeldung:
 [E-Mail]
 Wir freuen uns auf Euch!
-Kontakt Infos & Anmeldung:
-★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/bonn/gemeindehaus-auferstehungskirche-bonn-venusberg-53127-bonn-599/)
+★ [Details](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/bonn/gemeindehaus-auferstehungskirche-bonn-venusberg-53127-bonn-599/)
 ★ Kinderflohmärkte & Kinderbasare im März 2027
 6. März 2027
 ★ Kindersachen Basar "Rund ums Kind"
@@ -92,13 +93,21 @@ Fritz-Jacobi-Straße 10,
 ★ weitere Informationen Bei diesem Basar kann neben gut erhaltener Kinderbekleidung auch alles andere rund um das Kind gekauft werden. Angeboten werden hierbei insbesondere Spielwaren, Bücher, Bettchen, Kinderwagen, Kindermöbel, Autositze usw. Während des Basars haben Sie die Möglichkeit, sich in unserer Cafeteria mit Kaffee und Kuchen zu stärken. Anmeldung für Nichtmitglieder ausschließlich telefonisch am 01.02.27 um 18.00 Uhr, für Mitglieder während der Woche davor bei Familie Becker, ausschließlich telefonisch unter 02242/4174.
 ★ Kontakt Anmeldung für Nichtmitglieder ausschließlich telefonisch am 01.02.27 um 18.00 Uhr, für Mitglieder während der Woche davor bei Familie Becker, ausschließlich telefonisch unter 02242/4174.
 ★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hennef-sieg/gesamtschule-hennef-west-53773-hennef-1001/)
+Von Klein für Klein - der gut sortierte Trödelmarkt
+Apostelkirche
+42549 Velbert
+10:30 - 13 Uhr
+★ vorsortierter Basar
+Wichernstraße 1,
+★ Vorsortierter Kindertrödelmarkt mit Kleidung, Spielzeug und Schwangerschaftszubehör. Einlass für Schwange..
+★ weitere Informationen Vorsortierter Kindertrödelmarkt mit Kleidung, Spielzeug und Schwangerschaftszubehör. Einlass für Schwangere + eine Begleitperson bereits ab 10:00h.
+★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/velbert/apostelkirche-42549-velbert-10274/)
 13. März 2027
 ★ Mein Kinderkram Hilden
 Gemeindezentrum an der Friedenskirche Hilden
 40721 Hilden
 Datum 13.03.2027 Zeit
 14 - 17 Uhr
-★ vorsortierter Basar
 Molzhausweg 2,
 ★ Der nächste "mein Kinderkram" findet am 13.03.2027 statt! Von 14 bis 17 Uhr werden die Gemeinderäum..
 ★ weitere Informationen Der nächste "mein Kinderkram" findet am 13.03.2027 statt!

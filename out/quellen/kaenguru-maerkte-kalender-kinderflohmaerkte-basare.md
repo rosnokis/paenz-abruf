@@ -18,14 +18,14 @@ innen und außen!
 20.12.2026
 11:00 - 17:00 Uhr
 Bürgerzentrum Engelshof
+[Kostümtausch](https://www.kaenguru-online.de/kalender/maerkte/kostuemtausch/2027-01-03)
+Tausche Peter Pan gegen Zauberer, Pappnas gegen Papajeieflöjel!
+03.01.2027
+15:00 Uhr
+Gloria Theater
 ★ [Kinderflohmarkt](https://www.kaenguru-online.de/kalender/maerkte/86-kinderflohmarkt/2027-01-23)
 ★ Flohmarkt mit Kinder- und Babykleidung, Karnevalskostümen, Spielzeug und Büchern
 23.01.2027
 10:00 - 13:00 Uhr
 ★ Kita St. Adelheid, Pützchen
 Bonn
-★ [Kinderflohmarkt](https://www.kaenguru-online.de/kalender/maerkte/kinderflohmarkt-256/2027-02-20)
-★ Flohmarkt rund ums Kind mit Cafeteria
-20.02.2027
-14:00 - 16:30 Uhr
-Gemeindehaus der evang. Auferstehungskirche Bonn

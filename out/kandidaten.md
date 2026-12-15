@@ -1,6 +1,17 @@
-STAND: 2026-12-14T18:41
+STAND: 2026-12-15T21:25
 # Veranstalter-Kandidaten (noch keine Quelle)
 
 Domains, die auf Übersichtsseiten in Zeilen mit Kleinkind-Stichwort verlinkt sind und noch nicht in config/quellen.yml stehen. Jede Domain erscheint nur einmal (danach in kandidaten-gesehen.json). Nur Hinweise: vor Aufnahme prüfen.
 
-Heute keine neuen Kandidaten.
+- **santas-weihnachtsmarkt.de** (6× bei verliebtinkoeln-wochenendtipps, mit-vergnuegen-koeln-familien-events, familienhopper-koeln, kaenguru-familienmagazin-koeln-bonn): [Programm für das Elfenhaus](https://santas-weihnachtsmarkt.de/events/) – Detailseite https://verliebtinkoeln.com/weihnachtsmarkt-mediapark-koeln-stimmen/: Anzeige
+- **cassiopeia-buehne.de** (17× bei kaenguru-kalender-fuer-minis-babys-kleinkinder, familienhopper-koeln, kaenguru-familienmagazin-koeln-bonn): [www.cassiopeia-buehne.de](http://www.cassiopeia-buehne.de) – Detailseite https://www.kaenguru-online.de/kalender/fuer-minis/kleiner-drache-wuensch-dir-was/2026-12-13: Für Minis
+- **museum-morsbroich.de** (9× bei kaenguru-familienmagazin-koeln-bonn, kaenguru-kalender-fuer-minis-babys-kleinkinder, lust-auf-leverkusen-familie-kinder): [www.museum-morsbroich.de](http://www.museum-morsbroich.de) – Detailseite https://www.kaenguru-online.de/kalender/fuer-minis/museumsfloehe/2026-12-02: Für Minis
+- **kindernoete.de** (6× bei kaenguru-musik-kalender-kinderkonzerte-musiktheate, kaenguru-familienmagazin-koeln-bonn, kaenguru-kalender-fuer-minis-babys-kleinkinder): [kindernoete.de](http://kindernoete.de) – Detailseite https://www.kaenguru-online.de/kalender/musik/bilderbuchkonzert-im-winterschlaf/2026-12-02: Musik
+- **museenkoeln.de** (4× bei kaenguru-familienmagazin-koeln-bonn, verliebtinkoeln-wochenendtipps, mit-vergnuegen-koeln-familien-events): [www.museenkoeln.de/Rjm](http://www.museenkoeln.de/Rjm) – Detailseite https://www.kaenguru-online.de/kalender/museum/rundgang-fuer-familien-durch-return/2026-11-15: Museum
+- **cineplex.de** (27× bei kaenguru-familienmagazin-koeln-bonn, mit-vergnuegen-koeln-familien-events): [www.cineplex.de/koeln](http://www.cineplex.de/koeln) – Detailseite https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-1/2026-11-30: Kino
+- **mittelalterlicher-markt-siegburg.de** (25× bei kaenguru-familienmagazin-koeln-bonn, verliebtinkoeln-wochenendtipps): [www.mittelalterlicher-markt-siegburg.de](http://www.mittelalterlicher-markt-siegburg.de) – Detailseite https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-11-25: Feste und Märkte
+- **jt-bonn.de** (12× bei kaenguru-familienmagazin-koeln-bonn, kindaling-koeln): [www.jt-bonn.de](http://www.jt-bonn.de) – Detailseite https://www.kaenguru-online.de/kalender/fuer-teenager/dear-evan-hansen/2026-11-27: Für Teenager
+- **7zeitenstiefel.de** (9× bei eventfrog-koeln-kinder-familie, kindaling-koeln): [Webseite](https://www.7zeitenstiefel.de/familientouren/mittelalter-krimitour-das-magische-schwert-des-ritters-aus-k%C3%B6ln/) – Detailseite https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/advent-mittelalter-krimi-das-magische-schwert-des-ritters-koeln-7532016336211331801.html: Quellenangabe: ©7zeitensti
+- **bonn.de** (7× bei kaenguru-familienmagazin-koeln-bonn, verliebtinkoeln-wochenendtipps): [bonn.de/medienpaedagogik](https://www.bonn.de/medienpaedagogik) – Detailseite https://www.kaenguru-online.de/kalender/fuer-eltern/alexa-youtube-co-im-kinderzimmer/2026-11-17: Für Eltern
+
+… 344 weitere warten bis zur nächsten Nacht.

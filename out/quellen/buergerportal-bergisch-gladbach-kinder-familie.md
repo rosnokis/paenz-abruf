@@ -889,7 +889,6 @@ Wort & Kunst e.V.
 WürdevollIch e.V.
 Zweitzeugen e.V.
 Zytologieschule Bensberg
-„Bergisch Gladbach für Demokratie und Vielfalt e.V."
 „Pflege-Infos to go“
 Dezember
 04 Dez 10:00 17:00 Eintrittsfreier Museums-Tag für Alle!

@@ -49,7 +49,7 @@ bis 50 €
 ab 200 €
 ★ Kinder-Events in Köln
 Link kopiert!
-1 - 40 von 71
+1 - 40 von 70
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
@@ -58,41 +58,34 @@ Kartenausschnitt geändert.
 ★ Kinderfreundliches Event
 ★ Kinderoper, KÖLN
 ★ Montag, 14. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
-14.12.26 - 02.01.27
+15.12.26 - 02.01.27
 (heute)
 ab
 26,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
-★ [Kokosnuss feiert Weihnachten - Familientag](https://www.mvp.de/koeln/veranstaltungen/kokosnuss-feiert-weihnachten-familientag-brunosaal-koeln-klettenberg/)
-Brunosaal, KÖLN-KLETTENBERG
-★ Montag, 14. Dezember 2026 - Brunosaal - KÖLN-KLETTENBERG - Kokosnuss feiert Weihnachten - Familientag - Drache Kokosnuss feiert Weihnachten - Kammerpuppenspiele Bielefeld
-14.12.2026
-16,88 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/kokosnuss-feiert-weihnachten-familientag-brunosaal-koeln-klettenberg/)
-[Tickets kaufen](https://www.eventim.de/noapp/event/21684538/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
+★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
+★ Puppenspiele der Stadt Köln, KÖLN
+★ Mittwoch, 16. Dezember 2026 bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech...
+16.12. bis 20.12.26
+(morgen)
+17,50 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-15&checkout=2026-12-19&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-16&checkout=2026-12-20&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
 Reisedaten:
-15.12. bis 19.12.26
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-15&checkout=2026-12-19&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-16&checkout=2026-12-20&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
 Anzeigen zu einer Pause.
 [Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
 Anzeigen finanzieren dieses Portal.
-★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
-★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
-★ Puppenspiele der Stadt Köln, KÖLN
-★ bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech zom Chressfess | Puppenspiele...
-16.12. bis 20.12.26
-17,50 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
 [Die Weihnachtsgeschichte erzählt vom Engel und vom Esel](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
 Volksbühne am Rudolfplatz, KÖLN
-Sonntag, 13. Dezember 2026 bis Donnerstag, 24. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
+Sonntag, 20. Dezember 2026 bis Donnerstag, 24. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
 20.12. bis 24.12.26
 12 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
@@ -103,16 +96,16 @@ Montag, 21. Dezember 2026 und Dienstag, 22. Dezember 2026 - Senftöpfchen-Theate
 21.12. bis 22.12.26
 18,70 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 [Aladin - das Musical - HÜRTH](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-buergerhaus-huerth-huerth/)
 Bürgerhaus Hürth, HÜRTH
 Montag, 21. Dezember 2026 - Bürgerhaus Hürth - Aladin - das Musical - Aladin - das Musical | Theater Liberi
 21.12.2026
 [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-buergerhaus-huerth-huerth/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21162736/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Familienprogramm - Tobis kleines Weihnachtswunder - Figurentheater Seifenblasen](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienprogramm-tobis-kleines-weihnachtswunder-figurentheater-pulheim/)
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event
 Theater im Walzwerk, Pulheim
@@ -305,6 +298,12 @@ Aula der Rheinischen Musikschule, KÖLN
 ★ Freitag, 19. März 2027 und Freitag, 19. März 2027 - Bürgerzentrum Nippes- Altenberger Hof - KÖLN - PhilharmonieVeedel Baby - Blüten, Gräser & Sonnenstäubchen - für...
 19.03.2027
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-blueten-graeser-sonnenstaeubchen-fuer-kinder-bis-2-j-19/)
+[Schneekönigin - das Musical - KÖLN (DEUTZ)](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/schneekoenigin-das-musical-theater-am-tanzbrunnen-koeln-deutz/)
+Theater am Tanzbrunnen, KÖLN (DEUTZ)
+Sonntag, 21. März 2027 und Sonntag, 21. März 2027 - Theater am Tanzbrunnen - KÖLN (DEUTZ) - Schneekönigin - das Musical - Schneekönigin - das Musical | Theater Liberi
+21.03.2027
+30 €
+[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/schneekoenigin-das-musical-theater-am-tanzbrunnen-koeln-deutz/)
 Karte schließen
 vorherige Seite
 Beim Verschieben der Karte automatisch suchen

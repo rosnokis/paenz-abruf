@@ -15,7 +15,7 @@ Seelsorgebereich
 Kontakt
 ★ Kath. Familienzentrum Nippes / Bilderstöckchen
 ★ Martina Gürtler-Kruncke
-An St. Franziskus 2
+Wilensteinweg 15
 50739 Köln
 E-Mail: [E-Mail]
 © Kathfz-Nippesbilderstoeckchen

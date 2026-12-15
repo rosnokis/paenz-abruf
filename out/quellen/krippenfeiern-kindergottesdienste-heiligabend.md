@@ -110,9 +110,16 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[In Bewegung kommen, zur Ruhe finden: Neue Kurse für Bewegung und Entspannung an der FBS Köln](https://www.kirche-koeln.de/in-bewegung-kommen-zur-ruhe-finden-neue-kurse-fuer-bewegung-und-entspannung-an-der-fbs-koeln/)
+15. Dezember 2026
+Das neue Jahr ist ein guter Anlass, dem eigenen Körper mehr Aufmerksamkeit zu schenken. Im Bereich Bewegung und Entspannung bietet die FBS Köln dafür neue Kurse an, die Aktivität und …
+[weiterlesen](https://www.kirche-koeln.de/in-bewegung-kommen-zur-ruhe-finden-neue-kurse-fuer-bewegung-und-entspannung-an-der-fbs-koeln/)
+[Abschied in der Klinikarche: Christa Schindler verabschiedet sich mit Seifenblasen und Hoffnung](https://www.kirche-koeln.de/abschied-in-der-klinikarche-christa-schindler-verabschiedet-sich-mit-seifenblasen-und-hoffnung/)
+Am Ende stiegen Seifenblasen aus einem leuchtend blauen Kunststoffwal auf, der neben dem Altar der Krankenhauskapelle stand. Pfarrerin Christa Schindler …
+[weiterlesen](https://www.kirche-koeln.de/abschied-in-der-klinikarche-christa-schindler-verabschiedet-sich-mit-seifenblasen-und-hoffnung/)
 [Liebe als Wagnis: Stadtsuperintendent Bernhard Seiger in Köln-Bayenthal entpflichtet](https://www.kirche-koeln.de/liebe-als-wagnis-stadtsuperintendent-bernhard-seiger-in-koeln-bayenthal-entpflichtet/)
 14. Dezember 2026
-„Liebe und Kontrolle sind Widersprüche. Ja, wer liebt, gibt Kontrolle und Macht ab.“ Es war einer der zentralen Gedanken in der Predigt von Dr. Bernhard Seiger am dritten Advent. Mehrere …
+„Liebe und Kontrolle sind Widersprüche. Ja, wer liebt, gibt Kontrolle und Macht ab.“ Es war einer der zentralen Gedanken in …
 [weiterlesen](https://www.kirche-koeln.de/liebe-als-wagnis-stadtsuperintendent-bernhard-seiger-in-koeln-bayenthal-entpflichtet/)
 [Diakoniespende 2026/2027 stärkt Beratung: So läuft Hilfe in Krisenzeiten ab](https://www.kirche-koeln.de/diakoniespende-2026-2027-staerkt-beratung-so-laeuft-hilfe-in-krisenzeiten-ab/)
 Die Evangelische Beratungsstelle des Evangelischen Kirchenverbandes Köln und Region ist mit Standorten in Köln, Bensberg und Frechen an der Seite …
@@ -129,13 +136,6 @@ Ein Jahr voller Begegnungen, bewegender Momente und neuer Wege liegt hinter uns.
 11. Dezember 2026
 Am Freitag, 29. Januar 2027, heißt es in der Melanchthonarena wieder: Kostüm an, Alltag aus und gemeinsam Fastelovend feiern! Die …
 ★ [weiterlesen](https://www.kirche-koeln.de/zollstock-feiert-karneval-koelsche-party-in-der-melanchthonarena-mit-kinderdreigestirn/)
-[„Ein König, dem geholfen wird“: Nils Lombardo in Brauweiler als Pfarrer eingeführt](https://www.kirche-koeln.de/ein-koenig-dem-geholfen-wird-nils-lombardo-in-brauweiler-als-pfarrer-eingefuehrt/)
-Auf dem Adventskranz in der Gnadenkirche brannte die erste Kerze. Große und kleine Menschen warteten auf das „Christkind“. Im Gottesdienst …
-[weiterlesen](https://www.kirche-koeln.de/ein-koenig-dem-geholfen-wird-nils-lombardo-in-brauweiler-als-pfarrer-eingefuehrt/)
-★ [Kinder in Trennungsprozessen stärken: Diakoniespende 2026/2027 baut Kindergruppe KiT aus](https://www.kirche-koeln.de/kinder-in-trennungsprozessen-staerken-diakoniespende-2026-2027-baut-kindergruppe-kit-aus/)
-10. Dezember 2026
-★ Wenn sich Eltern trennen, verändert sich die Familie. Für die Kinder ist das oft besonders belastend. Die Evangelische Beratungsstelle des …
-★ [weiterlesen](https://www.kirche-koeln.de/kinder-in-trennungsprozessen-staerken-diakoniespende-2026-2027-baut-kindergruppe-kit-aus/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

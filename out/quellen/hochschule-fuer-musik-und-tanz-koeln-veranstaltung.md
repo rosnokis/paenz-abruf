@@ -2,44 +2,29 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Abschlusskonzert Master Lied­gestaltung Klavier und Master Gesang Lied/Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-abschlusskonzert-master-liedgestaltung-klavier-und-master-gesang-lied/konzert/)
-14.12.2026
-13:00
-Uhr
-Konzertsaal
-Köln
-Abschlusskonzert Master Lied­gestaltung Klavier und Master Gesang Lied/Konzert
-[FAGOTTISSIMO](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-fagottissimo/)
-19:00
-Aachen
-FAGOTTISSIMO
-[WDR3 CAMPUS KONZERT](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-wdr3-campus-konzert/)
-19:30
-Konzertsaal Neubau
-WDR3 CAMPUS KONZERT
-[Vortragsabend der Trompetenklasse](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-vortragsabend-der-trompetenklasse/)
-Kammermusiksaal
-Vortragsabend der Trompetenklasse
-[Jazzlines – Songlines](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/14-12-2026-jazzlines-songlines/)
-20:00
-King Georg
-Jazzlines – Songlines
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-lunchtime-konzerte-in-st-kunibert/)
 15.12.2026
 13:30
+Uhr
 St. Kunibert
+Köln
 Lunchtime-Konzerte in St. Kunibert
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/27-06-2025-klavierabend-1-2-3/)
+19:30
 Konzertsaal Wuppertal
 Wuppertal
 Klavierabend
 [Fagottissimo – Musik aus 4 Jahrhunderten für 2-20 Fagotte](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-ensembleabend-fagott/)
+Konzertsaal Neubau
 Fagottissimo – Musik aus 4 Jahrhunderten für 2-20 Fagotte
 [Fortepiano-Abend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-fortepiano-abend/)
+Kammermusiksaal
 Fortepiano-Abend
 [SPITZENTÖNE 2026 - AVE MARIA - ausverkauft](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-spitzentoene-2026-ave-maria/)
 SPITZENTÖNE 2026 - AVE MARIA - ausverkauft
 [TrompetenEcho](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-trompetenecho/)
+20:00
+King Georg
 TrompetenEcho
 [Offenes Weihnachtssingen mit dem Vorchor](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-weihnachtssingen-vorchor/)
 16.12.2026
@@ -52,10 +37,11 @@ Offenes Weihnachtssingen mit dem Vorchor
 18:00
 Ringvorlesung - KANONS IN DER KRISE
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-gitarrenabend/)
+19:00
+Konzertsaal
+Aachen
 Gitarrenabend
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/23-01-2024-klavierabend-4-1-2-1-2-1/)
-[Klassenabend Gesang](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-klassenabend-gesang/)
-Klassenabend Gesang
 [Björk Revisited](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-bjoerk-revisited/)
 JAKI – Klub im Stadtgarten Köln
 Björk Revisited
@@ -68,6 +54,7 @@ Heimspiel
 Saxophone Summit
 [Mittagsmusik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-mittagsmusik/)
 18.12.2026
+13:00
 Mittagsmusik
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-klavierabend/)
 [Weihnachtliches Blechbläserkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2023-weihnachtliches-blechblaeserkonzert-1-1/)
@@ -372,6 +359,8 @@ Großer Saal, Historische Stadthalle
 Sinfoniekonzert
 [Musikalische Kaffeetafel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-01-2024-musikalische-kaffeetafel-1-1-1-2-2-1-1-1-1/)
 09.05.2027
+[Flötenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-02-2024-floetenabend-1-1-3-1-1-2-2-1-1/)
+13.05.2027
 Juni 2027
 [Musikalische Kaffeetafel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-01-2024-musikalische-kaffeetafel-1-1-1-2-2-1-1-1-1-1/)
 13.06.2027

@@ -67,7 +67,7 @@ Do 12:00 Uhr
 Do 16:00 Uhr
 Do 19:00 Uhr
 [Saskia Fröhlich: FUN FACTS witzig wichtig richtig »](https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-saskia-froehlich/)
-[Tickets](https://api.qultor.de/saskia-froehlich-fun-facts-witzig-wichtig-richtig/saskia-froehlich-fun-facts-witzig-wichtig-richtig-2026-12-17-1900/tickets)
+[Tickets](https://rausgegangen.de/events/saskia-frohlich-fun-facts-witzig-wichtig-richtig-0/)
 18.12.
 Fr 10:00 Uhr
 Fr 16:00 Uhr

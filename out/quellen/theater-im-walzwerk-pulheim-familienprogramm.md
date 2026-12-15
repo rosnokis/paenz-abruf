@@ -24,9 +24,15 @@ Jan.
 [Ein Koffer voll Dornröschen](https://www.eventbrite.de/e/ein-koffer-voll-dornroschen-tickets-2003790796212)
 ★ Ein alter Koffer öffnet sich – und mit ihm eine kleine Welt aus Märchen und Theater. Gespielt vom Seifenblasen…
 [Tickets](https://www.eventbrite.de/e/ein-koffer-voll-dornroschen-tickets-2003790796212)
+März 2027
+März
+03
+10:30
+[Der Knuffelschnuffelwolf … der nicht böse sein wollte](https://www.eventbrite.de/e/der-knuffelschnuffelwolf-der-nicht-bose-sein-wollte-tickets-2006796823320)
+★ Musikalisches Lesetheater für Kinder von 3 bis 8 Jahren mit Chris Pichler, Julia Zielinski und Olga Reiser.Im Märchen…
+[Tickets](https://www.eventbrite.de/e/der-knuffelschnuffelwolf-der-nicht-bose-sein-wollte-tickets-2006796823320)
 Oktober 2027
 Okt.
-03
 15:00
 [Zauberlehrstunde auf Hogwarts](https://www.eventbrite.de/e/zauberlehrstunde-auf-hogwarts-tickets-2005995618896)
 ★ Interaktive Kinderzaubershow auf Hogwarts: Kleine Zauberlehrlinge erleben mit dem Zauberlehrer magische Abenteuer.Bei…

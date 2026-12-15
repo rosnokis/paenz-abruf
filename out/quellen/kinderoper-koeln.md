@@ -6,6 +6,9 @@
 ★ Preisgekrönt und zukunftsweisend – das ist die Kinderoper der Oper Köln. Sie wurde 1996 gegründet und ist die erste Institution in Europa, die Musiktheater speziell für junges Publikum auf die Bühne bringt.
 ★ Unsere (nicht nur) jungen Zuschauer*innen können hier klassische Opernwerke von Purcell über Mozart bis Wagner erleben, aber auch zeitgenössische Opern und Uraufführungen. Unsere mobilen Produktionen zeigen wir auch in Kindergärten und Kitas für unser jüngstes Publikum.
 ★ Kinder und Jugendliche können bei uns auch selbst zu Komponist*innen, Librettist*innen, Bühnenbildner*innen und Sänger*innen werden.
+★ Neu: Der Newsletter der Kinderoper Köln
+★ Ob kommende Premieren, Mitmachprogramm für Familien oder Sonderveranstaltungen – mit unserem neuen Newsletter erfahren Sie, was in der Kinderoper Köln ansteht.
+[Jetzt anmelden](https://www.oper.koeln/newsletter-der-oper-koeln)
 Programm 26/27
 Uraufführung am 10.10.2026
 [Der König verschenkt was](https://www.oper.koeln/produktion/der-koenig-verschenkt-was)

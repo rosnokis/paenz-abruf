@@ -8,7 +8,6 @@
   },
   "offers": [
    {
-    "price": "0",
     "priceCurrency": "EUR"
    }
   ],
@@ -27,7 +26,6 @@
   },
   "offers": [
    {
-    "price": "0",
     "priceCurrency": "EUR"
    }
   ],

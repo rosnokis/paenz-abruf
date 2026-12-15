@@ -28,6 +28,8 @@ Freitag, 25. Dezember
 Samstag, 26. Dezember
 Sonntag, 27. Dezember
 [14:30 Advent-Mittelalterkrimi: Das magische Schwert des Ritters Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/advent-mittelalterkrimi-das-magische-schwert-des-ritters/koeln-innenstadt)
+Montag, 28. Dezember
+★ [11:00 Das Elmar-Abenteuer Bonn-Beuel](https://www.kindaling.de/kindertheater-shows/das-elmar-abenteuer/bonn-beuel)
 [Die Schlittschuhzeit ist da - die schönsten Eisbahnen auf einen Blick](https://www.kindaling.de/magazin/eislaufen-koeln-die-tollsten-eisbahnen-in-deiner-naehe)
 BELIEBTE KURSE & FERIENCAMPS
 [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/naturcamps/englisches-reitcamp-wiehl/wiehl)

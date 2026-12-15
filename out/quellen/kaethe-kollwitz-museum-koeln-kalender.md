@@ -10,32 +10,19 @@ Reihe
 Sonderausstellung
 Zeitraum
 DEZEMBER 2026
-Montag
-14
-Dez
-★ Die Führung für Eltern + Baby
-11:00 – 12:30
-★ Elternzeit
-Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
-★ Immer am zweiten Montag im Monat laden wir ein zu einer Kunstpause für Eltern mit Baby. Gemeinsam sehen wir uns die jeweils aktuelle Ausstellung an. Ganz in Ruhe, ganz unter uns. Wir nehmen uns die Zeit, die Sie und Ihr Kind brauchen – auch zum Stillen, Weinen oder Wickeln. Eine Tragehilfe während des Rundgangs ist von Vorteil, aber kein Muss. Es ist auch genügend Platz für den Kinderwagen.
-Dauer: 90 Minuten
-Treffpunkt: Museumskasse
-★ Zielgruppe: Eltern + Baby
-Kosten: 10,00 € / erm. 7,00 € (inkl. Eintritt)
-Anmeldeschluss: 10.12.2026
-Rahmenprogramm zu: Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
-Anmeldung bis vier Tage vorher unter [E-Mail]
-[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=224) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Donnerstag
 17
+Dez
 Öffentliche Führung
 17:00 – 18:00
 Hanna Nagel
 Einblicke und Hintergründe
+Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 Unbequem, scharfsinnig und ihrer Zeit weit voraus: Mit spitzem Griffel entlarvt Hanna Nagel (1907–1975) Geschlechterrollen, Machtmissbrauch und gesellschaftliche Missstände. Ihre feministischen und antidiskriminierenden Positionen kommen erst nach ihrem Tod ans Licht, die politische Sprengkraft dieser Werke entfaltet sich heute in ihrer ganzen Aktualität. Kommen Sie mit unseren Kunstvermittler*innen auf eine Tour durch die Ausstellung!
 Dauer: 45 Minuten
 Zielgruppe: Alle
 Kosten: nur Eintritt
+Rahmenprogramm zu: Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 Ohne Anmeldung, Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=206) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Samstag
@@ -46,6 +33,7 @@ In der Weihnachtsdruckerei
 Willkommen in der Kollwitz-Werkstatt
 KÄTHE KOLLWITZ – Werkschau
 Brauchst du noch eine Weihnachtskarte zum Verschicken oder möchtest du deine Geschenke in diesem Jahr mit selbstgedruckten Karten verzieren? Dann komm zu uns in die Weihnachtsdruckerei und lass deiner künstlerischen Ader freien Lauf. Ob Sterne, Tannenbaum oder Glöckchen, bunt, einfarbig oder glitzernd, oder doch ein eigenes Kunstwerk zum Verschenken – gemeinsam machen wir es möglich!
+Treffpunkt: Museumskasse
 ★ Zielgruppe: Kinder
 Kosten: 10,00 € (inkl. Material)
 Anmeldeschluss: 16.12.2026
@@ -61,6 +49,7 @@ Dauer: jeweils 4 Stunden
 Treffpunkt: Kollwitz Werkstatt im Kollwitz Forum
 Zielgruppe: Erwachsene
 Kosten: 95,00 € (zzgl. Materialkosten nach Verbrauch)
+Anmeldeschluss: 10.12.2026
 In Kooperation mit der Kölner Grafikwerkstatt
 Anmeldung unter [E-Mail]
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=227) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
@@ -74,6 +63,7 @@ JANUAR 2027
 03
 Jan
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=196) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+Montag
 04
 ★ WEIHNACHTSFERIEN Workshop für Mädchen ab 12 Jahren — 4.+5.1.2027
 10:00 – 13:00
@@ -92,6 +82,7 @@ Führung & Workshop
 Feierabend!
 ★ Führung mit Mini-Workshop am »Langen Donnerstag«
 Wer war Hanna Nagel und woher stammen ihre Bildideen? Was hat sie beeinflusst, inspiriert und begeistert? Bei unserer Feierabend-Führung am »Langen Donnerstag« gibt es Antworten auf diese Fragen – und die Gelegenheit, in unserem neuen Kreativraum selbst künstlerisch tätig zu werden.
+Dauer: 90 Minuten
 Kosten: kostenlos!
 Ohne Anmeldung. Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=222) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
@@ -106,7 +97,14 @@ Kosten: 8,00 € / erm. 4,00 € zzgl. 2,00 € Materialkosten
 10
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=197) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 11
+★ Die Führung für Eltern + Baby
+11:00 – 12:30
+★ Elternzeit
+★ Immer am zweiten Montag im Monat laden wir ein zu einer Kunstpause für Eltern mit Baby. Gemeinsam sehen wir uns die jeweils aktuelle Ausstellung an. Ganz in Ruhe, ganz unter uns. Wir nehmen uns die Zeit, die Sie und Ihr Kind brauchen – auch zum Stillen, Weinen oder Wickeln. Eine Tragehilfe während des Rundgangs ist von Vorteil, aber kein Muss. Es ist auch genügend Platz für den Kinderwagen.
+★ Zielgruppe: Eltern + Baby
+Kosten: 10,00 € / erm. 7,00 € (inkl. Eintritt)
 Anmeldeschluss: 07.01.2027
+Anmeldung bis vier Tage vorher unter [E-Mail]
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=225) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Mittwoch
 13
@@ -120,4 +118,11 @@ Kosten: 15,00 € / erm. 10,00 €
 Ein Diskussionsabend mit Evamaria Schaller, Künstlerin und Lehrende an der Muthesius Kunsthochschule und der Alanus Hochschule, Köln, Marina Fischer, Psychologin bei der Themis Vertrauensstelle, Berlin, und Lynn Busch, Kuratorin im Kollwitz Museum Köln
 Ohne Anmeldung
 [Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=183&vt=219) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=219) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+14
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=208) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+16
+Kuratorinnenführung mit Lynn Busch
+On Point - Die gesellschaftskritischen Grafiken von Hanna Nagel
+Unbequem, scharfsinnig und ihrer Zeit weit voraus: Mit spitzem Griffel entlarvt Hanna Nagel Geschlechterrollen, Machtmissbrauch und gesellschaftliche Missstände. Ihre feministischen und antidiskriminierenden Positionen kommen erst nach ihrem Tod ans Licht, die politische Sprengkraft dieser Werke entfaltet sich heute in ihrer ganzen Aktualität.
+Kosten: nur Eintritt, ohne Anmeldung
+[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=220) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)

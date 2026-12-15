@@ -1,22 +1,6 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 14 to Dec 15](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
-[Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
-[KARAOKE](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
-Mon, Dec 14, 2026
-7:00 PM
-19:00
-Tue, Dec 15, 2026
-1:00 AM
-01:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261214T180000Z/20261215T000000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/14/karaoke?format=ical)
-MONTAG / 14.12.26 / 19:00
-KARAOKE
-BRING YOUR FAVOURITE SONGS & FRIENDS!
-FREE ENTRY
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
 [Dec 16 to Dec 17](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
 [Konzert](https://www.bumannundsohn.de/programm?category=Konzert), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [TIEL & FRIENDS](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
@@ -60,6 +44,7 @@ Sat, Dec 19, 2026
 FREITAG / 18.12.26 / 22:00 - 05:00
 DJ: DJ Densen x Miky
 MUSIC: HIPHOP x AFROBEATS x DANCEHALL
+FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
 [Dec 19 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
@@ -111,11 +96,22 @@ Ich mach dich gesund, sagte der Bär - THEATER ROSENFISCH
 ★ Theater mit Figuren für Kinder ab 4 Jahren und Familienpublikum.
 ★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/ich-mach-dich-gesund-sagte-der-bar-figurentheater-fur-kinder)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
-[Dec 21 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
+[Dec 20 4:30 PM 16:30](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
 [Event](https://www.bumannundsohn.de/programm?category=Event)
+[Sing doch eine met](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
+4:30 PM
+16:30
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Sing%20doch%20eine%20met&dates=20261220T153000Z/20261220T173000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet?format=ical)
+SONNTAG / 20.12.26 / 16:30
+[TICKETS](https://t.rausgegangen.de/tickets/sing-doch-eine-met-zesamme-singe-op-de-ihrefelder-weihnachts)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
+[Dec 21 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
 [Kölschmas Club - Mitsingkonzert](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
 Monday, December 21, 2026
+7:00 PM
 11:00 PM
+19:00
 23:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=K%C3%B6lschmas%20Club%20-%20Mitsingkonzert&dates=20261221T180000Z/20261221T220000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert?format=ical)
@@ -131,12 +127,17 @@ DIENSTAG / 22.12.26 / 18:30 - 22:00
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-10)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
 [Dec 23 to Dec 24](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
+[Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 Wed, Dec 23, 2026
 Thu, Dec 24, 2026
+1:00 AM
+01:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261223T180000Z/20261224T000000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/23/karaoke?format=ical)
 MITTWOCH / 23.12.26 / 19:00
+KARAOKE
+BRING YOUR FAVOURITE SONGS & FRIENDS!
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 [Dec 25 to Dec 26](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
 [PARTY // TOO HOT](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
@@ -211,6 +212,14 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 14 to Dec 15](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
+[KARAOKE](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
+Mon, Dec 14, 2026
+Tue, Dec 15, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261214T180000Z/20261215T000000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/14/karaoke?format=ical)
+MONTAG / 14.12.26 / 19:00
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
 [Dec 13 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
 ★ [ZAUBEREI & CLOWNERIE FÜR KINDER](https://www.bumannundsohn.de/programm/2026/12/13/clownmarco)
 Sunday, December 13, 2026
@@ -298,8 +307,6 @@ w/ EESE
 [Dec 6 4:30 PM 16:30](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
 [XMAS DAYDRINKING - SINGLES ONLY](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly)
 Sunday, December 6, 2026
-4:30 PM
-16:30
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=XMAS%20DAYDRINKING%20-%20SINGLES%20ONLY&dates=20261206T153000Z/20261206T200000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/6/xmasdaydrinkingsinglesonly?format=ical)
 SAMSTAG / 06.12.26 / 16:30 - 21:00
@@ -485,13 +492,3 @@ DIENSTAG / 24.11.26 / 21:00 - 23:00
 DIENSTAG / 24.11.26 / 19:00 - 23:30
 [TICKETS](https://rausgegangen.de/events/love-at-first-slide-koln-power-point-dating-by-rausgegangen-9/)
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/24/loveatfirstslide)
-[Nov 22 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/11/22/theaterrosenfisch-kuckuckundesel)
-★ [FIGURENTHEATER FÜR KINDER](https://www.bumannundsohn.de/programm/2026/11/22/theaterrosenfisch-kuckuckundesel)
-Sunday, November 22, 2026
-★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=FIGURENTHEATER%20F%C3%9CR%20KINDER&dates=20261122T134500Z/20261122T150000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/22/theaterrosenfisch-kuckuckundesel?format=ical)
-SONNTAG / 22.11.26 / 14:45 - 16:00
-KUCKUCK UND ESEL - THEATER ROSENFISCH
-★ Für Kinder ab 3 Jahren und Familienpublikum
-🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/kuckuck-und-esel-figurentheater-theater-rosenfisch)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/22/theaterrosenfisch-kuckuckundesel)

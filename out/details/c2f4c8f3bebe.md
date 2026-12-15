@@ -1,5 +1,5 @@
 URL: https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/
-ABGERUFEN: 2026-12-14T18:41
+ABGERUFEN: 2026-12-15T21:25
 VON: tickets.yml
 
 [Urlaub & Freizeit in Deutschland Urlaub & Freizeit](https://www.mvp.de/)
@@ -8,7 +8,7 @@ Reiseziele werden geladen …
 Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
 ★ Kinderfreundliches Event
 KÖLN
-bis 24.12.2026
+20.12. bis 24.12.2026
 ★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie.
 ★ Der kleine freche Esel Fridolin stolpert fast über einen Engel. Doch was macht ein Engel hier auf unserer Erde? Er möchte den Kindern die Weihnachtsgeschichte erzählen, aber leider ist er sehr vergesslich. Glücklicherweise kennt das Eselchen Maria und Josef höchstpersönlich, denn es hat die schwangere Maria nach Bethlehem getragen. Allerdings sieht er manches ein bisschen anders… Mit seiner Hilfe kommt beim Engel die Erinnerung wieder. So erzählen die beiden vom großen Wunder und singen mit uns zusammen fröhlich zur Geburt Christi.
 Dauer (inklusive Weihnachtslieder) ca. 45 Min.

@@ -76,15 +76,6 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-14",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Der König verschenkt was\"",
-  "location": {
-   "name": "Köln"
-  },
   "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-15",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
@@ -158,6 +149,15 @@
    "name": "Bonn"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-20",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "„Hänsel und Gretel\"",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-23",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
