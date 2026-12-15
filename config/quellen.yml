@@ -625,3 +625,10 @@ quellen:
   url: https://www.waldorfschule-koeln.de/aktuelles/
   note: Schulkonzerte, Basare, Feste und Aufführungen, oft offen für Familien. Termine stehen unter Aktuelles.
   seit: '2026-12-13'
+- id: eventguide-koeln-mit-kindern
+  name: Eventguide Köln – Mit Kindern
+  group: Übersichten
+  url: https://eventguide.ai/de/koeln/mit-kindern
+  note: Sammelkalender mit Familienbezug, gemischt (auch Erwachsenen-Events). Termine einzeln beim Veranstalter
+    prüfen.
+  seit: '2026-12-15'
