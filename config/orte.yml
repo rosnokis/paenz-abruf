@@ -2,30 +2,10 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Bergisch Gladbacher Straße 499, Holweide
-  veedel: Holweide
-  versuche: 0
-- place: Gloria Theater, Apostelnstraße 13, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Ehrenfeld
-- place: MAKK – Museum für Angewandte Kunst, An der Rechtschule, Altstadt
-  veedel: Altstadt
-  lat: 50.93860
-  lon: 6.95290
-  quelle: hand
-- place: Roonstraße 54, Neustadt-Süd
-  veedel: Neustadt-Süd
-  versuche: 0
-- place: Stadthalle Köln-Mülheim, Jan-Wellem-Straße 2, Mülheim
-  veedel: Mülheim
-  versuche: 0
-- place: Theater am Tanzbrunnen, Rheinparkweg 1, Deutz
-  veedel: Deutz
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -68,6 +48,12 @@ orte:
   lon: 6.98054
   quelle: osm
   stand: '2026-12-07'
+- place: Bergisch Gladbacher Straße 499, Holweide
+  veedel: Holweide
+  lat: 50.96896
+  lon: 7.04134
+  quelle: osm
+  stand: '2026-12-16'
 - place: Bischofsgartenstraße 1, Altstadt
   veedel: Altstadt
   lat: 50.94062
@@ -296,6 +282,12 @@ orte:
   lon: 6.87911
   quelle: osm
   stand: '2026-12-07'
+- place: Gloria Theater, Apostelnstraße 13, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93768
+  lon: 6.94491
+  quelle: osm
+  stand: '2026-12-16'
 - place: Gut Leidenhausen, Karthäuserhäuschen, Porz-Eil
   veedel: Porz
   lat: 50.89701
@@ -566,6 +558,11 @@ orte:
   lon: 6.96366
   quelle: osm
   stand: '2026-12-07'
+- place: MAKK – Museum für Angewandte Kunst, An der Rechtschule, Altstadt
+  veedel: Altstadt
+  lat: 50.9386
+  lon: 6.9529
+  quelle: hand
 - place: Markusstraße, Zollstock
   veedel: Zollstock
   lat: 50.90043
@@ -686,6 +683,12 @@ orte:
   lon: 6.79481
   quelle: osm
   stand: '2026-12-07'
+- place: Roonstraße 54, Neustadt-Süd
+  veedel: Neustadt-Süd
+  lat: 50.93232
+  lon: 6.93607
+  quelle: osm
+  stand: '2026-12-16'
 - place: Rosenhöfe, Venloer Straße 193, Ehrenfeld
   veedel: Ehrenfeld
   lat: 50.9456
@@ -770,6 +773,12 @@ orte:
   lon: 6.93516
   quelle: osm
   stand: '2026-12-07'
+- place: Stadthalle Köln-Mülheim, Jan-Wellem-Straße 2, Mülheim
+  veedel: Mülheim
+  lat: 50.95988
+  lon: 7.00502
+  quelle: osm
+  stand: '2026-12-16'
 - place: Stadtteilbibliothek Bocklemünd/Mengenich, Görlinger-Zentrum 13–15, Bocklemünd
   veedel: Bocklemünd
   lat: 50.98023
@@ -884,6 +893,12 @@ orte:
   lon: 6.90397
   quelle: osm
   stand: '2026-12-07'
+- place: Theater am Tanzbrunnen, Rheinparkweg 1, Deutz
+  veedel: Deutz
+  lat: 50.94589
+  lon: 6.97042
+  quelle: osm
+  stand: '2026-12-16'
 - place: Theater im Puppenpavillon, Kaule 21, Bergisch Gladbach
   veedel: Bergisch Gladbach
   lat: 50.95277

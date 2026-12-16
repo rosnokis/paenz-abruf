@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-15",
+"stand": "2026-12-16",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
 "Adenauerallee 37, Bonn": [
@@ -29,6 +29,10 @@
 "Bayer Erholungshaus, Nobelstraße 37, Leverkusen": [
 51.03428,
 6.98054
+],
+"Bergisch Gladbacher Straße 499, Holweide": [
+50.96896,
+7.04134
 ],
 "Bischofsgartenstraße 1, Altstadt": [
 50.94062,
@@ -181,6 +185,10 @@
 "Gertrudenhof, Lortzingstraße 160, Hürth": [
 50.88805,
 6.87911
+],
+"Gloria Theater, Apostelnstraße 13, Innenstadt": [
+50.93768,
+6.94491
 ],
 "Gut Leidenhausen, Karthäuserhäuschen, Porz-Eil": [
 50.89701,
@@ -362,6 +370,10 @@
 50.91972,
 6.96366
 ],
+"MAKK – Museum für Angewandte Kunst, An der Rechtschule, Altstadt": [
+50.9386,
+6.9529
+],
 "Markusstraße, Zollstock": [
 50.90043,
 6.95054
@@ -442,6 +454,10 @@
 50.99976,
 6.79481
 ],
+"Roonstraße 54, Neustadt-Süd": [
+50.93232,
+6.93607
+],
 "Rosenhöfe, Venloer Straße 193, Ehrenfeld": [
 50.9456,
 6.92628
@@ -497,6 +513,10 @@
 "Stadtgarten, Venloer Str. 40, Belgisches Viertel": [
 50.94299,
 6.93516
+],
+"Stadthalle Köln-Mülheim, Jan-Wellem-Straße 2, Mülheim": [
+50.95988,
+7.00502
 ],
 "Stadtteilbibliothek Bocklemünd/Mengenich, Görlinger-Zentrum 13–15, Bocklemünd": [
 50.98023,
@@ -573,6 +593,10 @@
 "Tante Astrid e.V., Vogelsanger Straße 282, Ehrenfeld": [
 50.95189,
 6.90397
+],
+"Theater am Tanzbrunnen, Rheinparkweg 1, Deutz": [
+50.94589,
+6.97042
 ],
 "Theater im Puppenpavillon, Kaule 21, Bergisch Gladbach": [
 50.95277,
