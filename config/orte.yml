@@ -2,14 +2,30 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
+- place: Bergisch Gladbacher Straße 499, Holweide
+  veedel: Holweide
+  versuche: 0
+- place: Gloria Theater, Apostelnstraße 13, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 1
   grund: kein passender Treffer nahe Ehrenfeld
 - place: MAKK – Museum für Angewandte Kunst, An der Rechtschule, Altstadt
   veedel: Altstadt
-  versuche: 3
-  grund: kein passender Treffer nahe Altstadt
+  lat: 50.93860
+  lon: 6.95290
+  quelle: hand
+- place: Roonstraße 54, Neustadt-Süd
+  veedel: Neustadt-Süd
+  versuche: 0
+- place: Stadthalle Köln-Mülheim, Jan-Wellem-Straße 2, Mülheim
+  veedel: Mülheim
+  versuche: 0
+- place: Theater am Tanzbrunnen, Rheinparkweg 1, Deutz
+  veedel: Deutz
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195

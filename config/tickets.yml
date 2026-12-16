@@ -5,9 +5,6 @@
 seiten:
 - url: https://www.horizont-theater.de/produktionen/kuhswantje.html
   note: Die Kuh Swantje (Krabbeltheater), mehrere Termine
-- url: https://www.guerzenich-orchester.de/en/event-detail/das-geheimnis-der-weihnachtswichtel
-  note: Gürzenich-Familienkonzert, So 13.12.
-  bis: '2026-12-13'
 - url: https://eventfrog.de/de/p/kinderveranstaltungen/kurs/workshop-offener-kreativraum-fuer-kinder-ab-1-jahr-koeln-7517244742163237767.html
   note: Offener Kreativraum ab 1 Jahr, Do 17 Uhr ab 19.11.2026
   bis: '2026-12-24'
@@ -20,14 +17,6 @@ seiten:
   note: 'PhilharmonieVeedel Pänz: So bin ich, 11.–17.02.2027'
   bis: '2027-02-17'
   seit: '2026-11-17'
-- url: https://eventfrog.de/de/p/gruppen/warten-auf-das-christkind-kindertheater-zauberfloeckchen-7512530867866044697.html
-  note: Warten auf das Christkind (Zauberflöckchen), 13.12.2026
-  bis: '2026-12-13'
-  seit: '2026-11-19'
-- url: https://eventfrog.de/de/p/kinderveranstaltungen/kinderzirkus/klamauk-kinder-und-jugendzirkus-koeln-7435670043994649978.html
-  note: KLAMAUK Kinder- und Jugendzirkus, 13.12.2026
-  bis: '2026-12-13'
-  seit: '2026-11-20'
 - url: https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html
   note: Circus Charles Monroe, 18.12.2026 bis 03.01.2027
   bis: '2027-01-03'
@@ -40,14 +29,6 @@ seiten:
   note: Mary, Happy und der Weihnachtsmann (Horizont Theater), 28.11.–23.12.2026
   bis: '2026-12-23'
   seit: '2026-11-24'
-- url: https://www.kindertheater-zauberfloeckchen.de/produkt/warten-auf-das-christkind-2026-koeln-nippes/
-  note: Warten auf das Christkind (Nippes), 13.12.
-  bis: '2026-12-13'
-  seit: '2026-11-26'
-- url: https://www.bumannundsohn.de/programm/2026/12/13/clownmarco
-  note: Zauberei & Clownerie mit Clown Marco, 13.12.
-  bis: '2026-12-13'
-  seit: '2026-11-26'
 - url: https://www.fwt-koeln.de/veranstaltung/open-end-babybuehne-20261202
   note: BabyBühne im Freien Werkstatt Theater, 2.12. bis 17.12.
   bis: '2026-12-17'
@@ -84,10 +65,6 @@ seiten:
   note: Die Weihnachtsgeschichte erzählt vom Engel und vom Esel, 13.12. bis 24.12.
   bis: '2026-12-24'
   seit: '2026-11-28'
-- url: https://www.mvp.de/nordrhein-westfalen/veranstaltungen/drache-kokosnuss-feiert-weihnachten-brunosaal-koeln-klettenberg/
-  note: Drache Kokosnuss feiert Weihnachten, 10.12. bis 14.12.
-  bis: '2026-12-14'
-  seit: '2026-11-29'
 - url: https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/
   note: Engel und Esel Weihnachtskonzert, 21.12. bis 22.12.
   bis: '2026-12-22'
@@ -116,3 +93,15 @@ seiten:
   note: Das kleine Zottel Mottel feiert Weihnachten, bis 23.12.
   bis: '2026-12-23'
   seit: '2026-12-08'
+- url: https://franzosensitzung.koeln
+  note: Franzosensitzung för Pänz, 28.01.2027
+  bis: '2027-01-28'
+  seit: '2026-12-16'
+- url: https://www.mvp.de/koeln/veranstaltungen/zauberfloete-fuer-die-ganze-familie-mit-erzaehler-koeln/
+  note: Die Zauberflöte für die ganze Familie, 29.12.2026
+  bis: '2026-12-29'
+  seit: '2026-12-16'
+- url: https://volksbuehne-rudolfplatz.de/programm/linus-faber-elfenmission-2026-12-30/
+  note: 'Linus Faber: Elfenmission, 30.12.2026'
+  bis: '2026-12-30'
+  seit: '2026-12-16'
