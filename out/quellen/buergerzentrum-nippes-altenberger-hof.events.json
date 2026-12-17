@@ -1,23 +1,5 @@
 [
  {
-  "name": "Forumtheater &#8222;Gemeinsam Haltung zeigen&#8220;",
-  "startDate": "2026-12-15",
-  "endDate": "2026-12-15",
-  "location": {
-   "name": "Feierraum"
-  },
-  "offers": [
-   {
-    "price": "kostenlos",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/forumtheater-gemeinsam-haltung-zeigen/?occurrence=2026-12-15&",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
   "name": "OHRENschmausen",
   "startDate": "2026-12-16",
   "endDate": "2026-12-16",
@@ -85,6 +67,24 @@
    }
   ],
   "url": "https://buergerzentrum-nippes.de/events/47-jahre-neppeser-schluempfe-von-1980/?occurrence=2027-01-09",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "Kindersitzung der Nippeser Bürgerwehr",
+  "startDate": "2027-01-12",
+  "endDate": "2027-01-12",
+  "location": {
+   "name": "Scheune"
+  },
+  "offers": [
+   {
+    "price": "11€ zzgl. Gebühren",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/kindersitzung-der-nippeser-buergerwehr/?occurrence=2027-01-12&",
   "eventStatus": "EventScheduled",
   "kinder": true,
   "quelle": "https://www.buergerzentrum-nippes.de"

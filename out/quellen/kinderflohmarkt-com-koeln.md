@@ -3,7 +3,7 @@
 ## Quelle: https://kinderflohmarkt.com/de/koeln/
 ★ [Kinderflohmärkte Köln](https://kinderflohmarkt.com/de/koeln/) [Nordrhein-Westfalen / NRW, DE](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/)
 ★ Termine für Flohmärkte und Basare in Köln, um gebrauchte Kindersachen zu verkaufen & zu finden
-★ 10 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln
+★ 11 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln
 ★ 🙋🏻‍♀️ Der Kauf von Baby- und Kinder-Ausstattung sowie -bekleidung ist erfahrungsgemäß nicht billig 💸 und
 die lieben Kleinen wachsen schnell heraus, so dass oft schöne und gut erhaltene Teile einfach
 nicht mehr benötigt werden.
@@ -82,11 +82,21 @@ Wir freuen uns auf Euch!
 ★ [Details](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/bonn/gemeindehaus-auferstehungskirche-bonn-venusberg-53127-bonn-599/)
 ★ Kinderflohmärkte & Kinderbasare im März 2027
 6. März 2027
+★ Kinderflohmarkt und Schulranzenbasar
+GGS-Uferstrasse
+Im OGS Neubau
+42799 Leichlingen
+Datum 06.03.2027 Zeit
+14:30 - 17 Uhr
+Schulstraße 1,
+Barrierefrei..
+weitere Informationen Barrierefrei
+Kontakt Plätze sind bereits vergeben. Ranzen nehmen wir gerne an.
+★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/leichlingen-rheinland/ggs-uferstrasse-42799-leichlingen-11635/)
 ★ Kindersachen Basar "Rund ums Kind"
 Gesamtschule-Hennef-West
 Schulzentrum Hennef-Mitte
 53773 Hennef (Mitte)
-Datum 06.03.2027 Zeit
 12:30 - 15 Uhr
 Fritz-Jacobi-Straße 10,
 ★ Bei diesem Basar kann neben gut erhaltener Kinderbekleidung auch alles andere rund um das Kind gekauft werden. Angeboten..

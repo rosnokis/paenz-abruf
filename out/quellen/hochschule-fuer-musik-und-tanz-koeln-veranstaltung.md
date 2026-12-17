@@ -2,62 +2,32 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-lunchtime-konzerte-in-st-kunibert/)
-15.12.2026
-13:30
-Uhr
-St. Kunibert
-Köln
-Lunchtime-Konzerte in St. Kunibert
-[Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/27-06-2025-klavierabend-1-2-3/)
-19:30
-Konzertsaal Wuppertal
-Wuppertal
-Klavierabend
-[Fagottissimo – Musik aus 4 Jahrhunderten für 2-20 Fagotte](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-ensembleabend-fagott/)
-Konzertsaal Neubau
-Fagottissimo – Musik aus 4 Jahrhunderten für 2-20 Fagotte
-[Fortepiano-Abend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-fortepiano-abend/)
-Kammermusiksaal
-Fortepiano-Abend
-[SPITZENTÖNE 2026 - AVE MARIA - ausverkauft](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-spitzentoene-2026-ave-maria/)
-SPITZENTÖNE 2026 - AVE MARIA - ausverkauft
-[TrompetenEcho](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/15-12-2026-trompetenecho/)
-20:00
-King Georg
-TrompetenEcho
-[Offenes Weihnachtssingen mit dem Vorchor](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-weihnachtssingen-vorchor/)
-16.12.2026
-15:45
-Offenes Weihnachtssingen mit dem Vorchor
-★ [Offenes Weihnachtssingen mit dem Kinderchor](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-weihnachtssingen-kinderchor/)
-16:30
-★ Offenes Weihnachtssingen mit dem Kinderchor
-[Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-ringvorlesung-kanons-in-der-krise/)
-18:00
-Ringvorlesung - KANONS IN DER KRISE
-[Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-gitarrenabend/)
-19:00
-Konzertsaal
-Aachen
-Gitarrenabend
-[Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/23-01-2024-klavierabend-4-1-2-1-2-1/)
-[Björk Revisited](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2026-bjoerk-revisited/)
-JAKI – Klub im Stadtgarten Köln
-Björk Revisited
 [High-D Big Band Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-big-band-konzert/)
 17.12.2026
+19:30
+Uhr
+Kammermusiksaal
+Köln
 High-D Big Band Konzert
 [Heimspiel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-heimspiel/)
+Konzertsaal Neubau
 Heimspiel
 [Saxophone Summit](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-saxophone-summit/)
+20:00
+JAKI – Klub im Stadtgarten Köln
 Saxophone Summit
 [Mittagsmusik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-mittagsmusik/)
 18.12.2026
 13:00
 Mittagsmusik
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-klavierabend/)
+19:00
+Konzertsaal
+Aachen
+Klavierabend
 [Weihnachtliches Blechbläserkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2023-weihnachtliches-blechblaeserkonzert-1-1/)
+Konzertsaal Wuppertal
+Wuppertal
 Weihnachtliches Blechbläserkonzert
 [Kammermusikkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-kammermusikkonzert/)
 Kammermusikkonzert
@@ -74,6 +44,7 @@ Neue-Musik-Abend 1/2
 [Klarinettenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-klarinettenabend/)
 Klarinettenabend
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-01-2024-gitarrenabend-1-2-1-1-2/)
+Gitarrenabend
 [Klassenabend Projekt aus Wuppertal](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-klassenabend-projekt-aus-wuppertal/)
 Klassenabend Projekt aus Wuppertal
 [Flötenmatinée](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-02-2024-floetenabend-1-1-3-1-2-2-1/)
@@ -86,6 +57,7 @@ Flötenmatinée
 21.12.2026
 Neue-Musik-Abend 2/2
 [Guitar Night #3](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-12-2026-guitar-night-3/)
+King Georg
 Guitar Night #3
 [Musik zur Heiligen Nacht](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/24-12-2026-musik-zur-heiligen-nacht/)
 24.12.2026
@@ -95,6 +67,8 @@ Musik zur Heiligen Nacht
 Januar 2027
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-01-2027-ringvorlesung-kanons-in-der-krise/)
 06.01.2027
+18:00
+Ringvorlesung - KANONS IN DER KRISE
 [Klassenabend Master Neue Musik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-01-2027-klassenabend-master-neue-musik/)
 08.01.2027
 Klassenabend Master Neue Musik
@@ -132,6 +106,9 @@ Violaabend
 [Violaabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-01-2027-violaabend/)
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-01-2027-lunchtime-konzerte-in-st-kunibert/)
 12.01.2027
+13:30
+St. Kunibert
+Lunchtime-Konzerte in St. Kunibert
 [Flötenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-01-2027-floetenabend/)
 Flötenabend
 [Stimme und Instrument](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-01-2027-stimme-und-instrument/)
@@ -361,6 +338,11 @@ Sinfoniekonzert
 09.05.2027
 [Flötenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-02-2024-floetenabend-1-1-3-1-1-2-2-1-1/)
 13.05.2027
+[Kammerchorkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/24-06-2024-kammerchorkonzert-1-2/)
+21.05.2027
+Kammerchorkonzert
+[Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2023-klavierabend-1-1-1-2-1-2-2-2/)
+24.05.2027
 Juni 2027
 [Musikalische Kaffeetafel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-01-2024-musikalische-kaffeetafel-1-1-1-2-2-1-1-1-1-1/)
 13.06.2027

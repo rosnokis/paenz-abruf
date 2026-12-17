@@ -110,9 +110,17 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Orange Days in Kalk: Gottesdienst setzt Zeichen gegen Gewalt an Frauen](https://www.kirche-koeln.de/orange-days-in-kalk-gottesdienst-setzt-zeichen-gegen-gewalt-an-frauen/)
+17. Dezember 2026
+Der Altarraum ist mit orangefarbenen Tüchern geschmückt, Schuhe, ebenfalls in Orange, scheinen sich in Richtung Altar zu bewegen. Auf den Stühlen und Tischen des Kirchenraums liegen Informationen zum Hilfetelefon „Gewalt …
+[weiterlesen](https://www.kirche-koeln.de/orange-days-in-kalk-gottesdienst-setzt-zeichen-gegen-gewalt-an-frauen/)
+[Unsere Wochentipps: Waldweihnacht, „Swingin‘ Christmas“ und Krippenweg mit echtem Esel](https://www.kirche-koeln.de/unsere-wochentipps-waldweihnacht-swingin-christmas-und-weihnachtsoratorium/)
+16. Dezember 2026
+Die Wochentipps der Evangelischen Kirche in Köln und Region laden in den Tagen vor Weihnachten zu besonderen Begegnungen und musikalischen …
+[weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-waldweihnacht-swingin-christmas-und-weihnachtsoratorium/)
 [In Bewegung kommen, zur Ruhe finden: Neue Kurse für Bewegung und Entspannung an der FBS Köln](https://www.kirche-koeln.de/in-bewegung-kommen-zur-ruhe-finden-neue-kurse-fuer-bewegung-und-entspannung-an-der-fbs-koeln/)
 15. Dezember 2026
-Das neue Jahr ist ein guter Anlass, dem eigenen Körper mehr Aufmerksamkeit zu schenken. Im Bereich Bewegung und Entspannung bietet die FBS Köln dafür neue Kurse an, die Aktivität und …
+Das neue Jahr ist ein guter Anlass, dem eigenen Körper mehr Aufmerksamkeit zu schenken. Im Bereich Bewegung und Entspannung bietet …
 [weiterlesen](https://www.kirche-koeln.de/in-bewegung-kommen-zur-ruhe-finden-neue-kurse-fuer-bewegung-und-entspannung-an-der-fbs-koeln/)
 [Abschied in der Klinikarche: Christa Schindler verabschiedet sich mit Seifenblasen und Hoffnung](https://www.kirche-koeln.de/abschied-in-der-klinikarche-christa-schindler-verabschiedet-sich-mit-seifenblasen-und-hoffnung/)
 Am Ende stiegen Seifenblasen aus einem leuchtend blauen Kunststoffwal auf, der neben dem Altar der Krankenhauskapelle stand. Pfarrerin Christa Schindler …
@@ -128,14 +136,6 @@ Die Evangelische Beratungsstelle des Evangelischen Kirchenverbandes Köln und Re
 13. Dezember 2026
 Glitzernde Dekoration, Lichterketten und Weihnachtsmusik, festlich geschmückte Weihnachtsbäume: In den Schaufenstern reiht sich eine perfekte Weihnachtswelt an die nächste. Überall …
 [weiterlesen](https://www.kirche-koeln.de/wohin-mit-der-trauer-an-weihnachten/)
-[Kirche in Bewegung: Rückblick auf ein vielfältiges Jahr 2026 in Köln und der Region](https://www.kirche-koeln.de/kirche-in-bewegung-rueckblick-auf-ein-vielfaeltiges-jahr-2026-in-koeln-und-der-region/)
-12. Dezember 2026
-Ein Jahr voller Begegnungen, bewegender Momente und neuer Wege liegt hinter uns. Wir haben gemeinsam gefeiert, gebetet und gelacht, einander …
-[weiterlesen](https://www.kirche-koeln.de/kirche-in-bewegung-rueckblick-auf-ein-vielfaeltiges-jahr-2026-in-koeln-und-der-region/)
-★ [Zollstock feiert Karneval: Kölsche Party in der Melanchthonarena mit Kinderdreigestirn](https://www.kirche-koeln.de/zollstock-feiert-karneval-koelsche-party-in-der-melanchthonarena-mit-kinderdreigestirn/)
-11. Dezember 2026
-Am Freitag, 29. Januar 2027, heißt es in der Melanchthonarena wieder: Kostüm an, Alltag aus und gemeinsam Fastelovend feiern! Die …
-★ [weiterlesen](https://www.kirche-koeln.de/zollstock-feiert-karneval-koelsche-party-in-der-melanchthonarena-mit-kinderdreigestirn/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

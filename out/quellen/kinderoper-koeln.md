@@ -10,19 +10,19 @@
 ★ Ob kommende Premieren, Mitmachprogramm für Familien oder Sonderveranstaltungen – mit unserem neuen Newsletter erfahren Sie, was in der Kinderoper Köln ansteht.
 [Jetzt anmelden](https://www.oper.koeln/newsletter-der-oper-koeln)
 Programm 26/27
-Uraufführung am 10.10.2026
+URAUFFÜHRUNG am 10.10.2026
 [Der König verschenkt was](https://www.oper.koeln/produktion/der-koenig-verschenkt-was)
 Philipp Matthias Kaufmann
-Wiederaufnahme am 3.11.2026
+WIEDERAUFNAHME am 03.11.2026
 [Marla, die Maifliege](https://www.oper.koeln/produktion/marla-die-maifliege)
 Ralf Gscheidle
-Premiere am 23.01.2027
+PREMIERE am 23.01.2027
 [Alles, was klingt](https://www.oper.koeln/produktion/alles-was-klingt)
 Oper für die Allerkleinsten
-Premiere am 03.04.2027
+PREMIERE am 03.04.2027
 [Das Grand Hotel der Gefühle](https://www.oper.koeln/produktion/das-grand-hotel-der-gefuehle)
 Mit Musik von Bizet, Verdi, Mozart, Rossini, Ravel u. a.
-Wiederaufnahme am 27.05.2027
+WIEDERAUFNAHME am 27.05.2027
 [Die Nachtigall](https://www.oper.koeln/produktion/die-nachtigall)
 Igor Strawinsky
 Schon gewusst?

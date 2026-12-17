@@ -2,8 +2,6 @@
 
 ## Quelle: https://www.kindaling.de/koeln
 WAS IST LOS IN KÖLN?
-Dienstag, 15. Dezember
-★ [16:00 Kasperle vermisst seinen Weihnachtsengel - LUK-Puppentheater Köln Kalk](https://www.kindaling.de/kindertheater-shows/kasperle-vermisst-seinen-weihnachtsengel-luk-puppentheater-buergerhaus-kalk/koeln-kalk)
 Donnerstag, 17. Dezember
 ★ [9:30 DAS FEST - Ein Clownprogramm mit Clown Otsch Köln Kalk](https://www.kindaling.de/kindertheater-shows/das-fest-ein-clownprogramm-mit-clown-otsch/koeln-kalk)
 Freitag, 18. Dezember
@@ -11,8 +9,8 @@ Freitag, 18. Dezember
 Samstag, 19. Dezember
 [8:00 Kölner Gebraucht-Fahrradmarkt Köln Innenstadt](https://www.kindaling.de/flohmaerkte/koelner-gebraucht-fahrradmarkt/koeln-innenstadt)
 [13:00 Regelmäßige Naturerlebnisse Köln Sülz](https://www.kindaling.de/natur/regelmaessige-naturerlebnisse/koeln-suelz)
-[ALLE VERANSTALTUNGEN](https://www.kindaling.de/veranstaltungen/koeln)
 ★ [14:00 Familien-Führung Playmobil Mettmann](https://www.kindaling.de/sonstige-veranstaltungen/familien-fuehrung-playmobil/mettmann)
+[ALLE VERANSTALTUNGEN](https://www.kindaling.de/veranstaltungen/koeln)
 [14:30 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-e9ce5941-3c95-4059-bbf0-cba60c91455e/koeln-innenstadt)
 ★ [15:00 Offene Kinderwerkstatt Brühl](https://www.kindaling.de/kreatives/offene-kinderwerkstatt/bruehl)
 Sonntag, 20. Dezember
@@ -30,13 +28,13 @@ Sonntag, 27. Dezember
 [14:30 Advent-Mittelalterkrimi: Das magische Schwert des Ritters Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/advent-mittelalterkrimi-das-magische-schwert-des-ritters/koeln-innenstadt)
 Montag, 28. Dezember
 ★ [11:00 Das Elmar-Abenteuer Bonn-Beuel](https://www.kindaling.de/kindertheater-shows/das-elmar-abenteuer/bonn-beuel)
+[15:00 Erlebnisführung - Mit dem Wischmopp durch die Steinzeit Mettmann](https://www.kindaling.de/sonstige-veranstaltungen/erlebnisfuehrung-mit-dem-wischmopp-durch-die-steinzeit/mettmann)
 [Die Schlittschuhzeit ist da - die schönsten Eisbahnen auf einen Blick](https://www.kindaling.de/magazin/eislaufen-koeln-die-tollsten-eisbahnen-in-deiner-naehe)
 BELIEBTE KURSE & FERIENCAMPS
 [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/naturcamps/englisches-reitcamp-wiehl/wiehl)
 ★ [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/erste-hilfe-am-baby-kind/erste-hilfe-am-saeugling-und-kind-kurs/koeln-innenstadt)
 ★ [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/kreativcamps/winterferienwerkstatt-fuer-familien-im-atelier/frechen)
 [Jetzt buchen](https://www.kindaling.de/schauspiel-theaterkurse/harry-potter-schauspielworkshop/koeln-lindenthal)
-★ [Jetzt buchen](https://www.kindaling.de/kreativcamps/cats-kindermusical-osterferienworkshop/koeln-lindenthal)
 [Jetzt buchen](https://www.kindaling.de/programmiercamps/code-camp-dein-eigenes-spiel-mit-python-alter-12-15-duesseldorf-lohhausen-flughafen/duesseldorf-lohhausen-flughafen)
 ★ [Jetzt buchen](https://www.kindaling.de/babyschwimmen-kinderschwimmen/kleinkindschwimmen-bad-muenstereifel-eifelbad/bad-muenstereifel)
 LASS DICH INSPIRIEREN

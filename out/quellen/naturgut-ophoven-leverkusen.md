@@ -79,15 +79,15 @@ Hier reift der Mut
 Erlebnismuseum MutReiferei
 [Mehr erfahren](https://naturgut-ophoven.de/naturgut-entdecken/mutreiferei/)
 Aktuelles
+16. Dezember 2026
+Goldene Mülltonnen für Leverkusens fleißigste Klimaschützer*innen
+[Mehr erfahren](https://naturgut-ophoven.de/aktuelles/goldene-muelltonnen-fuer-leverkusens-fleissigste-klimaschuetzerinnen/)
 2. Dezember 2026
 Vom Winterwald bis zum Frosch-Abenteuer
 [Mehr erfahren](https://naturgut-ophoven.de/aktuelles/vom-winterwald-bis-zum-froschabenteuer/)
 27. November 2026
 Mindestalter für Social Media?
 [Mehr erfahren](https://naturgut-ophoven.de/aktuelles/mindestalter-fuer-social-media/)
-24. November 2026
-MutReiferei an allen Adventswochenenden geöffnet
-[Mehr erfahren](https://naturgut-ophoven.de/aktuelles/mutreiferei-an-allen-adventswochenenden-geoeffnet/)
 [weitere Artikel](https://naturgut-ophoven.de/aktuelles/neuigkeiten/)
 NaturGut Ophoven
 ★ Verwaltung + MutReiferei im Kinder- und

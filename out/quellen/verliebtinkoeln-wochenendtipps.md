@@ -3,36 +3,35 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
+[Nach 88 Jahren in Köln: Kämpgen kündigt Geschäftsaufgabe auf der Hohe Straße an](https://verliebtinkoeln.com/kaempgen-koeln-hohe-strasse-schliessung/)
+Auf der Hohe Straße in Köln steht ein weiteres Traditionsgeschäft vor dem Aus: Das Schuhhaus Kämpgen kündigt in seinen Schaufenstern auf der Hohe Straße einen Totalausverkauf wegen Geschäftsaufgabe an. Das Unternehmen wurde 1938 in Köln gegründet und betrieb einst das größte Schuhhaus…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 16.12.2026 • 2 Min. Lesedauer
+[Im Cinedom am Mediapark gibt es jetzt Suiten und Liegesofas](https://verliebtinkoeln.com/cinedom-koeln-kino-4-umbau/)
+16.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
+[Nach China-Übernahme: Saturn-Märkte verschwinden komplett](https://verliebtinkoeln.com/saturn-koeln-porz-schliessung-hansaring/)
+16.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
+[Kölsche Sudoku am Mittwoch: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-mittwoch-hier-kostenlos-am-handy-oder-computer-spielen/)
+16.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+[Dombau Lotterie: Hier stand die Losbude direkt neben dem Dom](https://verliebtinkoeln.com/dombau-lotterie-koeln/)
+15.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
 [Welche dieser 7 kölschen Wörter kommen wirklich aus dem Französischen?](https://verliebtinkoeln.com/koelsch-franzoesisch-quiz/)
-In Köln liegt das Plümmo auf dem Bett, in Frankreich wischt man damit Staub. Welche kölschen Wörter haben französische Wurzeln? Teste dein Wissen mit sieben Fragen.
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 15.12.2026 • 2 Min. Lesedauer
+15.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Diese Geschäfte haben 2026 auf der Hohe Straße in Köln neu eröffnet](https://verliebtinkoeln.com/neue-geschaefte-hohe-strasse-koeln/)
 14.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-[Historischer Wissenstest: Wie gut kennst du das alte Köln ab 1815?](https://verliebtinkoeln.com/koeln-zur-preussenzeit-wissenstest-mit-7-fragen/)
-13.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-[Dat kölsche Sudoku am Montag](https://verliebtinkoeln.com/dat-koelsche-sudoku-am-montag/)
-[Wo ein Motor die Welt veränderte, entstehen 2500 jetzt Wohnungen](https://verliebtinkoeln.com/deutz-areal-koeln-muelheim/)
-13.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-[Kölsche Sudoku am Sonntag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-sonntag-hier-kostenlos-am-handy-oder-computer-spielen/)
-12.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-[Köln erhöht die Parkgebühren: 30 statt 5 Euro für ein Tagesticket](https://verliebtinkoeln.com/parkgebuehren-koeln-erhoehung/)
-12.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-Bahlsen, Lakrids by Bülow und ONLY haben in diesem Herbst auf der Hohe Straße in Köln eröffnet. Am Dienstag, den 15. Dezember, soll ein Teil…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 14.12.2026 • 5 Min. Lesedauer
-Wie hat sich Köln eigentlich verändert, als die Preußen Anfang des 19. Jahrhunderts in die Stadt kamen? Hinter dieser Epoche steckt weit mehr als neue…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 13.12.2026 • 3 Min. Lesedauer
+Wer im Kino normalerweise einen Bogen um die erste Reihe macht, findet dort im Cinedom jetzt 14 Liegesofas. Das Multiplex im Mediapark hat seinen größten…
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 16.12.2026 • 2 Min. Lesedauer
+Saturn erzählt ein Stück Kölner Wirtschaftsgeschichte. Wer in Köln früher eine Schallplatte suchte, ging zum Saturn am Hansaring. Im Hansahochhaus konnten Kundinnen und Kunden selbst…
+[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 16.12.2026 • 3 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
+Saturn erzählt ein Stück Kölner Wirtschaftsgeschichte. Wer in Köln früher eine Schallplatte suchte, ging zum Saturn am Hansaring. Im Hansahochhaus konnten Kundinnen und…
+Am linken Rand des Fotos von 1977 steht eine Holzbude direkt am Kölner Dom. Über dem Verkaufsfenster leuchtet ein blaues Schild mit der…
+[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 15.12.2026 • 2 Min. Lesedauer
+[Wo ein Motor die Welt veränderte, entstehen 2500 jetzt Wohnungen](https://verliebtinkoeln.com/deutz-areal-koeln-muelheim/)
 An der Deutz-Mülheimer Straße steht auf einem alten Backsteingiebel noch immer „Gasmotoren-Fabrik Deutz“. Wer dort vorbeikommt, sieht eine Spur jener Fabrik, in der…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 13.12.2026 • 4 Min. Lesedauer
 [Veganes Mett aus Reiswaffeln: Rezept und ehrlicher Geschmackstest](https://verliebtinkoeln.com/veganes-mettbroetchen/)
 Veganes Mett lässt sich aus Reiswaffeln, Tomatenmark und Zwiebeln selbst machen. Die Zutaten sind einfach – aber schmeckt das Ergebnis auch auf einem…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 11.12.2026 • 2 Min. Lesedauer
-[Kennst du den Unterschied zwischen Köbes und Zappes?](https://verliebtinkoeln.com/koebes-zappes-unterschied/)
-Wer im Kölner Brauhaus ein Kölsch bestellt, hat es meist mit dem Köbes zu tun. Der Zappes hat das Glas vorher gefüllt. Wie…
-[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 09.12.2026 • 2 Min. Lesedauer
-[Das Reissdorf-Männchen am Rudolfplatz: 7 Fakten zur legendären Leuchtreklame](https://verliebtinkoeln.com/7-fakten-zur-legendaeren-reissdorf-reklame-am-rudolfplatz/)
-Seit Generationen schauen die Kölner dabei zu, wie sich zwei Figuren an einer Hauswand am Rudolfplatz immer wieder ein Kölsch genehmigen. Und das,…
-[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 07.12.2026 • 3 Min. Lesedauer
 [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/)
 [9 kölsche Sprüche über die Liebe, mit denen man Herzen erobert](https://verliebtinkoeln.com/flirt-sprueche-op-koelsch/)
 Wie sagt man eigentlich einem Menschen op Kölsch, dass man ihn liebt? Und welche kölschen Sprüche eignen sich, wenn man jemandem ein besonders…
@@ -47,6 +46,7 @@ Spricht man in Bonn eigentlich noch Kölsch? Auch wenn Kölner viele Wörter wie
 Unsere kölsche Sprache zeichnet es ja aus, dass wir so manche Eigenart haben, die uns vom Rest der Welt unterscheidet. Unter anderem haben…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 05.12.2026 • 2 Min. Lesedauer
 [Ausflugstipps Köln](https://stage.verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/)
+Wer im Kino normalerweise einen Bogen um die erste Reihe macht, findet dort im Cinedom jetzt 14 Liegesofas. Das Multiplex im Mediapark hat…
 [Weihnachtsmarkt Siegburg: Der Mittelalter-Markt im Fackelschein](https://verliebtinkoeln.com/mittelalter-weihnachtsmarkt-siegburg/)
 Hölzerne Marktstände, Gaukler, historische Handwerkskunst und eine Beleuchtung mit Kerzen und Fackeln: In Siegburg findet jedes Jahr einer der außergewöhnlichsten Weihnachtsmärkte im Rheinland…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 11.12.2026 • 3 Min. Lesedauer
@@ -56,16 +56,17 @@ Einmal um die Welt reisen, ohne Köln zu verlassen: Die China Lights kehren am 1
 [36 Kölner-Weihnachtskonzerte und Mitsing-Veranstaltungen im Advent](https://verliebtinkoeln.com/weihnachtskonzerte-koeln/)
 Gemeinsam Weihnachtslieder singen, einem Chor in einer der historischen Kölner Kirchen lauschen oder bei einem Orgelkonzert eine kleine Auszeit vom vorweihnachtlichen Trubel nehmen:…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 09.12.2026 • 6 Min. Lesedauer
-[Diese neuen Züge ab Köln gibt es im Winterfahrplan ab dem 13. Dezember](https://verliebtinkoeln.com/verliebtinkoeln-com-bahn-winterfahrplan-2027-neue-zugverbindungen-koeln/)
-Am Sonntag, 13. Dezember 2026, tritt der neue Winterfahrplan der Deutschen Bahn in Kraft. Für Reisende aus Köln bringt der Fahrplanwechsel einige neue…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 09.12.2026 • 3 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+Willkommen beim kölschen Sudoku am Mittwoch und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 16.12.2026 • 2, 2, 2 Min. Lesedauer
 In Köln liegt das Plümmo auf dem Bett, in Frankreich wischt man damit Staub. Welche kölschen Wörter haben französische Wurzeln? Teste dein Wissen…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 15.12.2026 • 2 Min. Lesedauer
+[Historischer Wissenstest: Wie gut kennst du das alte Köln ab 1815?](https://verliebtinkoeln.com/koeln-zur-preussenzeit-wissenstest-mit-7-fragen/)
 Wie hat sich Köln eigentlich verändert, als die Preußen Anfang des 19. Jahrhunderts in die Stadt kamen? Hinter dieser Epoche steckt weit mehr…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 13.12.2026 • 3 Min. Lesedauer
+[Dat kölsche Sudoku am Montag](https://verliebtinkoeln.com/dat-koelsche-sudoku-am-montag/)
 Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 13.12.2026 • 2 Min. Lesedauer
-Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 12.12.2026 • 3, 3 Min. Lesedauer
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/)
 [1. FC Köln nach Augsburg: „Wir haben das Folklore-Deppen-Gen“](https://verliebtinkoeln.com/1-fc-koeln-nach-augsburg-wir-haben-das-folklore-deppen-gen/)
 Erst das 2:5 im DFB-Pokal bei Holstein Kiel, dann die 0:2-Niederlage beim FC Augsburg: Hinter dem 1. FC Köln liegt eine Woche zum…

@@ -25,14 +25,8 @@ Veranstaltungen
 ★ So bunt & divers das Veedel, so unterschiedlich sind auch unsere Veranstaltungen. Einiges organisiert das Team des Bürgerzentrums, anderes wird von externen Veranstaltern angeboten… Von Kabarett, Lesungen, Podiumsdiskussionen, Kindertheater, (Open-Air-) Konzerten über Tischtennis-Rundlauf-Turnieren bis hin zu den mitreißenden Sinfonie-Konzerten des Flora Sinfonie Orchesters…
 Alle zwei Monate erscheint hier auch der Veranstaltungskalender als PDF zum Download.
 [Mehr erfahren](https://buergerzentrum-nippes.de/veranstaltungen/)
-Di. 15
-Dezember
-19:00 - 21:00
-Feierraum
-[Forumtheater „Gemeinsam Haltung zeigen“](https://buergerzentrum-nippes.de/events/forumtheater-gemeinsam-haltung-zeigen/?occurrence=2026-12-15&time=1797361200)
-Jeder Mensch ist einzigartig und hat seinen Platz in der Welt.Solidarität, Gerechtigkeit, freie Persönlichkeitsentfaltung und ein lebensfrohes Miteinander sind Werte, die wir uns für unser Leben wünschen.Dennoch erleben wir immer wieder Diskriminierung im Alltag. Manchmal sind wir selbst betroffen, manchmal andere.Oft sind wir in den Situationen sprachlos, ärgern uns noch lange über unsere Reaktionen oder […]...
-[Details anzeigen](https://buergerzentrum-nippes.de/events/forumtheater-gemeinsam-haltung-zeigen/?occurrence=2026-12-15&time=1797361200)
 Mi. 16
+Dezember
 16:00 - 17:00
 Scheune
 [OHRENschmausen](https://buergerzentrum-nippes.de/events/ohrenschmausen-4-704-807-484-185-180-647-148-557-779-580-109-959-616-884-103-226-975/?occurrence=2026-12-16&time=1797436800)
@@ -55,6 +49,11 @@ Sa. 09
 [47. Jahre Neppeser Schlümpfe von 1980](https://buergerzentrum-nippes.de/events/47-jahre-neppeser-schluempfe-von-1980/?occurrence=2027-01-09)
 ★ Kostümfest zugunsten der Allgemeinpädiatrie, der Onkologie, sowie der Spielewelt des Kinderkrankenhauses Amsterdamer Straße.Tickets 20 € bei Mario Kurth unter 0162 1923022....
 [Details anzeigen](https://buergerzentrum-nippes.de/events/47-jahre-neppeser-schluempfe-von-1980/?occurrence=2027-01-09)
+Di. 12
+16:00 - 19:00
+★ [Kindersitzung der Nippeser Bürgerwehr](https://buergerzentrum-nippes.de/events/kindersitzung-der-nippeser-buergerwehr/?occurrence=2027-01-12&time=1799769600)
+★ Kindersitzung der Nippeser Bürgerwehr Im Herzen von Nippes veranstalten die Appelsinefunke ihre Kindersitzungen. https://nippeserbuergerwehr.jeckticket.de Einlass 15:00 Uhr...
+★ [Details anzeigen](https://buergerzentrum-nippes.de/events/kindersitzung-der-nippeser-buergerwehr/?occurrence=2027-01-12&time=1799769600)
 [Aktuelles – der Bürgerzentrum Blog](https://buergerzentrum-nippes.de/aktuelles/)
 [30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/) 14. August 2026
 Unglaublich aber war – das Bürgerzentrum Nippes gibt es schon seit 30 Jahren im Altenberger Hof – Zeit sich einmal… [Weiterlesen: 30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/)

@@ -17,7 +17,7 @@ Wenn der Duft von Glühwein in der Luft liegt und funkelnde Lichter den Hof erhe
 [Winterhof Eifel](https://krewelshof.de/eifel/termine-events/winterhof/)
 [Winterhof Lohmar](https://krewelshof.de/lohmar/termine-events/winterhof/)
 Folge uns auf Social Media
+[Heute ist Tag des Weihnachtsbaums aus Büchern! Ein](https://www.instagram.com/reel/Dg-GVo1If7o/)
+[🎄 Gemeinsam durch die Weihnachtszeit! Auch an den](https://www.instagram.com/reel/Dg94hHjI7ds/)
 [Trödeln, stöbern und kleine Schätze entdecken. 🤎](https://www.instagram.com/p/Dg4D0LtJOj0/)
 [❄️ Ein Wintertag auf dem Krewelshof Eifel Erst ge](https://www.instagram.com/p/Dgy8ZeBs2pM/)
-[Wer Lust auf einen gemütlichen Weihnachtsbummel ha](https://www.instagram.com/p/DgwVimqBc65/)
-[Warum bis nach Holland fahren, wenn das Weihnachts](https://www.instagram.com/reel/Dgup0ico1MY/)

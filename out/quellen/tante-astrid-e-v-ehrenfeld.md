@@ -5,16 +5,16 @@
 Sa. 10.10.
 11.00h
 ★ Puppentheater Feuerwehrmann Sam
-[Infos & Buchung](https://tante-astrid.de/feuerwehrmann-sam/)
+[Workshop ansehen](https://tante-astrid.de/feuerwehrmann-sam/)
 Sa. 07.11.
 ★ Puppentheater „Neue Abenteuer mit dem Pumuckl“
-[Infos & Buchung](https://tante-astrid.de/pumuckl/)
+[Workshop ansehen](https://tante-astrid.de/pumuckl/)
 Sa. 05.12.
 ★ Puppentheater Paw Patrol
-[Infos & Buchung](https://tante-astrid.de/paw-patrol/)
+[Workshop ansehen](https://tante-astrid.de/paw-patrol/)
 Sa. 12.12.
 ★ Puppentheater „Der gestiefelte Kater“
-[Infos & Buchung](https://tante-astrid.de/der-gestiefelte-kater/)
+[Workshop ansehen](https://tante-astrid.de/der-gestiefelte-kater/)
 
 ## Quelle: https://tante-astrid.de/eventkalender/
 Dezember 2026

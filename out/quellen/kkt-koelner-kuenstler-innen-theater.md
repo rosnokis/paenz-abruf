@@ -8,7 +8,7 @@ Jetzt in der Adventszeit 🕯️ spielen wir unsere beliebten Weihnachtsstücke.
 ★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/ganzjungestheater) bringt die bekannte Geschichte über den geizigen Mr. Scrooge 🎩 auf die Bühne. Schauspiel mit Figurentheater
 nimmt euch mit auf eine ganz besondere Reise und zeigt, was Weihnachten 🎄 bedeuten kann.
 ★ Was braucht man eigentlich alles für Weihnachten? 💫 Das erfahrt ihr in [Das kleine Zottel Mottel feiert Weihnachten](https://www.k-k-t.de/ganzjungestheater). Die Kinder fiebern mit und werden zum Mitsingen von Weihnachtsliedern 🎵🎵 eingeladen.
-Im Rahmen unserer TOGETHER UNIQUE Reihe erwartet euch am Freitag, den 11. Dezember um 20 Uhr das Gesprächskonzert [Alina Manoukian - Na Mi Naz Ouni](https://k-k-t.de/stuecke/na-mi-naz-ouni). Die Schauspielerin und Sängerin Alina Manoukian singt neu arrangierte armenische Lieder und erzählt von ihrer persönlichen Suche nach Heimat und den eigenen Wurzeln.
+Silvester und Anfang Januar erzählt [Der kleine Eisbär](https://www.k-k-t.de/stuecke/der-kleine-eisbaer) Nanuk 🐻‍❄️ von seiner Reise Richtung Süden. Dort trifft er auf Braunbärin 🐻 Ursi, die Eis verkauft. Eine leise, berührende Geschichte über zwei Bären, Freundschaft und das Ankommen an einem neuen Ort.
 Weitere Termine für die Spielzeit 26/27 findet ihr in unserem [SPIELPLAN](https://www.k-k-t.de/spielplan).
 Wir freuen uns auf euch! 🧡
 Euer KKT - das Theater der Vielfalt in Ehrenfeld
@@ -26,12 +26,12 @@ Unsere nächsten Aufführungen
 ★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
 Mr. Scrooge und eine Weihnachtsnacht voller Geister
 Nächste Termine
-Mittwoch, 16. Dezember 2026
-10:00 Uhr
-Fällt aus!
 Donnerstag, 17. Dezember 2026
+10:00 Uhr
 Bitte vorab reservieren
 Freitag, 18. Dezember 2026
+Samstag, 19. Dezember 2026
+16:00 Uhr
 [Das kleine Zottel Mottel feiert Weihnachten](https://www.k-k-t.de/stuecke/das-kleine-zottel-mottel-feiert-weihnachten)
 Das kleine Zottel Mottel erlebt sein erstes Weihnachtsfest
 Montag, 21. Dezember 2026
@@ -43,5 +43,4 @@ Mittwoch, 23. Dezember 2026
 Ein kleiner Eisbär trifft auf eine Bärin, die Eis verkauft
 Donnerstag, 31. Dezember 2026
 Samstag, 02. Januar 2027
-16:00 Uhr
 Sonntag, 03. Januar 2027

@@ -1,20 +1,11 @@
 [
  {
-  "name": "Einmal Nordpol und zurück",
+  "name": "BabyBühne",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/einmal-nordpol-und-zurueck/2026-12-15",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Lichterfest 2026",
-  "location": {
-   "name": "Heilig Landstichting"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/museum/lichterfest-2026-1/2026-12-15",
-  "kinder": false,
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/babybuehne/2026-12-17",
+  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -22,34 +13,25 @@
   "location": {
    "name": "Siegburg"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Spiel & Spaß für Pänz",
+  "name": "Stockpuppen Hänneschen und Bärbelchen",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/spiel-spass-fuer-paenz/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/stockpuppen-haenneschen-und-baerbelchen/2026-12-17",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Spieletreff",
+  "name": "„Asterix und das Königreich Nubien“",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/spieletreff-1/2026-12-15",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Asterix und das Königreich Nubien“",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/kino/asterix-und-das-koenigreich-nubien-2/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/kino/asterix-und-das-koenigreich-nubien/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -58,25 +40,25 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/asterix-und-das-koenigreich-nubien-1/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/kino/asterix-und-das-koenigreich-nubien-1/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Das kleine Zottel Mottel feiert Weihnachten\"",
+  "name": "„Das Fest\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/theater/das-fest/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Der Kater mit Hut“",
+  "name": "„Der Feuervogel\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/der-kater-mit-hut-2/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/theater/der-feuervogel/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -85,61 +67,52 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Der Zauberer von Oz“",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/der-zauberer-von-oz-3/2026-12-15",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Die Schöne und das Biest\"",
+  "name": "„Der Regenbogenfisch“",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/die-schoene-und-das-biest-1/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-5/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Die Weiße Rose - Die letzten Tage der Sophie Scholl\"",
+  "name": "„Der kleine Weihnachtsbaum\"",
   "location": {
-   "name": "Bonn"
+   "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/die-weisse-rose-die-letzten-tage-der-sophie-scholl-1/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/theater/der-kleine-weihnachtsbaum/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Lustiges Pettersson und Findus Mitmachkino 2\"",
+  "name": "„Der satanarchäolügenialkohöllische Wunschpunsch“",
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/lustiges-pettersson-und-findus-mitmachkino-2/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/theater/der-satanarchaeoluegenialkohoellische-wunschpunsch/2026-12-17",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Ein Weihnachtsmärchen\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/theater/ein-weihnachtsmaerchen/2026-12-17",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Mission Laika\"",
+  "name": "„Festtagsspaß mit Peppa\"",
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/mission-laika/2026-12-15",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Pinocchio\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/pinocchio-1/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/kino/festtagsspass-mit-peppa-3/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -148,16 +121,34 @@
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/pippi-langstrumpf-2/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/theater/pippi-langstrumpf-2/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Wie verhext“",
+  "name": "„Radio 350 Hertz\"",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/theater/radio-350-hertz/2026-12-17",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Shaun das Schaf - Spuk im Kürbisfeld“",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/kino/shaun-das-schaf-spuk-im-kuerbisfeld-6/2026-12-17",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Träum weiter\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/theater/traeum-weiter/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -166,7 +157,7 @@
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext-1/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext-1/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -175,7 +166,16 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext-2/2026-12-15",
+  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext-2/2026-12-17",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Wie verhext“",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/kino/wie-verhext/2026-12-17",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  }

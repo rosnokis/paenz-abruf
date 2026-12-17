@@ -14,33 +14,11 @@ MO
 12
 13
 14
+15
+16
 25
 26
 28
-DI 15.12.
-[Jugend, Kreatives Siebdruck Angebot 16:00 · JugendTreff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/siebdruck-angebot-2/)
-[Kultur Ensemble hand werk: GROUPE DES SICKS 20:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/ensemble-hand-werk-groupe-des-sicks/)
-[DI 15.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-388/)
-★ [DI 15.12. Lernförderung 15:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/lernfoerderung-12/)
-[DI 15.12. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-17/)
-[DI 15.12. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-25/)
-[DI 15.12. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-13/)
-[DI 15.12. Singen1 19:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/singen1-225/)
-[DI 15.12. Anonyme Alkoholiker 19:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-4/)
-MI 16.12.
-[MI 16.12. DAKO | Yoga für Frauen 08:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/yoga-fuer-frauen-dako-e-v-222/)
-[MI 16.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-389/)
-★ [MI 16.12. Eltern-Kind-Gruppe 09:30 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/eltern-kind-gruppe-7/)
-[MI 16.12. DAKO | Seniorinnen-Treff 09:30 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/seniorinnen-treff-dako-e-v-11/)
-[MI 16.12. Neue Energie Tanken durch Freien Tanz 10:00 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-4/)
-[MI 16.12. Neue Energie Tanken durch Freien Tanz | 60+ 11:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-112/)
-★ [MI 16.12. Sprachförderung 14:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/sprachfoerderung-12/)
-★ [MI 16.12. Lernförderung 15:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/lernfoerderung-13/)
-[MI 16.12. Nähen mit Paula 18:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/naehen-mit-paula-11/)
-[MI 16.12. Living Colours | Musicalgruppe 19:30 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/living-colours-14/)
-[MI 16.12. Aktzeichnen 19:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/aktzeichnen-2/)
-[MI 16.12. Chorillas | Chor 20:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chorillas-14/)
-[MI 16.12. Anonyme Alkoholiker | englisch 20:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-englisch-14/)
 DO 17.12.
 [Politik & Gesellschaft, Kreatives Funkraum meets Café Konekti 18:00 · Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/funkraum-meets-cafe-konekti-3/)
 [Politik & Gesellschaft VCD Köln - Arbeitskreis Rad 19:30 · Büro VCD | Südtrakt](https://altefeuerwachekoeln.de/programm/vcd-koeln-arbeitskreis-rad-3/)

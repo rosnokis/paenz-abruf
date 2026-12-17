@@ -1,7 +1,7 @@
 # Freies Werkstatt Theater (BabyBühne) (freies-werkstatt-theater-babybuehne)
 
 ## Quelle: https://www.fwt-koeln.de
-[FÜNF MINUTEN STILLE](https://www.fwt-koeln.de/veranstaltung/fuenf-minuten-stille-20261216) Von Leo Meier. Mit dem Produktionsbüro Petra P. Am 16., 18. und 19. Dezember, jew. 20 Uhr
+[FÜNF MINUTEN STILLE](https://www.fwt-koeln.de/veranstaltung/fuenf-minuten-stille-20261216) Von Leo Meier. Mit dem Produktionsbüro Petra P. Am 18. und 19. Dezember, jew. 20 Uhr
 Wir gratulieren S. Rudat zum Kölner Darsteller:innenpreis 2026! Zu sehen in [DIE KATZE ELEONORE](https://www.fwt-koeln.de/veranstaltung/die-katze-eleonore-20270219) wieder am 19. und 20. Februar, 20 Uhr
 Wir gratulieren dem Produktionsbüro Petra P. zum Kölner Theaterpreis 2026 für TELL ME WHY, zu sehen im Juni 2027 im FWT!
 Weihnachtsgeschenk gesucht? Verschenke einen Theaterabend! [Hier geht's zu den FWT-Gutscheinen.](https://www.qultor.de/gutscheine?haus=freies-werkstatt-theater&typ=default)
@@ -41,13 +41,11 @@ Do 31
 Mi, 11:00 Uhr
 ★ Theater für die Allerkleinsten | Babys erforschen ihre Umwelt mit allen Sinnen. Kunst spielend erfahren: Für Babys im Alter von 0-14 Monaten und ihre Eltern. Koproduktion wehrli-theater/andrea bleikamp & FWT
 Seit 13 Jahren auf der FWT-Bühne!
-[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2027-01-14&tx_calendarize_calendar%5BstartDate%5D=2026-12-15&cHash=66dd9a3bcaa45efa4b25acb4d0fee26a)
-★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-16-1100)
+[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2027-01-15&tx_calendarize_calendar%5BstartDate%5D=2026-12-16&cHash=af961b97aa6b4a6beb7b20cfbbb4eb66)
 Mi, 20:00 Uhr
 Von Leo Meier. Inszenierung: Produktionsbüro Petra P. | Komödie über eine Gesellschaft, die nichts mehr zu sagen hat, aber einfach nicht die Klappe halten kann. Drei Personen möchten der Stille lauschen und zu sich selbst finden – könnten sie doch nur für fünf Minuten schweigen.
 NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2025
-[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-14&tx_calendarize_calendar%5BstartDate%5D=2026-12-15&cHash=66dd9a3bcaa45efa4b25acb4d0fee26a)
-[Tickets](https://tickets.qultor.de/event/fuenf-minuten-stille/fuenf-minuten-stille-2026-12-16-2000)
+[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-15&tx_calendarize_calendar%5BstartDate%5D=2026-12-16&cHash=af961b97aa6b4a6beb7b20cfbbb4eb66)
 17.12.2026
 Do, 11:00 Uhr
 ★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-17-1100)

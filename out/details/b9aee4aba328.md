@@ -1,5 +1,5 @@
 URL: https://eventfrog.de/de/p/kinderveranstaltungen/puppentheater/warten-auf-das-christkind-kindertheater-zauberfloeckchen-koeln-7512532382420854205.html
-ABGERUFEN: 2026-12-15T21:25
+ABGERUFEN: 2026-12-17T01:55
 VON: tickets.yml
 
 Quellenangabe: (C) Annette Völckner
@@ -34,9 +34,9 @@ Tage
 Std
 Min
 Sek
-Location: Pfarrsaal St. Albertus Magnus, Suitbert-Heimbach-Platz 9, Köln, DE
+Location: Pfarrsaal St. Albertus Magnus, Suitbert-Heimbach-Platz 9, 50935 Köln, DE
 Pfarrsaal St. Albertus Magnus
-Suitbert-Heimbach-Platz 9, Köln, DE
+Suitbert-Heimbach-Platz 9, 50935 Köln, DE
 [In Google Maps anzeigen](https://maps.google.com/maps?ll=50.92030339999999,6.9065297&z=17&t=h&mapclient=embed&q=50.92030339999999,6.9065297)
 ★ Veranstalter:in: Kindertheater Zauberflöckchen
 ★ Kindertheater Zauberflöckchen

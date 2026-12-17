@@ -1,5 +1,5 @@
 URL: https://www.k-k-t.de/stuecke/der-kleine-eisbaer
-ABGERUFEN: 2026-12-12T18:00
+ABGERUFEN: 2026-12-17T01:55
 VON: kkt-koelner-kuenstler-innen-theater
 
 Der kleine Eisbär

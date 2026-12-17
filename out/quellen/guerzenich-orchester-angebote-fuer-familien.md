@@ -13,7 +13,6 @@ April
 Mai
 Juni
 Juli
-November
 20.12.2026
 20.12.
 2026
@@ -76,13 +75,19 @@ Teatro Metropolitano de Medellín, Medellín, Kolumbien
 Werke von Beethoven und Copland
 ab 24,00 €
 [Tickets](https://www.tuboleta.com/es/eventos/concierto-40-anos-teatro-metropolitano-gurzenich-orchester)
+29.01.2027
+29.01.
+Fr., 11:00
+[Gastspiel Medellín](https://www.guerzenich-orchester.de/de/event-detail/gastspiel-medellin-education)
+Werk von Brahms
+ab 10,00 €
+[Tickets](https://www.teatrometropolitano.com/programacion/eventos)
 31.01.2027
 31.01.
 So., 17:00
 Teatro Mayor Julio Mario Santo Domingo, Bogotá, Kolumbien
 [Gastspiel Bogotá](https://www.guerzenich-orchester.de/de/event-detail/gastspiel-bogota)
 Werke von Beethoven, Copland und Brahms
-ab 10,00 €
 [Tickets](https://www.tuboleta.com/es/eventos/gurzenich-orchester-colonia)
 05.02.2027
 05.02.
@@ -234,10 +239,14 @@ Mo., 12:00
 [Zeitsprünge](https://www.guerzenich-orchester.de/de/event-detail/zeitspruenge)
 Duo-Programm anlässlich des 150. Geburtstag von Pablo Casals
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=373&language=de)
+05.06.2027
+05.06.
+[Bock auf Klassik?!](https://www.guerzenich-orchester.de/de/event-detail/bock-auf-klassik-juni)
+Werke von Peter Tschaikowsky, Sergej Rachmaninow und Camille Saint-Saëns
+[Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26339&language=de)
 06.06.2027
 06.06.
 [Alle Register](https://www.guerzenich-orchester.de/de/event-detail/alle-register)
-Werke von Peter Tschaikowsky, Sergej Rachmaninow und Camille Saint-Saëns
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26333&language=de)
 20.06.2027
 20.06.
@@ -257,6 +266,9 @@ Werke von Carl Maria von Weber, Johannes Brahms, Sergej Prokofjew und Nikolai Ka
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=374&language=de)
 03.07.2027
 03.07.
+Sa., 17:00
+[JSO meets GO](https://www.guerzenich-orchester.de/de/event-detail/jso-meets-go)
+[Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26345&language=de)
 Sa., 18:00
 Singen mit Klasse!
 [ELLEN oder ES WIRD GUT](https://www.guerzenich-orchester.de/de/event-detail/ellen-oder-es-wird-gut)
@@ -276,17 +288,3 @@ Werke von Wolfgang Amadeus Mozart und Anton Bruckner
 13.07.2027
 13.07.
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26329&language=de)
-25.11.2027
-29.11.
-Di., 110:0
-[Gastspiel Medellín](https://www.guerzenich-orchester.de/de/event-detail/gastspiel-medellin-2)
-Werke von Brahms
-ab 0,00 €
-[Tickets](https://www.teatrometropolitano.com/programacion/eventos)
-05.06.2027
-05.06.
-[Bock auf Klassik?!](https://www.guerzenich-orchester.de/de/event-detail/bock-auf-klassik-juni)
-[Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26339&language=de)
-Sa., 17:00
-[JSO meets GO](https://www.guerzenich-orchester.de/de/event-detail/jso-meets-go)
-[Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26345&language=de)

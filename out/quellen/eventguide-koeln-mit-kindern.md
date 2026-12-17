@@ -2,7 +2,7 @@
 
 ## Quelle: https://eventguide.ai/de/koeln/mit-kindern
 ★ Events mit Kindern in Köln
-★ 272 Veranstaltungen für Familien
+★ 268 Veranstaltungen für Familien
 ★ Was kannst du in Köln mit Kindern unternehmen? Hier findest du aktuelle Veranstaltungen mit Familienbezug. Prüfe auf der Eventseite Altersempfehlung, Zeiten und Eintritt, bevor ihr loszieht.
 ★ [Kölsche Tön för Pänz mit LUPO, So., 20. Dezember · 15:00 Uhr](https://eventguide.ai/de/event/ko-lsche-to-n-fo-r-pa-nz-lupo-in-der-zirkusfabrik-2026-12-20-4a2a85d5bc783f78)
 So., 20. Dezember · 15:00 Uhr
@@ -31,19 +31,10 @@ Museum Ludwig
 Fr., 18. Dezember · 16:00 Uhr
 ★ Vorlesezeit auf Türkisch
 Stadtteilbibliothek Mülheim
-[Offenes Weihnachtssingen mit dem Vorchor, Mi., 16. Dezember · 15:45 Uhr](https://eventguide.ai/de/event/offenes-weihnachtssingen-mit-dem-vorchor-2026-12-16)
-Mi., 16. Dezember · 15:45 Uhr
-Offenes Weihnachtssingen mit dem Vorchor
-HfMT Köln – Kammermusiksaal
 [Spuk in der Schule, Do., 17. Dezember · 18:30 Uhr](https://eventguide.ai/de/event/spuk-in-der-schule-2026-12-17)
 Do., 17. Dezember · 18:30 Uhr
 Spuk in der Schule
 Japanisches Kulturinstitut
-[Kölner Haie gegen Frölunda Göteborg, Di., 15. Dezember · 19:30 Uhr](https://eventguide.ai/de/event/ko-lner-haie-champions-hockey-league-2026-09-10)
-Di., 15. Dezember · 19:30 Uhr
-Kölner Haie gegen Frölunda Göteborg
-LANXESS arena
-ab 18 €
 [lit.COLOGNE, Fr., 26. Februar – So., 14. März](https://eventguide.ai/de/event/lit-cologne-2027-02-25)
 Fr., 26. Februar – So., 14. März
 lit.COLOGNE
@@ -52,8 +43,8 @@ Kölner Stadtgebiet
 Mo., 17. Mai · ganztägig
 DFB-Pokalfinale der Frauen
 RheinEnergieSTADION
-[Weihnachtsmarkt am Kölner Dom, Di., 15. Dezember – Mi., 23. Dezember](https://eventguide.ai/de/event/weihnachtsmarkt-am-ko-lner-dom-2026-12-15)
-Di., 15. Dezember – Mi., 23. Dezember
+[Weihnachtsmarkt am Kölner Dom, Do., 17. Dezember – Mi., 23. Dezember](https://eventguide.ai/de/event/weihnachtsmarkt-am-ko-lner-dom-2026-12-17)
+Do., 17. Dezember – Mi., 23. Dezember
 Weihnachtsmarkt am Kölner Dom
 Roncalliplatz
 ★ [Druckworkshop für Kinder ab 7 Jahren: In der Weihnachtsdruckerei Willkommen in der Kollwitz-Werkstatt, Sa., 19. Dezember · 14:00 Uhr](https://eventguide.ai/de/event/druckworkshop-fu-r-kinder-ab-7-jahren-in-der-weihnachtsdruckerei-willkommen-in-der-kollwit)
@@ -101,4 +92,11 @@ Senftöpfchen
 Sa., 23. Januar – So., 24. Januar
 14. Pfannekuchensitzung - Krickel Krakel Kreideback - Rita + der kleine SCHOSCH
 Bürgerzentrum Nippes
+[14. Pfannekuchensitzung – Krickel Krakel Kreidebacke, Sa., 23. Januar – So., 24. Januar](https://eventguide.ai/de/event/14-pfannekuchensitzung-krickel-krakel-kreidebacke-2027-01-23-451f122bdf55221a)
+14. Pfannekuchensitzung – Krickel Krakel Kreidebacke
+Bürgerzentrum Nippes – Scheune
+[Peppa feiert Karneval, Sa., 30. Januar – So., 31. Januar](https://eventguide.ai/de/event/peppa-feiert-karneval-2027-01-30-7df6bf9e332f79b0)
+Sa., 30. Januar – So., 31. Januar
+Peppa feiert Karneval
+Alte Wursterei
 ★ [Mehr laden](https://eventguide.ai/de/koeln/mit-kindern?page=2)

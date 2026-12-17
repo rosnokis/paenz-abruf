@@ -6,26 +6,16 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-15)
+[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-17)
 ★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
-15.12.2026
+17.12.2026
 11:30 Uhr
 ★ Kinderoper Köln
 Köln
-[„Schwanensee"](https://www.kaenguru-online.de/kalender/musik/schwanensee/2026-12-15)
-★ Klassisches Weihnachtsballett mit Tschaikowskis Musik für die ganze Familie
-19:00 Uhr
-Maritim Hotel Köln
-[„Das Schäfchen und der Stern"](https://www.kaenguru-online.de/kalender/musik/das-schaefchen-und-der-stern/2026-12-16)
-★ Musikalische Weihnachtsgeschichte für Kinder mit klassischer Musik und gemeinsamem Singen
-16.12.2026
-16:00 Uhr
-MEDIO.RHEIN.ERFT
-Bergheim
-[„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker-1/2026-12-16)
-[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-17)
-17.12.2026
 [„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker-1/2026-12-17)
+★ Klassisches Weihnachtsballett mit Tschaikowskis Musik für die ganze Familie
+16:00 Uhr
+Maritim Hotel Köln
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-18)
 18.12.2026
 [„Der Nussknacker"](https://www.kaenguru-online.de/kalender/musik/der-nussknacker-1/2026-12-18)
@@ -68,3 +58,11 @@ Senftöpfchen Theater
 [„Hänsel und Gretel"](https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-23)
 23.12.2026
 18:00 Uhr
+[„Hänsel und Gretel"](https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-25)
+25.12.2026
+[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-26)
+26.12.2026
+[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-27)
+27.12.2026
+[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-29)
+29.12.2026

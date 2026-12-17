@@ -1,5 +1,5 @@
 URL: https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623
-ABGERUFEN: 2026-12-15T21:25
+ABGERUFEN: 2026-12-17T01:55
 VON: tickets.yml
 
 Der König verschenkt was
@@ -85,8 +85,9 @@ Friday, 18 December 2026
 Fri
 18
 [Der König verschenkt was](https://www.oper.koeln/en/production/der-konig-verschenkt-was)
-fully booked
+sold out
 Fri, 18.12.2026, 11:30
+[Ferhat Baday](https://www.oper.koeln/baday-ferhat)
 [Wonjun Kim](https://www.oper.koeln/kim-wonjun)
 [Tobias Lusser](https://www.oper.koeln/lusser-tobias)
 Saturday, 19 December 2026
@@ -110,7 +111,6 @@ Sun
 27
 [buy ticket Der König verschenkt was December 27, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2241)
 Sun, 27.12.2026, 11:30
-[Ferhat Baday](https://www.oper.koeln/baday-ferhat)
 Tuesday, 29 December 2026
 Tue
 29

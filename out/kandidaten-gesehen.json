@@ -28,6 +28,34 @@
   ],
   "zuerst": "2026-12-15"
  },
+ "curiouskids.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn",
+   "kindaling-koeln"
+  ],
+  "zuerst": "2026-12-17"
+ },
+ "dersupermarkt.net": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn",
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-17"
+ },
+ "e-shop.neanderthal.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn",
+   "kindaling-koeln"
+  ],
+  "zuerst": "2026-12-17"
+ },
+ "fwtkoeln.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn",
+   "kaenguru-kalender-fuer-minis-babys-kleinkinder"
+  ],
+  "zuerst": "2026-12-17"
+ },
  "heinzels-wintermaerchen.de": {
   "quellen": [
    "familienhopper-koeln"
@@ -40,6 +68,13 @@
    "kindaling-koeln"
   ],
   "zuerst": "2026-12-15"
+ },
+ "kffk.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn",
+   "familienhopper-koeln"
+  ],
+  "zuerst": "2026-12-17"
  },
  "kindernoete.de": {
   "quellen": [
@@ -54,6 +89,13 @@
    "lust-auf-leverkusen-familie-kinder"
   ],
   "zuerst": "2026-11-11"
+ },
+ "kindertheater-zauberfloeckchen.de": {
+  "quellen": [
+   "familienhopper-koeln",
+   "eventfrog-koeln-kinder-familie"
+  ],
+  "zuerst": "2026-12-17"
  },
  "lanxess-arena.de": {
   "quellen": [
@@ -96,6 +138,13 @@
   ],
   "zuerst": "2026-12-15"
  },
+ "rh.aok-events.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn",
+   "kindaling-koeln"
+  ],
+  "zuerst": "2026-12-17"
+ },
  "santas-weihnachtsmarkt.de": {
   "quellen": [
    "verliebtinkoeln-wochenendtipps",
@@ -104,6 +153,28 @@
    "kaenguru-familienmagazin-koeln-bonn"
   ],
   "zuerst": "2026-12-15"
+ },
+ "schloss-benrath.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn",
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-17"
+ },
+ "stadtgarten.de": {
+  "quellen": [
+   "familienhopper-koeln",
+   "kaenguru-familienmagazin-koeln-bonn",
+   "mit-vergnuegen-koeln-familien-events"
+  ],
+  "zuerst": "2026-12-17"
+ },
+ "theater-bonn.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn",
+   "kaenguru-musik-kalender-kinderkonzerte-musiktheate"
+  ],
+  "zuerst": "2026-12-17"
  },
  "theater-im-puppenpavillon.de": {
   "quellen": [

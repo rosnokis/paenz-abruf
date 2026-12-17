@@ -40,29 +40,17 @@ Suche
 ★ Mit Baby ins Museum Ludwig
 ★ familie&kunstfreunde
 ★ Wir machen es jungen Eltern und Familien möglich, auch mit Babys und kleinen Kindern ins Museum zu gehen. Man trifft Gleichgesinnte, kann Spannendes über Kunst und Kultur erfahren und sich zugleich mit anderen darüber austauschen. So bieten wir ein gemeinsames Eintauchen in einen besonders schönen Kontext.
-16.12.
+20.01.27
 Mi 11:00
 Museum Ludwig
-[Surrealismus – Traumhaft verrückt](https://kunstfreunde.koeln/events/surrealismus-traumhaft-verrueckt/)
-★ [Kunst+Kind. Mit Baby ins Museum Ludwig](https://kunstfreunde.koeln/events/surrealismus-traumhaft-verrueckt/)
-Führung
-Max Ernst: Die Jungfrau züchtigt das Jesuskind vor drei Zeugen, 1926. Köln, Museum Ludwig, Inv.-Nr. ML 10056, Öl auf Leinwand, 196 x 130 cm. Foto: © VG Bild-Kunst, Bonn 2026. Das Bild wird Bestandteil der Führung sein.
-Gemeinsam tauchen wir ein in die faszinierende und oft überraschende Welt des Surrealismus.
-Ausgebucht
-[→ Weitere Informationen](https://kunstfreunde.koeln/events/surrealismus-traumhaft-verrueckt/)
-01.01. - 31.12.
-Museum Ludwig, Wallraf, Unterwegs
-[einfach schöne Kunsterlebnisse verschenken](https://kunstfreunde.koeln/events/gutschein-fuer-kunstkind/)
-★ Du kennst bereits unsere Kunst+Kind-Führungen? Möchtest diese aber Deinen Freund*innen oder Bekannten mit Babys schmackhaft machen?
-Dafür haben wir schön gestaltete Geschenkgutscheine im Angebot.
-[→ Weitere Informationen](https://kunstfreunde.koeln/events/gutschein-fuer-kunstkind/)
-20.01.27
 [Material Matters! Picasso & Giacometti experimentieren](https://kunstfreunde.koeln/events/material-matters-picasso-giacometti-experimentieren/)
 ★ [Kunst+Kind. Mit Baby ins Museum Ludwig](https://kunstfreunde.koeln/events/material-matters-picasso-giacometti-experimentieren/)
+Führung
 Alberto Giacometti, Le nez, (Die Nase), 1947, Bronze, Stahl, Draht und Hanf, 82 x 73 x 39 cm, Köln, Museum Ludwig, Inv.-Nr. ML 01311, Bildnachweis: Historisches Archiv mit Rheinischem Bildarchiv, rba_d001033,© VG Bild-Kunst, 2026
 ★ Pablo Picasso, Frau mit Kinderwagen, 1950, Gips, Ton und andere Materialien, 203 x 145 x 61 cm, Köln, Museum Ludwig, Inv.-Nr. ML 01454, Bildnachweis: Historisches Archiv mit Rheinischem, rba_d067044_04, © VG Bild-Kunst, Bonn 2026
 Beide Werke sind Bestandteil der Führung.
 Draht, Gips, Ton und jede Menge Fantasie! Wir entdecken, wie Picasso und Giacometti mit Materialien experimentierten und daraus außergewöhnliche Kunstwerke schufen.
+→ Anmelden
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/material-matters-picasso-giacometti-experimentieren/)
 03.02.27
 [Kiki – Künstlerin, Muse, Ikone](https://kunstfreunde.koeln/events/kiki-kuenstlerin-muse-ikone/)
@@ -126,16 +114,23 @@ Wie porträtiert man die Gesellschaft? August Sander schuf über 600 sorgfältig
 16.06.27
 [Explore Ehrenfeld – Street Art & Co.](https://kunstfreunde.koeln/events/explore-ehrenfeld-street-art-co/)
 ★ [Kunst+Kind. Mit Baby on Tour](https://kunstfreunde.koeln/events/explore-ehrenfeld-street-art-co/)
+Fotos: © Katja Zakharova
 Die Anmeldefunktion wird ca. vier Wochen vor dem Veranstaltungstermin freigeschaltet. Die Teilnahmebestätigung wird eine Woche vor der Veranstaltung per E-Mail versendet.
 Kosten: 5,- Euro für Mitglieder der freunde / 15,- Euro für Gäste
-Dauer: ca. 1 – 1,5 Std.
+Dauer: ca. 1,5 Std.
 mit Katja Zakharova
-Mehr Infos in Kürze…
+★ Wie wurde aus einem ehemaligen Industrievorort eines der lebendigsten und angesagtesten Veedel Kölns? Bei unserem Kunst+Kind-Spaziergang begeben wir uns auf eine Entdeckungstour durch Ehrenfeld und seine spannende Geschichte. Zwischen ehemaligen Industriegebäuden, kreativen Hinterhöfen und farbenfroher Street-Art spüren wir dem Wandel des Viertels nach. Wir erkunden Straßen voller Geschichten, begegnen Kunst im öffentlichen Raum und lassen uns vom besonderen Flair der Körnerstraße inspirieren. Dabei entdecken wir, was Ehrenfeld so einzigartig macht: seine kreative Energie, seine Subkultur und …
 ★ KUNST+KIND bietet jungen Eltern mit Babys im ersten Lebensjahr die Gelegenheit, an jedem 1. und 3. Mittwoch im Monat um 11:00 Uhr für 45 Minuten den Babyalltag hinter sich zu lassen.
 ★ In themenbezogenen Museumsführungen stellen Kunstkenner*innen abwechselnd Highlights aus dem Museum Ludwig und anderen Museen und Kulturorten vor. Das Beste daran: Das Baby ist einfach mit dabei!
 ★ Im Anschluss besteht die Möglichkeit, sich bei einem Kaffee über das Erlebte auszutauschen und neue Kontakte zu knüpfen. Besonders kunsthungrige Eltern können anschließend mit ihrem Tagesticket das Museum weiter erkunden.
 Wir weisen ausdrücklich darauf hin, dass im Rahmen unserer Veranstaltungen Fotos für Social Media gemacht werden. Falls Du nicht fotografiert werden möchtest, sprich uns bitte direkt an oder erhebe nachträglich Einspruch via E-Mail an: [E-Mail]
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/explore-ehrenfeld-street-art-co/)
+01.01.27 - 31.12.27
+Museum Ludwig, Unterwegs
+[einfach schöne Kunsterlebnisse verschenken](https://kunstfreunde.koeln/events/gutschein-fuer-kunstkind/)
+★ Du kennst bereits unsere Kunst+Kind-Führungen? Möchtest diese aber Deinen Freund*innen oder Bekannten mit Babys schmackhaft machen?
+Dafür haben wir schön gestaltete Geschenkgutscheine im Angebot.
+[→ Weitere Informationen](https://kunstfreunde.koeln/events/gutschein-fuer-kunstkind/)
 [→ alle Veranstaltungen](https://kunstfreunde.koeln/alle-termine/)
 → Bildcredits
 ★ Die Reihenfolge der Bilder kann variieren: Foyer im Wallraf-Richartz-Museum, Köln, 2022, Foto: Alexandra Peter, Kunst+Kind im Museum Ludwig, Köln 2021, Foto: Katja Zakharova, Familientag im Wallraf, Köln 2022, Foto: Anika Lecomte

@@ -52,6 +52,19 @@
   "quelle": "https://kinderflohmarkt.com/de/koeln/"
  },
  {
+  "name": "Kinderflohmarkt und Schulranzenbasar, GGS-Uferstrasse",
+  "startDate": "2027-03-06T14:30:00+01:00",
+  "endDate": "2027-03-06T17:00:00+01:00",
+  "location": {
+   "name": "GGS-Uferstrasse",
+   "address": "Schulstraße 1, 42799 Leichlingen"
+  },
+  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/leichlingen-rheinland/ggs-uferstrasse-42799-leichlingen-11635/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://kinderflohmarkt.com/de/koeln/"
+ },
+ {
   "name": "Mein Kinderkram Hilden, Gemeindezentrum an der Friedenskirche Hilden",
   "startDate": "2027-03-13T14:00:00+01:00",
   "endDate": "2027-03-13T17:00:00+01:00",

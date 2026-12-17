@@ -24,62 +24,60 @@ Offene Jazzhausschule - Winterfestival 2026
 Mülheim - Das inklusive Stadtteilorchester [„Sounds of Buchheim“](https://www.jazzhausschule.de/soziokultur-aktuelle-projekte/1206-sob) lud am Sonntag, den 13. Dezember 2026, um 16:00 Uhr, zum Eröffnungskonzert des Winterfestivals in den [Don Bosco Club](https://www.don-bosco-club.de/) an der [Tiefentalstraße](https://www.openstreetmap.org/) in Köln-Mülheim ein.
 Vom 13. bis 20. Dezember 2026 veranstaltet die [Offene Jazzhausschule](https://www.jazzhausschule.de/) das [Winterfestival 2026](https://www.jazzhausschule.de/aktuelles/1556-winterfestival-2026), bei freiem Eintritt an allen Spielorten in ganz Köln. Von Mülheim bis in die Eigelsteintorburg, quer durch die Stadt ins LOFT und in den Stadtgarten.
 Auch in diesem Jahr füllen wir den Dezember mit den Auftritten unserer Bands, Chöre, Combos und Ensembles. Von fetzigen Beats zu abstrakten Improvisationen, von Youngster- und TeenBands zu Erwachsenen-Ensembles. (Offene Jazzhausschule)
-ONKeL fISCH im Scala-Club, Uhlandstr. 9, 51379 Leverkusen
-[Aktuelle Termine](http://www.scala-leverkusen.de/club/)
-[Scala Leverkusen](http://www.scala-leverkusen.de/club/)
-ONKeL fISCH im Scala
-Leverkusen - Am Dienstag, den 15. Dezember 2026 ist um 20:00 Uhr das Duo ONKeL fISCH mit dem satirischen Jahresrückblick zu Gast im Scala-Club.
-Der Scala-Club in Leverkusen hat drei Bereiche: den Club mit Konzerten und Kleinkunst, die Cantina fürs Essen und das Cinema zeigt Filme. Bekannt ist der Scala-Club auch als Spielstätte der Leverkusener Jazztage.
-Werfen Sie einen Blick in den Veranstaltungs- Kalender, Sie könnten überrascht sein. Radler planen für die 13 km eine 3/4 Stunde ein. Die Regionalbahn braucht vom Mülheimer Bahnhof aus bis Bhf Opladen unschlagbare 10 Minuten.. (rb)
 Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
 [Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
 [Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
-Lichtspiele Kalk: Barrio Triste
-Kalk - Am Dienstag, den 15. Dezember 2026 zeigen die Lichtspiele Kalk um 21:15 Uhr den Film [Barrio Triste](https://www.filmstarts.de/kritiken/1000027882.html) in der spanischen Originalsprachfassung mit englischen Untertiteln.
+Lichtspiele Kalk - Dune: Part Three
+Kalk - Am Donnerstag, den 17. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
 Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
 Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
-Bezirksrathaus Kalk, Kalker Hauptstraße 247-273, Köln-Kalk (© rb/MF)
-[Lageplan / OSM](http://www.openstreetmap.org/)
-Adventsfeier im Bezirksrathaus 2026
-Kalk - Zur Adventsfeier am Dienstag, den 15. Dezember 2026 um 15:00 Uhr (Einlass 14:30 Uhr) laden Bürgeramt, Senioren- und Bezirksvertretung ältere Mitbürger ins Betriebsrestaurant "eXcellent" im Bezirksrathaus Kalk ein.
-★ Das Programm wird von einem Kinderchor, Dr. Wolfgang Gärtner und Charlotte Rettig mit Geschichten und Gesang gestaltet. Die Bezirksbürgermeisterin Claudia Greven-Thürmer und Seniorenvertreterin Helena Rohm-Schnak eröffnen die Veranstaltung.
-Einlass ist um 14:30 Uhr. Der Eintritt ist frei, aber eine Eintrittskarte erforderlich. Die gilt als Gutschein für Kaffee und Kuchen. Karten gibt es im Bürgeramt Kalk, Zimmer 911. Sie können auch unter 0221 / 221-98312 bestellt werden. [(Stadt Köln)](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/aemter-und-stadtbezirke-17)
-Weihnachten mit Brings
-[Aktuelle Termine](https://koelncongress.de/eventkalender/)
-[Lageplan / Google-Maps](https://www.google.de/search?q=tanzbrunnen+k%C3%B6ln&ie=utf-8&oe=utf-8&gws_rd=cr&ei=K_s5Vff9MofYasDWgKgE)
-[Tanzbrunnen / Wikipedia](http://de.wikipedia.org/wiki/Tanzbrunnen)
-Brings – Das Weihnachtskonzert
-Deutz - Am Dienstag, den 15. Dezember 2026 ist im Theater am Tanzbrunnen um 19:30 Uhr Brings mit "Leise rieselt der Schnee" zu Gast. Einlass ist ab 18:30 Uhr.
-Der Tanzbrunnen ist eine Veranstaltungs- Stätte nördlich der alten Kölner Messehallen am Rheinufer in Deutz. Das als Kultur- und Freizeitpark genutzte Areal erstreckt sich über ca. 30.000 Quadratmeter. [(Wikipedia)](http://de.wikipedia.org/wiki/Tanzbrunnen)
-Jedes Jahr wartet der Tanzbrunnen mit einem gut gemischten Programm auf. Einzelheiten finden Sie links unter "Aktuelle Termine" auf der Veranstalter-Homepage. Die Adresse lautet: Rheinparkweg 1, 50679 Köln. (rb/MF)
-Kino im Bürgerhaus Bergischer Löwe, Konrad-Adenauer-Platz, 51465 Bergisch Gladbach
-[Aktuelle Termine](https://www.bergischerloewe.de/programm.aspx)
-[Bergischer Löwe](http://www.bergischerloewe.de/)
-[Wikipedia](http://de.wikipedia.org/wiki/B%C3%BCrgerhaus_Bergischer_L%C3%B6we)
-Bergischer Löwe - Kultkino
-Bergisch Gladbach - Am Mittwoch, den 16. Dezember 2026 um 19:30 Uhr, ist im Bürgerhaus Bergischer Löwe der Film [Mein fabelhaftes Verbrechen](https://www.filmstarts.de/kritiken/304685.html) zu sehen. Der Eintritt kostet 5,- EUR bei freier Platzwahl.
-★ Vier entfernt Verwandte begegnen sich aufgrund einer Erbschaft in der Normandie. Dort tauchen sie in die gemeinsame Familiengeschichte ein und folgen ihrer Vorfahrin Adèle ins Paris des Jahres 1895.
-1977 wurde der alte Mariensaal abgerissen, und der Kölner Architekt Gottfried Böhm konzipierte den Neubau des Bergischen Löwen. Heute wird das Bürgerhaus für Theater, Ballett, Opern, Konzerte und Märkte genutzt. (rb/MF)
-Jürge Becker gastiert im Scala-Club, Uhlandstr. 9, 51379 Leverkusen
-Jürgen Becker im Scala
-Leverkusen - Am Mittwoch, den 16. Dezember 2026 um 20:00 Uhr, ist im Scala Club Jürgen Becker mit seinem Programm [Deine Disco - Geschichte in Scheiben](https://www.scala-leverkusen.de/veranstaltungen/deine-disco-geschichthttps://www.scala-leverkusen.de/veranstaltungen/deine-disco-geschichte-in-scheiben/e-in-scheiben/) zu Gast.
-Lichtspiele Kalk: Godzilla Minus Zero
-Kalk - Am Mittwoch, den 16. Dezember 2026 zeigen die Lichtspiele Kalk um 16:15 Uhr den Film [Godzilla Minus Zero](https://www.filmstarts.de/kritiken/1000014492.html) in der Originalsprachfassung mit deutschen Untertiteln.
-Kneipenquiz im Bürgerzentrum Engelshof, Oberstr. 96, 51149 Köln (Bild: Bürgerzentrum Engelshof)
-[Bürgerzentrum Engelshof](https://engelshof.net/)
-Kneipenquiz im Engelshof
-Porz - Am Mittwoch, den 16. Dezember 2026 ab 19:30 Uhr, erwartet Besucherinnen und Besucher des Bürgerzentrum Engelshof ein [Kneipenquiz](https://engelshof.net/). Gespielt wird im Team mit bis zu fünf Leuten.
-Es gibt knifflige Fragen, Rätsel für die Ohren und Augen und einiges mehr. Aber hauptsächlich einen unterhaltsamen Abend mit sehr netten Mit-Quizzern, ein sehr schönes Ambiente und einen Quizmaster der euch am Ende vielleicht sogar den Jackpot überreicht.
-Das Bürgerzentrum Engelshof ist von Mülheim aus gut mit dem Rad in ca. 8,5 km zu erreichen. Auch die KVB fährt sie gerne hin: Mit der Linie 7 bis zur Haltestelle ["Westhoven, Berliner Straße."](https://www.openstreetmap.org/) (rb/MF)
-Kommentar von Asinus am 27.10.2026
-Der Untertext "Stulti primi moriuntur" heißt soviel wie "Die Dummen sterben zuerst". Wenn ich mich in der Welt umschaue, haben viele aber ein erstaunlich zähes Leben..
+Björn Heuser spielt im Scala-Club, Uhlandstr. 9, 51379 Leverkusen
+[Aktuelle Termine](http://www.scala-leverkusen.de/club/)
+[Scala Leverkusen](http://www.scala-leverkusen.de/club/)
+Björn Heuser im Scala
+Leverkusen - Am Donnerstag, den 17. Dezember 2026 ist ab 20:00 Uhr Björn Heuser zu Gast im Scala Club. Der kölsche Mitsing-König lädt bei der Konzertreihe „Janz besinnlich…“ zum Mitsingen ein.
+Mal ganz klassisch, oft auch weihnachtlich kölsch mit Titeln aus seinen Weihnachtsalben „Janz besinnlich“ und „Weihnachtsjeföhl“. Übrigens: „Ich kenne die Texte nicht auswendig“ ist keine Ausrede.
+Bekannt ist der Scala-Club auch als Spielstätte der Leverkusener Jazztage. Radler planen für die 13 km eine 3/4 Stunde ein. Die Regionalbahn braucht vom Mülheimer Bahnhof aus bis Bhf Opladen unschlagbare 10 Minuten. (rb)
+Wochenmarkt An der Kemperwiese, Köln-Dellbrück (Bild Stadt Köln)
+[Marktverwaltung / Stadt Köln](http://www.stadt-koeln.de/service/adressen/marktverwaltung)
+Wochenmarkt in Dellbrück
+Dellbrück - Am Donnerstag, den 17. Dezember 2026, ist von 07:00 Uhr bis 13:00 Uhr [Wochenmarkt](https://www.stadt-koeln.de/wirtschaft/maerkte/wochenmaerkte/dellbrueck-der-kemperwiese) in [Dellbrück](https://www.openstreetmap.org/). Hier finden Sie frisches Obst, Gemüse, Fleisch, Fisch, Blumen und vieles mehr und auch einen Treffpunkt für den Klaaf im Veedel.
+Der Markt ist mit den Stadtbahn-Linien 3 und 18 gut zu erreichen. Die Bus-Linien 154 und 436 halten ebenfalls an der Haltestelle Dellbrück Hauptstraße. Unter der Woche dient die Fläche als Parkplatz, der, wann auch immer, aufgewertet werden soll.
+Er soll Fahrradabstellanlagen, Ladestationen für Elektrofahrzeuge und eine bessere Ausleuchtung bekommen. Auf der Seite [Wochenmärkte](https://www.stadt-koeln.de/wirtschaft/maerkte/wochenmaerkte/) der Stadt Köln können Sie nach allen neun Stadtbezirken und Wochentagen nach Märkten suchen. (rb/MF)
+Markttreiben in Waldbröl "Am Marktplatz". (Bild Stadt Waldbröl)
+[Aktuelle Termine](https://www.waldbroel.de/veranstaltungen/)
+[Vieh- und Krammarkt Waldbröl](https://www.wir-fuer-waldbroel.de/vieh-und-krammarkt/)
+Vieh- und Krammarkt Waldbröl
+Waldbröl - Am Donnerstag, den 17. Dezember 2026 ist von 07:00 bis 13:00 Uhr wieder der beliebte Vieh- und Krammarkt. Stand früher der Viehhandel im Mittelpunkt, dann hat er sich zum Krammarkt entwickelt. Der Markt ist der größte seiner Art in Westdeutschland.
+Hühner und anderes Federvieh gibt es weiterhin, aber auch alles, was man im Hause benötigt. Rund 250 Händler bringen ihre Waren nach Waldbröl. Tausende Menschen bevölkern die Innenstadt, schauen und kaufen, wie im Gründungsjahr 1851.
+Auch heute kommen die Menschen zum Viehmarkt, um sich Hühner, Küken oder anderes Kleinvieh zu besorgen, Kühe handelt man nicht mehr. (PR)
+Et Kapellche, Holsteinstraße 1, 51065 Köln-Mülheim (Filmplakat)
+[Et Kapellche e.V.](https://etkapellche.de/)
+Das Beste kommt noch - Kino im Kapellche
+Mülheim - Am Freitag, den 18. Dezember 2026 zeigen wir um 19:30 Uhr den Film ["Das Beste kommt noch."](https://www.filmstarts.de/kritiken/261634.html) Seit der Schulzeit sind der risikobereite, draufgängerische César und der vorsichtige, langweilige Arthur beste Freunde.
+Als César eines Tages für eine Routineuntersuchung Arthurs Krankenversicherung in Anspruch nimmt, beginnt die Verwechselung. Arthur erfährt nun, dass sein lebenslustiger Freund an Lungenkrebs leidet und nur noch wenige Monate zu leben hat.
+Die beliebten Filmabende im Kapellche sind in der Regel an jedem dritten Freitag im Monat um 19:30 Uhr. Einlass ist jeweils 30 Minuten vor Filmbeginn. Der Unkostenbeitrag beträgt maximal 1,99 Euro. Für Getränke ist gesorgt.. (rb/MF)
+Bezirksrathaus Mülheim, Wiener Platz 2a, 51065 Köln-Mülheim (© rb/MF)
+[Stadtteilbibliothek Mülheim](https://www.stadt-koeln.de/service/adressen/stadtteilbibliothek-muelheim)
+★ Vorlesezeit auf Türkisch in der Stadtteilbibliothek
+★ Mülheim - Am Freitag, den 18. Dezember 2026, ist von 16:00 Uhr bis 17:00 Uhr die nächste [Vorlesezeit](https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-auf-tuerkisch-6) für Kinder ab 3 Jahren in der Stadtteilbibliothek Köln-Mülheim am Wiener Platz.
+Bekannte Helden wie Findus, Lieselotte und Zilly sind ebenso im Programm wie neue und ungewöhnliche Bilderbücher.
+Bei der gemeinsamen Betrachtung kommen wir ins Gespräch und erleben lustige und spannende Geschichten. Die Teilnahme ist kostenlos, eine Anmeldung ist nicht erforderlich. (Stadtteilbibliothek Mülheim)
+Kalk - Am Freitag, den 18. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
 Auktionsraum des Fundbüros der Stadt Köln, Eingang Dillenburger Straße 27, 51103 Köln-Kalk. (Grafik © OSM)
 [Fundbüro / Stadt Köln](http://www.stadt-koeln.de/service/adressen/fundbuero)
 [Fundbüro Online / Stadt Köln](https://www.stadt-koeln.de/service/onlinedienste/fundbuero-online)
-Fundbüro versteigert Fundsachen
-Kalk - Am Mittwoch, den 16. Dezember 2026, von 10:00 bis 12:00 Uhr versteigert die Stadt Köln Fundsachen der Stadt und KVB. Es sind Fund-Gegenstände, deren Aufbewahrungsfrist jetzt abgelaufen ist.
-Es kommen Geldbörsen, Echt- und Modeschmuck, Spielzeuge, Kopfhörer, Handys, Musikboxen, Kleidung, Taschen, Tretroller und die beliebten Wundertüten unter den Hammer. Bezahlt wird bar, keine Schecks oder Kreditkarten.
-Es gibt keine Gewährleistung oder Rücknahme. Da nur eine begrenzte Zahl an Plätzen zur Verfügung steht, wird um rechtzeitiges Kommen gebeten. Eine Reservierung von Plätzen ist leider nicht möglich. [(Stadt Köln)](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/aemter-und-stadtbezirke-17)
+Fundbüro verkauft Fundsachen
+Kalk - Am Freitag, den 18. Dezember 2026, von 12:00 bis 14:00 Uhr verkauft die Stadt Fundsachen der Stadt Köln und der KVB. Es sind allesamt Gegenstände, deren Aufbewahrungsfrist jetzt abgelaufen ist.
+Es kommen Geldbörsen, Echt- und Modeschmuck, Spielzeuge, Kopfhörer, Handys, Musikboxen, Kleidung, Taschen, Tretroller und Wundertüten unter den Hammer. Die Geräte sind nicht auf Funktionalität überprüft. Bezahlt wird bar, mit EC- oder Kreditkarte.
+Schecks werden nicht akzeptiert. Es gibt keine Gewährleistung oder Rücknahme. Da nur eine begrenzte Zahl an Plätzen zur Verfügung steht, wird um rechtzeitiges Kommen gebeten. Eine Reservierung von Plätzen ist leider nicht möglich. [(Stadt Köln)](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/aemter-und-stadtbezirke-17)
+★ Bild Volkssternwarte Köln im Schiller-Gymnasium, Nikolausstraße 55, 50937 Köln
+[Lageplan / OSM](http://www.openstreetmap.org/)
+[Volkssternwarte Köln](https://www.volkssternwartekoeln.de/)
+Der geheimnisvolle Stern von Bethlehem
+Sülz - Am Freitag, den 18. Dezember 2026 gibt es in der Volkssternwarte Köln um 20:00 Uhr einen Gastvortrag zu dem Thema "Der geheimnisvolle Stern von Bethlehem".
+Die Volkssternwarte Köln im Schiller-Gymnasium ist für das allgemeine Publikum zugänglich. Neben den Himmelskörpern des Sonnensystems und der Galaxis sind auch außergalaktische Himmelsobjekte Ziel der Beobachtungen.
+Ihre Kuppel hat einen Durchmesser von 4 m, ist aus Holz, mit Kupfer verkleidet und mit dem Kölner Brückengrün gestrichen. In der Kuppel finden auf Sitzbänken ca. 20 Personen Platz. Die Termine entnehmen Sie bitte der Homepage. (PR)
 Lade weitere Termine...
 Bitte alle Felder ausfüllen
 Name

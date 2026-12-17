@@ -44,19 +44,10 @@ Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
 16.12.
-Mi 09:00 Uhr
-[Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
-★ von Sergej Gößner, für alle ab 5 Jahren
-Comedia Theater (Roter Saal)
-[Tickets](https://comedia-koeln.de/schulvorstellungen/)
-Mi 11:00 Uhr
 Mi 16:00 Uhr
 [Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
 Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
 bis 22:00 Uhr
-Mi 20:00 Uhr
-[Best of Poetry Slam »](https://comedia-koeln.de/programm/unsere-gaeste/best-of-poetry-slam/)
-[Tickets](https://api.qultor.de/best-of-poetry-slam/best-of-poetry-slam-2026-12-16-2000/tickets)
 17.12.
 Do 10:00 Uhr
 [Träum weiter! (UA) »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/traeum-weiter/)
@@ -64,9 +55,11 @@ Eine Stückentwicklung mit künstlerischer Audiodeskription
 Comedia Theater (Grüner Saal)
 [Hinweis](https://tickets.qultor.de/veranstaltungshinweis)
 Do 12:00 Uhr
+[Tickets](https://comedia-koeln.de/schulvorstellungen/)
 Do 16:00 Uhr
 Do 19:00 Uhr
 [Saskia Fröhlich: FUN FACTS witzig wichtig richtig »](https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-saskia-froehlich/)
+Comedia Theater (Roter Saal)
 [Tickets](https://rausgegangen.de/events/saskia-frohlich-fun-facts-witzig-wichtig-richtig-0/)
 18.12.
 Fr 10:00 Uhr
@@ -95,5 +88,16 @@ So 16:00 Uhr
 [Tickets](https://api.qultor.de/traeum-weiter-ua/traeum-weiter-ua-2026-12-20-1600/tickets)
 So 19:00 Uhr
 [Tickets](https://api.qultor.de/erinnerung-eines-maedchens/erinnerung-eines-maedchens-2026-12-20-1900/tickets)
+So 20:00 Uhr
+[eine Show halt 6 »](https://comedia-koeln.de/programm/unsere-gaeste/eine-show-halt-6/)
+[Tickets](https://tickets.infield.live/event/eine-weihnachts-show-halt-lh3j4f)
+21.12.
+Mo 20:00 Uhr
+[Tickets](https://tickets.infield.live/event/eine-weihnachts-show-halt-kopie-uwtdiz)
+22.12.
+Di 19:00 Uhr
+[Christin Jugsch & Sebastian 23: FUN FACTS witzig, wichtig, richtig »](https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-mit-christin-jugsch-sebastian23/)
+Die FUN FACTS Weihnachtsshow
+[Tickets](https://rausgegangen.de/events/christin-jugsch-sebastian-23-fun-facts-witzig-wichtig-richti-0/)
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)
