@@ -2,22 +2,10 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Erlebnisbauernhof Gertrudenhof Lortzingstr. 160, Hürth-Hermülheim
-  veedel: Hürth
-  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
-  versuche: 2
+  versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
-- place: Kirche St. Michael, Brüsseler Platz 13-15, Neustadt-Nord
-  veedel: Belgisches Viertel
-  versuche: 0
-- place: Kita St. Nikolaus, Berrenrather Str. 256, Sülz
-  veedel: Sülz
-  versuche: 0
-- place: Studio 11, Gravenreuthstraße 11, Ehrenfeld
-  veedel: Ehrenfeld
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -234,6 +222,12 @@ orte:
   lon: 6.87911
   quelle: osm
   stand: '2026-12-07'
+- place: Erlebnisbauernhof Gertrudenhof Lortzingstr. 160, Hürth-Hermülheim
+  veedel: Hürth
+  lat: 50.88951
+  lon: 6.8807
+  quelle: osm
+  stand: '2026-12-17'
 - place: Erlebnisbauernhof Gertrudenhof, Lortzingstraße 160, Hürth
   veedel: Hürth
   lat: 50.88805
@@ -468,6 +462,12 @@ orte:
   lon: 6.92225
   quelle: osm
   stand: '2026-12-07'
+- place: Kirche St. Michael, Brüsseler Platz 13-15, Neustadt-Nord
+  veedel: Belgisches Viertel
+  lat: 50.93801
+  lon: 6.9338
+  quelle: osm
+  stand: '2026-12-17'
 - place: Kirchgarten Lutherkirche, Siebachstr. 85, Nippes
   veedel: Nippes
   lat: 50.96162
@@ -492,6 +492,12 @@ orte:
   lon: 6.97296
   quelle: osm
   stand: '2026-12-07'
+- place: Kita St. Nikolaus, Berrenrather Str. 256, Sülz
+  veedel: Sülz
+  lat: 50.91812
+  lon: 6.92467
+  quelle: osm
+  stand: '2026-12-17'
 - place: KKT Kölner Künstler:innen Theater, Grüner Weg 5, Ehrenfeld
   veedel: Ehrenfeld
   lat: 50.94743
@@ -869,6 +875,12 @@ orte:
   lon: 6.95932
   quelle: osm
   stand: '2026-12-07'
+- place: Studio 11, Gravenreuthstraße 11, Ehrenfeld
+  veedel: Ehrenfeld
+  lat: 50.95296
+  lon: 6.92076
+  quelle: osm
+  stand: '2026-12-17'
 - place: Studio UN-Label, Hosterstraße 1–5, Ehrenfeld
   veedel: Ehrenfeld
   lat: 50.95905

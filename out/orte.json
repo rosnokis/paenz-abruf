@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-16",
+"stand": "2026-12-17",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
 "Adenauerallee 37, Bonn": [
@@ -145,6 +145,10 @@
 "Erlebnisbauernhof Gertrudenhof (Strohtenne), Lortzingstr. 160, Hürth-Hermülheim": [
 50.88805,
 6.87911
+],
+"Erlebnisbauernhof Gertrudenhof Lortzingstr. 160, Hürth-Hermülheim": [
+50.88951,
+6.8807
 ],
 "Erlebnisbauernhof Gertrudenhof, Lortzingstraße 160, Hürth": [
 50.88805,
@@ -302,6 +306,10 @@
 50.92231,
 6.92225
 ],
+"Kirche St. Michael, Brüsseler Platz 13-15, Neustadt-Nord": [
+50.93801,
+6.9338
+],
 "Kirchgarten Lutherkirche, Siebachstr. 85, Nippes": [
 50.96162,
 6.94903
@@ -317,6 +325,10 @@
 "Kirchplatz St. Heribert, Deutzer Freiheit 64, Deutz": [
 50.93631,
 6.97296
+],
+"Kita St. Nikolaus, Berrenrather Str. 256, Sülz": [
+50.91812,
+6.92467
 ],
 "KKT Kölner Künstler:innen Theater, Grüner Weg 5, Ehrenfeld": [
 50.94743,
@@ -569,6 +581,10 @@
 "Start an der Severinstorburg, Südstadt": [
 50.92196,
 6.95932
+],
+"Studio 11, Gravenreuthstraße 11, Ehrenfeld": [
+50.95296,
+6.92076
 ],
 "Studio UN-Label, Hosterstraße 1–5, Ehrenfeld": [
 50.95905,
