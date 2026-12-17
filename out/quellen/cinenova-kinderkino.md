@@ -10,12 +10,12 @@ Kinoprogramm
 ★ [→ Zum Kinderprogramm](https://www.cinenova.de/kinderprogramm/)
 Kommende
 Filmstarts
-WIR, DAS ORCHESTER – 17.12.26
-NUR GETRÄUMT – 17.12.26
-DUNE: PART THREE – 17.12.26
 KOCHSCHULE SCHWARZ – 24.12.26
 COMEDIE FRANCAISE – 24.12.26
 EUROTRASH – 31.12.26
+DAS NEINHORN – 01.01.27
+FJORD – 07.01.27
+IRON BOY – 21.01.27
 Unsere
 Besonderheiten
 [SURF & OUTDOORFILME](https://www.cinenova.de/surf-outdoor-filme/)

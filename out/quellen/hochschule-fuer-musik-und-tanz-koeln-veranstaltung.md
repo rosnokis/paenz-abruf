@@ -188,8 +188,8 @@ Celloabend
 [Violinabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/25-01-2024-violinabend-1-1-1-1-2-2-1-1/)
 [Klassenabend Klavier](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/20-01-2027-klassenabend-klavier/)
 Klassenabend Klavier
-[POSAUNEPARTY #3](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/20-01-2027-posauneparty-3/)
-POSAUNEPARTY #3
+[POSAUNENPARTY #3](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/20-01-2027-posauneparty-3/)
+POSAUNENPARTY #3
 [Klassenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/20-01-2027-klassenabend/)
 [Gesangsabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-01-2027-gesangsabend/)
 21.01.2027
@@ -227,6 +227,7 @@ Oboenabend
 [KLAVIERABEND NEUE KAMMERMUSIK](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/25-01-2027-klavierabend-neue-kammermusik/)
 KLAVIERABEND NEUE KAMMERMUSIK
 [Klassenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/25-01-2027-klassenabend/)
+[Fagottabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/25-01-2027-fagottabend/)
 [Klavierabend - Neue Klaviermusik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/25-01-2027-klavierabend-neue-klaviermusik/)
 Klavierabend - Neue Klaviermusik
 [EIN BRASILIANISCHER ABEND](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/25-01-2027-ein-brasilianischer-abend/)
@@ -303,6 +304,8 @@ Februar 2027
 [IHRE STIMME - ein Liederabend zwischen Himmel und Erde](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-02-2027-ihre-stimme-ein-liederabend-zwischen-himmel-und-erde/)
 03.02.2027
 IHRE STIMME - ein Liederabend zwischen Himmel und Erde
+[Spiegelungen der Seele](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/03-02-2027-spiegelungen-der-seele/)
+Spiegelungen der Seele
 [Violinabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-02-2027-violinabend/)
 06.02.2027
 [Violinenmatinee](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/07-02-2027-violinenmatinee/)

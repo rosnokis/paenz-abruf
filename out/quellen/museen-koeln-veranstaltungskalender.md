@@ -19,6 +19,7 @@ Fremdsprachige Angebote
 Lehrkräfte
 Menschen mit Behinderung
 Senior*innen
+artothek - Raum für junge Kunst
 Die Photographische Sammlung/Stiftung Kultur
 Filmforum NRW
 Historisches Rathaus Köln
@@ -46,6 +47,7 @@ Kurs
 Lesung
 ★ Mitmachen
 ★ Mitmachführung
+Online
 Performance
 Podiumsdiskussion
 Vortrag
@@ -53,7 +55,6 @@ Weiterbildung
 Workshop
 Bildung für nachhaltige Entwicklung
 Ferienprogramm
-Filmgeschichten
 Lesewelten
 Programm plus
 Vielfalt

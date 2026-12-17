@@ -2,7 +2,7 @@
 
 ## Quelle: https://eventguide.ai/de/koeln/mit-kindern
 ★ Events mit Kindern in Köln
-★ 268 Veranstaltungen für Familien
+★ 271 Veranstaltungen für Familien
 ★ Was kannst du in Köln mit Kindern unternehmen? Hier findest du aktuelle Veranstaltungen mit Familienbezug. Prüfe auf der Eventseite Altersempfehlung, Zeiten und Eintritt, bevor ihr loszieht.
 ★ [Kölsche Tön för Pänz mit LUPO, So., 20. Dezember · 15:00 Uhr](https://eventguide.ai/de/event/ko-lsche-to-n-fo-r-pa-nz-lupo-in-der-zirkusfabrik-2026-12-20-4a2a85d5bc783f78)
 So., 20. Dezember · 15:00 Uhr

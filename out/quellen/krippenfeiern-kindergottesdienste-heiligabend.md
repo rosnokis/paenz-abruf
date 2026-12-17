@@ -110,12 +110,18 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
-[Orange Days in Kalk: Gottesdienst setzt Zeichen gegen Gewalt an Frauen](https://www.kirche-koeln.de/orange-days-in-kalk-gottesdienst-setzt-zeichen-gegen-gewalt-an-frauen/)
+[Ein neuer Raum für neue – und alte – Fragen: Neues Programm der Melanchthon-Akademie lädt ein](https://www.kirche-koeln.de/ein-neuer-raum-fuer-neue-und-alte-fragen-neues-programm-der-melanchthon-akademie-laedt-ein/)
 17. Dezember 2026
-Der Altarraum ist mit orangefarbenen Tüchern geschmückt, Schuhe, ebenfalls in Orange, scheinen sich in Richtung Altar zu bewegen. Auf den Stühlen und Tischen des Kirchenraums liegen Informationen zum Hilfetelefon „Gewalt …
+Das neue Programm der Melanchthon-Akademie für die erste Jahreshälfte 2027 ist nun erschienen und an mehr als 4300 Haushalte, an öffentliche Kultur-Orte und Gemeinden in Köln und Region verschickt worden. …
+[weiterlesen](https://www.kirche-koeln.de/ein-neuer-raum-fuer-neue-und-alte-fragen-neues-programm-der-melanchthon-akademie-laedt-ein/)
+[Orange Days in Kalk: Gottesdienst setzt Zeichen gegen Gewalt an Frauen](https://www.kirche-koeln.de/orange-days-in-kalk-gottesdienst-setzt-zeichen-gegen-gewalt-an-frauen/)
+Der Altarraum ist mit orangefarbenen Tüchern geschmückt, Schuhe, ebenfalls in Orange, scheinen sich in Richtung Altar zu bewegen. Auf den …
 [weiterlesen](https://www.kirche-koeln.de/orange-days-in-kalk-gottesdienst-setzt-zeichen-gegen-gewalt-an-frauen/)
-[Unsere Wochentipps: Waldweihnacht, „Swingin‘ Christmas“ und Krippenweg mit echtem Esel](https://www.kirche-koeln.de/unsere-wochentipps-waldweihnacht-swingin-christmas-und-weihnachtsoratorium/)
+[Evangelische Freizeiten auf kirche.me: Gemeinsam in 2027 unterwegs, Glauben erleben](https://www.kirche-koeln.de/evangelische-freizeiten-auf-kirche-me-gemeinsam-in-2027-unterwegs-glauben-erleben/)
 16. Dezember 2026
+Schon jetzt laufen vielerorts die Urlaubsplanungen für 2027. Ob Badespaß in Sizilien, Ski fahren oder Zelt-Stadt in der Eifel: Auf …
+[weiterlesen](https://www.kirche-koeln.de/evangelische-freizeiten-auf-kirche-me-gemeinsam-in-2027-unterwegs-glauben-erleben/)
+[Unsere Wochentipps: Waldweihnacht, „Swingin‘ Christmas“ und Krippenweg mit echtem Esel](https://www.kirche-koeln.de/unsere-wochentipps-waldweihnacht-swingin-christmas-und-weihnachtsoratorium/)
 Die Wochentipps der Evangelischen Kirche in Köln und Region laden in den Tagen vor Weihnachten zu besonderen Begegnungen und musikalischen …
 [weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-waldweihnacht-swingin-christmas-und-weihnachtsoratorium/)
 [In Bewegung kommen, zur Ruhe finden: Neue Kurse für Bewegung und Entspannung an der FBS Köln](https://www.kirche-koeln.de/in-bewegung-kommen-zur-ruhe-finden-neue-kurse-fuer-bewegung-und-entspannung-an-der-fbs-koeln/)
@@ -129,13 +135,6 @@ Am Ende stiegen Seifenblasen aus einem leuchtend blauen Kunststoffwal auf, der n
 14. Dezember 2026
 „Liebe und Kontrolle sind Widersprüche. Ja, wer liebt, gibt Kontrolle und Macht ab.“ Es war einer der zentralen Gedanken in …
 [weiterlesen](https://www.kirche-koeln.de/liebe-als-wagnis-stadtsuperintendent-bernhard-seiger-in-koeln-bayenthal-entpflichtet/)
-[Diakoniespende 2026/2027 stärkt Beratung: So läuft Hilfe in Krisenzeiten ab](https://www.kirche-koeln.de/diakoniespende-2026-2027-staerkt-beratung-so-laeuft-hilfe-in-krisenzeiten-ab/)
-Die Evangelische Beratungsstelle des Evangelischen Kirchenverbandes Köln und Region ist mit Standorten in Köln, Bensberg und Frechen an der Seite …
-[weiterlesen](https://www.kirche-koeln.de/diakoniespende-2026-2027-staerkt-beratung-so-laeuft-hilfe-in-krisenzeiten-ab/)
-[Wohin mit der Trauer an Weihnachten?](https://www.kirche-koeln.de/wohin-mit-der-trauer-an-weihnachten/)
-13. Dezember 2026
-Glitzernde Dekoration, Lichterketten und Weihnachtsmusik, festlich geschmückte Weihnachtsbäume: In den Schaufenstern reiht sich eine perfekte Weihnachtswelt an die nächste. Überall …
-[weiterlesen](https://www.kirche-koeln.de/wohin-mit-der-trauer-an-weihnachten/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

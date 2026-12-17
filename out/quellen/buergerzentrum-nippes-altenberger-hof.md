@@ -25,15 +25,10 @@ Veranstaltungen
 ★ So bunt & divers das Veedel, so unterschiedlich sind auch unsere Veranstaltungen. Einiges organisiert das Team des Bürgerzentrums, anderes wird von externen Veranstaltern angeboten… Von Kabarett, Lesungen, Podiumsdiskussionen, Kindertheater, (Open-Air-) Konzerten über Tischtennis-Rundlauf-Turnieren bis hin zu den mitreißenden Sinfonie-Konzerten des Flora Sinfonie Orchesters…
 Alle zwei Monate erscheint hier auch der Veranstaltungskalender als PDF zum Download.
 [Mehr erfahren](https://buergerzentrum-nippes.de/veranstaltungen/)
-Mi. 16
-Dezember
-16:00 - 17:00
-Scheune
-[OHRENschmausen](https://buergerzentrum-nippes.de/events/ohrenschmausen-4-704-807-484-185-180-647-148-557-779-580-109-959-616-884-103-226-975/?occurrence=2026-12-16&time=1797436800)
-Michael Hübner singt mit Zwergen und Riesen.Wer nicht bis vier zählen kann, klopft intuitive Beats mit dem Keks, schüttelt triolisch die Rassel bis zur Ekstase oder Hirsebrei auf den Boden. Erwachsene Chorsänger brillieren mit Variationen von „Nananünü“ bis „Lüllüleilu“ und fühlen sich hörbar wohl. Spenden erwünscht! Einlass ab 15:30 Uhr....
-[Details anzeigen](https://buergerzentrum-nippes.de/events/ohrenschmausen-4-704-807-484-185-180-647-148-557-779-580-109-959-616-884-103-226-975/?occurrence=2026-12-16&time=1797436800)
 Do. 24
+Dezember
 11:00 - 14:00
+Scheune
 [Weihnachten für ALLE](https://buergerzentrum-nippes.de/events/weihnachten-fuer-alle-2/?occurrence=2026-12-24)
 An Heiligabend möchten wir gemeinsam brunchen also – zusammensitzen, essen und begegnen. Eingeladen sind dazu alle, die Lust und Zeit haben! Die Veranstaltung wird im Bürgerzentrum Nippes Altenberger Hof, in der Mauenheimer Straße 92, stattfinden. Damit wir die Räumlichkeiten, das Essen, die Getränke und alles andere etwas besser planen können, bitten wir euch/Sie um eine […]...
 [Details anzeigen](https://buergerzentrum-nippes.de/events/weihnachten-fuer-alle-2/?occurrence=2026-12-24)
@@ -54,6 +49,9 @@ Di. 12
 ★ [Kindersitzung der Nippeser Bürgerwehr](https://buergerzentrum-nippes.de/events/kindersitzung-der-nippeser-buergerwehr/?occurrence=2027-01-12&time=1799769600)
 ★ Kindersitzung der Nippeser Bürgerwehr Im Herzen von Nippes veranstalten die Appelsinefunke ihre Kindersitzungen. https://nippeserbuergerwehr.jeckticket.de Einlass 15:00 Uhr...
 ★ [Details anzeigen](https://buergerzentrum-nippes.de/events/kindersitzung-der-nippeser-buergerwehr/?occurrence=2027-01-12&time=1799769600)
+Mi. 13
+★ [Kindersitzung der Nippeser Bürgerwehr](https://buergerzentrum-nippes.de/events/kindersitzung-der-nippeser-buergerwehr/?occurrence=2027-01-13&time=1799856000)
+★ [Details anzeigen](https://buergerzentrum-nippes.de/events/kindersitzung-der-nippeser-buergerwehr/?occurrence=2027-01-13&time=1799856000)
 [Aktuelles – der Bürgerzentrum Blog](https://buergerzentrum-nippes.de/aktuelles/)
 [30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/) 14. August 2026
 Unglaublich aber war – das Bürgerzentrum Nippes gibt es schon seit 30 Jahren im Altenberger Hof – Zeit sich einmal… [Weiterlesen: 30 Jahre Altenberger Hof – Teil 2: Der Förderverein](https://buergerzentrum-nippes.de/30-jahre-altenberger-hof-teil-2-der-foerderverein/)

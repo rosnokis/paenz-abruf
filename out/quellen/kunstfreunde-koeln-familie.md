@@ -95,7 +95,7 @@ Unterwegs
 [→ Weitere Informationen](https://kunstfreunde.koeln/events/nice-nippes-veedel-vibes/)
 25.04.27
 So 10:30
-Unterwegs, Museum Schnütgen
+Museum Schnütgen, Unterwegs
 ★ [Familientag. Drachenstark!](https://kunstfreunde.koeln/events/familientag-drachenstark/)
 ★ [Monster, Mythen und magische Wesen](https://kunstfreunde.koeln/events/familientag-drachenstark/)
 Crossover, Führung, Workshop

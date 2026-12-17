@@ -1,23 +1,5 @@
 [
  {
-  "name": "OHRENschmausen",
-  "startDate": "2026-12-16",
-  "endDate": "2026-12-16",
-  "location": {
-   "name": "Scheune"
-  },
-  "offers": [
-   {
-    "price": "Eintritt frei - Spenden sind herzlich willkommen!",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://buergerzentrum-nippes.de/events/ohrenschmausen-4-704-807-484-185-180-647-148-557-779-580-109-959-616-884-103-226-975/?occurrence=2026-12-16&",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.buergerzentrum-nippes.de"
- },
- {
   "name": "Weihnachten für ALLE",
   "startDate": "2026-12-24",
   "endDate": "2026-12-24",
@@ -85,6 +67,24 @@
    }
   ],
   "url": "https://buergerzentrum-nippes.de/events/kindersitzung-der-nippeser-buergerwehr/?occurrence=2027-01-12&",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.buergerzentrum-nippes.de"
+ },
+ {
+  "name": "Kindersitzung der Nippeser Bürgerwehr",
+  "startDate": "2027-01-13",
+  "endDate": "2027-01-13",
+  "location": {
+   "name": "Scheune"
+  },
+  "offers": [
+   {
+    "price": "11€ zzgl. Gebühren",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://buergerzentrum-nippes.de/events/kindersitzung-der-nippeser-buergerwehr/?occurrence=2027-01-13&",
   "eventStatus": "EventScheduled",
   "kinder": true,
   "quelle": "https://www.buergerzentrum-nippes.de"

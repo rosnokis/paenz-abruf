@@ -3,29 +3,19 @@
 ## Quelle: https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/
 ★ Veranstaltungskalender Familie & Kinder in Leverkusen.
 ★ Finde die besten Events und Tickets für Familie & Kinder.
-93 kommende Veranstaltungen in dieser Kategorie
+91 kommende Veranstaltungen in dieser Kategorie
 Große Abenteuer für kleine Entdecker in ganz Leverkusen
 ★ Das Beste für die Kleinen! Vom Puppentheater über Kinderfeste bis hin zu Ferienangeboten – wir zeigen dir die familienfreundlichsten Events in Leverkusen.
 Aktuell laufend (0)
 Veranstaltungen
-(93)
-17
-Dez
-[Advent & Weihnachten](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/advent-weihnachten/)
-★ [Familie & Kinder](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/)
-[Kostenlos](https://lust-auf-leverkusen.de/veranstaltungen/?kostenlos=1)
-Do
-14:00 Uhr
-Ausverkauft
-[Kuscheltierparty. Weihnachtsspecial.](https://lust-auf-leverkusen.de/veranstaltung/kuscheltierparty-weihnachtsspecial/)
-[Stadtbibliothek Leverkusen](https://lust-auf-leverkusen.de/veranstaltungsort/stadtbibliothek/)
-[Lesungen & Literatur](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/lesungen-literatur/)
-16:00 Uhr
-[Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2026-12-17-16-00/)
+(91)
 19
+Dez
 [Theater & Schauspiel](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/theater-schauspiel/)
+★ [Familie & Kinder](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/)
 ★ [Tickets](https://vbnlev.de/maerchen)
 Sa
+14:00 Uhr
 [Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-19-14-00/)
 [Erholungshaus](https://lust-auf-leverkusen.de/veranstaltungsort/erholungshaus/)
 17:00 Uhr
@@ -36,7 +26,12 @@ So
 [Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-20-17-00/)
 07
 Jan
+[Lesungen & Literatur](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/lesungen-literatur/)
+[Kostenlos](https://lust-auf-leverkusen.de/veranstaltungen/?kostenlos=1)
+Do
+16:00 Uhr
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-07-16-00/)
+[Stadtbibliothek Leverkusen](https://lust-auf-leverkusen.de/veranstaltungsort/stadtbibliothek/)
 13
 [Workshops & Kurse](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/workshops-kurse/)
 Mi
@@ -46,6 +41,7 @@ Mi
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-14-16-00/)
 Di
 09:30 Uhr
+Ausverkauft
 ★ [Von den Socken. Ein Waschmaschinenmärchen.](https://lust-auf-leverkusen.de/veranstaltung/von-den-socken/2027-01-19-09-30/)
 [Forum Leverkusen](https://lust-auf-leverkusen.de/veranstaltungsort/forum/)
 11:00 Uhr
@@ -66,3 +62,7 @@ Feb
 [Tickets](https://leverkusen-kultur.reservix.de/p/reservix/event/2524256)
 [3. Internationales Orgelforum](https://lust-auf-leverkusen.de/veranstaltung/3-internationales-orgelforum/)
 [St. Remigius](https://lust-auf-leverkusen.de/veranstaltungsort/st-remigius/)
+11
+[Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel/2027-02-11-16-00/)
+18
+[Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel/2027-02-18-16-00/)

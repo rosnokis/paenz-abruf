@@ -18,7 +18,7 @@ FR
 [Acting](https://www.eventim-light.com/de/a/682c7871bc0ecd66ed4eed6a) - Gastspiel
 12.12.
 [Das Schneemädchen](https://www.metropol-theater-koeln.de/spielplan/das-schneemädchen/)
-[Seit Jakob](https://www.zwoplusx.de/unsere-stuecke/) - Gastspiel - fällt leider aus
+[Seit Jakob](https://www.zwoplusx.de/unsere-stuecke/) - Gastspiel
 SO
 13.12.
 11:00
@@ -54,14 +54,13 @@ DO
 22.01.
 23.01.
 24.01.
-29.01.
-★ [Kinder, heut' Abend...!](https://www.metropol-theater-koeln.de/spielplan/kinder-heut-abend/)
 30.01.
-31.01.
-18:00
 Februar
 13.02.
 14.02.
+19.01.
+19:30
+[Planet Hoffnung](https://www.metropol-theater-koeln.de/spielplan/planet-der-hoffnung/)
 20.02.
 21.02.
 27.02.

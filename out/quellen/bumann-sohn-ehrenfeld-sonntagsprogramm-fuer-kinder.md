@@ -1,21 +1,6 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 16 to Dec 17](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
-[Konzert](https://www.bumannundsohn.de/programm?category=Konzert), [Event](https://www.bumannundsohn.de/programm?category=Event)
-[TIEL & FRIENDS](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
-Wed, Dec 16, 2026
-6:00 PM
-18:00
-Thu, Dec 17, 2026
-3:00 AM
-03:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=TIEL%20%26amp%3B%20FRIENDS&dates=20261216T170000Z/20261217T020000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends?format=ical)
-MITTWOCH / 16.12.26 / 18:00
-★ Einlass ab 16 Jahren. Gäste unter 18 Jahren müssen die Veranstaltung spätestens um 00:00 Uhr (Mitternacht) verlassen.
-[TICKETS](https://t.rausgegangen.de/tickets/tiel-friends-alternative-rock-shoegaze-alternative-pop)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
 [Dec 17 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
@@ -69,7 +54,7 @@ SAMSTAG / 19.12.26 / 14:00 - 22:00
 SAMSTAG / 19.12.26 / 15:30 - 17:30
 1. Bundesliga
 Mainz - 1. FC Köln
-LIVE auf dem Ehrenfelder Weihnachtsmarkt
+LIVE im Backyard
 Eintritt ist frei
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
 [Dec 19 to Dec 20](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
@@ -154,6 +139,8 @@ MUSIC: HIPHOP x R&B x HOUSE x LATE 90s x EARLY 00s
 [Party](https://www.bumannundsohn.de/programm?category=Party)
 [PARTY // FELIZ BUMIDAD (indoor)](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
 Saturday, December 26, 2026
+6:00 PM
+18:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD%20%28indoor%29&dates=20261226T170000Z/20261226T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2?format=ical)
 SAMSTAG / 26.12.26 / 18:00 - 05:00
@@ -212,6 +199,19 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 16 to Dec 17](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
+[Konzert](https://www.bumannundsohn.de/programm?category=Konzert), [Event](https://www.bumannundsohn.de/programm?category=Event)
+[TIEL & FRIENDS](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
+Wed, Dec 16, 2026
+Thu, Dec 17, 2026
+3:00 AM
+03:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=TIEL%20%26amp%3B%20FRIENDS&dates=20261216T170000Z/20261217T020000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends?format=ical)
+MITTWOCH / 16.12.26 / 18:00
+★ Einlass ab 16 Jahren. Gäste unter 18 Jahren müssen die Veranstaltung spätestens um 00:00 Uhr (Mitternacht) verlassen.
+[TICKETS](https://t.rausgegangen.de/tickets/tiel-friends-alternative-rock-shoegaze-alternative-pop)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
 [Dec 14 to Dec 15](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/12/14/karaoke)
 Mon, Dec 14, 2026
@@ -254,7 +254,6 @@ FELIZ BUMIDAD
 [ICS](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig?format=ical)
 SAMSTAG / 12.12.26 / 14:00 - 17:30
 1. FC Köln - Leipzig (Anstoß: 15:30 Uhr)
-LIVE im Backyard
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/1-bundesliga-1-fc-koln-leipzig-2)
 Auch ohne Reservierung dürft ihr das Spiel bei uns gucken.
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
@@ -340,6 +339,7 @@ Saturday, December 5, 2026
 [ICS](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln?format=ical)
 SAMSTAG / 05.12.26 / 15:30 - 17:30
 Augsburg - 1. FC Köln
+LIVE auf dem Ehrenfelder Weihnachtsmarkt
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
 [Dec 5 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
 [GIRLHOOD - XMAS TOUR](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
@@ -485,10 +485,3 @@ Tuesday, November 24, 2026
 DIENSTAG / 24.11.26 / 21:00 - 23:00
 21:00 - Arsenal - Dortmund
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/24/championsleague)
-[Nov 24 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/11/24/loveatfirstslide)
-[Love at first slide](https://www.bumannundsohn.de/programm/2026/11/24/loveatfirstslide)
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Love%20at%20first%20slide&dates=20261124T180000Z/20261124T223000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/24/loveatfirstslide?format=ical)
-DIENSTAG / 24.11.26 / 19:00 - 23:30
-[TICKETS](https://rausgegangen.de/events/love-at-first-slide-koln-power-point-dating-by-rausgegangen-9/)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/24/loveatfirstslide)

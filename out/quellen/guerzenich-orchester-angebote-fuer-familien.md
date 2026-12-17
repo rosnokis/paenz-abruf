@@ -78,16 +78,17 @@ ab 24,00 €
 29.01.2027
 29.01.
 Fr., 11:00
+Educationkonzert
 [Gastspiel Medellín](https://www.guerzenich-orchester.de/de/event-detail/gastspiel-medellin-education)
-Werk von Brahms
-ab 10,00 €
-[Tickets](https://www.teatrometropolitano.com/programacion/eventos)
+Gastspiel
+Geschlossene Veranstaltung
 31.01.2027
 31.01.
 So., 17:00
 Teatro Mayor Julio Mario Santo Domingo, Bogotá, Kolumbien
 [Gastspiel Bogotá](https://www.guerzenich-orchester.de/de/event-detail/gastspiel-bogota)
 Werke von Beethoven, Copland und Brahms
+ab 10,00 €
 [Tickets](https://www.tuboleta.com/es/eventos/gurzenich-orchester-colonia)
 05.02.2027
 05.02.

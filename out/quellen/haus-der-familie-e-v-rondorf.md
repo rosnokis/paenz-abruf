@@ -7,18 +7,6 @@ Wöchentliche Termine
 Wochenprogramm
 ★ Hier finden Sie unser fortlaufendes Veranstaltungs-Angebot. Es erstreckt sich z. B. von Yoga, Pilates, Wirbelsäulengymnastik und Gesundheits-Sport über Bewegungsangebote für Kleinkinder bis hin zu Angeboten für den Offenen Jugendbereich. Das PDF wird regelmäßig aktualisiert.
 [Hier zum Download als PDF](https://hdf.koeln/Downloads/HdF-Wochenprogramm-2026-09-01.pdf)
-Freitag, 4. Dezember 2026, 14 Uhr
-Betrugsmaschen und Trickbetrügereien
-Falsche Polizeibeamtinnen und Polizeibeamte, Enkeltricks, Schockanrufe,...
-Dies ist nur ein Auszug von Kriminalitätsformen, denen ältere und auch
-jüngere Menschen oftmals ausgesetzt sind.
-★ Zu diesen Themen laden wir zu einer Informationsveranstaltung ein. Wo: Haus der Familie e.V.,
-Reiherstraße 21,
-50997 Köln-Rondorf.
-Die Teilnahme ist kostenlos.
-Eine Anmeldung ist nicht erforderlich.
-Bei Rückfragen wenden Sie sich gerne an das HdF.
-Wir freuen uns auf eine rege Teilnahme.
 Jeden Donnerstag 11:30-13:30 Uhr
 ★ Eltern-Kind-Café
 ★ Mütter und Väter haben gemeinsam mit ihren Kindern im Alter von 0-3 Jahren die Gelegenheit, sich in gemütlicher Atmosphäre zu treffen, untereinander kennenzulernen und auszutauschen.
@@ -75,3 +63,15 @@ Mitgliederversammlung
 Einziger Tagesordnungspunkt:
 ★ Beschlussfassung über die Trägerschaft der Kita H.d.F.-Pünktchen.
 [Einladung MV zum Download als PDF](https://hdf.koeln/Downloads/Einladung-MV-2026-11.pdf)
+Freitag, 4. Dezember 2026, 14 Uhr
+Betrugsmaschen und Trickbetrügereien
+Falsche Polizeibeamtinnen und Polizeibeamte, Enkeltricks, Schockanrufe,...
+Dies ist nur ein Auszug von Kriminalitätsformen, denen ältere und auch
+jüngere Menschen oftmals ausgesetzt sind.
+★ Zu diesen Themen laden wir zu einer Informationsveranstaltung ein. Wo: Haus der Familie e.V.,
+Reiherstraße 21,
+50997 Köln-Rondorf.
+Die Teilnahme ist kostenlos.
+Eine Anmeldung ist nicht erforderlich.
+Bei Rückfragen wenden Sie sich gerne an das HdF.
+Wir freuen uns auf eine rege Teilnahme.

@@ -61,6 +61,8 @@ Ihr Weg zum Kölner Zoo.
 So finden Sie uns.
 [Wegbeschreibung](https://koelnerzoo.de/besuch/)
 Neues aus dem Zoo
+Giraffenhaus am 18.12. geschlossen
+Das Giraffenhaus muss am Freitag, 18.12., leider geschlossen bleiben. Unsere Giraffen sind von den Außenbereichen aus wie gewohnt zu sehen.
 Herbst- und Frühjahrsstürme
 Der Kölner Zoo pflegt seinen wertvollen Baumbestand mit größter Sorgfalt gemäß den gesetzlichen Vorschriften.
 In Zeiten sich ändernder klimatischer Bedingungen und zunehmender Stürme können herunterfallende Äste oder gar umstürzende Bäume jedoch nie gänzlich ausgeschlossen werden. Wir bitten um Ihr Verständnis.

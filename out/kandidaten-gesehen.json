@@ -6,6 +6,13 @@
   ],
   "zuerst": "2026-12-15"
  },
+ "beethovenhalle.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn",
+   "kaenguru-musik-kalender-kinderkonzerte-musiktheate"
+  ],
+  "zuerst": "2026-12-17"
+ },
  "bonn.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn",
@@ -97,6 +104,34 @@
   ],
   "zuerst": "2026-12-17"
  },
+ "kirche-raderthal.de": {
+  "quellen": [
+   "kaenguru-musik-kalender-kinderkonzerte-musiktheate",
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-17"
+ },
+ "koelner-weihnachtscircus.de": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events",
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-17"
+ },
+ "koelnerweihnachtsmarkt.com": {
+  "quellen": [
+   "familienhopper-koeln",
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-17"
+ },
+ "koelnisches-stadtmuseum.de": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events",
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-17"
+ },
  "lanxess-arena.de": {
   "quellen": [
    "mit-vergnuegen-koeln-familien-events"
@@ -108,6 +143,13 @@
    "qultor-kinder"
   ],
   "zuerst": "2026-12-10"
+ },
+ "makk.de": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events",
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-17"
  },
  "metropolis-koeln.de": {
   "quellen": [
@@ -138,6 +180,20 @@
   ],
   "zuerst": "2026-12-15"
  },
+ "nikolausdorf.com": {
+  "quellen": [
+   "verliebtinkoeln-wochenendtipps",
+   "familienhopper-koeln"
+  ],
+  "zuerst": "2026-12-17"
+ },
+ "orangerie-theater.de": {
+  "quellen": [
+   "qultor-kinder",
+   "familienhopper-koeln"
+  ],
+  "zuerst": "2026-12-17"
+ },
  "rh.aok-events.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn",
@@ -158,6 +214,13 @@
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn",
    "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-17"
+ },
+ "shop.von-der-heydt-museum.de": {
+  "quellen": [
+   "kaenguru-kalender-fuer-minis-babys-kleinkinder",
+   "kaenguru-familienmagazin-koeln-bonn"
   ],
   "zuerst": "2026-12-17"
  },
@@ -187,6 +250,13 @@
    "mit-vergnuegen-koeln-familien-events"
   ],
   "zuerst": "2026-11-10"
+ },
+ "unser-ebertplatz.koeln": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn",
+   "mit-vergnuegen-koeln-familien-events"
+  ],
+  "zuerst": "2026-12-17"
  },
  "vbnlev.de": {
   "quellen": [

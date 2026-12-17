@@ -49,34 +49,34 @@ bis 50 €
 ab 200 €
 ★ Kinder-Events in Köln
 Link kopiert!
-1 - 40 von 70
+1 - 40 von 71
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Kartenausschnitt geändert.
+★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
+★ Kinderfreundliches Event
+★ Kinderoper, KÖLN
+★ Donnerstag, 17. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
+17.12.26 - 02.01.27
+(heute)
+ab
+26,50 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 ★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
 ★ Puppenspiele der Stadt Köln, KÖLN
 ★ Mittwoch, 16. Dezember 2026 bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech...
-16.12. bis 20.12.26
-ab
+17.12. bis 20.12.26
 17,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
-★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
-★ Kinderfreundliches Event
-★ Kinderoper, KÖLN
-★ bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
-17.12.26 - 02.01.27
-(heute)
-26,50 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-17&checkout=2026-12-21&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-18&checkout=2026-12-22&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
 Reisedaten:
-17.12. bis 21.12.26
+18.12. bis 22.12.26
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-17&checkout=2026-12-21&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-18&checkout=2026-12-22&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
@@ -275,6 +275,11 @@ Aula der Rheinischen Musikschule, KÖLN
 ★ Donnerstag, 11. März 2027 bis Donnerstag, 25. März 2027 - Puppenspiele der Stadt Köln - Ostermärchen: Hännesche un dat Zauberbünnche - Ostermärchen: Hännesche un dat...
 11.03. bis 25.03.27
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/ostermaerchen-haennesche-un-dat-zauberbuennche-koeln/)
+★ [Flora Sinfonie Orchester - KINDERKONZERT - Für Kinder ab 6 Jahren](https://www.mvp.de/koeln/veranstaltungen/flora-sinfonie-orchester-kinderkonzert-fuer-kinder-ab-6-jahren/)
+★ Samstag, 13. März 2027 und Sonntag, 14. März 2027 - Bürgerzentrum Nippes- Altenberger Hof - KÖLN - Flora Sinfonie Orchester - KINDERKONZERT - Für Kinder ab 6 Jahren -...
+13.03. bis 14.03.27
+10 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/flora-sinfonie-orchester-kinderkonzert-fuer-kinder-ab-6-jahren/)
 ★ [PhilharmonieVeedel Baby - Blüten, Gräser & Sonnenstäubchen - für Kinder bis 2 J. - Bürgerzentrum Ehrenfeld (Büze)](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-blueten-graeser-sonnenstaeubchen-fuer-kinder-bis-2-j-15/)
 ★ Montag, 15. März 2027 - Bürgerzentrum Ehrenfeld (Büze) - KÖLN - PhilharmonieVeedel Baby - Blüten, Gräser & Sonnenstäubchen - für Kinder bis 2 J.
 15.03.2027
@@ -298,12 +303,6 @@ Aula der Rheinischen Musikschule, KÖLN
 ★ Freitag, 19. März 2027 und Freitag, 19. März 2027 - Bürgerzentrum Nippes- Altenberger Hof - KÖLN - PhilharmonieVeedel Baby - Blüten, Gräser & Sonnenstäubchen - für...
 19.03.2027
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-blueten-graeser-sonnenstaeubchen-fuer-kinder-bis-2-j-19/)
-[Schneekönigin - das Musical - KÖLN (DEUTZ)](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/schneekoenigin-das-musical-theater-am-tanzbrunnen-koeln-deutz/)
-Theater am Tanzbrunnen, KÖLN (DEUTZ)
-Sonntag, 21. März 2027 und Sonntag, 21. März 2027 - Theater am Tanzbrunnen - KÖLN (DEUTZ) - Schneekönigin - das Musical - Schneekönigin - das Musical | Theater Liberi
-21.03.2027
-30 €
-[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/schneekoenigin-das-musical-theater-am-tanzbrunnen-koeln-deutz/)
 Karte schließen
 vorherige Seite
 Beim Verschieben der Karte automatisch suchen

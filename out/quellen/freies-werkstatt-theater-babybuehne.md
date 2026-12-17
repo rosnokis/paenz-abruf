@@ -37,22 +37,24 @@ Mo 28
 Di 29
 Mi 30
 Do 31
-16.12.2026
-Mi, 11:00 Uhr
-★ Theater für die Allerkleinsten | Babys erforschen ihre Umwelt mit allen Sinnen. Kunst spielend erfahren: Für Babys im Alter von 0-14 Monaten und ihre Eltern. Koproduktion wehrli-theater/andrea bleikamp & FWT
-Seit 13 Jahren auf der FWT-Bühne!
-[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2027-01-15&tx_calendarize_calendar%5BstartDate%5D=2026-12-16&cHash=af961b97aa6b4a6beb7b20cfbbb4eb66)
-Mi, 20:00 Uhr
-Von Leo Meier. Inszenierung: Produktionsbüro Petra P. | Komödie über eine Gesellschaft, die nichts mehr zu sagen hat, aber einfach nicht die Klappe halten kann. Drei Personen möchten der Stille lauschen und zu sich selbst finden – könnten sie doch nur für fünf Minuten schweigen.
-NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2025
-[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-15&tx_calendarize_calendar%5BstartDate%5D=2026-12-16&cHash=af961b97aa6b4a6beb7b20cfbbb4eb66)
 17.12.2026
 Do, 11:00 Uhr
-★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-17-1100)
+★ Theater für die Allerkleinsten | Babys erforschen ihre Umwelt mit allen Sinnen. Kunst spielend erfahren: Für Babys im Alter von 0-14 Monaten und ihre Eltern. Koproduktion wehrli-theater/andrea bleikamp & FWT
+Seit 13 Jahren auf der FWT-Bühne!
+[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2027-01-16&tx_calendarize_calendar%5BstartDate%5D=2026-12-17&cHash=73530b1970a938bd9c630d4c65a55846)
 Do, 15:00 Uhr
 ★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-17-1500)
 18.12.2026
 Fr, 20:00 Uhr
 Von Leo Meier. Inszenierung: Produktionsbüro Petra P. |Komödie über eine Gesellschaft, die nichts mehr zu sagen hat, aber einfach nicht die Klappe halten kann. Drei Personen möchten der Stille lauschen und zu sich selbst finden – könnten sie doch nur für fünf Minuten schweigen. Heute mit Einführung in die Inszenierung
+NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2025
+[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-16&tx_calendarize_calendar%5BstartDate%5D=2026-12-17&cHash=73530b1970a938bd9c630d4c65a55846)
 [Tickets](https://tickets.qultor.de/event/fuenf-minuten-stille/fuenf-minuten-stille-2026-12-18-2000)
+19.12.2026
+Sa, 20:00 Uhr
+Von Leo Meier. Inszenierung: Produktionsbüro Petra P. | Komödie über eine Gesellschaft, die nichts mehr zu sagen hat, aber einfach nicht die Klappe halten kann. Drei Personen möchten der Stille lauschen und zu sich selbst finden – könnten sie doch nur für fünf Minuten schweigen.
+[Tickets](https://tickets.qultor.de/event/fuenf-minuten-stille/fuenf-minuten-stille-2026-12-19-2000)
+20.12.2026
+So, 15:30 Uhr
+Ein spielerischer Erzählnachmittag | Eine Lecture-Performance basierend auf "Bâtir le commun - Le traité Germano-Camerounais 1884-2026". Eine internationale Künstler*innengruppe fragt: Wie schaffen wir mit und trotz dieser Vergangenheit eine Zukunft, die auf unserem Verbundensein basiert? Eintritt frei
 [Gesamter Spielplan](https://www.fwt-koeln.de/spielplan)
