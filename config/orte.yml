@@ -2,10 +2,22 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
+- place: Erlebnisbauernhof Gertrudenhof Lortzingstr. 160, Hürth-Hermülheim
+  veedel: Hürth
+  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 2
   grund: kein passender Treffer nahe Ehrenfeld
+- place: Kirche St. Michael, Brüsseler Platz 13-15, Neustadt-Nord
+  veedel: Belgisches Viertel
+  versuche: 0
+- place: Kita St. Nikolaus, Berrenrather Str. 256, Sülz
+  veedel: Sülz
+  versuche: 0
+- place: Studio 11, Gravenreuthstraße 11, Ehrenfeld
+  veedel: Ehrenfeld
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
