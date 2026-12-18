@@ -29,10 +29,6 @@ seiten:
   note: Mary, Happy und der Weihnachtsmann (Horizont Theater), 28.11.–23.12.2026
   bis: '2026-12-23'
   seit: '2026-11-24'
-- url: https://www.fwt-koeln.de/veranstaltung/open-end-babybuehne-20261202
-  note: BabyBühne im Freien Werkstatt Theater, 2.12. bis 17.12.
-  bis: '2026-12-17'
-  seit: '2026-11-26'
 - url: https://www.qultor.de/veranstaltungen/ein-weihnachtsmaerchen
   note: Ein Weihnachtsmärchen (KKT), 2.12. bis 27.12.
   bis: '2026-12-27'
@@ -121,3 +117,11 @@ seiten:
   note: KidsKino-Preview Das NEINhorn, 27.12.2026
   bis: '2026-12-27'
   seit: '2026-12-17'
+- url: https://diezirkusfabrik.com/veranstaltungen-in-der-zirkusfabrik/
+  note: Zirkus Alaaf Kinderkarnevalssitzung, 23.-24.01.2027
+  bis: '2027-01-24'
+  seit: '2026-12-18'
+- url: https://lossmersinge.ticket.io/
+  note: Loss mer singe för Pänz, 16.01.2027
+  bis: '2027-01-16'
+  seit: '2026-12-18'
