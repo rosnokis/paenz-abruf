@@ -1,6 +1,6 @@
 URL: https://www.kaenguru-online.de/kalender/fuer-minis/kunst-und-kinderwagen/2026-12-18
-ABGERUFEN: 2026-12-13T06:55
-VON: kaenguru-kalender-fuer-minis-babys-kleinkinder
+ABGERUFEN: 2026-12-18T23:44
+VON: kaenguru-familienmagazin-koeln-bonn
 
 ★ Für Minis
 ★ Kunst und Kinderwagen
@@ -25,5 +25,4 @@ Turmhof 8
 Veranstalter Info
 Veranstalter Informationen
 [Auf Google Maps anzeigen](https://www.google.de/maps?q=Turmhof 8+42103+Wuppertal)
-[vorherige Veranstaltung „Träum weiter"](https://www.kaenguru-online.de/kalender/theater/traeum-weiter/2026-12-17)
 [nächste Veranstaltung Weihnachtsengel](https://www.kaenguru-online.de/kalender/museum/weihnachtsengel-1/2026-12-19)

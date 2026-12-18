@@ -1,44 +1,6 @@
 [
  {
   "name": "Träum weiter! (UA)",
-  "startDate": "2026-12-18T10:00:00+01:00",
-  "endDate": "2026-12-18T12:00:00+01:00",
-  "location": {
-   "name": "Comedia Theater (Grüner Saal)",
-   "address": "Vondelstraße 4–8, 50677 Köln"
-  },
-  "offers": [
-   {
-    "price": "5.00",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/traeum-weiter/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.comedia-koeln.de/"
- },
- {
-  "name": "Jan Philipp Zymny: Illegale Straßentherapie",
-  "startDate": "2026-12-18T20:00:00+01:00",
-  "endDate": "2026-12-18T22:00:00+01:00",
-  "location": {
-   "name": "Comedia Theater (Roter Saal)",
-   "address": "Vondelstraße 4–8, 50677 Köln"
-  },
-  "offers": [
-   {
-    "price": "17.00",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://comedia-koeln.de/programm/unsere-gaeste/jan-philipp-zymny-illegale-strassentherapie/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.comedia-koeln.de/"
- },
- {
-  "name": "Träum weiter! (UA)",
   "startDate": "2026-12-19T15:00:00+01:00",
   "endDate": "2026-12-19T17:00:00+01:00",
   "location": {
@@ -204,6 +166,25 @@
    }
   ],
   "url": "https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-annette-frier/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Anette Dowideit: Ich bin doch kein Rassist, aber …",
+  "startDate": "2027-01-09T19:00:00+01:00",
+  "endDate": "2027-01-09T20:30:00+01:00",
+  "location": {
+   "name": "Comedia Theater (Roter Saal)",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "5.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-gaeste/anette-dowideit-ich-bin-doch-kein-rassist-aber/",
   "eventStatus": "EventScheduled",
   "kinder": false,
   "quelle": "https://www.comedia-koeln.de/"

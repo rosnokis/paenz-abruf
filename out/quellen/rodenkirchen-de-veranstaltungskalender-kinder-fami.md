@@ -10,7 +10,7 @@ Stadtteil
 ★ [Für Kinder](https://www.rodenkirchen.de/kalender)
 ★ [Jeden Tag einzeln](https://www.rodenkirchen.de/kalender?kinder=1&einzeln=1)
 [Veranstaltungsorte](https://www.rodenkirchen.de/adressen?orte=1)
-Samstag, 19. Dezember 2026
+Morgen, Samstag, 19. Dezember 2026
 Sa 19 Dez.
 Musik · 14:00 Uhr [Adventssingen im LiZ](https://www.rodenkirchen.de/termin/289-adventssingen-im-liz)
 Samstag, 19. Dezember 2026, LiZ – Lokales Inklusions-Zentrum am Markt, Fronhofstraße 42 · Sürth · kostenlos
@@ -50,6 +50,6 @@ Sa 11 Sep.
 Musik · 15:00 Uhr [Ackerparty](https://www.rodenkirchen.de/termin/377-ackerparty)
 Samstag, 11. September 2027, Kapellenstraße 50997 Köln · Rondorf · kostenlos
 Termine nach Veedel
-[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Rodenkirchen 45](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 23](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 34](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 13](https://www.rodenkirchen.de/kalender/zollstock)
+[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Rodenkirchen 44](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 22](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 32](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 12](https://www.rodenkirchen.de/kalender/zollstock)
 Termine nach Thema
-[Markt 46](https://www.rodenkirchen.de/kalender/markt) [Kultur 6](https://www.rodenkirchen.de/kalender/kultur) [Musik 5](https://www.rodenkirchen.de/kalender/musik) [Senioren 17](https://www.rodenkirchen.de/kalender/senioren) [Karneval 25](https://www.rodenkirchen.de/kalender/karneval) [Workshop 1](https://www.rodenkirchen.de/kalender/workshop) [Sonstiges 17](https://www.rodenkirchen.de/kalender/sonstiges)
+[Markt 43](https://www.rodenkirchen.de/kalender/markt) [Kultur 6](https://www.rodenkirchen.de/kalender/kultur) [Musik 5](https://www.rodenkirchen.de/kalender/musik) [Senioren 16](https://www.rodenkirchen.de/kalender/senioren) [Karneval 25](https://www.rodenkirchen.de/kalender/karneval) [Workshop 1](https://www.rodenkirchen.de/kalender/workshop) [Sonstiges 16](https://www.rodenkirchen.de/kalender/sonstiges)

@@ -10,23 +10,9 @@ Reihe
 Sonderausstellung
 Zeitraum
 DEZEMBER 2026
-Donnerstag
-17
-Dez
-Öffentliche Führung
-17:00 – 18:00
-Hanna Nagel
-Einblicke und Hintergründe
-Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
-Unbequem, scharfsinnig und ihrer Zeit weit voraus: Mit spitzem Griffel entlarvt Hanna Nagel (1907–1975) Geschlechterrollen, Machtmissbrauch und gesellschaftliche Missstände. Ihre feministischen und antidiskriminierenden Positionen kommen erst nach ihrem Tod ans Licht, die politische Sprengkraft dieser Werke entfaltet sich heute in ihrer ganzen Aktualität. Kommen Sie mit unseren Kunstvermittler*innen auf eine Tour durch die Ausstellung!
-Dauer: 45 Minuten
-Zielgruppe: Alle
-Kosten: nur Eintritt
-Rahmenprogramm zu: Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
-Ohne Anmeldung, Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
-[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=206) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Samstag
 19
+Dez
 ★ Druckworkshop für Kinder ab 7 Jahren
 14:00 – 17:00
 In der Weihnachtsdruckerei
@@ -43,6 +29,7 @@ Termin und Warteliste ausgebucht.
 DRUCKEN IM KOLLWITZ — Tiefdruckworkshop für Erwachsene 19.+20.12.26
 14:00 – 18:00
 In die Tiefe gehen mit Jutta Vollmer
+Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 Hanna Nagel (1907–1975), Ohne Titel (Selbstbildnis mit Brille), 1928, Radierung, 13,9 x 11,9 cm, Kunsthalle Mannheim © VG Bildkunst, Bonn 2026
 Wir kratzen an der Oberfläche und zwar wortwörtlich. Bei diesem Workshop steht der Tiefdruck im Mittelpunkt: Eine Technik mit der sowohl Hanna Nagel als auch Käthe Kollwitz meisterhafte Kunstwerke geschaffen haben. In ihrer Tradition wollen wir uns an den Druck wagen und ausgehend von Werken in der Ausstellung eigene Motive entwerfen. Ausführlichen Vorzeichnungen, die in den Werkstatträumen des Museums entstehen, folgt die Umsetzung im Tiefdruck in der Grafikwerkstatt in der Kölner Südstadt am zweiten Workshoptag.
 Dauer: jeweils 4 Stunden
@@ -50,12 +37,21 @@ Treffpunkt: Kollwitz Werkstatt im Kollwitz Forum
 Zielgruppe: Erwachsene
 Kosten: 95,00 € (zzgl. Materialkosten nach Verbrauch)
 Anmeldeschluss: 10.12.2026
+Rahmenprogramm zu: Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 In Kooperation mit der Kölner Grafikwerkstatt
 Anmeldung unter [E-Mail]
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=227) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Sonntag
 20
+Öffentliche Führung
 15:00 – 16:00
+Hanna Nagel
+Einblicke und Hintergründe
+Unbequem, scharfsinnig und ihrer Zeit weit voraus: Mit spitzem Griffel entlarvt Hanna Nagel (1907–1975) Geschlechterrollen, Machtmissbrauch und gesellschaftliche Missstände. Ihre feministischen und antidiskriminierenden Positionen kommen erst nach ihrem Tod ans Licht, die politische Sprengkraft dieser Werke entfaltet sich heute in ihrer ganzen Aktualität. Kommen Sie mit unseren Kunstvermittler*innen auf eine Tour durch die Ausstellung!
+Dauer: 45 Minuten
+Zielgruppe: Alle
+Kosten: nur Eintritt
+Ohne Anmeldung, Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=194) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 27
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=195) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
@@ -75,7 +71,9 @@ Kosten: 40,00 € (inkl. Material)
 Anmeldeschluss: 28.12.2026
 Leitung: Kerstin Schubert, Kollwitz Museum Köln
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=228) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+Donnerstag
 07
+17:00 – 18:00
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=207) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Führung & Workshop
 19:00 – 20:30
@@ -126,3 +124,5 @@ On Point - Die gesellschaftskritischen Grafiken von Hanna Nagel
 Unbequem, scharfsinnig und ihrer Zeit weit voraus: Mit spitzem Griffel entlarvt Hanna Nagel Geschlechterrollen, Machtmissbrauch und gesellschaftliche Missstände. Ihre feministischen und antidiskriminierenden Positionen kommen erst nach ihrem Tod ans Licht, die politische Sprengkraft dieser Werke entfaltet sich heute in ihrer ganzen Aktualität.
 Kosten: nur Eintritt, ohne Anmeldung
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=220) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+17
+[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=198) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)

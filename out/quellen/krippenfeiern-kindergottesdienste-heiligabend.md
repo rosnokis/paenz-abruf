@@ -110,9 +110,13 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Feiern der Ungewissheit zum Trotz – 60 Jahre Johann-Bugenhagen-Kirche in Kerpen-Blatzheim](https://www.kirche-koeln.de/feiern-der-ungewissheit-zum-trotz-60-jahre-johann-bugenhagen-kirche-in-kerpen-blatzheim/)
+18. Dezember 2026
+Die spektakuläre zeltförmige Architektur fällt auch heute noch ins Auge, und die Verwendung von Holz als vorherrschendes Material im Innenraum erzeugt nicht nur eine behagliche Atmosphäre, sondern entspricht auch den …
+[weiterlesen](https://www.kirche-koeln.de/feiern-der-ungewissheit-zum-trotz-60-jahre-johann-bugenhagen-kirche-in-kerpen-blatzheim/)
 [Ein neuer Raum für neue – und alte – Fragen: Neues Programm der Melanchthon-Akademie lädt ein](https://www.kirche-koeln.de/ein-neuer-raum-fuer-neue-und-alte-fragen-neues-programm-der-melanchthon-akademie-laedt-ein/)
 17. Dezember 2026
-Das neue Programm der Melanchthon-Akademie für die erste Jahreshälfte 2027 ist nun erschienen und an mehr als 4300 Haushalte, an öffentliche Kultur-Orte und Gemeinden in Köln und Region verschickt worden. …
+Das neue Programm der Melanchthon-Akademie für die erste Jahreshälfte 2027 ist nun erschienen und an mehr als 4300 Haushalte, an …
 [weiterlesen](https://www.kirche-koeln.de/ein-neuer-raum-fuer-neue-und-alte-fragen-neues-programm-der-melanchthon-akademie-laedt-ein/)
 [Orange Days in Kalk: Gottesdienst setzt Zeichen gegen Gewalt an Frauen](https://www.kirche-koeln.de/orange-days-in-kalk-gottesdienst-setzt-zeichen-gegen-gewalt-an-frauen/)
 Der Altarraum ist mit orangefarbenen Tüchern geschmückt, Schuhe, ebenfalls in Orange, scheinen sich in Richtung Altar zu bewegen. Auf den …
@@ -131,10 +135,6 @@ Das neue Jahr ist ein guter Anlass, dem eigenen Körper mehr Aufmerksamkeit zu s
 [Abschied in der Klinikarche: Christa Schindler verabschiedet sich mit Seifenblasen und Hoffnung](https://www.kirche-koeln.de/abschied-in-der-klinikarche-christa-schindler-verabschiedet-sich-mit-seifenblasen-und-hoffnung/)
 Am Ende stiegen Seifenblasen aus einem leuchtend blauen Kunststoffwal auf, der neben dem Altar der Krankenhauskapelle stand. Pfarrerin Christa Schindler …
 [weiterlesen](https://www.kirche-koeln.de/abschied-in-der-klinikarche-christa-schindler-verabschiedet-sich-mit-seifenblasen-und-hoffnung/)
-[Liebe als Wagnis: Stadtsuperintendent Bernhard Seiger in Köln-Bayenthal entpflichtet](https://www.kirche-koeln.de/liebe-als-wagnis-stadtsuperintendent-bernhard-seiger-in-koeln-bayenthal-entpflichtet/)
-14. Dezember 2026
-„Liebe und Kontrolle sind Widersprüche. Ja, wer liebt, gibt Kontrolle und Macht ab.“ Es war einer der zentralen Gedanken in …
-[weiterlesen](https://www.kirche-koeln.de/liebe-als-wagnis-stadtsuperintendent-bernhard-seiger-in-koeln-bayenthal-entpflichtet/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

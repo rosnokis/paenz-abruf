@@ -16,14 +16,14 @@ St. Clemens in Porz-Langel.
 An diesen vier Kirchorten sind wir gemeinsam Kirche. Dazu gehören Gottesdienste, Sakramente, caritatives Engagement und Mitverantwortung aller Gemeindemitglieder in den Gruppen und Gremien. Die vielfältigen Aktivitäten werden in Zusammenarbeit von ehren- und hauptamtlichen Mitarbeiterinnen und Mitarbeitern koordiniert und getragen. An erster Stelle steht dabei für uns alle immer die Ausrichtung auf Christus, der in unserer Mitte lebendig ist.
 [Über uns](https://www.porzer-rheinkirchen.de/ueber-uns/)
 Filter:
+[Infos Eine Woche Taizé – Gemeinschaft erleben, Glauben teilen](https://www.porzer-rheinkirchen.de/eine-woche-taize-gemeinschaft-erleben-und-glauben-teilen/)
+[Pfarrnachrichten Pfarrnachrichten vom 19.12.2026 – 03.01.2027](https://www.porzer-rheinkirchen.de/pfarrnachrichten-vom-19-12-2026-03-01-2027/)
 [Infos Atempause zwischen den Jahren](https://www.porzer-rheinkirchen.de/atempause-zwischen-den-jahren/)
 [Infos Auf einen Blick: Weihnachtsgottesdienste](https://www.porzer-rheinkirchen.de/auf-einen-blick-weihnachtsgottesdienste/)
 [Infos Ökumenischer Gottesdienst an Heiligabend](https://www.porzer-rheinkirchen.de/friede-auf-erden-den-menschen/)
 ★ [Infos Geschichten-Adventskalender für Kinder](https://www.porzer-rheinkirchen.de/geschichten-adventskalender-fuer-kinder/)
 [Events Musik an der Krippe](https://www.porzer-rheinkirchen.de/musik-an-der-krippe/)
 [Pfarrnachrichten Pfarrnachrichten vom 5.12. - 20.12.2026](https://www.porzer-rheinkirchen.de/pfarrnachrichten-vom-5-dezember-20-dezember-2026/)
-[Pfarrbrief Himmel un Äd Winter 2026](https://www.porzer-rheinkirchen.de/himmel-un-aed-winter-2026/)
-[Events 50. Gospelnacht 18.12.](https://www.porzer-rheinkirchen.de/50-gospelnacht-18-12/)
 Feiern
 der Porzer Rheinkirchen
 Von der Taufe bis zur Beerdigung begleiten die Sakramente unser Leben. Entdecken Sie die vielfältigen Gottesdienstformen, die wir in den Porzer Rheinkirchen feiern.

@@ -37,18 +37,11 @@ Mo 28
 Di 29
 Mi 30
 Do 31
-17.12.2026
-Do, 11:00 Uhr
-★ Theater für die Allerkleinsten | Babys erforschen ihre Umwelt mit allen Sinnen. Kunst spielend erfahren: Für Babys im Alter von 0-14 Monaten und ihre Eltern. Koproduktion wehrli-theater/andrea bleikamp & FWT
-Seit 13 Jahren auf der FWT-Bühne!
-[Für die Allerkleinsten](https://www.fwt-koeln.de/spielplan/fuer-die-allerkleinsten?tx_calendarize_calendar%5BendDate%5D=2027-01-16&tx_calendarize_calendar%5BstartDate%5D=2026-12-17&cHash=73530b1970a938bd9c630d4c65a55846)
-Do, 15:00 Uhr
-★ [Tickets](https://tickets.qultor.de/event/babybuehne/babybuehne-2026-12-17-1500)
 18.12.2026
 Fr, 20:00 Uhr
 Von Leo Meier. Inszenierung: Produktionsbüro Petra P. |Komödie über eine Gesellschaft, die nichts mehr zu sagen hat, aber einfach nicht die Klappe halten kann. Drei Personen möchten der Stille lauschen und zu sich selbst finden – könnten sie doch nur für fünf Minuten schweigen. Heute mit Einführung in die Inszenierung
 NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2025
-[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-16&tx_calendarize_calendar%5BstartDate%5D=2026-12-17&cHash=73530b1970a938bd9c630d4c65a55846)
+[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-17&tx_calendarize_calendar%5BstartDate%5D=2026-12-18&cHash=8c531d1a61fae1981a63285831485cbb)
 [Tickets](https://tickets.qultor.de/event/fuenf-minuten-stille/fuenf-minuten-stille-2026-12-18-2000)
 19.12.2026
 Sa, 20:00 Uhr
@@ -57,4 +50,11 @@ Von Leo Meier. Inszenierung: Produktionsbüro Petra P. | Komödie über eine Ges
 20.12.2026
 So, 15:30 Uhr
 Ein spielerischer Erzählnachmittag | Eine Lecture-Performance basierend auf "Bâtir le commun - Le traité Germano-Camerounais 1884-2026". Eine internationale Künstler*innengruppe fragt: Wie schaffen wir mit und trotz dieser Vergangenheit eine Zukunft, die auf unserem Verbundensein basiert? Eintritt frei
+19.01.2027
+Di, 19:30 Uhr
+Eine Kooperation mit der Kunsthochschule für Medien Köln | Seminar-Präsentation | Studierende der KHM haben erforscht, wie zeitgenössische Performance das Verlorene und das kaum Erzählbare auf die Bühne bringt. Nun zeigen sie ihre eigenen kurzen Arbeiten. In englischer Sprache
+22.01.2027
+★ Performance von Wang Chong Ein überraschendes Solo über kreative Risikobereitschaft von Wang Chong, Chinas umtriebigsten Theaterregisseur. Es ist nicht nur ein erhellendes Porträt von Familie und Popkultur, sondern auch eine bewegende Betrachtung der Rolle von Künstler:innen und Provokateur:innen in unsicheren Zeiten. Heute mit Publikumsgespräch im Anschluss an die Vorstellung
+[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-17&tx_calendarize_calendar%5BstartDate%5D=2026-12-18&cHash=8c531d1a61fae1981a63285831485cbb)
+[Tickets](https://tickets.qultor.de/event/made-in-china-2-0/made-in-china-2-0-2027-01-22-2000)
 [Gesamter Spielplan](https://www.fwt-koeln.de/spielplan)

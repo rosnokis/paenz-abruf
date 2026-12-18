@@ -2,23 +2,12 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[High-D Big Band Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-big-band-konzert/)
-17.12.2026
-19:30
-Uhr
-Kammermusiksaal
-Köln
-High-D Big Band Konzert
-[Heimspiel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-heimspiel/)
-Konzertsaal Neubau
-Heimspiel
-[Saxophone Summit](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-12-2026-saxophone-summit/)
-20:00
-JAKI – Klub im Stadtgarten Köln
-Saxophone Summit
 [Mittagsmusik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-mittagsmusik/)
 18.12.2026
 13:00
+Uhr
+Kammermusiksaal
+Köln
 Mittagsmusik
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-klavierabend/)
 19:00
@@ -26,6 +15,7 @@ Konzertsaal
 Aachen
 Klavierabend
 [Weihnachtliches Blechbläserkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2023-weihnachtliches-blechblaeserkonzert-1-1/)
+19:30
 Konzertsaal Wuppertal
 Wuppertal
 Weihnachtliches Blechbläserkonzert
@@ -57,6 +47,7 @@ Flötenmatinée
 21.12.2026
 Neue-Musik-Abend 2/2
 [Guitar Night #3](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-12-2026-guitar-night-3/)
+20:00
 King Georg
 Guitar Night #3
 [Musik zur Heiligen Nacht](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/24-12-2026-musik-zur-heiligen-nacht/)
@@ -71,6 +62,7 @@ Januar 2027
 Ringvorlesung - KANONS IN DER KRISE
 [Klassenabend Master Neue Musik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-01-2027-klassenabend-master-neue-musik/)
 08.01.2027
+Konzertsaal Neubau
 Klassenabend Master Neue Musik
 [JOIN US](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-join-us/)
 09.01.2027
@@ -189,6 +181,7 @@ Celloabend
 [Klassenabend Klavier](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/20-01-2027-klassenabend-klavier/)
 Klassenabend Klavier
 [POSAUNENPARTY #3](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/20-01-2027-posauneparty-3/)
+JAKI – Klub im Stadtgarten Köln
 POSAUNENPARTY #3
 [Klassenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/20-01-2027-klassenabend/)
 [Gesangsabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-01-2027-gesangsabend/)

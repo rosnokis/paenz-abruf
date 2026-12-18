@@ -56,9 +56,6 @@ Wir freuen uns auf Ihren Besuch!
 Jetzt auch auf WhatsApp:
 Demnächst:
 Kabarett/Musik
-[Vocaldente](https://www.buergerzentrum-chorweiler.de/116.html?eid=1085)
-"Frohe (V)eihnachten"
-18.12.2026, 20:00 Uhr
 [René Sydow & Christian Miedreich](https://www.buergerzentrum-chorweiler.de/116.html?eid=1091)
 MÄNNER VON WELT
 05.03.2027, 20:00 Uhr
@@ -68,6 +65,9 @@ Tommy Engel LIVE
 [Wilfried Schmickler](https://www.buergerzentrum-chorweiler.de/116.html?eid=1092)
 Der tut`s noch
 09.04.2027, 20:00 Uhr
+[Anka Zink](https://www.buergerzentrum-chorweiler.de/116.html?eid=1094)
+K.O. Komplimente - Schlag sie mit der Blume
+24.09.2027, 20:00 Uhr
 [ [mehr Kabarett und Konzerte](http://www.buergerzentrum-chorweiler.de/index.php?id=93) ]
 Ausstellung
 [ [mehr Ausstellungen](http://www.buergerzentrum-chorweiler.de/index.php?id=90) ]

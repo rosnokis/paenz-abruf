@@ -2,16 +2,14 @@
 
 ## Quelle: https://www.kindaling.de/koeln
 WAS IST LOS IN KÖLN?
-Donnerstag, 17. Dezember
-★ [9:30 DAS FEST - Ein Clownprogramm mit Clown Otsch Köln Kalk](https://www.kindaling.de/kindertheater-shows/das-fest-ein-clownprogramm-mit-clown-otsch/koeln-kalk)
 Freitag, 18. Dezember
 ★ [17:30 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
 Samstag, 19. Dezember
 [8:00 Kölner Gebraucht-Fahrradmarkt Köln Innenstadt](https://www.kindaling.de/flohmaerkte/koelner-gebraucht-fahrradmarkt/koeln-innenstadt)
 [13:00 Regelmäßige Naturerlebnisse Köln Sülz](https://www.kindaling.de/natur/regelmaessige-naturerlebnisse/koeln-suelz)
 ★ [14:00 Familien-Führung Playmobil Mettmann](https://www.kindaling.de/sonstige-veranstaltungen/familien-fuehrung-playmobil/mettmann)
-[ALLE VERANSTALTUNGEN](https://www.kindaling.de/veranstaltungen/koeln)
 [14:30 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-e9ce5941-3c95-4059-bbf0-cba60c91455e/koeln-innenstadt)
+[ALLE VERANSTALTUNGEN](https://www.kindaling.de/veranstaltungen/koeln)
 ★ [15:00 Offene Kinderwerkstatt Brühl](https://www.kindaling.de/kreatives/offene-kinderwerkstatt/bruehl)
 Sonntag, 20. Dezember
 ★ [11:00 Familien-Führung Playmobil Mettmann](https://www.kindaling.de/sonstige-veranstaltungen/familien-fuehrung-playmobil/mettmann)
@@ -29,6 +27,8 @@ Sonntag, 27. Dezember
 Montag, 28. Dezember
 ★ [11:00 Das Elmar-Abenteuer Bonn-Beuel](https://www.kindaling.de/kindertheater-shows/das-elmar-abenteuer/bonn-beuel)
 [15:00 Erlebnisführung - Mit dem Wischmopp durch die Steinzeit Mettmann](https://www.kindaling.de/sonstige-veranstaltungen/erlebnisfuehrung-mit-dem-wischmopp-durch-die-steinzeit/mettmann)
+Dienstag, 29. Dezember
+[13:00 Ferienprogramm: Mit Oma und Opa in die Steinzeit Mettmann](https://www.kindaling.de/kreatives/ferienprogramm-mit-oma-und-opa-in-die-steinzeit-neanderthal-museum/mettmann)
 [Die Schlittschuhzeit ist da - die schönsten Eisbahnen auf einen Blick](https://www.kindaling.de/magazin/eislaufen-koeln-die-tollsten-eisbahnen-in-deiner-naehe)
 BELIEBTE KURSE & FERIENCAMPS
 [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/naturcamps/englisches-reitcamp-wiehl/wiehl)

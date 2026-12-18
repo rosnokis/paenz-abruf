@@ -1,26 +1,12 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 17 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
-[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
-Thursday, December 17, 2026
-6:30 PM
-10:00 PM
-18:30
-22:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261217T173000Z/20261217T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo?format=ical)
-DONNERSTAG / 17.12.26 / 18:30 - 22:00
-★ Bringt gerne eure eigenen Tassen & Stifte mit – so seid ihr bestens vorbereitet. Für Tassen von uns verlangen wir 2,50€ Pfand pro Tasse. Teilnahme ab 18 Jahren.
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-9)
-Auch ohne Reservierung dürft ihr mitspielen.
-Eintritt ist frei.
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
 [Dec 18 to Dec 19](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // SAY LESS](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
 Fri, Dec 18, 2026
+10:00 PM
+22:00
 Sat, Dec 19, 2026
 5:00 AM
 05:00
@@ -85,7 +71,9 @@ Ich mach dich gesund, sagte der Bär - THEATER ROSENFISCH
 [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Sing doch eine met](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
 4:30 PM
+6:30 PM
 16:30
+18:30
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Sing%20doch%20eine%20met&dates=20261220T153000Z/20261220T173000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet?format=ical)
 SONNTAG / 20.12.26 / 16:30
@@ -104,12 +92,16 @@ MONTAG / 21.12.26 / 19:00
 [TICKETS](https://t.rausgegangen.de/tickets/kolschmas-club-mitsingkonzert)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
 [Dec 22 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
 Tuesday, December 22, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261222T173000Z/20261222T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo?format=ical)
 DIENSTAG / 22.12.26 / 18:30 - 22:00
+★ Bringt gerne eure eigenen Tassen & Stifte mit – so seid ihr bestens vorbereitet. Für Tassen von uns verlangen wir 2,50€ Pfand pro Tasse. Teilnahme ab 18 Jahren.
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-10)
+Auch ohne Reservierung dürft ihr mitspielen.
+Eintritt ist frei.
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
 [Dec 23 to Dec 24](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 [Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
@@ -199,6 +191,14 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 17 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
+[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
+Thursday, December 17, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261217T173000Z/20261217T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo?format=ical)
+DONNERSTAG / 17.12.26 / 18:30 - 22:00
+[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-9)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
 [Dec 16 to Dec 17](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
 [Konzert](https://www.bumannundsohn.de/programm?category=Konzert), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [TIEL & FRIENDS](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
@@ -477,11 +477,3 @@ MITTWOCH / 25.11.26 / 21.00 - 23:00
 LIVE IM BACKYARD
 BACKYARD ÖFFNET UM 19:00
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/25/championsleague)
-[Nov 24 9:00 PM 21:00](https://www.bumannundsohn.de/programm/2026/11/24/championsleague)
-[Champions League](https://www.bumannundsohn.de/programm/2026/11/24/championsleague)
-Tuesday, November 24, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Champions%20League&dates=20261124T200000Z/20261124T220000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/24/championsleague?format=ical)
-DIENSTAG / 24.11.26 / 21:00 - 23:00
-21:00 - Arsenal - Dortmund
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/24/championsleague)

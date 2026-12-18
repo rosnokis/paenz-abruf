@@ -66,7 +66,7 @@ Mai 2027
 [Zurücksetzen](https://www.kunstmuseum-bonn.de/de/besuch/kalender/)
 [Sa. 19.12.2026, 15:00 Uhr AKT-ZEICHNEN IM KUNSTMUSEUM Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/akt-zeichnen-im-kunstmuseum-23/)
 [Sa. 19.12.2026, 15:00 Uhr FREIRÄUME Ehrenamtliche Arbeitskreisführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/freiraeume-2/)
-[So. 20.12.2026, 11:00 Uhr Kraftfelder Führung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kraftfelder-19/)
+[So. 20.12.2026, 11:00 Uhr Menschen und Geschichten Führung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kraftfelder-19/)
 [So. 20.12.2026, 11:15 Uhr Atelier am Sonntag Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/atelier-am-sonntag-160/)
 [So. 27.12.2026, 11:00 Uhr Neue Wege der Kunst Führung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/neue-wege-der-kunst/)
 [Sa. 02.01.2027, 15:00 Uhr Kraftfelder Ehrenamtliche Arbeitskreisführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kraftfelder-20/)

@@ -3,12 +3,12 @@
 ## Quelle: https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/
 ★ Veranstaltungskalender Familie & Kinder in Leverkusen.
 ★ Finde die besten Events und Tickets für Familie & Kinder.
-91 kommende Veranstaltungen in dieser Kategorie
+93 kommende Veranstaltungen in dieser Kategorie
 Große Abenteuer für kleine Entdecker in ganz Leverkusen
 ★ Das Beste für die Kleinen! Vom Puppentheater über Kinderfeste bis hin zu Ferienangeboten – wir zeigen dir die familienfreundlichsten Events in Leverkusen.
 Aktuell laufend (0)
 Veranstaltungen
-(91)
+(93)
 19
 Dez
 [Theater & Schauspiel](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/theater-schauspiel/)
@@ -51,6 +51,10 @@ Ausverkauft
 21
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-21-16-00/)
 28
+[Umwelt & Natur](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/umwelt-natur/)
+[Tickets](https://ophoven.recras.nl/onlineboeking?package=443)
+[Mit allen Sinnen auf Wintertour](https://lust-auf-leverkusen.de/veranstaltung/mit-allen-sinnen-auf-wintertour/)
+[NaturGut Ophoven. Standort Talstraße.](https://lust-auf-leverkusen.de/veranstaltungsort/naturgut-ophoven/)
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-28-16-00/)
 03
 Feb
@@ -64,5 +68,3 @@ Feb
 [St. Remigius](https://lust-auf-leverkusen.de/veranstaltungsort/st-remigius/)
 11
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel/2027-02-11-16-00/)
-18
-[Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel/2027-02-18-16-00/)

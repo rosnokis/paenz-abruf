@@ -48,7 +48,6 @@ Lesung
 ★ Mitmachen
 ★ Mitmachführung
 Online
-Performance
 Podiumsdiskussion
 Vortrag
 Weiterbildung

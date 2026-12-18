@@ -16,31 +16,10 @@ MO
 14
 15
 16
+17
 25
 26
 28
-DO 17.12.
-[Politik & Gesellschaft, Kreatives Funkraum meets Café Konekti 18:00 · Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/funkraum-meets-cafe-konekti-3/)
-[Politik & Gesellschaft VCD Köln - Arbeitskreis Rad 19:30 · Büro VCD | Südtrakt](https://altefeuerwachekoeln.de/programm/vcd-koeln-arbeitskreis-rad-3/)
-[Kultur Emanuele Soavi incompany 20:00 · Halle](https://altefeuerwachekoeln.de/programm/emanuele-soavi-incompany/)
-[DO 17.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-390/)
-★ [DO 17.12. Sprachförderung 14:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/sprachfoerderung-13/)
-★ [DO 17.12. Offener Kindertreff 15:00 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/offener-kindertreff-6/)
-[DO 17.12. Lernförderung 15:00 Konferenzraum | Steigeturm](https://altefeuerwachekoeln.de/programm/lernfoerderung-20/)
-[DO 17.12. Siebdruck Angebot 16:00 JugendTreff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/siebdruck-angebot-3/)
-[DO 17.12. Spiel- und SprachCafé Konekti 16:00 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/spiel-und-sprachcafe-konekti-4/)
-[DO 17.12. Saz spielen lernen 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/saz-spielen-lernen-8/)
-[DO 17.12. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-26/)
-[DO 17.12. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-14/)
-[DO 17.12. Good Vibes | Chor 17:40 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-good-vibes-15/)
-[DO 17.12. SHGD Hansaring | Selbsthilfe Depressionen 18:00 Alte Feuerwache Köln](https://altefeuerwachekoeln.de/programm/shgd-hansaring-selbsthilfe-depressionen-15/)
-[DO 17.12. DJ-Angebot 18:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/dj-angebot-7/)
-[DO 17.12. QUEER BIPOC SPACE 18:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/queer-bipoc-space-16/)
-[DO 17.12. Brasilianische Tänze | Samba de Gafieira 19:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/brasilianische-tanze-samba-de-gafieira-3/)
-[DO 17.12. Der Chor der Donnerstags probt 19:15 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/der-chor-der-donnerstags-probt-16/)
-[DO 17.12. Antons Erben | Improvisationstheater 19:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/antons-erben-improvisationstheater-15/)
-[DO 17.12. Anonyme Alkoholiker | lesbisch/schwul 19:30 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-lesbisch-schwul-15/)
-[DO 17.12. Folklore Balkan-Tänze 20:15 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/folklore-balkan-taenze-12/)
 FR 18.12.
 [Kultur Emanuele Soavi incompany 15:00 · Halle](https://altefeuerwachekoeln.de/programm/emanuele-soavi-incompany-3/)
 [Kultur Kommas Ensemble: Mycelium 20:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/kommas-ensemble-mycelium/)

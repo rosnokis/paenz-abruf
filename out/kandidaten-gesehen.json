@@ -6,6 +6,18 @@
   ],
   "zuerst": "2026-12-15"
  },
+ "a.check24.net": {
+  "quellen": [
+   "mvp-de-kinder-events-koeln"
+  ],
+  "zuerst": "2026-12-18"
+ },
+ "awin1.com": {
+  "quellen": [
+   "mvp-de-kinder-events-koeln"
+  ],
+  "zuerst": "2026-12-18"
+ },
  "beethovenhalle.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn",
@@ -55,6 +67,12 @@
    "kindaling-koeln"
   ],
   "zuerst": "2026-12-17"
+ },
+ "forumleverkusen.de": {
+  "quellen": [
+   "lust-auf-leverkusen-familie-kinder"
+  ],
+  "zuerst": "2026-12-18"
  },
  "fwtkoeln.de": {
   "quellen": [
@@ -151,6 +169,12 @@
   ],
   "zuerst": "2026-12-17"
  },
+ "map.openchargemap.io": {
+  "quellen": [
+   "mvp-de-kinder-events-koeln"
+  ],
+  "zuerst": "2026-12-18"
+ },
  "metropolis-koeln.de": {
   "quellen": [
    "mit-vergnuegen-koeln-familien-events"
@@ -187,6 +211,12 @@
   ],
   "zuerst": "2026-12-17"
  },
+ "ophoven.recras.nl": {
+  "quellen": [
+   "lust-auf-leverkusen-familie-kinder"
+  ],
+  "zuerst": "2026-12-18"
+ },
  "orangerie-theater.de": {
   "quellen": [
    "qultor-kinder",
@@ -194,12 +224,24 @@
   ],
   "zuerst": "2026-12-17"
  },
+ "rex-koeln.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-18"
+ },
  "rh.aok-events.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn",
    "kindaling-koeln"
   ],
   "zuerst": "2026-12-17"
+ },
+ "rhein-center-koeln.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-18"
  },
  "santas-weihnachtsmarkt.de": {
   "quellen": [
@@ -223,6 +265,12 @@
    "kaenguru-familienmagazin-koeln-bonn"
   ],
   "zuerst": "2026-12-17"
+ },
+ "stadtbibliothek-leverkusen.de": {
+  "quellen": [
+   "lust-auf-leverkusen-familie-kinder"
+  ],
+  "zuerst": "2026-12-18"
  },
  "stadtgarten.de": {
   "quellen": [
@@ -263,5 +311,18 @@
    "lust-auf-leverkusen-familie-kinder"
   ],
   "zuerst": "2026-12-01"
+ },
+ "voodmarkt.de": {
+  "quellen": [
+   "verliebtinkoeln-wochenendtipps",
+   "mit-vergnuegen-koeln-familien-events"
+  ],
+  "zuerst": "2026-12-18"
+ },
+ "woki.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-18"
  }
 }

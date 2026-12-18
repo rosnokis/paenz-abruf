@@ -26,18 +26,18 @@ Unsere nächsten Aufführungen
 ★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
 Mr. Scrooge und eine Weihnachtsnacht voller Geister
 Nächste Termine
-Freitag, 18. Dezember 2026
-10:00 Uhr
-Bitte vorab reservieren
 Samstag, 19. Dezember 2026
 16:00 Uhr
 Sonntag, 20. Dezember 2026
 15:00 Uhr
+Donnerstag, 24. Dezember 2026
 [Das kleine Zottel Mottel feiert Weihnachten](https://www.k-k-t.de/stuecke/das-kleine-zottel-mottel-feiert-weihnachten)
 Das kleine Zottel Mottel erlebt sein erstes Weihnachtsfest
 Montag, 21. Dezember 2026
+10:00 Uhr
 nur noch Restkarten
 Dienstag, 22. Dezember 2026
+Bitte vorab reservieren
 Mittwoch, 23. Dezember 2026
 [Der kleine Eisbär](https://www.k-k-t.de/stuecke/der-kleine-eisbaer)
 Ein kleiner Eisbär trifft auf eine Bärin, die Eis verkauft
