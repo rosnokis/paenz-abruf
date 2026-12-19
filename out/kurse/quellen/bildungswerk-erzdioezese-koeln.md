@@ -1,6 +1,9 @@
 # Bildungswerk der Erzdiözese Köln (bildungswerk-erzdioezese-koeln)
 
 ## Quelle: https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&katid=488
+Fehler: Änderung in der HTML Struktur (PreCSS)
+Fehler: Änderung in der HTML Struktur (Link Stylesheet)
+Fehler: Änderung in der HTML Struktur (Head)
 Kursangebote / [Bildungsbereiche](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [BW](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&katid=606&katvaterid=0&katname=BW) / [Familie / Leben mit Kindern](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&katid=464&katvaterid=606&katname=Familie+Leben+mit+Kindern) / Eltern-Kind-Kurse
 ★ Eltern-Kind-Kurse
@@ -382,3 +385,5 @@ keine Online-Anmeldung
 Vorherige Seite
 Nächste Seite
 [Neue Suche starten](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=6&suchformular=true)
+Fehler: Änderung in der HTML Struktur (KuferMarker)
+Fehler: Änderung in der HTML Struktur (Body)

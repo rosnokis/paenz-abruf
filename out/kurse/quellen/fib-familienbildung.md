@@ -91,7 +91,7 @@ Kursstart: 12.01.2027
 Di. 12:15 – 13:45 Uhr
 Cordelia Remmert
 PK-07-K
-Ausgebucht
+Wenige Plätze frei
 ★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Okt./Nov.'26 Babys
 90,00 €
 [Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19875)
@@ -169,7 +169,7 @@ Kursstart: 13.01.2027
 Mi. 10:45 – 12:15 Uhr
 Vanessa Ludwig
 PK-11-K
-Plätze frei
+Ausgebucht
 ★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Nov/Dez'26 Babys
 100,00 €
 [Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19888)
@@ -407,7 +407,7 @@ Remmert, Cordelia
 PEKiP® Gruppenleiterin
 Albiez, Cornelia
 ★ Kursleiterin für Musikgarten, QEKK Eltern-Kind-Kursleiterin
-Wenige Plätze frei
+Ausgebucht
 ★ Musikspielmäuse – ab 1 Jahr
 70,00 €
 [Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19844)
@@ -420,7 +420,7 @@ Kursstart: 13.01.2027
 Mi. 09:15 – 10:15 Uhr
 Cornelia Albiez
 MK-02-B
-Plätze frei
+Wenige Plätze frei
 ★ Musikspielmäuse – ab 1 Jahr
 70,00 €
 [Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19845)
@@ -433,7 +433,7 @@ Kursstart: 13.01.2027
 Mi. 10:15 – 11:15 Uhr
 Cornelia Albiez
 MK-03-B
-Wenige Plätze frei
+Ausgebucht
 ★ Musikspielmäuse – ab 1 Jahr
 77,00 €
 [Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19843)
@@ -554,7 +554,7 @@ Kursstart: 07.01.2027
 Do. 15:15 – 16:00 Uhr
 Eva Augusiak
 MZ-03-B
-Wenige Plätze frei
+Ausgebucht
 ★ Musikzwerge – 1-3 Jahre
 70,00 €
 [Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=20142)
@@ -642,7 +642,7 @@ Kursstart: 12.01.2027
 Di. 10:20 – 11:05 Uhr
 Verena Schüller-Standt
 MZ-09-K
-Wenige Plätze frei
+Ausgebucht
 ★ Musikzwerge – 1 - 3 Jahre
 63,00 €
 [Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19846)
@@ -655,7 +655,7 @@ Kursstart: 12.01.2027
 Di. 15:30 – 16:15 Uhr
 Barbara Ruthmann
 MZ-01-B
-Plätze frei
+Wenige Plätze frei
 ★ Musikzwerge – 1 - 3 Jahre
 63,00 €
 [Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19847)

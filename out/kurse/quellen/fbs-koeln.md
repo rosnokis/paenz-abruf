@@ -40,6 +40,7 @@ Ev. Kirchengemeinde Köln Dellbrück-Holweide
 Ev. Pauluskirche Köln-Höhenhaus
 Evangelische Akademie im Rheinland
 Forstbotanischer Garten
+Foyer Le Pont
 Fritz-Encke-Volkspark
 Heilig Geist Kirche Bergisch Gladbach Hand
 Heimersdorf/Chorweiler
@@ -124,16 +125,6 @@ Kursübersicht. Tabellenüberschriften können sortiert werden.
 ★ [Beginn](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kategorie/457?orderby=beginndt&orderbyasc=1)
 ★ [Ort](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kategorie/457?orderby=ort&orderbyasc=1)
 ★ [Nr.](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kategorie/457?orderby=nr&orderbyasc=1)
-★ [Offener Treff für Väter mit Kindern im 1. Lebensjahr](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Offener-Treff-fuer-Vaeter-mit-Kindern-im-1-Lebensjahr/262F2013)
-Mo. 07.09.2026,
-11.15 Uhr
-fbs umsEck Studio eins
-262F2013
-★ [Offene Spielgruppe für Väter mit Kindern von 1-3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Offene-Spielgruppe-fuer-Vaeter-mit-Kindern-von-1-3-Jahren/262F2063)
-Di. 08.09.2026,
-16.00 Uhr
-fbs umsEck Spielzimmer
-262F2063
 ★ [Der kleine Kindergarten für Eltern mit Kindern ab 1,5 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Der-kleine-Kindergarten-fuer-Eltern-mit-Kindern-ab-15-Jahren/271F2073)
 Do. 07.01.2027,
 9.15 Uhr
@@ -249,6 +240,16 @@ Mo. 11.01.2027,
 15.30 Uhr
 EKV Bewegungsraum
 271F21603
+★ [Turn Tiger Eltern-Kind-Turnen - Maxis für Kinder von 2 bis 3 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Turn-Tiger-Eltern-Kind-Turnen-Maxis-fuer-Kinder-von-2-bis-3-Jahren/271F21604)
+Mo. 11.01.2027,
+16.30 Uhr
+EKV Bewegungsraum
+271F21604
+★ [Der kleine Kindergarten für Eltern mit Kindern ab 1,5 Jahren](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kurs/Der-kleine-Kindergarten-fuer-Eltern-mit-Kindern-ab-15-Jahren/271F2072)
+Di. 12.01.2027,
+9.15 Uhr
+fbs umsEck Spielzimmer
+271F2072
 
 ## Quelle: https://www.fbs-koeln.org/kurse/schwanger-baby
 ★ Schwanger Baby
@@ -285,6 +286,7 @@ Ev. Kirchengemeinde Köln Dellbrück-Holweide
 Ev. Pauluskirche Köln-Höhenhaus
 Evangelische Akademie im Rheinland
 Forstbotanischer Garten
+Foyer Le Pont
 Fritz-Encke-Volkspark
 Heilig Geist Kirche Bergisch Gladbach Hand
 Heimersdorf/Chorweiler
@@ -369,11 +371,6 @@ Kursübersicht. Tabellenüberschriften können sortiert werden.
 ★ [Beginn](https://www.fbs-koeln.org/kurse/schwanger-baby/kategorie/456?orderby=beginndt&orderbyasc=1)
 ★ [Ort](https://www.fbs-koeln.org/kurse/schwanger-baby/kategorie/456?orderby=ort&orderbyasc=1)
 ★ [Nr.](https://www.fbs-koeln.org/kurse/schwanger-baby/kategorie/456?orderby=nr&orderbyasc=1)
-★ [Offener Treff für Väter mit Kindern im 1. Lebensjahr](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Offener-Treff-fuer-Vaeter-mit-Kindern-im-1-Lebensjahr/262F2013)
-Mo. 07.09.2026,
-11.15 Uhr
-fbs umsEck Studio eins
-262F2013
 ★ [Babyzeit (Kinder geboren 08 - 09/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-08-0926/271F20101)
 Mo. 11.01.2027,
 9.30 Uhr
@@ -414,7 +411,7 @@ Mo. 11.01.2027,
 18.40 Uhr
 fbs umsEck Saal
 271F1041
-★ [Elternstart NRW (Kinder geboren 08-09/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Elternstart-NRW-Kinder-geboren-08-0926/271F20211)
+★ [Elternstart NRW (Kinder geboren 07-08/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Elternstart-NRW-Kinder-geboren-07-0826/271F20211)
 Di. 12.01.2027,
 9.30 Uhr
 fbs umsEck Studio eins
@@ -484,16 +481,21 @@ Fr. 15.01.2027,
 9.30 Uhr
 fbs umsEck Studio eins
 271F20501
-★ [Elternstart NRW (Kinder geboren 07 -08/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Elternstart-NRW-Kinder-geboren-07--0826/271F20511)
-Fr. 15.01.2027,
-9.30 Uhr
-fbs umsEck Studio drei
-271F20511
 ★ [Elternstart NRW (Kinder geboren 09- 10/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Elternstart-NRW-Kinder-geboren-09--1026/271F20505)
 Fr. 15.01.2027,
 11.15 Uhr
 fbs umsEck Studio eins
 271F20505
+★ [Babyzeit (Kinder geboren 02-03/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-02-0326/271F20515)
+Fr. 15.01.2027,
+11.15 Uhr
+fbs umsEck Studio drei
+271F20515
+★ [Babyzeit (Kinder geboren 08-09/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-08-0926/271F20521)
+Fr. 15.01.2027,
+11.15 Uhr
+fbs umsEck Spielzimmer
+271F20521
 
 ## Quelle: https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse
 ★ [Eltern Kinder Familien](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kategorie/Eltern+Kinder+Familien/457) Musik-, Tanz- und Turnkurse
@@ -527,6 +529,7 @@ Ev. Kirchengemeinde Köln Dellbrück-Holweide
 Ev. Pauluskirche Köln-Höhenhaus
 Evangelische Akademie im Rheinland
 Forstbotanischer Garten
+Foyer Le Pont
 Fritz-Encke-Volkspark
 Heilig Geist Kirche Bergisch Gladbach Hand
 Heimersdorf/Chorweiler
@@ -646,7 +649,7 @@ Mo. 11.01.2027,
 16.30 Uhr
 EKV Bewegungsraum
 271F21604
-★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 02-06/2026)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-02-062026/271F21605)
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 02-07/2026)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-02-072026/271F21605)
 Di. 12.01.2027,
 9.30 Uhr
 EKV Bewegungsraum
@@ -696,7 +699,7 @@ Do. 14.01.2027,
 15.15 Uhr
 EKV Bewegungsraum
 271F21613
-★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 10/2024 - 3/2025)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-102024-32025/271F21614)
+★ [Turn Tiger Eltern-Kind-Turnen (Kinder geboren 10/2024 - 06/2025)](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse/kurs/Turn-Tiger-Eltern-Kind-Turnen-Kinder-geboren-102024-062025/271F21614)
 Do. 14.01.2027,
 16.15 Uhr
 EKV Bewegungsraum

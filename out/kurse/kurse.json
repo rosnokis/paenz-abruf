@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T06:44",
+ "stand": "2026-12-19T19:45",
  "anbieter": [
   {
    "name": "FamilienForum Köln (kath. Familienbildung)",
@@ -73,7 +73,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2741620029 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620030",
@@ -95,29 +95,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2741620030 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
-  },
-  {
-   "id": "ff-2741620031",
-   "title": "Babys zweites Jahr – für Kinder geboren 11/2025-01/2026",
-   "anbieter": "FamilienForum Köln",
-   "art": "Baby & PEKiP",
-   "mmin": 12,
-   "mmax": 20,
-   "place": "FamilienForum Köln Agnesviertel, Weißenburgstr. 14, 50670 Köln",
-   "veedel": "Agnesviertel",
-   "wd": [
-    1
-   ],
-   "t": "13:30–15:00",
-   "start": "2027-01-11",
-   "ende": "2027-03-22",
-   "termine": 10,
-   "pk": 90,
-   "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
-   "note": "Kursnr. 2741620031 (auf der Seite suchen)",
-   "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2744620004",
@@ -139,27 +117,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2744620004 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
-  },
-  {
-   "id": "ff-2741620046",
-   "title": "Inklusive Mutter-Kind-Gruppe im Familienhaus Chorweiler-Nord",
-   "anbieter": "FamilienForum Köln",
-   "art": "Spielgruppe",
-   "place": "SKF Familienhaus, Havelstraße 26, 50765 Köln",
-   "veedel": "Chorweiler",
-   "wd": [
-    2
-   ],
-   "t": "09:30–11:00",
-   "start": "2027-01-12",
-   "ende": "2027-12-07",
-   "termine": 35,
-   "pk": 0,
-   "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
-   "note": "Kursnr. 2741620046 (auf der Seite suchen)",
-   "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743621001",
@@ -181,7 +139,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2743621001 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2744620006",
@@ -203,7 +161,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2744620006 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743621002",
@@ -225,7 +183,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2743621002 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743621003",
@@ -247,7 +205,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2743621003 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2744620009",
@@ -269,7 +227,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2744620009 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743621004",
@@ -291,7 +249,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2743621004 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624066",
@@ -313,7 +271,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2743624066 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743621005",
@@ -335,14 +293,14 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2743621005 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620062",
-   "title": "Babys erstes Jahr – für Kinder geboren 04-06/2026",
+   "title": "Babys erstes Jahr – für Kinder geboren 04-07/2026",
    "anbieter": "FamilienForum Köln",
    "art": "Baby & PEKiP",
-   "mmin": 7,
+   "mmin": 6,
    "mmax": 15,
    "place": "FamilienForum Köln Agnesviertel, Weißenburgstr. 14, 50670 Köln",
    "veedel": "Agnesviertel",
@@ -357,11 +315,31 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2741620062 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
+  },
+  {
+   "id": "ff-2741620046",
+   "title": "Inklusive Mutter-Kind-Gruppe im Familienhaus Chorweiler-Nord",
+   "anbieter": "FamilienForum Köln",
+   "art": "Spielgruppe",
+   "place": "SKF Familienhaus, Havelstraße 26, 50765 Köln",
+   "veedel": "Chorweiler",
+   "wd": [
+    2
+   ],
+   "t": "09:30–11:00",
+   "start": "2027-01-19",
+   "ende": "2027-12-07",
+   "termine": 35,
+   "pk": 0,
+   "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
+   "note": "Kursnr. 2741620046 (auf der Seite suchen)",
+   "added": "2026-11-26",
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624083",
-   "title": "Bewegungsbaustelle – Eltern-Kind Kurs von 1-2 Jahren",
+   "title": "Kinderturnen - Bewegungsbaustelle – Eltern-Kind Kurs von 1-2 Jahren",
    "anbieter": "FamilienForum Köln",
    "art": "Turnen & Bewegung",
    "mmin": 12,
@@ -379,7 +357,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2743624083 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743621006",
@@ -401,7 +379,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2743621006 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620064",
@@ -421,7 +399,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2741620064 (auf der Seite suchen)",
    "added": "2026-12-13",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620066",
@@ -443,7 +421,29 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
    "note": "Kursnr. 2741620066 (auf der Seite suchen)",
    "added": "2026-12-13",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
+  },
+  {
+   "id": "ff-2741620068",
+   "title": "Eltern-Kind Massage - Nähe spüren, Vertrauen stärken, für Eltern mit Kindern von 5-9 Jahren",
+   "anbieter": "FamilienForum Köln",
+   "art": "Sonstiges",
+   "mmin": 60,
+   "mmax": 119,
+   "place": "FamilienForum Köln Agnesviertel, Weißenburgstr. 14, 50670 Köln",
+   "veedel": "Agnesviertel",
+   "wd": [
+    6
+   ],
+   "t": "15:45–17:15",
+   "start": "2027-06-12",
+   "ende": "2027-06-12",
+   "termine": 1,
+   "pk": 17,
+   "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469",
+   "note": "Kursnr. 2741620068 (auf der Seite suchen)",
+   "added": "2026-12-19",
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620003",
@@ -459,13 +459,13 @@
    ],
    "t": "09:30–11:00",
    "start": "2027-01-12",
-   "ende": "2027-07-06",
-   "termine": 23,
-   "pk": 207,
+   "ende": "2027-06-08",
+   "termine": 19,
+   "pk": 171,
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517",
    "note": "Kursnr. 2742620003 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620006",
@@ -487,7 +487,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517",
    "note": "Kursnr. 2742620006 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743620047",
@@ -509,7 +509,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517",
    "note": "Kursnr. 2743620047 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620020",
@@ -524,14 +524,14 @@
     5
    ],
    "t": "11:15–12:45",
-   "start": "2027-01-15",
+   "start": "2027-02-12",
    "ende": "2027-03-19",
-   "termine": 9,
+   "termine": 6,
    "pk": 81,
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517",
    "note": "Kursnr. 2742620020 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620022",
@@ -553,7 +553,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517",
    "note": "Kursnr. 2742620022 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620008",
@@ -569,13 +569,13 @@
    ],
    "t": "16:00–17:30",
    "start": "2027-01-11",
-   "ende": "2027-07-05",
-   "termine": 22,
-   "pk": 198,
+   "ende": "2027-06-07",
+   "termine": 18,
+   "pk": 162,
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518",
    "note": "Kursnr. 2742620008 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2744620023",
@@ -597,7 +597,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518",
    "note": "Kursnr. 2744620023 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2744620024",
@@ -619,7 +619,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518",
    "note": "Kursnr. 2744620024 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620011",
@@ -641,7 +641,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518",
    "note": "Kursnr. 2742620011 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624001",
@@ -663,7 +663,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518",
    "note": "Kursnr. 2743624001 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620023",
@@ -678,14 +678,14 @@
     5
    ],
    "t": "09:30–11:00",
-   "start": "2027-01-15",
+   "start": "2027-02-12",
    "ende": "2027-03-19",
-   "termine": 9,
+   "termine": 6,
    "pk": 81,
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518",
    "note": "Kursnr. 2742620023 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620075",
@@ -707,7 +707,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2741620075 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620077",
@@ -729,7 +729,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2741620077 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624058",
@@ -751,7 +751,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2743624058 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620078",
@@ -773,7 +773,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2741620078 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624060",
@@ -795,7 +795,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2743624060 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624068",
@@ -817,7 +817,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2743624068 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624002",
@@ -839,7 +839,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2743624002 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624003",
@@ -861,7 +861,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2743624003 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620010",
@@ -877,13 +877,13 @@
    ],
    "t": "16:45–18:15",
    "start": "2027-01-14",
-   "ende": "2027-07-08",
-   "termine": 21,
-   "pk": 189,
+   "ende": "2027-06-10",
+   "termine": 17,
+   "pk": 153,
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2742620010 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743670000",
@@ -905,7 +905,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2743670000 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624070",
@@ -927,11 +927,11 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2743624070 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624098",
-   "title": "Spielen und Bewegen – von 2-4 Jahren",
+   "title": "Kinderturnen - Spielen und Bewegen – von 2-4 Jahren",
    "anbieter": "FamilienForum Köln",
    "art": "Turnen & Bewegung",
    "mmin": 24,
@@ -949,7 +949,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2743624098 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620070",
@@ -971,7 +971,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2741620070 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624072",
@@ -993,7 +993,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2743624072 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624082",
@@ -1015,7 +1015,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2743624082 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624085",
@@ -1037,7 +1037,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=519",
    "note": "Kursnr. 2743624085 (auf der Seite suchen)",
    "added": "2026-12-13",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620012",
@@ -1059,7 +1059,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2741620012 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620101",
@@ -1075,13 +1075,13 @@
    ],
    "t": "15:30–16:30",
    "start": "2027-01-11",
-   "ende": "2027-07-05",
-   "termine": 22,
-   "pk": 147.4,
+   "ende": "2027-06-21",
+   "termine": 20,
+   "pk": 134,
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2742620101 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620014",
@@ -1103,7 +1103,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2741620014 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620103",
@@ -1119,13 +1119,13 @@
    ],
    "t": "16:30–17:30",
    "start": "2027-01-11",
-   "ende": "2027-07-05",
-   "termine": 22,
-   "pk": 147.4,
+   "ende": "2027-06-21",
+   "termine": 20,
+   "pk": 134,
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2742620103 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620016",
@@ -1147,7 +1147,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2741620016 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620119",
@@ -1169,7 +1169,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2742620119 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620107",
@@ -1191,7 +1191,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2742620107 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620113",
@@ -1213,7 +1213,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2742620113 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620116",
@@ -1235,7 +1235,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2742620116 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2744620088",
@@ -1257,7 +1257,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2744620088 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620022",
@@ -1279,7 +1279,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2741620022 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620124",
@@ -1301,7 +1301,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2742620124 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620024",
@@ -1323,14 +1323,14 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2741620024 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2744620089",
-   "title": "Bewegungszeit - eine Stunde für dich und dein Kind! – Eltern-Kind-Bewegungskurs für Kinder im Alter von 3-6 Jahren",
+   "title": "Bewegungszeit - eine Stunde für dich und dein Kind! – Eltern-Kind-Bewegungskurs für Kinder im Alter von 4-6 Jahren",
    "anbieter": "FamilienForum Köln",
    "art": "Turnen & Bewegung",
-   "mmin": 36,
+   "mmin": 48,
    "mmax": 83,
    "place": "FamilienForum Köln Vogelsang, Rotkehlchenweg 49, 50829 Köln",
    "veedel": "Vogelsang",
@@ -1345,7 +1345,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468",
    "note": "Kursnr. 2744620089 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620004",
@@ -1367,15 +1367,15 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470",
    "note": "Kursnr. 2741620004 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620006",
-   "title": "Musik und Rhythmik für Kinder ab 2 bis 3 Jahren",
+   "title": "Musik und Rhythmik für Kinder ab 1,5 bis 2,9 Jahren",
    "anbieter": "FamilienForum Köln",
    "art": "Musik",
-   "mmin": 24,
-   "mmax": 47,
+   "mmin": 18,
+   "mmax": 45,
    "place": "FamilienForum Köln Agnesviertel, Weißenburgstr. 14, 50670 Köln",
    "veedel": "Agnesviertel",
    "wd": [
@@ -1389,7 +1389,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470",
    "note": "Kursnr. 2741620006 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620076",
@@ -1411,7 +1411,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470",
    "note": "Kursnr. 2741620076 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620008",
@@ -1433,7 +1433,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470",
    "note": "Kursnr. 2741620008 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620010",
@@ -1455,7 +1455,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470",
    "note": "Kursnr. 2741620010 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620105",
@@ -1477,7 +1477,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470",
    "note": "Kursnr. 2742620105 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620106",
@@ -1499,7 +1499,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470",
    "note": "Kursnr. 2742620106 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620109",
@@ -1521,7 +1521,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470",
    "note": "Kursnr. 2742620109 (auf der Seite suchen)",
    "added": "2026-12-05",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2743624081",
@@ -1543,7 +1543,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2743624081 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620080",
@@ -1565,7 +1565,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2742620080 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620050",
@@ -1587,7 +1587,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2741620050 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620158",
@@ -1607,7 +1607,29 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2742620158 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
+  },
+  {
+   "id": "ff-2744620091",
+   "title": "Filzworkshop - Frühlings- und Osterdeko – Workshop für Eltern mit Kindern zwischen 5 und 8 Jahren",
+   "anbieter": "FamilienForum Köln",
+   "art": "Kreativ",
+   "mmin": 60,
+   "mmax": 107,
+   "place": "FamilienForum Köln Vogelsang, Rotkehlchenweg 49, 50829 Köln",
+   "veedel": "Vogelsang",
+   "wd": [
+    0
+   ],
+   "t": "15:00–17:15",
+   "start": "2027-03-14",
+   "ende": "2027-03-14",
+   "termine": 1,
+   "pk": 26,
+   "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
+   "note": "Kursnr. 2744620091 (auf der Seite suchen)",
+   "added": "2026-12-19",
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2744620077",
@@ -1627,7 +1649,29 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2744620077 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
+  },
+  {
+   "id": "ff-2744620092",
+   "title": "Filzworkshop - Kuscheltier und Co. – Workshop für Eltern mit Kindern zwischen 5 und 8 Jahren",
+   "anbieter": "FamilienForum Köln",
+   "art": "Kreativ",
+   "mmin": 60,
+   "mmax": 107,
+   "place": "FamilienForum Köln Vogelsang, Rotkehlchenweg 49, 50829 Köln",
+   "veedel": "Vogelsang",
+   "wd": [
+    5
+   ],
+   "t": "15:00–17:15",
+   "start": "2027-04-16",
+   "ende": "2027-04-17",
+   "termine": 2,
+   "pk": 46,
+   "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
+   "note": "Kursnr. 2744620092 (auf der Seite suchen)",
+   "added": "2026-12-19",
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2744620075",
@@ -1649,7 +1693,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2744620075 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2744620076",
@@ -1669,7 +1713,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2744620076 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620083",
@@ -1691,7 +1735,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2742620083 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620082",
@@ -1713,7 +1757,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2742620082 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620084",
@@ -1735,7 +1779,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2742620084 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2741620051",
@@ -1757,7 +1801,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2741620051 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "ff-2742620081",
@@ -1779,29 +1823,7 @@
    "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
    "note": "Kursnr. 2742620081 (auf der Seite suchen)",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
-  },
-  {
-   "id": "ff-2743624084",
-   "title": "Gips gießen - Workshop, ab 5 Jahren",
-   "anbieter": "FamilienForum Köln",
-   "art": "Kreativ",
-   "mmin": 60,
-   "mmax": 83,
-   "place": "FamilienForum Köln Südstadt, Arnold-von Siegen-Str. 7, 50678 Köln",
-   "veedel": "Südstadt",
-   "wd": [
-    0
-   ],
-   "t": "15:00–17:15",
-   "start": "2027-12-05",
-   "ende": "2027-12-05",
-   "termine": 1,
-   "pk": 27.5,
-   "url": "https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=472",
-   "note": "Kursnr. 2743624084 (auf der Seite suchen)",
-   "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620003",
@@ -1822,7 +1844,7 @@
    "pk": 92,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620003",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620004",
@@ -1843,7 +1865,7 @@
    "pk": 92,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620004",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620020",
@@ -1864,7 +1886,7 @@
    "pk": 0,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620020",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620017",
@@ -1883,7 +1905,7 @@
    "pk": 138,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620017",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620019",
@@ -1904,7 +1926,7 @@
    "pk": 0,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620019",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620029",
@@ -1925,7 +1947,7 @@
    "pk": 0,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620029",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620023",
@@ -1944,7 +1966,7 @@
    "pk": 0,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620023",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620025",
@@ -1965,7 +1987,7 @@
    "pk": 92,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620025",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620026",
@@ -1986,7 +2008,7 @@
    "pk": 92,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620026",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620035",
@@ -2005,7 +2027,7 @@
    "pk": 0,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620035",
    "added": "2026-12-13",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620027",
@@ -2026,7 +2048,7 @@
    "pk": 96,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620027",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620005",
@@ -2045,7 +2067,7 @@
    "pk": 4,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620005",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620028",
@@ -2066,7 +2088,7 @@
    "pk": 96,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620028",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620024",
@@ -2085,7 +2107,7 @@
    "pk": 0,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620024",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   },
   {
    "id": "bw-2711620001",
@@ -2104,7 +2126,7 @@
    "pk": 0,
    "url": "https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620001",
    "added": "2026-11-26",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-19"
   }
  ]
 }
