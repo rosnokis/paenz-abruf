@@ -6,9 +6,6 @@ orte:
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
-- place: Pfarrsaal St. Konrad, Pirolweg 1, Vogelsang
-  veedel: Vogelsang
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -650,6 +647,12 @@ orte:
   lon: 6.90672
   quelle: osm
   stand: '2026-12-07'
+- place: Pfarrsaal St. Konrad, Pirolweg 1, Vogelsang
+  veedel: Vogelsang
+  lat: 50.95449
+  lon: 6.88095
+  quelle: osm
+  stand: '2026-12-19'
 - place: Puppenspiele der Stadt Köln, Eisenmarkt, Altstadt
   veedel: Altstadt
   lat: 50.93697
