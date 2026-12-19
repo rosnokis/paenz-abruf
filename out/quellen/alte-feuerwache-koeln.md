@@ -17,17 +17,10 @@ MO
 15
 16
 17
+18
 25
 26
 28
-FR 18.12.
-[Kultur Emanuele Soavi incompany 15:00 · Halle](https://altefeuerwachekoeln.de/programm/emanuele-soavi-incompany-3/)
-[Kultur Kommas Ensemble: Mycelium 20:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/kommas-ensemble-mycelium/)
-[FR 18.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-391/)
-[FR 18.12. Psychologische Beratung 09:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/psychologische-beratung-12/)
-[FR 18.12. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-18/)
-[FR 18.12. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-27/)
-[FR 18.12. Write & Sing Your Song 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/write-sing-your-song-9/)
 SA 19.12.
 [Kultur Emanuele Soavi incompany 11:30 · Halle](https://altefeuerwachekoeln.de/programm/emanuele-soavi-incompany-2/)
 [Jugend, Kreatives Synchronsprechen-Workshop 14:00 · JugendTreff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/synchronsprechen-workshop/)

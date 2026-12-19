@@ -26,6 +26,19 @@
   "quelle": "https://kinderflohmarkt.com/de/koeln/"
  },
  {
+  "name": "Kindersachenflohmarkt, Waldorfhaus e.V.",
+  "startDate": "2027-03-06T10:00:00+01:00",
+  "endDate": "2027-03-06T13:00:00+01:00",
+  "location": {
+   "name": "Waldorfhaus e.V.",
+   "address": "Schluchtstrasse 19, 42285 Wuppertal"
+  },
+  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/wuppertal/waldorfhaus-ev-42285-wuppertal-2093/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://kinderflohmarkt.com/de/koeln/"
+ },
+ {
   "name": "Von Klein für Klein - der gut sortierte Trödelmarkt, Apostelkirche",
   "startDate": "2027-03-06T10:30:00+01:00",
   "endDate": "2027-03-06T13:00:00+01:00",

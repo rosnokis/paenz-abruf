@@ -1,63 +1,6 @@
 [
  {
   "name": "Träum weiter! (UA)",
-  "startDate": "2026-12-19T15:00:00+01:00",
-  "endDate": "2026-12-19T17:00:00+01:00",
-  "location": {
-   "name": "Comedia Theater (Grüner Saal)",
-   "address": "Vondelstraße 4–8, 50677 Köln"
-  },
-  "offers": [
-   {
-    "price": "5.00",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/traeum-weiter/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.comedia-koeln.de/"
- },
- {
-  "name": "Erinnerung eines Mädchens",
-  "startDate": "2026-12-19T19:00:00+01:00",
-  "endDate": "2026-12-19T21:00:00+01:00",
-  "location": {
-   "name": "Comedia Theater (Studio)",
-   "address": "Vondelstraße 4-8, 50677 Köln"
-  },
-  "offers": [
-   {
-    "price": "5.00",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/erinnerung-eines-maedchens/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.comedia-koeln.de/"
- },
- {
-  "name": "Jürgen Becker: Deine Disco",
-  "startDate": "2026-12-19T20:00:00+01:00",
-  "endDate": "2026-12-19T22:00:00+01:00",
-  "location": {
-   "name": "Comedia Theater (Roter Saal)",
-   "address": "Vondelstraße 4–8, 50677 Köln"
-  },
-  "offers": [
-   {
-    "price": "17.00",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://comedia-koeln.de/programm/unsere-gaeste/juergen-becker-deine-disco/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.comedia-koeln.de/"
- },
- {
-  "name": "Träum weiter! (UA)",
   "startDate": "2026-12-20T16:00:00+01:00",
   "endDate": "2026-12-20T18:00:00+01:00",
   "location": {
@@ -185,6 +128,63 @@
    }
   ],
   "url": "https://comedia-koeln.de/programm/unsere-gaeste/anette-dowideit-ich-bin-doch-kein-rassist-aber/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Can Dündar und Marcus Bensmann: Warnung an Deutschland",
+  "startDate": "2027-01-10T19:00:00+01:00",
+  "endDate": "2027-01-10T21:00:00+01:00",
+  "location": {
+   "name": "Comedia Theater (Roter Saal)",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "5.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-gaeste/can-duendar-und-marcus-bensmann-warnung-an-deutschland/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Abdul Kader Chahin: Ehrenlos",
+  "startDate": "2027-01-14T20:00:00+01:00",
+  "endDate": "2027-01-14T22:00:00+01:00",
+  "location": {
+   "name": "Comedia Theater (Roter Saal)",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "20.30",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-gaeste/abdul-kader-chahin-ehrenlos/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Du musst tanzen",
+  "startDate": "2027-01-17T18:00:00+01:00",
+  "endDate": "2027-01-17T20:00:00+01:00",
+  "location": {
+   "name": "Comedia Theater (Grüner Saal)",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "5.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/du-musst-tanzen/",
   "eventStatus": "EventScheduled",
   "kinder": false,
   "quelle": "https://www.comedia-koeln.de/"

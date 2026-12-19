@@ -24,58 +24,6 @@ Offene Jazzhausschule - Winterfestival 2026
 Mülheim - Das inklusive Stadtteilorchester [„Sounds of Buchheim“](https://www.jazzhausschule.de/soziokultur-aktuelle-projekte/1206-sob) lud am Sonntag, den 13. Dezember 2026, um 16:00 Uhr, zum Eröffnungskonzert des Winterfestivals in den [Don Bosco Club](https://www.don-bosco-club.de/) an der [Tiefentalstraße](https://www.openstreetmap.org/) in Köln-Mülheim ein.
 Vom 13. bis 20. Dezember 2026 veranstaltet die [Offene Jazzhausschule](https://www.jazzhausschule.de/) das [Winterfestival 2026](https://www.jazzhausschule.de/aktuelles/1556-winterfestival-2026), bei freiem Eintritt an allen Spielorten in ganz Köln. Von Mülheim bis in die Eigelsteintorburg, quer durch die Stadt ins LOFT und in den Stadtgarten.
 Auch in diesem Jahr füllen wir den Dezember mit den Auftritten unserer Bands, Chöre, Combos und Ensembles. Von fetzigen Beats zu abstrakten Improvisationen, von Youngster- und TeenBands zu Erwachsenen-Ensembles. (Offene Jazzhausschule)
-Et Kapellche, Holsteinstraße 1, 51065 Köln-Mülheim (Filmplakat)
-[Et Kapellche e.V.](https://etkapellche.de/)
-Das Beste kommt noch - Kino im Kapellche
-Mülheim - Am Freitag, den 18. Dezember 2026 zeigen wir um 19:30 Uhr den Film ["Das Beste kommt noch."](https://www.filmstarts.de/kritiken/261634.html) Seit der Schulzeit sind der risikobereite, draufgängerische César und der vorsichtige, langweilige Arthur beste Freunde.
-Als César eines Tages für eine Routineuntersuchung Arthurs Krankenversicherung in Anspruch nimmt, beginnt die Verwechselung. Arthur erfährt nun, dass sein lebenslustiger Freund an Lungenkrebs leidet und nur noch wenige Monate zu leben hat.
-Die beliebten Filmabende im Kapellche sind in der Regel an jedem dritten Freitag im Monat um 19:30 Uhr. Einlass ist jeweils 30 Minuten vor Filmbeginn. Der Unkostenbeitrag beträgt maximal 1,99 Euro. Für Getränke ist gesorgt.. (rb/MF)
-Bezirksrathaus Mülheim, Wiener Platz 2a, 51065 Köln-Mülheim (© rb/MF)
-[Stadtteilbibliothek Mülheim](https://www.stadt-koeln.de/service/adressen/stadtteilbibliothek-muelheim)
-★ Vorlesezeit auf Türkisch in der Stadtteilbibliothek
-★ Mülheim - Am Freitag, den 18. Dezember 2026, ist von 16:00 Uhr bis 17:00 Uhr die nächste [Vorlesezeit](https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-auf-tuerkisch-6) für Kinder ab 3 Jahren in der Stadtteilbibliothek Köln-Mülheim am Wiener Platz.
-Bekannte Helden wie Findus, Lieselotte und Zilly sind ebenso im Programm wie neue und ungewöhnliche Bilderbücher.
-Bei der gemeinsamen Betrachtung kommen wir ins Gespräch und erleben lustige und spannende Geschichten. Die Teilnahme ist kostenlos, eine Anmeldung ist nicht erforderlich. (Stadtteilbibliothek Mülheim)
-Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
-[Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
-[Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
-Lichtspiele Kalk - Dune: Part Three
-Kalk - Am Freitag, den 18. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
-Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
-Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
-Auktionsraum des Fundbüros der Stadt Köln, Eingang Dillenburger Straße 27, 51103 Köln-Kalk. (Grafik © OSM)
-[Fundbüro / Stadt Köln](http://www.stadt-koeln.de/service/adressen/fundbuero)
-[Fundbüro Online / Stadt Köln](https://www.stadt-koeln.de/service/onlinedienste/fundbuero-online)
-Fundbüro verkauft Fundsachen
-Kalk - Am Freitag, den 18. Dezember 2026, von 12:00 bis 14:00 Uhr verkauft die Stadt Fundsachen der Stadt Köln und der KVB. Es sind allesamt Gegenstände, deren Aufbewahrungsfrist jetzt abgelaufen ist.
-Es kommen Geldbörsen, Echt- und Modeschmuck, Spielzeuge, Kopfhörer, Handys, Musikboxen, Kleidung, Taschen, Tretroller und Wundertüten unter den Hammer. Die Geräte sind nicht auf Funktionalität überprüft. Bezahlt wird bar, mit EC- oder Kreditkarte.
-Schecks werden nicht akzeptiert. Es gibt keine Gewährleistung oder Rücknahme. Da nur eine begrenzte Zahl an Plätzen zur Verfügung steht, wird um rechtzeitiges Kommen gebeten. Eine Reservierung von Plätzen ist leider nicht möglich. [(Stadt Köln)](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/aemter-und-stadtbezirke-17)
-★ Bild Volkssternwarte Köln im Schiller-Gymnasium, Nikolausstraße 55, 50937 Köln
-[Lageplan / OSM](http://www.openstreetmap.org/)
-[Volkssternwarte Köln](https://www.volkssternwartekoeln.de/)
-Der geheimnisvolle Stern von Bethlehem
-Sülz - Am Freitag, den 18. Dezember 2026 gibt es in der Volkssternwarte Köln um 20:00 Uhr einen Gastvortrag zu dem Thema "Der geheimnisvolle Stern von Bethlehem".
-Die Volkssternwarte Köln im Schiller-Gymnasium ist für das allgemeine Publikum zugänglich. Neben den Himmelskörpern des Sonnensystems und der Galaxis sind auch außergalaktische Himmelsobjekte Ziel der Beobachtungen.
-Ihre Kuppel hat einen Durchmesser von 4 m, ist aus Holz, mit Kupfer verkleidet und mit dem Kölner Brückengrün gestrichen. In der Kuppel finden auf Sitzbänken ca. 20 Personen Platz. Die Termine entnehmen Sie bitte der Homepage. (PR)
-Ingo Appelt im Scala-Club, Uhlandstr. 9, 51379 Leverkusen
-[Aktuelle Termine](http://www.scala-leverkusen.de/club/)
-[Scala Leverkusen](http://www.scala-leverkusen.de/club/)
-Ingo Appelt im Scala - verlegt!
-Leverkusen - Am Freitag, den 18. Dezember 2026 ist um 20:00 Uhr Ingo Appelt mit seinem Programm "Männer nerven Stark!"zu Gast im Scala Club.
-Der Scala-Club in Leverkusen hat drei Bereiche: den Club mit Konzerten und Kleinkunst, die Cantina fürs Essen und das Cinema zeigt Filme. Bekannt ist der Scala-Club auch als Spielstätte der Leverkusener Jazztage.
-Werfen Sie einen Blick in den Veranstaltungs- Kalender, Sie könnten überrascht sein. Radler planen für die 13 km eine 3/4 Stunde ein. Die Regionalbahn braucht vom Mülheimer Bahnhof aus bis Bhf Opladen unschlagbare 10 Minuten.. (rb)
-Lücke 3.0 – Ein Auswärtsspiel im Kulturbunker, Berliner Straße 20, 51063 Köln-Mülheim.
-[Kulturbunker Mülheim](https://kulturbunker-muelheim.de/)
-Lücke 3.0 – Ein Auswärtsspiel der studiobühneköln
-Mülheim - Am Freitag, den 18. Dezember 2026 wird im Kulturbunker Köln-Mülheim um 20:15 Uhr das Theaterstück [Lücke 3.0](https://kulturbunker-muelheim.de/event/luecke-3-0-ein-auswaertsspiel-der-studiobuehnekoeln-3/) aufgeführt. 2026 jährt sich der Nagelbomben-Anschlag, der die Keupstraße 2004 erschütterte, zum 22. Mal.
-Der Regisseur Nuran David Calis erarbeitete 2014 am Schauspiel Köln gemeinsam mit drei Anwohner:innen und drei Ensemble-Schauspieler:innen das Stück DIE LÜCKE, um die Menschen, deren Leben der Anschlag zutiefst erschüttert und verändert hatte, zu Wort kommen zu lassen. Die Inszenierung findet nun ihre Fortsetzung im Kulturbunker in Mülheim.
-Um 18:45 Uhr findet eine Führung von Anwohnerinnen und Anwohnern auf der Keupstraße statt. Treffpunkt ist der Raum für Alle, Genovevastraße 94, 51063 Köln. Nach der Führung werden die Betroffenen erneut befragt: Wie nehmen sie das NSU-Gerichtsurteil und den Schuldspruch wahr?. (KuBu)
-★ Jeden Freitag von 12 bis 14 Uhr Reibekuchen beim Café Kind, Waldecker Straße 35, 51065 Köln-Buchforst (© rb/MF)
-★ [Café Kind](https://cafe-kind.de/)
-★ Café Kind - heiß und fettig!
-★ Buchforst - Am Freitag, den 18. Dezember 2026, gibt es vor dem Café Kind wieder frische Reibekuchen. Auf dem Weg von Mülheim nach Kalk fahre ich häufig über die Waldecker Straße, bislang ohne besondere Vorkommnisse.
-Aber eines Tages steigt mir beim Vorbeifahren der bekannte und verführerische Duft in die Nase: Kartoffel-Reibekuchen! Ich lange als bekennender Rievkooche-Junkie sofort in die Bremsen und besuche den Reibekuchenstand vor der Bäckerei.
-Die Schlange vor mir ist schnell abgearbeitet. Ich bekomme die gewünschten Reibekuchen, die Verkäuferin spottet: "Wie Sie wollten, hell, nicht zu braun, also nur halb durch.." Aber der Spott stört mich nicht, denn so mag ich sie am liebsten.. (rb/MF)
 Schloss Benrath (© Bild Uwe Barghaan, CC BY-SA 3.0, Wikipedia)
 [Schloss Benrath / Weihnachtsmarkt](https://www.schloss-benrath.de/weihnachtsmarkt)
 [Stiftung Schloss und Park Benrath](https://www.schloss-benrath.de/)
@@ -84,6 +32,64 @@ Weihnachtsmarkt Schloss Benrath 2026
 Benrath - Am Wochenende von Freitag, 18. bis Sonntag, 20. Dezember 2026 bildet Schloss Benrath im Düsseldorfer Süden wieder die stimmungsvolle Kulisse für einen außergewöhnlichen Weihnachtsmarkt.
 ★ Traditionelle, historische und originelle Weihnachtsmarktstände laden mit ihrer Produktvielfalt zum Verweilen, Bummeln und Träumen ein. Besondere Angebote und Führungen rund um die Themen Weihnachten und Winter, sowie ein vielfältiges Angebot für Kinder, bilden das Begleitprogramm.
 An allen vier Adventswochenenden ist der Markt freitags von 14-21 Uhr, samstags von 11-21 Uhr und sonntags von 11-20 Uhr geöffnet. Der Eintritt ist frei. Die Adresse lautet: Benrather Schloßallee 100-108, 40597 Düsseldorf. (md/MF)
+Stoppok spielt im Scala-Club, Uhlandstr. 9, 51379 Leverkusen (© Scala)
+[Aktuelle Termine](http://www.scala-leverkusen.de/club/)
+[Scala Leverkusen](http://www.scala-leverkusen.de/club/)
+Stoppok im Scala
+Leverkusen - Am Samstag, den 19. Dezember 2026 um 20:00 Uhr, ist Stoppok zu Gast im Scala Club und präsentiert "RUND-Reise – die SOLO-Tour 2026".
+Der Scala-Club in Leverkusen hat drei Bereiche: den Club mit Konzerten und Kleinkunst, die Cantina fürs Essen und das Cinema zeigt Filme. Bekannt ist der Scala-Club auch als Spielstätte der Leverkusener Jazztage.
+Werfen Sie einen Blick in den Veranstaltungs- Kalender, Sie könnten überrascht sein. Radler planen für die 13 km eine 3/4 Stunde ein. Die Regionalbahn braucht vom Mülheimer Bahnhof aus bis Bhf Opladen unschlagbare 10 Minuten.. (rb)
+Burgweihnacht Burg Satzvey (© Burg Satzvey)
+[Aktuelle Termine](https://www.burgsatzvey.de/veranstaltungen/)
+[Burg Satzvey](http://www.burgsatzvey.de/)
+Burgweihnacht auf Burg Satzvey 2026
+Mechernich - Am Samstag, den 19. und Sonntag, den 20. Dezember 2026 ist wieder Burgweihnacht auf Burg Satzvey. Samstag von 12:00 bis 20:00 Uhr, und am Sonntag von 12:00 bis 19:00 Uhr.
+Die mittelalterliche Wasserburg ist aus dem 12. Jahrhundert und in Mechernich-Satzvey gelegen. Mit der Burgweihnacht findet das Veranstaltungsjahr seinen stimmungsvollen Ausklang mit dem wohl schönsten und romantischsten Weihnachtsmarkt mit mittelalterlichem Krippenspiel.
+★ Um die Burg erhalten zu können, machte sie der Eigentümer dem Publikum zugänglich. Regelmäßige Veranstaltungen wie Ritterfestspiele, Fantasydays, historische Basare, saisonale Märkte und Feste finden auf dem Burggelände statt. [(Wikipedia)](http://de.wikipedia.org/wiki/Burg_Satzvey)
+Palladium Köln, Schanzenstraße 40, 51063 Köln-Mülheim (© rb/MF)
+[Palladium](http://www.palladium-koeln.de/)
+New Model Army im Palladium
+Mülheim - Am Samstag, den 19. Dezember 2026 um 20:00 Uhr, ist New Model Army zu Gast im Palladium. Einlass ist um 18:30 Uhr. Das Gebäude wurde 1899 als Maschinenbauhalle gebaut und dient seit 1998 als Veranstaltungsort, hauptsächlich für Konzerte.
+Betrieben wird das Palladium von der Köln Event Veranstaltungs- Gesellschaft mbH, die auch das E-Werk betreibt. Das Palladium hat Platz für bis zu 4.000 Besucher. (Wikipedia)
+Das Palladium ist mit dem KVB-Bus 150 gut zu erreichen, der zwischen Corintostraße und Bahnhof Mülheim pendelt. Mit der Bahn geht es bis zu Keupstraße und dann einige Meter zu Fuß. Wer mit dem Auto kommt, sollte auf der Carlswerkstraße einen Parkplatz finden. (rb/MF)
+Höhner Weihnacht 2026
+[Aktuelle Termine](https://www.kulturstadtlev.de/forum/eigene-veranstaltungen/)
+Jimmy Kelly & The Streetorchestra
+Leverkusen - Am Samstag, den 19. Dezember 2026 um 20:00 Uhr, heißt es im Forum Leverkusen [Jimmy Kelly & The Streetorchestra. Celebrate a Kelly Christmas](https://lust-auf-leverkusen.de/veranstaltung/jimmy-kelly-the-streetorchestra-celebrate-a-kelly-christmas/).
+Zentraler Spielort ist das Kulturzentrum Forum mit angeschlossenem Restaurant, das außer einem Theater mit fast 1.000 Plätzen Räume für Messen, Ausstellungen und Versammlungen von Unternehmen, Organisationen und Vereinen bietet. [(Kulturstadt Lev)](https://www.kulturstadtlev.de/)
+Kommentar: Vom Mülheimer Bahnhof aus ist man mit der S-Bahn in wenigen Minuten am Forum, Am Büchelter Hof 9, 51373 Leverkusen. Der Weg lohnt sich, nicht nur für die überregional bekannten Jazz-Tage. Schauen Sie mal in die aktuellen Termine. Es muss nicht immer Köln sein. (rb/MF)
+Bild © Rheinisches Bildarchiv Köln/Britta Schlier
+[Marktverwaltung / Stadt Köln](https://www.stadt-koeln.de/service/adressen/marktverwaltung)
+Wochenmarkt in Holweide
+Holweide – Am Samstag, den 19. Dezember 2026 ist wieder der Holweider [Wochenmarkt](https://www.stadt-koeln.de/wirtschaft/maerkte/wochenmaerkte/holweide-bergisch-gladbacher-strasse) auf dem Marktplatz an der [Bergisch Gladbacher Straße](https://www.openstreetmap.org/), gegenüber der Kirche Maria Himmelfahrt.
+Er findet immer samstags statt und ist von 07:00 Uhr bis 13:00 Uhr geöffnet. Der Aufbau ist ab 06:00 Uhr, Abbau bis 14:00 Uhr. Zu erreichen mit den Stadtbahn-Linien 3 und 18 der KVB, [Haltestelle Maria Himmelfahrt](https://www.openstreetmap.org/).
+Frühstückslektüre finden Sie im Bücherschrank am Marktplatz. Im Bezirk Mülheim sind Wochenmärkte in Buchforst, Dellbrück, Flittard, Mülheim und Stammheim. In Köln gibt es 66 Wochenmärkte an 39 und [Ökomärkte](https://www.stadt-koeln.de/wirtschaft/maerkte/wochenmaerkte/koelner-oekomaerkte) an 4 Standorten. [(Stadt Köln)](https://www.stadt-koeln.de/wirtschaft/maerkte/wochenmaerkte/)
+Planetarium Köln, Blücherstraße 15-17, 50733 Köln-Nippes (Kuppelraum und Vorführgerät, Bild Ulaanbaatar91, CC BY-SA 4.0, Wikipedia)
+[Aktuelle Termine](http://www.koelner-planetarium.de/veranstaltungen.html)
+[Planetarium Köln](http://www.koelner-planetarium.de/)
+[Planetarium Köln / Wikipedia](https://de.wikipedia.org/wiki/Planetarium_K%C3%B6ln)
+Stern von Bethlehem - Planetarium Köln
+Nippes - Am Samstag, den 19. Dezember 2026 erfahren wir im Planetarium Spannendes über den [Stern von Bethlehem](https://www.koelner-planetarium.de/pk/veranstaltungen/979/Stern_von_Bethlehem.html). Einlass ist um 17:30 Uhr. Die Teilnahme ist nur mit vorheriger Reservierung möglich.
+Das Planetarium im Keller des Leonardo-da-Vinci-Gymnasiums auf der Blücherstraße 15-17 ist schon seit 50 Jahren im Betrieb. Hier projiziert das Zeiss ZKP-1 den Sternenhimmel an die Decke des ehemaligen Heizungskellers.
+Im Planetarium wird den Besuchern das Weltall und ferne Galaxien näher gebracht. Auf der Internetseite finden Sie die nächsten Besichtigungstermine und Informationsveranstaltungen. Live long and prosper! würde Mister Spock jetzt sagen..(rb/MF)
+Schloss Dyck, 41363 Jüchen (© Klaus Littmann, CC BY-SA 3.0, Wikipedia)
+[Aktuelle Termine](http://www.stiftung-schloss-dyck.de/de/veranstaltungen/jahresprogramm.html)
+[Anfahrt / OSM](https://www.openstreetmap.org/)
+[Dycker Feld](https://wp.eghn.org/de/dycker-feld/)
+★ [Nikolauskloster](https://de.wikipedia.org/wiki/Nikolauskloster_(J%C3%BCchen))
+[Stiftung Schloss Dyck](http://www.stiftung-schloss-dyck.de/)
+Schlossweihnacht auf Schloss Dyck 2026
+Jüchen - Am Samstag, den 19. und Sonntag, den 20. Dezember 2026 ist von 10:00 Uhr bis 20:00 Uhr vor dem Wasserschloss der Weihnachtsmarkt. Es duftet nach Tannengrün, Plätzchen und gebrannten Mandeln.
+Feuerkörbe verbreiten anheimelnde Wärme. Rund 140 Aussteller bieten ausgewählte Geschenkideen an. Das hochwertige Angebot an Weihnachtsdekorationen, Schmuck, Textilien, Wohnaccessoires und Kunstgewerbe rundet das Bild einer festlichen Schlossweihnacht ab.
+Und weil der Besuch auch hungrig macht, werden in mehreren Gastronomiebereichen eine große Auswahl an kulinarischen Köstlichkeiten angeboten. Das Schloss Dyck in Jüchen ist eines der bedeutendsten Wasserschlösser des Rheinlandes. (Schloss Dyck)
+Naturschutzzentrum Turmhof, Kammerbroich 67, 51503 Rösrath-Brand (Grafik © OSM)
+[Aktuelle Termine](http://www.turmhof.net/veranstaltungen-turmhof.php)
+[Der Turmhof e.V.](http://www.turmhof.net/turmhof-wahner-heide.php)
+[Forum Wahner Heide und Königsforst](http://www.wahnerheide-koenigsforst.de/)
+Rösrather Heidespaziergang vom Turmhof aus
+Rösrath - Am Samstag, den 19. Dezember 2026 um 14:00 Uhr, startet vom Naturschutzzentrum Turmhof aus eine weitere Exkursion durch die Wahner Heide. Eine Anmeldung ist nicht erforderlich.
+Neben Streusiedlung, Wiesen und Äckern stehen auch die von Rindern, Wasserbüffeln, Eseln und Ziegen beweideten Heideflächen des Geisterbuschs, sowie die jungen Wälder der Wolfsheide, ihre Entstehung und Entwicklung auf dem Programm.
+Das Heideportal Turmhof wurde 2012 nach 15 Monaten Bauzeit eröffnet. Betrieben wird es vom Trägerverein Heidezentrum Turmhof e.V. Die Öffnungszeiten sind Donnerstag bis Sonntag von 10-18 Uhr von März-Oktober und von 10-17 Uhr im Winter. (rb/MF)
 Lade weitere Termine...
 Bitte alle Felder ausfüllen
 Name

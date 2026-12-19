@@ -1,5 +1,5 @@
 URL: https://lossmersinge.ticket.io/
-ABGERUFEN: 2026-12-18T23:44
+ABGERUFEN: 2026-12-19T23:04
 VON: tickets.yml
 
 Veranstaltung
@@ -9,19 +9,18 @@ Fr. 05.02.2027
 schedule Uhrzeit
 19:00 Uhr
 location_on Adresse/Location: BALLONI Event I BALLONI Hallen Köln, Köln
-info Schön, wenn wir uns alle im großem Stil auch an Karneval wieder sehen!
-Der Vorverkauf beginnt am 19.12.2026 um 11:00 Uhr.
-Vorverkauf noch nicht gestartet
+info A U S V E R K A U F T!!!
+Schön, wenn wir uns alle im großem Stil auch an Karneval wieder sehen!
+Vorverkaufsstart: 19.12.2026 um 11:00 Uhr
+Online-Vorverkauf nicht möglich
 [Zeddelweetschaff Kneipentour 2027- Singe för Jod in Zimmermanns Jassweetschaff](https://lossmersinge.ticket.io/uPvXC1hb/)
 Do. 07.01.2027
 19:30 Uhr
 location_on Adresse/Location: Zimmermanns Jassweetschaff, Köln
-info A U S V E R K A U F T!!!
 Es gibt bei der Loss mer singe ZEDDELWEETSCHAFF EinsingTour 2027 wieder spezielle Veranstaltungen. Unter dem Motto „Singe för Jod“ sind dies Benefizverstanstaltungen, wo wir den Spaß an kölschen Liedern und dem gemeinsamen Kneipengesang mit der Unterstützung von wertvollen Projekten verbinden.
 VVK-Start: 28.11.26 ab 11 Uhr!
 A U S V E R K A U F T!!!
 [Facebook Event FB-Event](https://facebook.com/1686725356128882)
-Online-Vorverkauf nicht möglich
 [Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Em Ahle Kohberg](https://lossmersinge.ticket.io/KeHeqewr/)
 Fr. 08.01.2027
 location_on Adresse/Location: em ahle Kohberg, Köln

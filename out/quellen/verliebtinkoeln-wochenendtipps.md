@@ -3,9 +3,13 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
+[Mit 1.160 Betten: Am Barbarossaplatz soll Kölns größtes Hotel entstehen](https://verliebtinkoeln.com/koeln-groesstes-hotel-barbarossaplatz-meininger/)
+Am Barbarossaplatz in Köln soll in den kommenden Jahren ein Hotel mit außergewöhnlichen Dimensionen entstehen. Die Hotelgruppe Meininger plant in einem ehemaligen Bürogebäude insgesamt 305 Zimmer mit bis zu 1.160 Betten. Gemessen an der Zahl der Betten könnte es damit sogar das…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 19.12.2026 • 3 Min. Lesedauer
+[Finale mit Bömmel und Erry: BAP begeistert bei Tourabschluss in der Lanxess Arena](https://verliebtinkoeln.com/bap-konzert-lanxess-arena/)
+19.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
 [75 Jahre nach Adenauer-Ansprache: ARD überträgt Christmette aus St. Aposteln](https://verliebtinkoeln.com/ard-christmette-koeln-st-aposteln-adenauer/)
-★ An Heiligabend überträgt Das Erste die Christmette live aus St. Aposteln am Kölner Neumarkt. In dieser Kirche feierte Konrad Adenauer schon als Kind Weihnachten. Jetzt steht der frühere Kölner Oberbürgermeister und erste Bundeskanzler dort selbst als Figur in der Krippe. Bei der…
-[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 18.12.2026 • 2 Min. Lesedauer
+18.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
 [Kölsche Sudoku am Freitag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/sudoku-koeln/)
 18.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Köln dieses Wochenende: 23 Tipps für den 18. bis 20. Dezember](https://verliebtinkoeln.com/koeln-wochenende-18-20-dezember-2026/)
@@ -14,14 +18,10 @@ Aktuelles
 17.12.2026 • [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/), [Köln](https://verliebtinkoeln.com/category/koeln/)
 [Jangk, hür, loor – verstehst du diese 7 kölschen Verben?](https://verliebtinkoeln.com/koelsche-verben-quiz/)
 17.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-[Nach 88 Jahren in Köln: Kämpgen kündigt Geschäftsaufgabe auf der Hohe Straße an](https://verliebtinkoeln.com/kaempgen-koeln-hohe-strasse-schliessung/)
-16.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-[Im Cinedom am Mediapark gibt es jetzt Suiten und Liegesofas](https://verliebtinkoeln.com/cinedom-koeln-kino-4-umbau/)
-16.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-Willkommen beim kölschen Sudoku am Freitag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder direkt auf…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 18.12.2026 • 3 Min. Lesedauer
-Vom 18. bis 20. Dezember 2026 spielt die Domstädter Big Band auf dem Roncalliplatz, das MAKK bietet eine kostenlose Architekturführung an und die Kölner Haie…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 17.12.2026 • 6 Min. Lesedauer
+Dreieinhalb Stunden BAP, und für manchen Fan war der Abend am Ende immer noch zu kurz. Am Freitag (18. Dezember) hat die Band um Wolfgang…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 19.12.2026 • 2 Min. Lesedauer
+★ An Heiligabend überträgt Das Erste die Christmette live aus St. Aposteln am Kölner Neumarkt. In dieser Kirche feierte Konrad Adenauer schon als Kind Weihnachten. Jetzt…
+[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 18.12.2026 • 2 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
 ★ An Heiligabend überträgt Das Erste die Christmette live aus St. Aposteln am Kölner Neumarkt. In dieser Kirche feierte Konrad Adenauer schon als Kind…
 [Nach China-Übernahme: Saturn-Märkte verschwinden komplett](https://verliebtinkoeln.com/saturn-koeln-porz-schliessung-hansaring/)
@@ -48,6 +48,8 @@ Unsere kölsche Sprache zeichnet es ja aus, dass wir so manche Eigenart haben, d
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 05.12.2026 • 2 Min. Lesedauer
 [Ausflugstipps Köln](https://stage.verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/)
 Vom 18. bis 20. Dezember 2026 spielt die Domstädter Big Band auf dem Roncalliplatz, das MAKK bietet eine kostenlose Architekturführung an und die…
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 17.12.2026 • 6 Min. Lesedauer
+[Im Cinedom am Mediapark gibt es jetzt Suiten und Liegesofas](https://verliebtinkoeln.com/cinedom-koeln-kino-4-umbau/)
 Wer im Kino normalerweise einen Bogen um die erste Reihe macht, findet dort im Cinedom jetzt 14 Liegesofas. Das Multiplex im Mediapark hat…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 16.12.2026 • 2 Min. Lesedauer
 [Weihnachtsmarkt Siegburg: Der Mittelalter-Markt im Fackelschein](https://verliebtinkoeln.com/mittelalter-weihnachtsmarkt-siegburg/)
@@ -58,6 +60,7 @@ Einmal um die Welt reisen, ohne Köln zu verlassen: Die China Lights kehren am 1
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 10.12.2026 • 4 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 Willkommen beim kölschen Sudoku am Freitag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 18.12.2026 • 3 Min. Lesedauer
 Wenn jemand „Hür ens!“ sagt, will er dir etwas erzählen. Bei „Loor ens!“ gibt es etwas zu sehen. Die beiden Aufforderungen klingen ähnlich,…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 17.12.2026 • 2 Min. Lesedauer
 [Kölsche Sudoku am Mittwoch: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-mittwoch-hier-kostenlos-am-handy-oder-computer-spielen/)

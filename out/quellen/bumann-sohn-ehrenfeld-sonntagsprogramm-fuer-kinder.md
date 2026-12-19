@@ -1,56 +1,32 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 18 to Dec 19](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[PARTY // SAY LESS](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
-Fri, Dec 18, 2026
-10:00 PM
-22:00
-Sat, Dec 19, 2026
-5:00 AM
-05:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20SAY%20LESS&dates=20261218T210000Z/20261219T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/18/sayless?format=ical)
-FREITAG / 18.12.26 / 22:00 - 05:00
-DJ: DJ Densen x Miky
-MUSIC: HIPHOP x AFROBEATS x DANCEHALL
-FREE ENTRY
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
 [Dec 19 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [Retro Ragazzi - Christmas Special](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
 Saturday, December 19, 2026
 2:00 PM
+10:00 PM
 14:00
+22:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Retro%20Ragazzi%20-%20Christmas%20Special&dates=20261219T130000Z/20261219T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial?format=ical)
 SAMSTAG / 19.12.26 / 14:00 - 22:00
 [TICKETS](https://t.rausgegangen.de/tickets/retro-ragazzi-christmas-special)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
-[Dec 19 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
-[Sport](https://www.bumannundsohn.de/programm?category=Sport)
-[Mainz - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
-3:30 PM
-5:30 PM
-15:30
-17:30
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Mainz%20-%201.%20FC%20K%C3%B6ln&dates=20261219T143000Z/20261219T163000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln?format=ical)
-SAMSTAG / 19.12.26 / 15:30 - 17:30
-1. Bundesliga
-Mainz - 1. FC Köln
-LIVE im Backyard
-Eintritt ist frei
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
 [Dec 19 to Dec 20](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // BEST FOOT FORWARD](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
+Sat, Dec 19, 2026
 Sun, Dec 20, 2026
+5:00 AM
+05:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BEST%20FOOT%20FORWARD&dates=20261219T210000Z/20261220T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward?format=ical)
 SAMSTAG / 19.12.26 / 22:00 - 05:00
 BEST FOOT FORWARD
 MUSIC: HOUSE
+FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
 [Dec 20 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
 ★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
@@ -191,6 +167,30 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Dec 19 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
+[Sport](https://www.bumannundsohn.de/programm?category=Sport)
+[Mainz - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
+3:30 PM
+5:30 PM
+15:30
+17:30
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Mainz%20-%201.%20FC%20K%C3%B6ln&dates=20261219T143000Z/20261219T163000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln?format=ical)
+SAMSTAG / 19.12.26 / 15:30 - 17:30
+1. Bundesliga
+Mainz - 1. FC Köln
+LIVE im Backyard
+Eintritt ist frei
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
+[Dec 18 to Dec 19](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
+[PARTY // SAY LESS](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
+Fri, Dec 18, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20SAY%20LESS&dates=20261218T210000Z/20261219T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/18/sayless?format=ical)
+FREITAG / 18.12.26 / 22:00 - 05:00
+DJ: DJ Densen x Miky
+MUSIC: HIPHOP x AFROBEATS x DANCEHALL
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
 [Dec 17 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
 Thursday, December 17, 2026
@@ -457,23 +457,3 @@ Einlass: 16:30
 Beginn: 17:00
 [TICKETS](https://rausgegangen.de/en/events/whipped-up-magazin-release-event-0/)
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/27/whipped-up-the-queer-art-magazine)
-[Nov 26 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/11/26/gluehweinbingo)
-[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/11/26/gluehweinbingo)
-Thursday, November 26, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261126T173000Z/20261126T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/26/gluehweinbingo?format=ical)
-DONNERSTAG / 26.11.26 / 18:30 - 22:00
-Bringt gerne eure eigenen Stifte mit – so seid ihr bestens vorbereitet.
-★ Teilnahme ab 18 Jahren.
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/bingo-177)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/26/gluehweinbingo)
-[Nov 25 9:00 PM 21:00](https://www.bumannundsohn.de/programm/2026/11/25/championsleague)
-[Champions League](https://www.bumannundsohn.de/programm/2026/11/25/championsleague)
-Wednesday, November 25, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Champions%20League&dates=20261125T200000Z/20261125T220000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/25/championsleague?format=ical)
-MITTWOCH / 25.11.26 / 21.00 - 23:00
-21:00 - Inter - Stuttgart oder Lille - Bayern
-LIVE IM BACKYARD
-BACKYARD ÖFFNET UM 19:00
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/25/championsleague)

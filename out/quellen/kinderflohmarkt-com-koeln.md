@@ -3,7 +3,7 @@
 ## Quelle: https://kinderflohmarkt.com/de/koeln/
 ★ [Kinderflohmärkte Köln](https://kinderflohmarkt.com/de/koeln/) [Nordrhein-Westfalen / NRW, DE](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/)
 ★ Termine für Flohmärkte und Basare in Köln, um gebrauchte Kindersachen zu verkaufen & zu finden
-★ 11 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln
+★ 12 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln
 ★ 🙋🏻‍♀️ Der Kauf von Baby- und Kinder-Ausstattung sowie -bekleidung ist erfahrungsgemäß nicht billig 💸 und
 die lieben Kleinen wachsen schnell heraus, so dass oft schöne und gut erhaltene Teile einfach
 nicht mehr benötigt werden.
@@ -112,6 +112,13 @@ Wichernstraße 1,
 ★ Vorsortierter Kindertrödelmarkt mit Kleidung, Spielzeug und Schwangerschaftszubehör. Einlass für Schwange..
 ★ weitere Informationen Vorsortierter Kindertrödelmarkt mit Kleidung, Spielzeug und Schwangerschaftszubehör. Einlass für Schwangere + eine Begleitperson bereits ab 10:00h.
 ★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/velbert/apostelkirche-42549-velbert-10274/)
+★ Kindersachenflohmarkt
+Waldorfhaus e.V.
+42285 Wuppertal
+Schluchtstrasse 19,
+★ Wir bieten Kindersachen, Spielzeug und im Flohmarktcafe eine Verzehrmöglichkeit. Ausreichend Parkplätze sind v..
+★ weitere Informationen Wir bieten Kindersachen, Spielzeug und im Flohmarktcafe eine Verzehrmöglichkeit. Ausreichend Parkplätze sind vorhanden und ein schönes Außengelände zum Spielen.
+★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/wuppertal/waldorfhaus-ev-42285-wuppertal-2093/)
 13. März 2027
 ★ Mein Kinderkram Hilden
 Gemeindezentrum an der Friedenskirche Hilden

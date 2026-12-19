@@ -54,7 +54,11 @@ DO
 22.01.
 23.01.
 24.01.
+29.01.
+★ [Kinder heut' Abend...!](https://www.metropol-theater-koeln.de/spielplan/kinder-heut-abend/)
 30.01.
+31.01.
+18:00
 Februar
 13.02.
 14.02.

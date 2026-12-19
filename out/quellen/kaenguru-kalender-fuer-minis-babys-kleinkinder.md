@@ -6,12 +6,6 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [Kunst und Kinderwagen](https://www.kaenguru-online.de/kalender/fuer-minis/kunst-und-kinderwagen/2026-12-18)
-★ Führung für Eltern mit Babys im Museum
-18.12.2026
-12:00 Uhr
-Von der Heydt-Museum
-Wuppertal
 ★ [„Die Kuh Swantje"](https://www.kaenguru-online.de/kalender/fuer-minis/die-kuh-swantje/2026-12-19)
 ★ Das Ensemble Nicopoulos zeigt ein Krabbeltheater für Kinder ab 2 Jahren
 19.12.2026
@@ -59,3 +53,5 @@ So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzi
 ★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-30)
 ★ [„Die Stoffmarie"](https://www.kaenguru-online.de/kalender/fuer-minis/die-stoffmarie/2026-12-31)
 31.12.2026
+★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2027-01-02)
+02.01.2027

@@ -1,10 +1,11 @@
 # Freies Werkstatt Theater (BabyBühne) (freies-werkstatt-theater-babybuehne)
 
 ## Quelle: https://www.fwt-koeln.de
-[FÜNF MINUTEN STILLE](https://www.fwt-koeln.de/veranstaltung/fuenf-minuten-stille-20261216) Von Leo Meier. Mit dem Produktionsbüro Petra P. Am 18. und 19. Dezember, jew. 20 Uhr
-Wir gratulieren S. Rudat zum Kölner Darsteller:innenpreis 2026! Zu sehen in [DIE KATZE ELEONORE](https://www.fwt-koeln.de/veranstaltung/die-katze-eleonore-20270219) wieder am 19. und 20. Februar, 20 Uhr
-Wir gratulieren dem Produktionsbüro Petra P. zum Kölner Theaterpreis 2026 für TELL ME WHY, zu sehen im Juni 2027 im FWT!
+[Bâtir le commun Vol. 4 – Der Gegenbesuch](https://www.fwt-koeln.de/veranstaltung/batir-le-commun-vol-4-der-gegenbesuch) Ein spielerischer Erzählnachmittag am Sonntag, 20. Dezember, 15:30 Uhr. Eintritt frei!
 Weihnachtsgeschenk gesucht? Verschenke einen Theaterabend! [Hier geht's zu den FWT-Gutscheinen.](https://www.qultor.de/gutscheine?haus=freies-werkstatt-theater&typ=default)
+Wir gratulieren:
+S. Rudat zum Kölner Darsteller:innenpreis 2026! Zu sehen in [DIE KATZE ELEONORE](https://www.fwt-koeln.de/veranstaltung/die-katze-eleonore-20270219) wieder am 19. und 20. Februar, 20 Uhr
+Dem Produktionsbüro Petra P. zum Kölner Theaterpreis 2026 für TELL ME WHY, zu sehen im Juni 2027 im FWT!
 [Vorheriger Monat «](https://www.fwt-koeln.de/spielplan/monat/2026/11) Dezember 2026 [Nächster Monat »](https://www.fwt-koeln.de/spielplan/monat/2027/1)
 Di 01
 Mi [02](https://www.fwt-koeln.de/spielplan/tag/2026/12/2)
@@ -37,15 +38,11 @@ Mo 28
 Di 29
 Mi 30
 Do 31
-18.12.2026
-Fr, 20:00 Uhr
-Von Leo Meier. Inszenierung: Produktionsbüro Petra P. |Komödie über eine Gesellschaft, die nichts mehr zu sagen hat, aber einfach nicht die Klappe halten kann. Drei Personen möchten der Stille lauschen und zu sich selbst finden – könnten sie doch nur für fünf Minuten schweigen. Heute mit Einführung in die Inszenierung
-NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2025
-[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-17&tx_calendarize_calendar%5BstartDate%5D=2026-12-18&cHash=8c531d1a61fae1981a63285831485cbb)
-[Tickets](https://tickets.qultor.de/event/fuenf-minuten-stille/fuenf-minuten-stille-2026-12-18-2000)
 19.12.2026
 Sa, 20:00 Uhr
 Von Leo Meier. Inszenierung: Produktionsbüro Petra P. | Komödie über eine Gesellschaft, die nichts mehr zu sagen hat, aber einfach nicht die Klappe halten kann. Drei Personen möchten der Stille lauschen und zu sich selbst finden – könnten sie doch nur für fünf Minuten schweigen.
+NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2025
+[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-18&tx_calendarize_calendar%5BstartDate%5D=2026-12-19&cHash=e22d0dfef5e78ba916608997a745aa0c)
 [Tickets](https://tickets.qultor.de/event/fuenf-minuten-stille/fuenf-minuten-stille-2026-12-19-2000)
 20.12.2026
 So, 15:30 Uhr
@@ -54,7 +51,11 @@ Ein spielerischer Erzählnachmittag | Eine Lecture-Performance basierend auf "B�
 Di, 19:30 Uhr
 Eine Kooperation mit der Kunsthochschule für Medien Köln | Seminar-Präsentation | Studierende der KHM haben erforscht, wie zeitgenössische Performance das Verlorene und das kaum Erzählbare auf die Bühne bringt. Nun zeigen sie ihre eigenen kurzen Arbeiten. In englischer Sprache
 22.01.2027
+Fr, 20:00 Uhr
 ★ Performance von Wang Chong Ein überraschendes Solo über kreative Risikobereitschaft von Wang Chong, Chinas umtriebigsten Theaterregisseur. Es ist nicht nur ein erhellendes Porträt von Familie und Popkultur, sondern auch eine bewegende Betrachtung der Rolle von Künstler:innen und Provokateur:innen in unsicheren Zeiten. Heute mit Publikumsgespräch im Anschluss an die Vorstellung
-[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-17&tx_calendarize_calendar%5BstartDate%5D=2026-12-18&cHash=8c531d1a61fae1981a63285831485cbb)
+[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-18&tx_calendarize_calendar%5BstartDate%5D=2026-12-19&cHash=e22d0dfef5e78ba916608997a745aa0c)
 [Tickets](https://tickets.qultor.de/event/made-in-china-2-0/made-in-china-2-0-2027-01-22-2000)
+23.01.2027
+★ Performance von Wang Chong Ein überraschendes Solo über kreative Risikobereitschaft von Wang Chong, Chinas umtriebigsten Theaterregisseur. Es ist nicht nur ein erhellendes Porträt von Familie und Popkultur, sondern auch eine bewegende Betrachtung der Rolle von Künstler:innen und Provokateur:innen in unsicheren Zeiten.
+[Tickets](https://tickets.qultor.de/event/made-in-china-2-0/made-in-china-2-0-2027-01-23-2000)
 [Gesamter Spielplan](https://www.fwt-koeln.de/spielplan)

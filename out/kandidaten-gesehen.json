@@ -12,6 +12,12 @@
   ],
   "zuerst": "2026-12-18"
  },
+ "akismet.com": {
+  "quellen": [
+   "buergerportal-bergisch-gladbach-kinder-familie"
+  ],
+  "zuerst": "2026-12-19"
+ },
  "awin1.com": {
   "quellen": [
    "mvp-de-kinder-events-koeln"
@@ -25,12 +31,27 @@
   ],
   "zuerst": "2026-12-17"
  },
+ "blackfoot.de": {
+  "quellen": [
+   "familienhopper-koeln",
+   "mit-vergnuegen-koeln-familien-events"
+  ],
+  "zuerst": "2026-12-19"
+ },
  "bonn.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn",
    "verliebtinkoeln-wochenendtipps"
   ],
   "zuerst": "2026-12-15"
+ },
+ "burgsatzvey.de": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events",
+   "verliebtinkoeln-wochenendtipps",
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-19"
  },
  "cassiopeia-buehne.de": {
   "quellen": [
@@ -60,6 +81,12 @@
    "verliebtinkoeln-wochenendtipps"
   ],
   "zuerst": "2026-12-17"
+ },
+ "domfuehrungen-koeln.de": {
+  "quellen": [
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-19"
  },
  "e-shop.neanderthal.de": {
   "quellen": [
@@ -93,6 +120,12 @@
    "kindaling-koeln"
   ],
   "zuerst": "2026-12-15"
+ },
+ "jungesmusical.ticket.io": {
+  "quellen": [
+   "lust-auf-leverkusen-familie-kinder"
+  ],
+  "zuerst": "2026-12-19"
  },
  "kffk.de": {
   "quellen": [
@@ -150,11 +183,23 @@
   ],
   "zuerst": "2026-12-17"
  },
+ "kultur.bayer.de": {
+  "quellen": [
+   "lust-auf-leverkusen-familie-kinder"
+  ],
+  "zuerst": "2026-12-19"
+ },
  "lanxess-arena.de": {
   "quellen": [
    "mit-vergnuegen-koeln-familien-events"
   ],
   "zuerst": "2026-12-08"
+ },
+ "leverkusen-kultur.de": {
+  "quellen": [
+   "lust-auf-leverkusen-familie-kinder"
+  ],
+  "zuerst": "2026-12-19"
  },
  "maerchenkompanie.de": {
   "quellen": [
@@ -211,6 +256,12 @@
   ],
   "zuerst": "2026-12-17"
  },
+ "oecher-platt.de": {
+  "quellen": [
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-19"
+ },
  "ophoven.recras.nl": {
   "quellen": [
    "lust-auf-leverkusen-familie-kinder"
@@ -223,6 +274,19 @@
    "familienhopper-koeln"
   ],
   "zuerst": "2026-12-17"
+ },
+ "phantasialand.de": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events",
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-19"
+ },
+ "q-park.de": {
+  "quellen": [
+   "lust-auf-leverkusen-familie-kinder"
+  ],
+  "zuerst": "2026-12-19"
  },
  "rex-koeln.de": {
   "quellen": [

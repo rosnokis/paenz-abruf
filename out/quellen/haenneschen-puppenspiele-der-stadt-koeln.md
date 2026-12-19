@@ -3,15 +3,13 @@
 ## Quelle: https://www.haenneschen.de/spillplan/programmuebersicht/
 Spillplan
 Wählen Sie einen Monat:
-Fr.
-18. Dez. 2026
+Sa.
+19. Dez. 2026
 Hänneschen Theater | 15:00 Uhr, 17:30 Uhr
 E Leech zom Chressfess
 ★ [Kaate](https://www.koelnticket.de/city/koeln-9/venue/puppenspiele-der-stadt-koeln-4881/?affiliate=5HT)
 ★ Ein Weihnachtsmärchen von Heike Huhmann
 [Mehr](https://www.haenneschen.de/spillplan/auffuehrung/e-leech-zom-chressfess/)
-Sa.
-19. Dez. 2026
 So.
 20. Dez. 2026
 Mi.
@@ -23,6 +21,7 @@ Eine Ensembleproduktion
 Do.
 14. Jan. 2027
 Hänneschen Theater | 15:00 Uhr, 19:30 Uhr
+Fr.
 15. Jan. 2027
 Hänneschen Theater | 16:00 Uhr
 ★ Pänz-Party im Foyer

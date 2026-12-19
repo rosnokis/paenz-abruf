@@ -3,26 +3,22 @@
 ## Quelle: https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/
 ★ Veranstaltungskalender Familie & Kinder in Leverkusen.
 ★ Finde die besten Events und Tickets für Familie & Kinder.
-93 kommende Veranstaltungen in dieser Kategorie
+91 kommende Veranstaltungen in dieser Kategorie
 Große Abenteuer für kleine Entdecker in ganz Leverkusen
 ★ Das Beste für die Kleinen! Vom Puppentheater über Kinderfeste bis hin zu Ferienangeboten – wir zeigen dir die familienfreundlichsten Events in Leverkusen.
 Aktuell laufend (0)
 Veranstaltungen
-(93)
-19
+(91)
+20
 Dez
 [Theater & Schauspiel](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/theater-schauspiel/)
 ★ [Familie & Kinder](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/)
 ★ [Tickets](https://vbnlev.de/maerchen)
-Sa
+So
 14:00 Uhr
-[Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-19-14-00/)
+[Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-20-14-00/)
 [Erholungshaus](https://lust-auf-leverkusen.de/veranstaltungsort/erholungshaus/)
 17:00 Uhr
-[Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-19-17-00/)
-20
-So
-[Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-20-14-00/)
 [Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-20-17-00/)
 07
 Jan
@@ -39,6 +35,7 @@ Mi
 [Programmieren mit dem Elefanten](https://lust-auf-leverkusen.de/veranstaltung/programmieren-mit-dem-elefanten/2027-01-13-15-30/)
 14
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-14-16-00/)
+19
 Di
 09:30 Uhr
 Ausverkauft
@@ -68,3 +65,9 @@ Feb
 [St. Remigius](https://lust-auf-leverkusen.de/veranstaltungsort/st-remigius/)
 11
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel/2027-02-11-16-00/)
+18
+[Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel/2027-02-18-16-00/)
+[Musicals & Shows](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/musicals-shows/)
+[Tickets](https://leverkusen-kultur.reservix.de/p/reservix/event/2521094)
+18:00 Uhr
+[Händel on Hands](https://lust-auf-leverkusen.de/veranstaltung/haendel-on-hands/2027-02-21-18-00/)

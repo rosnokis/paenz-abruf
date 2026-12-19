@@ -1,14 +1,5 @@
 [
  {
-  "name": "Kunst und Kinderwagen",
-  "location": {
-   "name": "Wuppertal"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kunst-und-kinderwagen/2026-12-18",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
   "name": "„BlubberBlasen SeifenZauber\"",
   "location": {
    "name": "Köln"
@@ -176,6 +167,15 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-30",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
+  "name": "„Zirkus Paletti\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  }

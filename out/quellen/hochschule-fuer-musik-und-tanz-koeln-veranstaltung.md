@@ -2,38 +2,26 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Mittagsmusik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-mittagsmusik/)
-18.12.2026
-13:00
-Uhr
-Kammermusiksaal
-Köln
-Mittagsmusik
-[Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-klavierabend/)
-19:00
-Konzertsaal
-Aachen
-Klavierabend
-[Weihnachtliches Blechbläserkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-12-2023-weihnachtliches-blechblaeserkonzert-1-1/)
-19:30
-Konzertsaal Wuppertal
-Wuppertal
-Weihnachtliches Blechbläserkonzert
-[Kammermusikkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-kammermusikkonzert/)
-Kammermusikkonzert
-[Adventure #17 - Neue Musik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/18-12-2026-adventure-17-neue-musik/)
-Adventure #17 - Neue Musik
 [Violinen Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-violinenabend/)
 19.12.2026
 15:00
+Uhr
+Kammermusiksaal
+Köln
 Violinen Konzert
 [Domstädter](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-domstaedter/)
+19:00
+Konzertsaal
 Domstädter
 [Neue-Musik-Abend 1/2](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-neue-musik-abend-1/2/)
+Aachen
 Neue-Musik-Abend 1/2
 [Klarinettenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-klarinettenabend/)
+19:30
 Klarinettenabend
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-01-2024-gitarrenabend-1-2-1-1-2/)
+Konzertsaal Wuppertal
+Wuppertal
 Gitarrenabend
 [Klassenabend Projekt aus Wuppertal](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-klassenabend-projekt-aus-wuppertal/)
 Klassenabend Projekt aus Wuppertal
@@ -94,6 +82,7 @@ Klassenabend der Flötenklasse Winker und van der Sande
 Violaabend
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-01-2027-klavierabend/)
 11.01.2027
+Klavierabend
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-01-2027-klavierabend-1/)
 [Violaabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/11-01-2027-violaabend/)
 [Lunchtime-Konzerte in St. Kunibert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-01-2027-lunchtime-konzerte-in-st-kunibert/)
