@@ -6,9 +6,6 @@ orte:
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
-- place: Weisshaus Kino, Luxemburger Str. 253, Sülz
-  veedel: Sülz
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -980,6 +977,12 @@ orte:
   lon: 7.05966
   quelle: osm
   stand: '2026-12-07'
+- place: Weisshaus Kino, Luxemburger Str. 253, Sülz
+  veedel: Sülz
+  lat: 50.91696
+  lon: 6.9294
+  quelle: osm
+  stand: '2026-12-20'
 - place: Weisshaus Kino, Luxemburger Str. 255, Sülz
   veedel: Sülz
   lat: 50.91682
