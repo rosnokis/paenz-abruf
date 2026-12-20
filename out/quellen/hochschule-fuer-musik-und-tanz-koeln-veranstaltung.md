@@ -2,37 +2,22 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Violinen Konzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-violinenabend/)
-19.12.2026
-15:00
-Uhr
-Kammermusiksaal
-Köln
-Violinen Konzert
-[Domstädter](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-domstaedter/)
-19:00
-Konzertsaal
-Domstädter
-[Neue-Musik-Abend 1/2](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-neue-musik-abend-1/2/)
-Aachen
-Neue-Musik-Abend 1/2
-[Klarinettenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-klarinettenabend/)
-19:30
-Klarinettenabend
-[Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-01-2024-gitarrenabend-1-2-1-1-2/)
-Konzertsaal Wuppertal
-Wuppertal
-Gitarrenabend
-[Klassenabend Projekt aus Wuppertal](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-12-2026-klassenabend-projekt-aus-wuppertal/)
-Klassenabend Projekt aus Wuppertal
 [Flötenmatinée](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-02-2024-floetenabend-1-1-3-1-2-2-1/)
 20.12.2026
 11:00
+Uhr
+Konzertsaal Wuppertal
+Wuppertal
 Flötenmatinée
 [Domstädter](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/20-12-2026-domstaedter/)
 16:00
+Konzertsaal
+Köln
+Domstädter
 [Neue-Musik-Abend 2/2](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-12-2026-neue-musik-abend-2/2/)
 21.12.2026
+19:00
+Aachen
 Neue-Musik-Abend 2/2
 [Guitar Night #3](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-12-2026-guitar-night-3/)
 20:00
@@ -47,9 +32,11 @@ Januar 2027
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-01-2027-ringvorlesung-kanons-in-der-krise/)
 06.01.2027
 18:00
+Kammermusiksaal
 Ringvorlesung - KANONS IN DER KRISE
 [Klassenabend Master Neue Musik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-01-2027-klassenabend-master-neue-musik/)
 08.01.2027
+19:30
 Konzertsaal Neubau
 Klassenabend Master Neue Musik
 [JOIN US](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-join-us/)
@@ -60,10 +47,12 @@ JOIN US
 [Harfenmatinee](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-harfenmatinee/)
 Harfenmatinee
 [Violinnachmittag](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-violinnachmittag/)
+15:00
 Violinnachmittag
 [Prof. Vassily Lobanov – Jubiläumskonzert zum 80. Geburtstag](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-prof-vassily-lobanov-jubilaeumskonzert-zum-80-geburtstag/)
 Prof. Vassily Lobanov – Jubiläumskonzert zum 80. Geburtstag
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-01-2024-gitarrenabend-1-2-1-1-1/)
+Gitarrenabend
 [JOIN US](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-01-2027-join-us/)
 10.01.2027
 [Neujahrskonzert des Fördervereins](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-01-2027-neujahrskonzert-des-foerdervereins/)
@@ -120,6 +109,7 @@ Klassenabend
 16.01.2027
 Gemeinsamer Klassenabend der Studierenden in den Studiengängen Gesangs­pädagogik und elementare Musik­pädagogik
 [Klarinettenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-01-2027-klarinettenabend/)
+Klarinettenabend
 [Kammerkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/13-06-2025-orchesterkonzert-1/)
 Immanuelskirche
 Kammerkonzert

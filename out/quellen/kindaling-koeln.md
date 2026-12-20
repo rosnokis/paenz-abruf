@@ -2,34 +2,8 @@
 
 ## Quelle: https://www.kindaling.de/koeln
 WAS IST LOS IN KÖLN?
-Samstag, 19. Dezember
-[8:00 Kölner Gebraucht-Fahrradmarkt Köln Innenstadt](https://www.kindaling.de/flohmaerkte/koelner-gebraucht-fahrradmarkt/koeln-innenstadt)
-[13:00 Regelmäßige Naturerlebnisse Köln Sülz](https://www.kindaling.de/natur/regelmaessige-naturerlebnisse/koeln-suelz)
-★ [14:00 Familien-Führung Playmobil Mettmann](https://www.kindaling.de/sonstige-veranstaltungen/familien-fuehrung-playmobil/mettmann)
-★ [15:00 Offene Kinderwerkstatt Brühl](https://www.kindaling.de/kreatives/offene-kinderwerkstatt/bruehl)
-★ [17:30 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
-[ALLE VERANSTALTUNGEN](https://www.kindaling.de/veranstaltungen/koeln)
-Sonntag, 20. Dezember
-★ [11:00 Familien-Führung Playmobil Mettmann](https://www.kindaling.de/sonstige-veranstaltungen/familien-fuehrung-playmobil/mettmann)
-★ [13:00 Familientag im AQUALAND Köln Köln Chorweiler](https://www.kindaling.de/sonstige-veranstaltungen/familientag-im-aqualand-koeln/koeln-chorweiler)
-★ [14:00 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
-★ [14:00 Kölsche Tön för Pänz -,,LUPO" in der Zirkusfabrik Köln Dellbrück](https://www.kindaling.de/kinderkonzerte/koelsche-toen-foer-paenz-lupo-in-der-zirkusfabrik/koeln-dellbrueck)
-Dienstag, 22. Dezember
-★ [19:00 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
-Mittwoch, 23. Dezember
-★ [16:00 On Air – Licht! Kamera! Action! Bonn](https://www.kindaling.de/kindertheater-shows/on-air-licht-kamera-action/bonn)
-Freitag, 25. Dezember
-Samstag, 26. Dezember
-Sonntag, 27. Dezember
-[14:30 Advent-Mittelalterkrimi: Das magische Schwert des Ritters Köln Innenstadt](https://www.kindaling.de/sonstige-veranstaltungen/advent-mittelalterkrimi-das-magische-schwert-des-ritters/koeln-innenstadt)
-Montag, 28. Dezember
-★ [11:00 Das Elmar-Abenteuer Bonn-Beuel](https://www.kindaling.de/kindertheater-shows/das-elmar-abenteuer/bonn-beuel)
-[15:00 Erlebnisführung - Mit dem Wischmopp durch die Steinzeit Mettmann](https://www.kindaling.de/sonstige-veranstaltungen/erlebnisfuehrung-mit-dem-wischmopp-durch-die-steinzeit/mettmann)
-Dienstag, 29. Dezember
-[13:00 Ferienprogramm: Mit Oma und Opa in die Steinzeit Mettmann](https://www.kindaling.de/kreatives/ferienprogramm-mit-oma-und-opa-in-die-steinzeit-neanderthal-museum/mettmann)
-Mittwoch, 30. Dezember
-[12:00 Ferienprogramm: Mit Oma und Opa in die Steinzeit Mettmann](https://www.kindaling.de/kreatives/ferienprogramm-mit-oma-und-opa-in-die-steinzeit-neanderthal-museum/mettmann)
 [Die Schlittschuhzeit ist da - die schönsten Eisbahnen auf einen Blick](https://www.kindaling.de/magazin/eislaufen-koeln-die-tollsten-eisbahnen-in-deiner-naehe)
+[PLAYMOBIL Zeitreise erleben](https://www.kindaling.de/ausstellungen/playmobil-zeitreise-erleben/mettmann)
 BELIEBTE KURSE & FERIENCAMPS
 [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/naturcamps/englisches-reitcamp-wiehl/wiehl)
 ★ [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/erste-hilfe-am-baby-kind/erste-hilfe-am-saeugling-und-kind-kurs/koeln-innenstadt)

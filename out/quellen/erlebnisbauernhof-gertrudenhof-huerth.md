@@ -24,11 +24,30 @@ vorbestellen
 Weihnachtsbaum
 Verkauf ab dem 19.11.26
 Heutige Öffnungszeiten
-Samstag, 19.12.2026
+Sonntag, 20.12.2026
 Erlebnisgelände
-10.00 – 21.00 Uhr
+10.00 – 19.00 Uhr
 Bauernmarktgelände
-9.30 – 18.30 Uhr
+11.00 – 16.00 Uhr
+23. bis 26. Dezember 2026
+Unsere Öffnungszeiten zu Weihnachten
+Mi, 23.12.
+10.00 – 21.00 Uhr
+Christmas Come Together
+Elsa & Anna zu Besuch: 14 – 17 Uhr
+Do, 24.12.
+10.00 – 14.00 Uhr
+Eintritt für alle kostenlos!
+Fr, 25.12.
+11.00 – 18.00 Uhr
+Sa, 26.12.
+Kostenlos zugänglich
+08.30 – 18.30 Uhr
+08.00 – 14.00 Uhr
+Hofladen geschlossen
+Hofladen-Café geöffnet:
+An allen anderen Tagen gelten die regulären Öffnungszeiten.
+[Alle Öffnungszeiten ansehen](https://erlebnisbauernhof-gertrudenhof.de/oeffnungszeiten/)
 Erlebnis-Gelände auf dem Gertrudenhof
 Geländebereich A
 Gertrudenhof Weihnachts-Park 2026
@@ -53,8 +72,8 @@ Nichts verpassen
 Unsere nächsten Events auf dem Erlebnis-Gelände
 Weihnachtspark 2026
 🎄 vom 19.11.26 bis 03.01.27 Weihnachtszauber erleben
-Gertrudenhof After Work Glühwein mit Radio Erft live
-🗓️ immer donnerstags im Weihnachtspark
+Gertrudenhof Karnevalspark 2027
+🗓️ ab dem 9. Januar bis zum 8. Februar
 Weihnachtspark Take your Bestie Night
 🗓️ immer freitags im Weihnachtspark, von 18 - 21 Uhr
 Family Night – Weihnachtslieder singen & Santa treffen
@@ -76,10 +95,11 @@ Hausgemachter Kuchen, Waffeln, Crêpes & Flammkuchen ☕🥞
 Mo-Sa: 09.30 – 18.30 Uhr
 Sonn- & Feiertage: 10.30 – 17.30 Uhr
 Unsere nächsten Events auf dem Bauernmarkt-Gelände
-★ Puppentheater "Der Wunschzettel" in der Strohtenne
-🗓️ am 19. & 20. Dezember ab 15 Uhr
 ★ Puppentheater mit Peppa Wutz in der Strohtenne
 🗓️ am 2. & 3.01. ab 15 Uhr
+★ Puppentheater "Das NEINhorn" in der Strohtenne
+🗓️ am 23. & 24. Januar ab 15 Uhr
+★ [Jetzt vormerken](https://erlebnisbauernhof-gertrudenhof.de/event/puppentheater-das-neinhorn-2027-01-23/)
 Mehr als nur ein Bauernhof
 Erlebnis, Genuss & Natur – Die vielfältigen Bereiche vom Gertrudenhof
 Bauernmarkt-Gelände

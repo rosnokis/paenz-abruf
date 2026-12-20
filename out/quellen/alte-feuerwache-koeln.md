@@ -18,14 +18,10 @@ MO
 16
 17
 18
+19
 25
 26
 28
-SA 19.12.
-[Kultur Emanuele Soavi incompany 11:30 · Halle](https://altefeuerwachekoeln.de/programm/emanuele-soavi-incompany-2/)
-[Jugend, Kreatives Synchronsprechen-Workshop 14:00 · JugendTreff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/synchronsprechen-workshop/)
-[Kultur Bäume in Silber gegossen 19:30 · Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/baeume-in-silber-gegossen/)
-[SA 19.12. Griechische Folklore Tanzgruppe | Tanz und Kultur 15:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/griechische-folklore-tanzgruppe-tanz-und-kultur-4/)
 SO 20.12.
 [SO 20.12. Verein für deutsch-kurdische Freundschaft 14:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/verein-fuer-deutsch-kurdische-freundschaft-11/)
 [SO 20.12. Narcotics Anonymous | persisch 14:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-persisch-12/)

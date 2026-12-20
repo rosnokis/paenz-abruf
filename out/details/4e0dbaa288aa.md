@@ -1,5 +1,5 @@
 URL: https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen
-ABGERUFEN: 2026-12-19T23:04
+ABGERUFEN: 2026-12-20T23:19
 VON: tickets.yml
 
 ★ Ein Weihnachtsmärchen
@@ -17,9 +17,8 @@ Es spielt: Georg zum Kley
 Dauer: 65 Minuten
 Galerie
 Termine
-Sonntag, 20. Dezember 2026
-15:00 Uhr
 Donnerstag, 24. Dezember 2026
+15:00 Uhr
 Samstag, 26. Dezember 2026
 Sonntag, 27. Dezember 2026
 Pressestimmen

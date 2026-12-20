@@ -10,47 +10,19 @@ Reihe
 Sonderausstellung
 Zeitraum
 DEZEMBER 2026
-Samstag
-19
-Dez
-★ Druckworkshop für Kinder ab 7 Jahren
-14:00 – 17:00
-In der Weihnachtsdruckerei
-Willkommen in der Kollwitz-Werkstatt
-KÄTHE KOLLWITZ – Werkschau
-Brauchst du noch eine Weihnachtskarte zum Verschicken oder möchtest du deine Geschenke in diesem Jahr mit selbstgedruckten Karten verzieren? Dann komm zu uns in die Weihnachtsdruckerei und lass deiner künstlerischen Ader freien Lauf. Ob Sterne, Tannenbaum oder Glöckchen, bunt, einfarbig oder glitzernd, oder doch ein eigenes Kunstwerk zum Verschenken – gemeinsam machen wir es möglich!
-Treffpunkt: Museumskasse
-★ Zielgruppe: Kinder
-Kosten: 10,00 € (inkl. Material)
-Anmeldeschluss: 16.12.2026
-Rahmenprogramm zu: KÄTHE KOLLWITZ – Werkschau
-Termin und Warteliste ausgebucht.
-[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=142) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
-DRUCKEN IM KOLLWITZ — Tiefdruckworkshop für Erwachsene 19.+20.12.26
-14:00 – 18:00
-In die Tiefe gehen mit Jutta Vollmer
-Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
-Hanna Nagel (1907–1975), Ohne Titel (Selbstbildnis mit Brille), 1928, Radierung, 13,9 x 11,9 cm, Kunsthalle Mannheim © VG Bildkunst, Bonn 2026
-Wir kratzen an der Oberfläche und zwar wortwörtlich. Bei diesem Workshop steht der Tiefdruck im Mittelpunkt: Eine Technik mit der sowohl Hanna Nagel als auch Käthe Kollwitz meisterhafte Kunstwerke geschaffen haben. In ihrer Tradition wollen wir uns an den Druck wagen und ausgehend von Werken in der Ausstellung eigene Motive entwerfen. Ausführlichen Vorzeichnungen, die in den Werkstatträumen des Museums entstehen, folgt die Umsetzung im Tiefdruck in der Grafikwerkstatt in der Kölner Südstadt am zweiten Workshoptag.
-Dauer: jeweils 4 Stunden
-Treffpunkt: Kollwitz Werkstatt im Kollwitz Forum
-Zielgruppe: Erwachsene
-Kosten: 95,00 € (zzgl. Materialkosten nach Verbrauch)
-Anmeldeschluss: 10.12.2026
-Rahmenprogramm zu: Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
-In Kooperation mit der Kölner Grafikwerkstatt
-Anmeldung unter [E-Mail]
-[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=227) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 Sonntag
 20
+Dez
 Öffentliche Führung
 15:00 – 16:00
 Hanna Nagel
 Einblicke und Hintergründe
+Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 Unbequem, scharfsinnig und ihrer Zeit weit voraus: Mit spitzem Griffel entlarvt Hanna Nagel (1907–1975) Geschlechterrollen, Machtmissbrauch und gesellschaftliche Missstände. Ihre feministischen und antidiskriminierenden Positionen kommen erst nach ihrem Tod ans Licht, die politische Sprengkraft dieser Werke entfaltet sich heute in ihrer ganzen Aktualität. Kommen Sie mit unseren Kunstvermittler*innen auf eine Tour durch die Ausstellung!
 Dauer: 45 Minuten
 Zielgruppe: Alle
 Kosten: nur Eintritt
+Rahmenprogramm zu: Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 Ohne Anmeldung, Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=194) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 27
@@ -64,8 +36,11 @@ Montag
 ★ WEIHNACHTSFERIEN Workshop für Mädchen ab 12 Jahren — 4.+5.1.2027
 10:00 – 13:00
 Siehst du mich, wie ich mich seh`?
+Hanna Nagel (1907–1975), Ohne Titel (Selbstbildnis mit Brille), 1928, Radierung, 13,9 x 11,9 cm, Kunsthalle Mannheim © VG Bildkunst, Bonn 2026
 Tiktok, Insta, Snapchat – Bilder überall: all natural oder doch alles nur Filter? Wie wir uns präsentieren, so wollen wir gesehen werden, oder nicht? Wer schaut denn da eigentlich und wer bewertet hier wen? Wir blicken gemeinsam anhand von Bildern der Künstlerin Hanna Nagel auf die Rollen von Mädchen und Frauen damals und heute und versuchen herauszufinden was uns ausmacht. Mit verschiedenen Drucktechniken erarbeiten wir uns ein Bild von uns selbst, dass mehr kann als nur bloße Fassade sein. Zeigʼ dich wie du bist!
+Anmeldung unter [E-Mail]
 Dauer: jeweils 3 Stunden
+Treffpunkt: Museumskasse
 Zielgruppe: Jugendliche
 Kosten: 40,00 € (inkl. Material)
 Anmeldeschluss: 28.12.2026
@@ -81,6 +56,7 @@ Feierabend!
 ★ Führung mit Mini-Workshop am »Langen Donnerstag«
 Wer war Hanna Nagel und woher stammen ihre Bildideen? Was hat sie beeinflusst, inspiriert und begeistert? Bei unserer Feierabend-Führung am »Langen Donnerstag« gibt es Antworten auf diese Fragen – und die Gelegenheit, in unserem neuen Kreativraum selbst künstlerisch tätig zu werden.
 Dauer: 90 Minuten
+Zielgruppe: Erwachsene
 Kosten: kostenlos!
 Ohne Anmeldung. Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=222) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
@@ -89,8 +65,10 @@ Freitag
 ★ Multisensorische Führung mit Mini-Workshop
 16:00 – 17:30
 Kollwitz mit allen Sinnen entdecken!
+KÄTHE KOLLWITZ – Werkschau
 Der Geruch von Tinte, das Kratzen der Feder über Papier, die Kühle der Bronze, der pudrige Film von Kohle an den Fingern… Bei diesem Rundgang durch die Ausstellung setzen wir all unsere Sinne ein, spüren den Entstehungsprozessen nach und weiten unseren Blick auf das Kollwitz-Werk. Das macht Lust, selbst kreativ zu werden! Angeregt und voller Tatendrang probieren wir darum im Anschluss einzelne Techniken in unserer Kreativ-Werkstatt aus!
 Kosten: 8,00 € / erm. 4,00 € zzgl. 2,00 € Materialkosten
+Rahmenprogramm zu: KÄTHE KOLLWITZ – Werkschau
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=217) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
 10
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=197) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
@@ -118,6 +96,7 @@ Ohne Anmeldung
 [Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=183&vt=219) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=219) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 14
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=208) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+Samstag
 16
 Kuratorinnenführung mit Lynn Busch
 On Point - Die gesellschaftskritischen Grafiken von Hanna Nagel
@@ -126,3 +105,19 @@ Kosten: nur Eintritt, ohne Anmeldung
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=220) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 17
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=198) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+21
+[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=209) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+22
+YOGA IM KOLLWITZ
+10:00 – 11:00
+Kunst, Körper, Atem
+Yoga & Kunst im Dialog
+Yoga im Museum
+Erleben Sie das Kollwitz Museum auf eine neue, achtsame Weise: Nach einer kurzen thematischen Einführung in die Werke der Künstlerin vertiefen Sie die Eindrücke in einer sanften Yogapraxis mit Atemübungen und Meditation. Eine Stunde, die Kunst und Körper verbindet und Raum für Ruhe, Präsenz und Inspiration schenkt.
+Das Angebot ist für alle geeignet – Vorkenntnisse sind nicht notwendig.
+Bitte mitbringen: Yogamatte sowie bequeme Kleidung.
+Dauer: 60 Minuten
+Kosten: 10,00 € / erm. 7,00 €
+Anmeldeschluss: 19.01.2027
+Online-Tickets erhältlich bis 3 Werktage vorher
+[Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=167&vt=213) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=213) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)

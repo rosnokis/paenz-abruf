@@ -4,7 +4,6 @@
 Programm
 Termine nach Monat filtern
 Alle Termine
-Dezember
 Januar
 2027
 Februar
@@ -13,19 +12,10 @@ April
 Mai
 Juni
 Juli
-20.12.2026
-20.12.
-2026
-So., 11:00
-Kölner Philharmonie
-Sinfoniekonzert
-[Lichterglanz](https://www.guerzenich-orchester.de/de/event-detail/lichterglanz)
-Werke von Bach, Mozart, Schubert und Berlioz
-ab 12,00 €
-[Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26332&language=de)
 09.01.2027
 09.01.
 Sa., 20:00
+Kölner Philharmonie
 Sinfoniekonzert für junge Erwachsene
 [Bock auf Klassik?!](https://www.guerzenich-orchester.de/de/event-detail/bock-auf-klassik-januar)
 Werke von Mozart
@@ -34,6 +24,7 @@ ab 8,00 €
 10.01.2027
 10.01.
 So., 20:00
+Sinfoniekonzert
 [Mysterium – Mozarts Meisterwerke](https://www.guerzenich-orchester.de/de/event-detail/mysterium)
 Requiem und Sinfonie Nr. 40
 ab 14,00 €
@@ -48,8 +39,10 @@ ab 5,00 €
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=382&language=de)
 17.01.2027
 17.01.
+So., 11:00
 [Erlösung](https://www.guerzenich-orchester.de/de/event-detail/erloesung)
 Werke von Bartók und Wagner
+ab 12,00 €
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26303&language=de)
 18.01.2027
 18.01.

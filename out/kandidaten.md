@@ -1,17 +1,17 @@
-STAND: 2026-12-19T23:04
+STAND: 2026-12-20T23:19
 # Veranstalter-Kandidaten (noch keine Quelle)
 
 Domains, die auf Übersichtsseiten in Zeilen mit Kleinkind-Stichwort verlinkt sind und noch nicht in config/quellen.yml stehen. Jede Domain erscheint nur einmal (danach in kandidaten-gesehen.json). Nur Hinweise: vor Aufnahme prüfen.
 
-- **burgsatzvey.de** (3× bei mit-vergnuegen-koeln-familien-events, verliebtinkoeln-wochenendtipps, kaenguru-familienmagazin-koeln-bonn): [Mehr Info](https://www.burgsatzvey.de/veranstaltungen/burgweihnacht-2026/) – Detailseite https://koeln.mitvergnuegen.com/2026/weihnachtliche-unternehmungen-mit-kindern/: [Christin Otto](https://koeln.mitvergnuegen.com/author/christinotto/)
-- **blackfoot.de** (9× bei familienhopper-koeln, mit-vergnuegen-koeln-familien-events): [Quelle öffnen ↗](https://www.blackfoot.de/termine/winterland/) – Detailseite https://familienhopper.de/events/winterland-am-blackfoot-beach-am-fuehlinger-see-koeln-2026-12-04: Symbolbild
-- **phantasialand.de** (2× bei mit-vergnuegen-koeln-familien-events, verliebtinkoeln-wochenendtipps): [Mehr Info](https://www.phantasialand.de/de/themenpark/wintertraum/) – Detailseite https://koeln.mitvergnuegen.com/2026/weihnachtliche-unternehmungen-mit-kindern/: [Christin Otto](https://koeln.mitvergnuegen.com/author/christinotto/)
-- **jungesmusical.ticket.io** (12× bei lust-auf-leverkusen-familie-kinder): [Tickets](https://jungesmusical.ticket.io/27jHr6ZA/) – Detailseite https://lust-auf-leverkusen.de/veranstaltungen/kategorie/musicals-shows/: Veranstaltungskalender Musicals & Shows in Leverkusen.
-- **domfuehrungen-koeln.de** (9× bei verliebtinkoeln-wochenendtipps): [Termine und Buchung](https://www.domfuehrungen-koeln.de/sonderfuehrungen/dach) – Detailseite https://verliebtinkoeln.com/koelner-dom-fuehrungen/: Anzeige
-- **kultur.bayer.de** (9× bei lust-auf-leverkusen-familie-kinder): [www.kultur.bayer.de](http://www.kultur.bayer.de) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-12-17-00/: © Adobe Stock
-- **akismet.com** (8× bei buergerportal-bergisch-gladbach-kinder-familie): [Erfahre, wie deine Kommentardaten verarbeitet werden.](https://akismet.com/privacy/) – Detailseite https://in-gl.de/events/familienzeit-bilderbuchkinodie-schoenste-laterne-der-welt/: Stadtbücherei Hauptstraße 250, 51465 Bergisch Gladbach
-- **leverkusen-kultur.de** (7× bei lust-auf-leverkusen-familie-kinder): [leverkusen-kultur.de](https://leverkusen-kultur.de) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/haendel-on-hands/2027-02-21-18-00/: © Tilde Björfors
-- **oecher-platt.de** (7× bei verliebtinkoeln-wochenendtipps): [Grammatik der Aachener Mundart – Die Konsonanten](https://oecher-platt.de/3-die-konsonanten/) – Detailseite https://verliebtinkoeln.com/koelsch-boennsch-oecher-platt-quiz/: Anzeige
-- **q-park.de** (7× bei lust-auf-leverkusen-familie-kinder): [einen Parkplatz zu reservieren](https://www.q-park.de/de-de/staedte/leverkusen/forum/) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/haendel-on-hands/2027-02-21-18-00/: © Tilde Björfors
+- **koelsch-akademie.de** (7× bei verliebtinkoeln-wochenendtipps): [Offizielle Lernmaterialien der Kölsch-Akademie](https://koelsch-akademie.de/koelsch-lernen/digitale-angebote/ara-arbeitsblaetter?utm_source=chatgpt.com) – Detailseite https://verliebtinkoeln.com/koelsche-grammatik-ming-ding-sing-quiz/: Anzeige
+- **schloss-tuernich.de** (7× bei verliebtinkoeln-wochenendtipps): [Terminübersicht von Schloss Türnich](https://www.schloss-tuernich.de/fuehrungen-veranstaltungen-workshops/hofweihnacht-2026/) – Detailseite https://verliebtinkoeln.com/hofweihnacht-auf-schloss-tuernich-barockzauber-20km-vom-koelner-dom/: Anzeige
+- **snh.nrw** (7× bei kaenguru-familienmagazin-koeln-bonn): [www.snh.nrw](http://www.snh.nrw) – Detailseite https://www.kaenguru-online.de/kalender/natur-und-umwelt/armstrong-die-abenteuerliche-reise-einer-maus-zum-mond/2026-12-06: Natur und Umwelt
+- **buchung.museenkoeln.de** (6× bei familienhopper-koeln): [Quelle öffnen ↗](https://buchung.museenkoeln.de/kursbuchen.aspx?termin=53829&inst=1) – Detailseite https://familienhopper.de/events/weihnachtsengel-koeln-2026-12-19: Symbolbild
+- **engelundesel.de** (6× bei kaenguru-kalender-fuer-minis-babys-kleinkinder): [www.engelundesel.de](http://www.engelundesel.de) – Detailseite https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-1/2026-12-12: Für Minis
+- **rheinische-landeskunde.lvr.de** (5× bei verliebtinkoeln-wochenendtipps): [Tonaufnahmen aus Köln und Bonn](https://rheinische-landeskunde.lvr.de/de/sprache/sprache_themen/tonaufnahmen/das_dicke_l_kopie_886jgshkmhu.html) – Detailseite https://verliebtinkoeln.com/spricht-man-in-bonn-noch-koelsch-eine-erklaerung/: Anzeige
+- **theaterimbauturm.de** (5× bei qultor-kinder): [Alexander Vaassen](https://www.theaterimbauturm.de/kuenstlerinnen/regie/alexander-vaassen/) – Detailseite https://www.qultor.de/veranstaltungen/richard-iii-1: Nominiert für den Kölner Theaterpreis 2026
+- **arithmeum.uni-bonn.de** (4× bei kaenguru-familienmagazin-koeln-bonn): [www.arithmeum.uni-bonn.de](http://www.arithmeum.uni-bonn.de) – Detailseite https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-19: Museum
+- **das-kriminal-dinner.de** (4× bei lust-auf-leverkusen-familie-kinder): [Tickets](https://www.das-kriminal-dinner.de/krimidinner-tatorte/leverkusen) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-20-14-00/: © Adobe Stock
+- **fc.de** (4× bei verliebtinkoeln-wochenendtipps): [Das FC-Trikot – Von 1948 bis heute](https://fc.de/fanshop/products/buch-das-fc-trikot-von-1948-bis-heute) – Detailseite https://verliebtinkoeln.com/1-fc-koeln-bayern-elversberg-dreierkette/: Anzeige
 
-… 286 weitere warten bis zur nächsten Nacht.
+… 273 weitere warten bis zur nächsten Nacht.

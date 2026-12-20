@@ -23,7 +23,6 @@ Filter:
 [Infos Ökumenischer Gottesdienst an Heiligabend](https://www.porzer-rheinkirchen.de/friede-auf-erden-den-menschen/)
 ★ [Infos Geschichten-Adventskalender für Kinder](https://www.porzer-rheinkirchen.de/geschichten-adventskalender-fuer-kinder/)
 [Events Musik an der Krippe](https://www.porzer-rheinkirchen.de/musik-an-der-krippe/)
-[Pfarrnachrichten Pfarrnachrichten vom 5.12. - 20.12.2026](https://www.porzer-rheinkirchen.de/pfarrnachrichten-vom-5-dezember-20-dezember-2026/)
 Feiern
 der Porzer Rheinkirchen
 Von der Taufe bis zur Beerdigung begleiten die Sakramente unser Leben. Entdecken Sie die vielfältigen Gottesdienstformen, die wir in den Porzer Rheinkirchen feiern.

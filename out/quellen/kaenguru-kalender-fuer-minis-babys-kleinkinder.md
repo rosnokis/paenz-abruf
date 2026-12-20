@@ -6,15 +6,12 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [„Die Kuh Swantje"](https://www.kaenguru-online.de/kalender/fuer-minis/die-kuh-swantje/2026-12-19)
-★ Das Ensemble Nicopoulos zeigt ein Krabbeltheater für Kinder ab 2 Jahren
-19.12.2026
-10:00 Uhr
-Horizont Theater
-Köln
 ★ [„Die Stoffmarie"](https://www.kaenguru-online.de/kalender/fuer-minis/die-stoffmarie/2026-12-20)
 ★ Das Ensemble Nicopoulos spielt für Kinder ab 2 Jahren.
 20.12.2026
+10:00 Uhr
+Horizont Theater
+Köln
 ★ [„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel"](https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel/2026-12-20)
 ★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
 11:00 Uhr
@@ -43,6 +40,7 @@ KKT Kölner Künstler:innen Theater
 ★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-27)
 So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzirkus
 ★ [„Die Kuh Swantje"](https://www.kaenguru-online.de/kalender/fuer-minis/die-kuh-swantje/2026-12-28)
+★ Das Ensemble Nicopoulos zeigt ein Krabbeltheater für Kinder ab 2 Jahren
 28.12.2026
 ★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-28)
 ★ [„Moby Dünn"](https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-29)
@@ -55,3 +53,4 @@ So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzi
 31.12.2026
 ★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2027-01-02)
 02.01.2027
+★ [„Die Stoffmarie"](https://www.kaenguru-online.de/kalender/fuer-minis/die-stoffmarie/2027-01-02)

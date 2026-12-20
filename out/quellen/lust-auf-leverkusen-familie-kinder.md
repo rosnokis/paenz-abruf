@@ -3,26 +3,16 @@
 ## Quelle: https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/
 ★ Veranstaltungskalender Familie & Kinder in Leverkusen.
 ★ Finde die besten Events und Tickets für Familie & Kinder.
-91 kommende Veranstaltungen in dieser Kategorie
+89 kommende Veranstaltungen in dieser Kategorie
 Große Abenteuer für kleine Entdecker in ganz Leverkusen
 ★ Das Beste für die Kleinen! Vom Puppentheater über Kinderfeste bis hin zu Ferienangeboten – wir zeigen dir die familienfreundlichsten Events in Leverkusen.
 Aktuell laufend (0)
 Veranstaltungen
-(91)
-20
-Dez
-[Theater & Schauspiel](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/theater-schauspiel/)
-★ [Familie & Kinder](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/)
-★ [Tickets](https://vbnlev.de/maerchen)
-So
-14:00 Uhr
-[Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-20-14-00/)
-[Erholungshaus](https://lust-auf-leverkusen.de/veranstaltungsort/erholungshaus/)
-17:00 Uhr
-[Nussknacker & Mausekönig](https://lust-auf-leverkusen.de/veranstaltung/nussknacker-mausekoenig/2026-12-20-17-00/)
+(89)
 07
 Jan
 [Lesungen & Literatur](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/lesungen-literatur/)
+★ [Familie & Kinder](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/)
 [Kostenlos](https://lust-auf-leverkusen.de/veranstaltungen/?kostenlos=1)
 Do
 16:00 Uhr
@@ -44,6 +34,7 @@ Ausverkauft
 11:00 Uhr
 ★ [Von den Socken. Ein Waschmaschinenmärchen.](https://lust-auf-leverkusen.de/veranstaltung/von-den-socken/2027-01-19-11-00/)
 [Lara hört zu!](https://lust-auf-leverkusen.de/veranstaltung/lara-hoert-zu/2027-01-19-16-00/)
+20
 [Programmieren mit dem Elefanten](https://lust-auf-leverkusen.de/veranstaltung/programmieren-mit-dem-elefanten/2027-01-20-15-30/)
 21
 [Lesen verleiht Flügel](https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2027-01-21-16-00/)
@@ -61,6 +52,7 @@ Feb
 [Büchermäuse](https://lust-auf-leverkusen.de/veranstaltung/buechermaeuse/2027-02-04-09-30/)
 [Konzerte](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/konzerte/)
 [Tickets](https://leverkusen-kultur.reservix.de/p/reservix/event/2524256)
+So
 [3. Internationales Orgelforum](https://lust-auf-leverkusen.de/veranstaltung/3-internationales-orgelforum/)
 [St. Remigius](https://lust-auf-leverkusen.de/veranstaltungsort/st-remigius/)
 11
@@ -71,3 +63,10 @@ Feb
 [Tickets](https://leverkusen-kultur.reservix.de/p/reservix/event/2521094)
 18:00 Uhr
 [Händel on Hands](https://lust-auf-leverkusen.de/veranstaltung/haendel-on-hands/2027-02-21-18-00/)
+22
+[Jugend](https://lust-auf-leverkusen.de/veranstaltungen/kategorie/jugend/)
+Mo
+10:00 Uhr
+[Händel on Hands](https://lust-auf-leverkusen.de/veranstaltung/haendel-on-hands-2027-02-22-10-00/)
+23
+[Lara hört zu!](https://lust-auf-leverkusen.de/veranstaltung/lara-hoert-zu/2027-02-23-16-00/)

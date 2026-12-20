@@ -110,13 +110,20 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
-[Israel im Jahr 2027: MAK-Veranstaltung lädt am 25. Januar ein](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
-19. Dezember 2026
-Israel erlebt wieder einmal und in mehrerlei Hinsicht immer noch sehr dynamische Zeiten. Mehr als drei Jahre sind seit dem Überfall der Hamas auf Israel am 7. Oktober 2023 vergangen, …
-[weiterlesen](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
+[Old school oder ganz schön modern? Die Weihnachtsgeschichte im Fakten-Check](https://www.kirche-koeln.de/old-school-oder-ganz-schoen-modern-die-weihnachtsgeschichte-im-fakten-check/)
+20. Dezember 2026
+Jedes Jahr im Dezember begegnet sie uns wieder: in Krippenspielen, auf Weihnachtskarten, in Kirchen und Schaufenstern. Die Weihnachtsgeschichte gehört zu den bekanntesten Erzählungen der Welt. Aber ist sie heute eigentlich …
+[weiterlesen](https://www.kirche-koeln.de/old-school-oder-ganz-schoen-modern-die-weihnachtsgeschichte-im-fakten-check/)
+[Heiligabend im Zirkuszelt: Weihnachtsgottesdienste in der Manege](https://www.kirche-koeln.de/heiligabend-im-zirkuszelt-weihnachtsgottesdienste-in-der-manege/)
+Weihnachten in der Manege statt in der Kirche: In Pulheim und Widdersdorf feiert die Evangelische Heilig-Geist-Gemeinde in diesem Jahr Heiligabend …
+[weiterlesen](https://www.kirche-koeln.de/heiligabend-im-zirkuszelt-weihnachtsgottesdienste-in-der-manege/)
 [Frohes Fest! Kirchengemeinden laden zu Weihnachtsgottesdiensten ein](https://www.kirche-koeln.de/frohes-fest-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein-6/)
+19. Dezember 2026
 Ob voller Vorfreude, mit einem schweren Herzen oder auf der Suche nach einem Moment der Ruhe: Weihnachten ist für alle …
 [weiterlesen](https://www.kirche-koeln.de/frohes-fest-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein-6/)
+[Israel im Jahr 2027: MAK-Veranstaltung lädt am 25. Januar ein](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
+Israel erlebt wieder einmal und in mehrerlei Hinsicht immer noch sehr dynamische Zeiten. Mehr als drei Jahre sind seit dem …
+[weiterlesen](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
 [Feiern der Ungewissheit zum Trotz – 60 Jahre Johann-Bugenhagen-Kirche in Kerpen-Blatzheim](https://www.kirche-koeln.de/feiern-der-ungewissheit-zum-trotz-60-jahre-johann-bugenhagen-kirche-in-kerpen-blatzheim/)
 18. Dezember 2026
 Die spektakuläre zeltförmige Architektur fällt auch heute noch ins Auge, und die Verwendung von Holz als vorherrschendes Material im Innenraum …
@@ -128,13 +135,6 @@ Das neue Programm der Melanchthon-Akademie für die erste Jahreshälfte 2027 ist
 [Orange Days in Kalk: Gottesdienst setzt Zeichen gegen Gewalt an Frauen](https://www.kirche-koeln.de/orange-days-in-kalk-gottesdienst-setzt-zeichen-gegen-gewalt-an-frauen/)
 Der Altarraum ist mit orangefarbenen Tüchern geschmückt, Schuhe, ebenfalls in Orange, scheinen sich in Richtung Altar zu bewegen. Auf den …
 [weiterlesen](https://www.kirche-koeln.de/orange-days-in-kalk-gottesdienst-setzt-zeichen-gegen-gewalt-an-frauen/)
-[Evangelische Freizeiten auf kirche.me: Gemeinsam in 2027 unterwegs, Glauben erleben](https://www.kirche-koeln.de/evangelische-freizeiten-auf-kirche-me-gemeinsam-in-2027-unterwegs-glauben-erleben/)
-16. Dezember 2026
-Schon jetzt laufen vielerorts die Urlaubsplanungen für 2027. Ob Badespaß in Sizilien, Ski fahren oder Zelt-Stadt in der Eifel: Auf …
-[weiterlesen](https://www.kirche-koeln.de/evangelische-freizeiten-auf-kirche-me-gemeinsam-in-2027-unterwegs-glauben-erleben/)
-[Unsere Wochentipps: Waldweihnacht, „Swingin‘ Christmas“ und Krippenweg mit echtem Esel](https://www.kirche-koeln.de/unsere-wochentipps-waldweihnacht-swingin-christmas-und-weihnachtsoratorium/)
-Die Wochentipps der Evangelischen Kirche in Köln und Region laden in den Tagen vor Weihnachten zu besonderen Begegnungen und musikalischen …
-[weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-waldweihnacht-swingin-christmas-und-weihnachtsoratorium/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

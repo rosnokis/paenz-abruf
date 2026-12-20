@@ -1,61 +1,8 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 19 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[Retro Ragazzi - Christmas Special](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
-Saturday, December 19, 2026
-2:00 PM
-10:00 PM
-14:00
-22:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Retro%20Ragazzi%20-%20Christmas%20Special&dates=20261219T130000Z/20261219T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial?format=ical)
-SAMSTAG / 19.12.26 / 14:00 - 22:00
-[TICKETS](https://t.rausgegangen.de/tickets/retro-ragazzi-christmas-special)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
-[Dec 19 to Dec 20](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[PARTY // BEST FOOT FORWARD](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
-Sat, Dec 19, 2026
-Sun, Dec 20, 2026
-5:00 AM
-05:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BEST%20FOOT%20FORWARD&dates=20261219T210000Z/20261220T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward?format=ical)
-SAMSTAG / 19.12.26 / 22:00 - 05:00
-BEST FOOT FORWARD
-MUSIC: HOUSE
-FREE ENTRY
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
-[Dec 20 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
-★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
-★ [FIGURENTHEATER FÜR KINDER](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
-Sunday, December 20, 2026
-2:45 PM
-4:00 PM
-14:45
-16:00
-★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=FIGURENTHEATER%20F%C3%9CR%20KINDER&dates=20261220T134500Z/20261220T150000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer?format=ical)
-SONNTAG / 20.12.26 / 14:45 - 16:00
-Ich mach dich gesund, sagte der Bär - THEATER ROSENFISCH
-★ Theater mit Figuren für Kinder ab 4 Jahren und Familienpublikum.
-★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/ich-mach-dich-gesund-sagte-der-bar-figurentheater-fur-kinder)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
-[Dec 20 4:30 PM 16:30](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
-[Event](https://www.bumannundsohn.de/programm?category=Event)
-[Sing doch eine met](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
-4:30 PM
-6:30 PM
-16:30
-18:30
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Sing%20doch%20eine%20met&dates=20261220T153000Z/20261220T173000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet?format=ical)
-SONNTAG / 20.12.26 / 16:30
-[TICKETS](https://t.rausgegangen.de/tickets/sing-doch-eine-met-zesamme-singe-op-de-ihrefelder-weihnachts)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
 [Dec 21 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
+[Event](https://www.bumannundsohn.de/programm?category=Event)
 [Kölschmas Club - Mitsingkonzert](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
 Monday, December 21, 2026
 7:00 PM
@@ -71,6 +18,10 @@ MONTAG / 21.12.26 / 19:00
 [Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
 Tuesday, December 22, 2026
+6:30 PM
+10:00 PM
+18:30
+22:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261222T173000Z/20261222T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo?format=ical)
 DIENSTAG / 22.12.26 / 18:30 - 22:00
@@ -91,11 +42,15 @@ Thu, Dec 24, 2026
 MITTWOCH / 23.12.26 / 19:00
 KARAOKE
 BRING YOUR FAVOURITE SONGS & FRIENDS!
+FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 [Dec 25 to Dec 26](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // TOO HOT](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
 Fri, Dec 25, 2026
 Sat, Dec 26, 2026
+5:00 AM
+05:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20TOO%20HOT&dates=20261225T210000Z/20261226T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/25/toohot?format=ical)
 FREITAG / 25.12.26 / 22:00 - 05:00
@@ -167,9 +122,102 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Feb 4 to Feb 5](https://www.bumannundsohn.de/programm/2027/02/04/karnevaldonnerstag2027)
+[KARNEVAL](https://www.bumannundsohn.de/programm?category=KARNEVAL), [Party](https://www.bumannundsohn.de/programm?category=Party)
+[Karneval - Donnerstag - 2027](https://www.bumannundsohn.de/programm/2027/02/04/karnevaldonnerstag2027)
+Thu, Feb 4, 2027
+9:30 AM
+09:30
+Fri, Feb 5, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Karneval%20-%20Donnerstag%20-%202027&dates=20270204T083000Z/20270205T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/02/04/karnevaldonnerstag2027?format=ical)
+DONNERSTAG / 04.02.2027 / 09:30 - 05:00
+[TICKETS](https://t.rausgegangen.de/tickets/karneval-donnerstag-2027)
+[View Event →](https://www.bumannundsohn.de/programm/2027/02/04/karnevaldonnerstag2027)
+[Feb 5 to Feb 6](https://www.bumannundsohn.de/programm/2027/02/05/karnevalfreitag2027)
+[Karneval - FREITAG - 2027](https://www.bumannundsohn.de/programm/2027/02/05/karnevalfreitag2027)
+4:00 PM
+16:00
+Sat, Feb 6, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Karneval%20-%20FREITAG%20-%202027&dates=20270205T150000Z/20270206T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/02/05/karnevalfreitag2027?format=ical)
+FREITAG / 05.02.2027 / 16:00 - 05:00
+[TICKETS](https://t.rausgegangen.de/tickets/karneval-freitag-2027)
+[View Event →](https://www.bumannundsohn.de/programm/2027/02/05/karnevalfreitag2027)
+[Feb 6 to Feb 7](https://www.bumannundsohn.de/programm/2027/02/06/karnevalsamstag2027)
+[Karneval - Samstag - 2027](https://www.bumannundsohn.de/programm/2027/02/06/karnevalsamstag2027)
+1:30 PM
+13:30
+Sun, Feb 7, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Karneval%20-%20Samstag%20-%202027&dates=20270206T123000Z/20270207T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/02/06/karnevalsamstag2027?format=ical)
+SAMSTAG / 06.02.2027 / 13:30 - 05:00
+[TICKETS](https://t.rausgegangen.de/tickets/karneval-samstag-2027)
+[View Event →](https://www.bumannundsohn.de/programm/2027/02/06/karnevalsamstag2027)
+[Feb 7 to Feb 8](https://www.bumannundsohn.de/programm/2027/02/07/karnevalsonntag2027)
+[Karneval - SONNTAG - 2027](https://www.bumannundsohn.de/programm/2027/02/07/karnevalsonntag2027)
+3:00 PM
+15:00
+Mon, Feb 8, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Karneval%20-%20SONNTAG%20-%202027&dates=20270207T140000Z/20270208T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/02/07/karnevalsonntag2027?format=ical)
+SONNTAG / 07.02.2027 / 15:00 - 05:00
+[TICKETS](https://t.rausgegangen.de/tickets/karneval-sonntag-2027)
+[View Event →](https://www.bumannundsohn.de/programm/2027/02/07/karnevalsonntag2027)
+[Feb 8 to Feb 9](https://www.bumannundsohn.de/programm/2027/02/08/karnevalmontag2027)
+[Karneval - MONTAG - 2027](https://www.bumannundsohn.de/programm/2027/02/08/karnevalmontag2027)
+Tue, Feb 9, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Karneval%20-%20MONTAG%20-%202027&dates=20270208T140000Z/20270209T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/02/08/karnevalmontag2027?format=ical)
+MONTAG / 08.02.2027 / 15:00 - 05:00
+[TICKETS](https://t.rausgegangen.de/tickets/karneval-montag-2027)
+[View Event →](https://www.bumannundsohn.de/programm/2027/02/08/karnevalmontag2027)
+[Feb 9 to Feb 10](https://www.bumannundsohn.de/programm/2027/02/09/karnevaldienstag2027)
+[Karneval - DIENSTAG - 2027](https://www.bumannundsohn.de/programm/2027/02/09/karnevaldienstag2027)
+Wed, Feb 10, 2027
+3:00 AM
+03:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Karneval%20-%20DIENSTAG%20-%202027&dates=20270209T150000Z/20270210T020000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/02/09/karnevaldienstag2027?format=ical)
+DIENSTAG / 09.02.2027 / 16:00 - 03:00
+[TICKETS](https://t.rausgegangen.de/tickets/karneval-dienstag-2027)
+[View Event →](https://www.bumannundsohn.de/programm/2027/02/09/karnevaldienstag2027)
+[Dec 20 4:30 PM 16:30](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
+[Sing doch eine met](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
+Sunday, December 20, 2026
+4:30 PM
+16:30
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Sing%20doch%20eine%20met&dates=20261220T153000Z/20261220T173000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet?format=ical)
+SONNTAG / 20.12.26 / 16:30
+[TICKETS](https://t.rausgegangen.de/tickets/sing-doch-eine-met-zesamme-singe-op-de-ihrefelder-weihnachts)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
+[Dec 20 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
+★ [Event](https://www.bumannundsohn.de/programm?category=Event), [Kinderprogramm](https://www.bumannundsohn.de/programm?category=Kinderprogramm), [Weihnachtsmarkt](https://www.bumannundsohn.de/programm?category=Weihnachtsmarkt)
+★ [FIGURENTHEATER FÜR KINDER](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
+2:45 PM
+14:45
+★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=FIGURENTHEATER%20F%C3%9CR%20KINDER&dates=20261220T134500Z/20261220T150000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer?format=ical)
+SONNTAG / 20.12.26 / 14:45 - 16:00
+Ich mach dich gesund, sagte der Bär - THEATER ROSENFISCH
+★ Theater mit Figuren für Kinder ab 4 Jahren und Familienpublikum.
+★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/ich-mach-dich-gesund-sagte-der-bar-figurentheater-fur-kinder)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/20/theaterrosenfisch-ichmachdichgesundsagtederbaer)
+[Dec 19 to Dec 20](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
+[PARTY // BEST FOOT FORWARD](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
+Sat, Dec 19, 2026
+Sun, Dec 20, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BEST%20FOOT%20FORWARD&dates=20261219T210000Z/20261220T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward?format=ical)
+SAMSTAG / 19.12.26 / 22:00 - 05:00
+BEST FOOT FORWARD
+MUSIC: HOUSE
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
 [Dec 19 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
 [Sport](https://www.bumannundsohn.de/programm?category=Sport)
 [Mainz - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
+Saturday, December 19, 2026
 3:30 PM
 5:30 PM
 15:30
@@ -182,6 +230,16 @@ Mainz - 1. FC Köln
 LIVE im Backyard
 Eintritt ist frei
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
+[Dec 19 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
+[Retro Ragazzi - Christmas Special](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
+2:00 PM
+14:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Retro%20Ragazzi%20-%20Christmas%20Special&dates=20261219T130000Z/20261219T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial?format=ical)
+SAMSTAG / 19.12.26 / 14:00 - 22:00
+[TICKETS](https://t.rausgegangen.de/tickets/retro-ragazzi-christmas-special)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/19/christmasspecial)
 [Dec 18 to Dec 19](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
 [PARTY // SAY LESS](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
 Fri, Dec 18, 2026
@@ -204,8 +262,6 @@ DONNERSTAG / 17.12.26 / 18:30 - 22:00
 [TIEL & FRIENDS](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends)
 Wed, Dec 16, 2026
 Thu, Dec 17, 2026
-3:00 AM
-03:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=TIEL%20%26amp%3B%20FRIENDS&dates=20261216T170000Z/20261217T020000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/16/tielandfriends?format=ical)
 MITTWOCH / 16.12.26 / 18:00
@@ -420,40 +476,3 @@ SAMSTAG / 28.11.26 / 23:00 - 05:00
 DJs: TOUCH
 MUSIC: HOUSE x DISCO
 [View Event →](https://www.bumannundsohn.de/programm/2026/11/28/touch)
-[Nov 28 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg)
-[1. FC Köln - Elversberg](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg)
-Saturday, November 28, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=1.%20FC%20K%C3%B6ln%20-%20Elversberg&dates=20261128T130000Z/20261128T163000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg?format=ical)
-SAMSTAG / 28.11.26 / 14:00 - 17:30
-1. FC Köln - Elversberg (Anstoß: 15:30 Uhr)
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/1-bundesliga-1-fc-koln-elversberg)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/28/koeln-elversberg)
-[Nov 28 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/11/28/extasia)
-[Extasia - Day Party](https://www.bumannundsohn.de/programm/2026/11/28/extasia)
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Extasia%20-%20Day%20Party&dates=20261128T130000Z/20261128T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/28/extasia?format=ical)
-SAMSTAG / 28.11.26 / 14:00 - 22:00
-[TICKETS](https://t.rausgegangen.de/tickets/extasia-day-party-3)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/28/extasia)
-[Nov 27 to Nov 28](https://www.bumannundsohn.de/programm/2026/11/27/shade)
-[PARTY // SHADE](https://www.bumannundsohn.de/programm/2026/11/27/shade)
-Fri, Nov 27, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20SHADE&dates=20261127T210000Z/20261128T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/27/shade?format=ical)
-FREITAG / 27.11.26 / 22:00 - 05:00
-DJs: LEO (Cupidon) & STRICTLY JOHNNY (Shade)
-MUSIC: HIP HOP x RnB x WORLD CLUB MUSIC x HOUSE
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/27/shade)
-[Nov 27 4:30 PM 16:30](https://www.bumannundsohn.de/programm/2026/11/27/whipped-up-the-queer-art-magazine)
-[Whipped Up - The Queer Art Magazine](https://www.bumannundsohn.de/programm/2026/11/27/whipped-up-the-queer-art-magazine)
-Friday, November 27, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Whipped%20Up%20-%20The%20Queer%20Art%20Magazine&dates=20261127T153000Z/20261127T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/27/whipped-up-the-queer-art-magazine?format=ical)
-FREITAG / 27.11.26 / 16:30 - 22:00
-Whipped Up - The Queer Art Magazine
-Release Event
-Einlass: 16:30
-Beginn: 17:00
-[TICKETS](https://rausgegangen.de/en/events/whipped-up-magazin-release-event-0/)
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/27/whipped-up-the-queer-art-magazine)

@@ -1,5 +1,5 @@
 URL: https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623
-ABGERUFEN: 2026-12-19T23:04
+ABGERUFEN: 2026-12-20T23:19
 VON: tickets.yml
 
 Der König verschenkt was

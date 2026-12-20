@@ -6,24 +6,6 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[Winterfestival 2026](https://www.kaenguru-online.de/kalender/musik/winterfestival-2026-1/2026-12-19)
-★ Konzerte mit Kinder- und Jugendbands, Bigbands, Chören und Erwachsenenbands der Offenen Jazz Haus Schule
-19.12.2026
-Uhr
-Offene Jazz Haus Schule e.V.
-Köln
-★ [Weihnachtliches Kinderkonzert](https://www.kaenguru-online.de/kalender/musik/weihnachtliches-kinderkonzert/2026-12-19)
-★ Weihnachtliches Mitmachkonzert mit Blasorchester für die ganze Familie
-11:00 - 12:00 Uhr
-St. Karl Borromäus Sülz
-[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-19)
-★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
-15:00 Uhr
-★ Kinderoper Köln
-[Mitsingkonzert in der Philippus-Kirche](https://www.kaenguru-online.de/kalender/musik/mitsingkonzert-in-der-philippus-kirche/2026-12-19)
-Weihnachtliches Mitsingkonzert mit Band und Projektchor
-19:30 Uhr
-Ev. Philippus-Gemeinde Raderthal
 [„Kling, Glöckchen, kling"](https://www.kaenguru-online.de/kalender/musik/kling-gloeckchen-kling/2026-12-20)
 ★ Kinderkonzert mit Werken von Leopold Mozart, Arvo Pärt, Gustav Holst u. a. für Kinder von 5 bis 7 Jahren
 20.12.2026
@@ -37,9 +19,12 @@ Oper Bonn
 [Höhner Weihnacht 2026](https://www.kaenguru-online.de/kalender/musik/hoehner-weihnacht-2026/2026-12-20)
 Weihnachtskonzert mit kölschen Liedern, Höhner-Hits und traditionellen Weihnachtsliedern
 Maritim Hotel Köln
+Köln
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-21)
+★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
 21.12.2026
 11:30 Uhr
+★ Kinderoper Köln
 [Engel&Esel Weihnachtskonzert](https://www.kaenguru-online.de/kalender/musik/engel-esel-weihnachtskonzert-1/2026-12-21)
 ★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
 Senftöpfchen Theater
@@ -59,6 +44,7 @@ Senftöpfchen Theater
 29.12.2026
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-30)
 30.12.2026
+15:00 Uhr
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2027-01-01)
 01.01.2027
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2027-01-02)
@@ -71,3 +57,15 @@ LANXESS arena
 ★ Die Mini-Oper richtet sich sowohl an Familien mit Kinder unter 3 Jahren als auch an Kita-Gruppen
 23.01.2027
 10:00 Uhr
+★ [Kinder singen hier & jetzt](https://www.kaenguru-online.de/kalender/musik/kinder-singen-hier-jetzt-1/2027-01-23)
+★ Offenes Chorsingen einmal im Monat für Kinder ab dem ersten Schuljahr
+11:00 - 12:00 Uhr
+Paul-Gerhardt-Kirche Lindenthal
+[„Alles, was klingt"](https://www.kaenguru-online.de/kalender/musik/alles-was-klingt/2027-01-28)
+28.01.2027
+[Tanz mal mit der Maus](https://www.kaenguru-online.de/kalender/musik/tanz-mal-mit-der-maus/2027-01-29)
+★ WDR Familienkonzert für Kinder von 5 bis 10 Jahren
+29.01.2027
+WDR-Funkhaus
+[„Alles, was klingt"](https://www.kaenguru-online.de/kalender/musik/alles-was-klingt/2027-01-29)
+16:30 Uhr

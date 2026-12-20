@@ -43,27 +43,14 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-19.12.
-Sa 14:15 Uhr
-[Bühnenführung »](https://comedia-koeln.de/programm/unsere-stuecke/theater-fuer-alle/audiodeskription-und-buehnenfuehrungen/)
-blindengerechte Einführung in das Stück "Träum weiter!"
-Sa 15:00 Uhr
+20.12.
+So 15:00 Uhr
 [Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
 Weihnachtszauber im Winterdorf der Halle der COMEDIA (drinnen/draußen)
 bis 22:00 Uhr
-20.12.
-So 15:00 Uhr
 So 15:15 Uhr
-So 16:00 Uhr
-[Träum weiter! (UA) »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/traeum-weiter/)
-Eine Stückentwicklung mit künstlerischer Audiodeskription
-Comedia Theater (Grüner Saal)
-[Tickets](https://api.qultor.de/traeum-weiter-ua/traeum-weiter-ua-2026-12-20-1600/tickets)
-So 19:00 Uhr
-[Erinnerung eines Mädchens »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/erinnerung-eines-maedchens/)
-in einer Bearbeitung von Riccarda Russo und Ben Denke nach Annie Ernaux
-Comedia Theater (Studio)
-[Tickets](https://api.qultor.de/erinnerung-eines-maedchens/erinnerung-eines-maedchens-2026-12-20-1900/tickets)
+[Bühnenführung »](https://comedia-koeln.de/programm/unsere-stuecke/theater-fuer-alle/audiodeskription-und-buehnenfuehrungen/)
+blindengerechte Einführung in das Stück "Träum weiter!"
 So 20:00 Uhr
 [eine Show halt 6 »](https://comedia-koeln.de/programm/unsere-gaeste/eine-show-halt-6/)
 Comedia Theater (Roter Saal)
@@ -79,7 +66,7 @@ Di 19:00 Uhr
 Do 14:00 Uhr
 [Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
 ★ von Sergej Gößner, für alle ab 5 Jahren
-[Tickets](https://api.qultor.de/der-zauber-von-oz/der-zauber-von-oz-2026-12-24-1400/tickets)
+[Hinweis](https://qultor.de/veranstaltungshinweis)
 27.12.
 So 14:00 Uhr
 [Tickets](https://api.qultor.de/der-zauber-von-oz/der-zauber-von-oz-2026-12-27-1400/tickets)
@@ -92,11 +79,13 @@ Do 19:00 Uhr
 [Silvester Spektakel in der HALLE »](https://comedia-koeln.de/magazin/silvester-spektakel-in-der-halle/)
 Erst Theater. Dann Fingerfood-Buffet, Party und Mitternachtszauber.
 9.1.
+Sa 15:00 Uhr
 Sa 19:00 Uhr
 [Anette Dowideit: Ich bin doch kein Rassist, aber … »](https://comedia-koeln.de/programm/unsere-gaeste/anette-dowideit-ich-bin-doch-kein-rassist-aber/)
 Für eine ehrliche Debatte über Migration
 [Tickets](https://rausgegangen.de/events/anette-dowideit-ich-bin-doch-kein-rassist-aber-1/)
 10.1.
+So 19:00 Uhr
 [Can Dündar und Marcus Bensmann: Warnung an Deutschland »](https://comedia-koeln.de/programm/unsere-gaeste/can-duendar-und-marcus-bensmann-warnung-an-deutschland/)
 [Tickets](https://rausgegangen.de/events/can-dundar-und-marcus-bensmann-warnung-an-deutschland-0/)
 14.1.
@@ -108,6 +97,17 @@ So 18:00 Uhr
 Premiere
 [Du musst tanzen »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/du-musst-tanzen/)
 Horror-Theaterstück von Sally Anger
+Comedia Theater (Grüner Saal)
 14+
+18.1.
+Mo 19:30 Uhr
+[Carolin Emcke & Sven Lehmann: Offen gefragt: Was zählt ein Mensch? »](https://comedia-koeln.de/programm/unsere-gaeste/carolin-emcke-trifft-sven-lehmann-mdb-offen-gefragt-was-zaehlt-ein-mensch/)
+[Tickets](https://rausgegangen.de/events/carolin-emcke-sven-lehmann-offen-gefragt-was-zahlt-ein-mensc-0/)
+19.1.
+Di 10:00 Uhr
+[Tickets](https://comedia-koeln.de/schulvorstellungen/)
+20.1.
+Mi 10:00 Uhr
+Mi 11:00 Uhr
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

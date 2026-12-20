@@ -38,12 +38,6 @@ Mo 28
 Di 29
 Mi 30
 Do 31
-19.12.2026
-Sa, 20:00 Uhr
-Von Leo Meier. Inszenierung: Produktionsbüro Petra P. | Komödie über eine Gesellschaft, die nichts mehr zu sagen hat, aber einfach nicht die Klappe halten kann. Drei Personen möchten der Stille lauschen und zu sich selbst finden – könnten sie doch nur für fünf Minuten schweigen.
-NOMINIERT FÜR DEN KÖLNER THEATERPREIS 2025
-[Zugang über Stufen](https://www.fwt-koeln.de/spielplan/zugang-ueber-stufen?tx_calendarize_calendar%5BendDate%5D=2027-01-18&tx_calendarize_calendar%5BstartDate%5D=2026-12-19&cHash=e22d0dfef5e78ba916608997a745aa0c)
-[Tickets](https://tickets.qultor.de/event/fuenf-minuten-stille/fuenf-minuten-stille-2026-12-19-2000)
 20.12.2026
 So, 15:30 Uhr
 Ein spielerischer Erzählnachmittag | Eine Lecture-Performance basierend auf "Bâtir le commun - Le traité Germano-Camerounais 1884-2026". Eine internationale Künstler*innengruppe fragt: Wie schaffen wir mit und trotz dieser Vergangenheit eine Zukunft, die auf unserem Verbundensein basiert? Eintritt frei
@@ -53,9 +47,15 @@ Eine Kooperation mit der Kunsthochschule für Medien Köln | Seminar-Präsentati
 22.01.2027
 Fr, 20:00 Uhr
 ★ Performance von Wang Chong Ein überraschendes Solo über kreative Risikobereitschaft von Wang Chong, Chinas umtriebigsten Theaterregisseur. Es ist nicht nur ein erhellendes Porträt von Familie und Popkultur, sondern auch eine bewegende Betrachtung der Rolle von Künstler:innen und Provokateur:innen in unsicheren Zeiten. Heute mit Publikumsgespräch im Anschluss an die Vorstellung
-[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-18&tx_calendarize_calendar%5BstartDate%5D=2026-12-19&cHash=e22d0dfef5e78ba916608997a745aa0c)
+[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-19&tx_calendarize_calendar%5BstartDate%5D=2026-12-20&cHash=ca72eb72851b75cac6187aa556bf05e4)
 [Tickets](https://tickets.qultor.de/event/made-in-china-2-0/made-in-china-2-0-2027-01-22-2000)
 23.01.2027
+Sa, 20:00 Uhr
 ★ Performance von Wang Chong Ein überraschendes Solo über kreative Risikobereitschaft von Wang Chong, Chinas umtriebigsten Theaterregisseur. Es ist nicht nur ein erhellendes Porträt von Familie und Popkultur, sondern auch eine bewegende Betrachtung der Rolle von Künstler:innen und Provokateur:innen in unsicheren Zeiten.
 [Tickets](https://tickets.qultor.de/event/made-in-china-2-0/made-in-china-2-0-2027-01-23-2000)
+24.01.2027
+So, 16:00 Uhr
+★ Performance für Kinder und Jugendliche | Wir spüren Sehnsucht nach Veränderung, Sicherheit, Zukunftsideen und manchmal auch am liebsten nach Stillstand. Doch wie kommt das zusammen? Koproduktion pulk fiktion mit FFT Düsseldorf, Theater an der Ruhr Mülheim & FWT. Für alle ab 10 Jahren
+★ [Kinder](https://www.fwt-koeln.de/spielplan/kinder?tx_calendarize_calendar%5BendDate%5D=2027-01-19&tx_calendarize_calendar%5BstartDate%5D=2026-12-20&cHash=ca72eb72851b75cac6187aa556bf05e4) [Koproduktion](https://www.fwt-koeln.de/spielplan/koproduktion?tx_calendarize_calendar%5BendDate%5D=2027-01-19&tx_calendarize_calendar%5BstartDate%5D=2026-12-20&cHash=ca72eb72851b75cac6187aa556bf05e4)
+[Tickets](https://tickets.qultor.de/event/der-schnee-von-gestern/der-schnee-von-gestern-2027-01-24-1600)
 [Gesamter Spielplan](https://www.fwt-koeln.de/spielplan)
