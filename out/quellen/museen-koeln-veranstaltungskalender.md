@@ -41,7 +41,6 @@ Film
 Finissage
 Führung
 Gespräch
-Konzert
 Kurator*innenführung
 Kurs
 Lesung

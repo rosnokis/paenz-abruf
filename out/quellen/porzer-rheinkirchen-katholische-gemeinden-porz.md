@@ -16,6 +16,7 @@ St. Clemens in Porz-Langel.
 An diesen vier Kirchorten sind wir gemeinsam Kirche. Dazu gehören Gottesdienste, Sakramente, caritatives Engagement und Mitverantwortung aller Gemeindemitglieder in den Gruppen und Gremien. Die vielfältigen Aktivitäten werden in Zusammenarbeit von ehren- und hauptamtlichen Mitarbeiterinnen und Mitarbeitern koordiniert und getragen. An erster Stelle steht dabei für uns alle immer die Ausrichtung auf Christus, der in unserer Mitte lebendig ist.
 [Über uns](https://www.porzer-rheinkirchen.de/ueber-uns/)
 Filter:
+[Events Komm mit auf Gemeindewanderung!](https://www.porzer-rheinkirchen.de/komm-mit-auf-gemeindewanderung/)
 [Infos Eine Woche Taizé – Gemeinschaft erleben, Glauben teilen](https://www.porzer-rheinkirchen.de/eine-woche-taize-gemeinschaft-erleben-und-glauben-teilen/)
 [Pfarrnachrichten Pfarrnachrichten vom 19.12.2026 – 03.01.2027](https://www.porzer-rheinkirchen.de/pfarrnachrichten-vom-19-12-2026-03-01-2027/)
 [Infos Atempause zwischen den Jahren](https://www.porzer-rheinkirchen.de/atempause-zwischen-den-jahren/)

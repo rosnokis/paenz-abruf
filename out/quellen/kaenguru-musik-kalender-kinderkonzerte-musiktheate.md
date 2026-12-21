@@ -6,34 +6,25 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Kling, Glöckchen, kling"](https://www.kaenguru-online.de/kalender/musik/kling-gloeckchen-kling/2026-12-20)
-★ Kinderkonzert mit Werken von Leopold Mozart, Arvo Pärt, Gustav Holst u. a. für Kinder von 5 bis 7 Jahren
-20.12.2026
-11:00 Uhr
-Beethovenhalle Bonn
-Bonn
-[„Hänsel und Gretel"](https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-20)
-★ Opernklassiker für Familien ab 6 Jahren
-16:00 Uhr
-Oper Bonn
-[Höhner Weihnacht 2026](https://www.kaenguru-online.de/kalender/musik/hoehner-weihnacht-2026/2026-12-20)
-Weihnachtskonzert mit kölschen Liedern, Höhner-Hits und traditionellen Weihnachtsliedern
-Maritim Hotel Köln
-Köln
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-21)
 ★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
 21.12.2026
 11:30 Uhr
 ★ Kinderoper Köln
+Köln
 [Engel&Esel Weihnachtskonzert](https://www.kaenguru-online.de/kalender/musik/engel-esel-weihnachtskonzert-1/2026-12-21)
 ★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
+16:00 Uhr
 Senftöpfchen Theater
 [Engel&Esel Weihnachtskonzert](https://www.kaenguru-online.de/kalender/musik/engel-esel-weihnachtskonzert-1/2026-12-22)
 22.12.2026
 14:30 Uhr
 [„Hänsel und Gretel"](https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-23)
+★ Opernklassiker für Familien ab 6 Jahren
 23.12.2026
 18:00 Uhr
+Oper Bonn
+Bonn
 [„Hänsel und Gretel"](https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-25)
 25.12.2026
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-26)
@@ -69,3 +60,11 @@ Paul-Gerhardt-Kirche Lindenthal
 WDR-Funkhaus
 [„Alles, was klingt"](https://www.kaenguru-online.de/kalender/musik/alles-was-klingt/2027-01-29)
 16:30 Uhr
+[Tanz mal mit der Maus](https://www.kaenguru-online.de/kalender/musik/tanz-mal-mit-der-maus/2027-01-30)
+30.01.2027
+★ [Kinder singen hier & jetzt](https://www.kaenguru-online.de/kalender/musik/kinder-singen-hier-jetzt-1/2027-02-20)
+20.02.2027
+[„Arielle! Unter Wasser ist was los"](https://www.kaenguru-online.de/kalender/musik/arielle-unter-wasser-ist-was-los/2027-02-27)
+★ Funtastico-Kindermusical nach dem Disney-Klassiker „Arielle“ mit 60 jungen Darsteller:innen
+27.02.2027
+Brunosaal Klettenberg

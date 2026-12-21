@@ -1,0 +1,211 @@
+[
+ {
+  "name": "Kinderflohmarkt im Krewelshof Lohmar",
+  "startDate": "2027-01-31T09:00:00+01:00",
+  "endDate": "2027-01-31T15:00:00+01:00",
+  "location": {
+   "name": "Krewelshof Lohmar",
+   "address": "Krewelshof 1, 53797 Lohmar"
+  },
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-01-31/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/"
+ },
+ {
+  "name": "Kinderflohmarkt im Krewelshof Lohmar",
+  "startDate": "2027-02-28T09:00:00+01:00",
+  "endDate": "2027-02-28T15:00:00+01:00",
+  "location": {
+   "name": "Krewelshof Lohmar",
+   "address": "Krewelshof 1, 53797 Lohmar"
+  },
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-02-28/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/"
+ },
+ {
+  "name": "Kinderflohmarkt im Krewelshof Lohmar",
+  "startDate": "2027-03-21T09:00:00+01:00",
+  "endDate": "2027-03-21T15:00:00+01:00",
+  "location": {
+   "name": "Krewelshof Lohmar",
+   "address": "Krewelshof 1, 53797 Lohmar"
+  },
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-03-21/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/"
+ },
+ {
+  "name": "Kinderflohmarkt im Krewelshof Lohmar",
+  "startDate": "2027-04-25T09:00:00+02:00",
+  "endDate": "2027-04-25T15:00:00+02:00",
+  "location": {
+   "name": "Krewelshof Lohmar",
+   "address": "Krewelshof 1, 53797 Lohmar"
+  },
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-04-25/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/"
+ },
+ {
+  "name": "Kinderflohmarkt im Krewelshof Lohmar",
+  "startDate": "2027-05-30T09:00:00+02:00",
+  "endDate": "2027-05-30T15:00:00+02:00",
+  "location": {
+   "name": "Krewelshof Lohmar",
+   "address": "Krewelshof 1, 53797 Lohmar"
+  },
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-05-30/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/"
+ },
+ {
+  "name": "Kinderflohmarkt im Krewelshof Lohmar",
+  "startDate": "2027-06-27T09:00:00+02:00",
+  "endDate": "2027-06-27T15:00:00+02:00",
+  "location": {
+   "name": "Krewelshof Lohmar",
+   "address": "Krewelshof 1, 53797 Lohmar"
+  },
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-06-27/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/"
+ },
+ {
+  "name": "Kinderflohmarkt im Krewelshof Lohmar",
+  "startDate": "2027-07-25T09:00:00+02:00",
+  "endDate": "2027-07-25T15:00:00+02:00",
+  "location": {
+   "name": "Krewelshof Lohmar",
+   "address": "Krewelshof 1, 53797 Lohmar"
+  },
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-07-25/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/"
+ },
+ {
+  "name": "Kinderflohmarkt im Krewelshof Lohmar",
+  "startDate": "2027-08-28T09:00:00+02:00",
+  "endDate": "2027-08-28T15:00:00+02:00",
+  "location": {
+   "name": "Krewelshof Lohmar",
+   "address": "Krewelshof 1, 53797 Lohmar"
+  },
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-08-28/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/"
+ },
+ {
+  "name": "Kinderflohmarkt im Krewelshof Lohmar",
+  "startDate": "2027-09-25T09:00:00+02:00",
+  "endDate": "2027-09-25T15:00:00+02:00",
+  "location": {
+   "name": "Krewelshof Lohmar",
+   "address": "Krewelshof 1, 53797 Lohmar"
+  },
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-09-25/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/"
+ },
+ {
+  "name": "Kinderflohmarkt im Krewelshof Lohmar",
+  "startDate": "2027-10-30T09:00:00+02:00",
+  "endDate": "2027-10-30T15:00:00+02:00",
+  "location": {
+   "name": "Krewelshof Lohmar",
+   "address": "Krewelshof 1, 53797 Lohmar"
+  },
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-10-30/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/"
+ },
+ {
+  "name": "Kinderflohmarkt im Krewelshof Lohmar",
+  "startDate": "2027-11-27T09:00:00+01:00",
+  "endDate": "2027-11-27T15:00:00+01:00",
+  "location": {
+   "name": "Krewelshof Lohmar",
+   "address": "Krewelshof 1, 53797 Lohmar"
+  },
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-11-27/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/"
+ }
+]

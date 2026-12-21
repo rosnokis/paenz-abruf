@@ -18,78 +18,75 @@ Siegburg - Von Freitag, den 20. November bis Dienstag, den 22. Dezember 2026 tau
 Mittelalterliche Marktstände füllen den Platz, Handwerksmeister sind bei der Arbeit, liebliche und derbe Lieder des Mittelalters werden vorgetragen,Gaukelei und Schabernack unterhalten das Publikum auf dem zentral gelegenen Marktplatz. (PR)
 Kommentar von Redaktion am 09.12.2024
 Wir kommen gerne hierher. Die Anfahrt mit der Bahn ist auch vom Mülheimer Bahnhof schnell gemacht, das Auto kann definitiv stehen bleiben. Die Verbindung zwischen Markt und Mittelalter ist stimmig. Die Preise passen, es gibt für jeden Geschmack etwas zu essen. Die Spanferkel am Drehspieß sind sehr beliebt. Unsere Reibekuchen kriegen wir etwas versteckt am Nordrand des Platzes. Auf der Marktübersicht ist der Stand leider nicht drauf. Wer Samstags kommt, freut sich über ein noch breiteres Angebot: Dann ist zusätzlich der Wochenmarkt..
-(© Offene Jazzhausschule)
-[Jazzhausschule - Lageplan (OSM)](https://www.openstreetmap.org/)
-Offene Jazzhausschule - Winterfestival 2026
-Mülheim - Das inklusive Stadtteilorchester [„Sounds of Buchheim“](https://www.jazzhausschule.de/soziokultur-aktuelle-projekte/1206-sob) lud am Sonntag, den 13. Dezember 2026, um 16:00 Uhr, zum Eröffnungskonzert des Winterfestivals in den [Don Bosco Club](https://www.don-bosco-club.de/) an der [Tiefentalstraße](https://www.openstreetmap.org/) in Köln-Mülheim ein.
-Vom 13. bis 20. Dezember 2026 veranstaltet die [Offene Jazzhausschule](https://www.jazzhausschule.de/) das [Winterfestival 2026](https://www.jazzhausschule.de/aktuelles/1556-winterfestival-2026), bei freiem Eintritt an allen Spielorten in ganz Köln. Von Mülheim bis in die Eigelsteintorburg, quer durch die Stadt ins LOFT und in den Stadtgarten.
-Auch in diesem Jahr füllen wir den Dezember mit den Auftritten unserer Bands, Chöre, Combos und Ensembles. Von fetzigen Beats zu abstrakten Improvisationen, von Youngster- und TeenBands zu Erwachsenen-Ensembles. (Offene Jazzhausschule)
-Schloss Benrath (© Bild Uwe Barghaan, CC BY-SA 3.0, Wikipedia)
-[Schloss Benrath / Weihnachtsmarkt](https://www.schloss-benrath.de/weihnachtsmarkt)
-[Stiftung Schloss und Park Benrath](https://www.schloss-benrath.de/)
-[Wikipedia](https://de.wikipedia.org/wiki/Schloss_Benrath)
-Weihnachtsmarkt Schloss Benrath 2026
-Benrath - Am Wochenende von Freitag, 18. bis Sonntag, 20. Dezember 2026 bildet Schloss Benrath im Düsseldorfer Süden wieder die stimmungsvolle Kulisse für einen außergewöhnlichen Weihnachtsmarkt.
-★ Traditionelle, historische und originelle Weihnachtsmarktstände laden mit ihrer Produktvielfalt zum Verweilen, Bummeln und Träumen ein. Besondere Angebote und Führungen rund um die Themen Weihnachten und Winter, sowie ein vielfältiges Angebot für Kinder, bilden das Begleitprogramm.
-An allen vier Adventswochenenden ist der Markt freitags von 14-21 Uhr, samstags von 11-21 Uhr und sonntags von 11-20 Uhr geöffnet. Der Eintritt ist frei. Die Adresse lautet: Benrather Schloßallee 100-108, 40597 Düsseldorf. (md/MF)
-Burgweihnacht Burg Satzvey (© Burg Satzvey)
-[Aktuelle Termine](https://www.burgsatzvey.de/veranstaltungen/)
-[Burg Satzvey](http://www.burgsatzvey.de/)
-Burgweihnacht auf Burg Satzvey 2026
-Mechernich - Am Samstag, den 19. und Sonntag, den 20. Dezember 2026 ist wieder Burgweihnacht auf Burg Satzvey. Samstag von 12:00 bis 20:00 Uhr, und am Sonntag von 12:00 bis 19:00 Uhr.
-Die mittelalterliche Wasserburg ist aus dem 12. Jahrhundert und in Mechernich-Satzvey gelegen. Mit der Burgweihnacht findet das Veranstaltungsjahr seinen stimmungsvollen Ausklang mit dem wohl schönsten und romantischsten Weihnachtsmarkt mit mittelalterlichem Krippenspiel.
-★ Um die Burg erhalten zu können, machte sie der Eigentümer dem Publikum zugänglich. Regelmäßige Veranstaltungen wie Ritterfestspiele, Fantasydays, historische Basare, saisonale Märkte und Feste finden auf dem Burggelände statt. [(Wikipedia)](http://de.wikipedia.org/wiki/Burg_Satzvey)
-Schloss Dyck, 41363 Jüchen (© Klaus Littmann, CC BY-SA 3.0, Wikipedia)
-[Aktuelle Termine](http://www.stiftung-schloss-dyck.de/de/veranstaltungen/jahresprogramm.html)
-[Anfahrt / OSM](https://www.openstreetmap.org/)
-[Dycker Feld](https://wp.eghn.org/de/dycker-feld/)
-★ [Nikolauskloster](https://de.wikipedia.org/wiki/Nikolauskloster_(J%C3%BCchen))
-[Stiftung Schloss Dyck](http://www.stiftung-schloss-dyck.de/)
-Schlossweihnacht auf Schloss Dyck 2026
-Jüchen - Am Samstag, den 19. und Sonntag, den 20. Dezember 2026 ist von 10:00 Uhr bis 20:00 Uhr vor dem Wasserschloss der Weihnachtsmarkt. Es duftet nach Tannengrün, Plätzchen und gebrannten Mandeln.
-Feuerkörbe verbreiten anheimelnde Wärme. Rund 140 Aussteller bieten ausgewählte Geschenkideen an. Das hochwertige Angebot an Weihnachtsdekorationen, Schmuck, Textilien, Wohnaccessoires und Kunstgewerbe rundet das Bild einer festlichen Schlossweihnacht ab.
-Und weil der Besuch auch hungrig macht, werden in mehreren Gastronomiebereichen eine große Auswahl an kulinarischen Köstlichkeiten angeboten. Das Schloss Dyck in Jüchen ist eines der bedeutendsten Wasserschlösser des Rheinlandes. (Schloss Dyck)
-Weihnachtsbaumverkauf beim Wassersportverein Neptun. (Bild Neptun)
-[Kanusport / Wikipedia](http://de.wikipedia.org/wiki/Kanusport)
-[Wassersportfreunde Neptun](http://www.wsf-neptun-koeln.de/)
-Wassersportfreunde Neptun - Weihnachtsbaumverkauf
-Mülheim - Wir laden Sie herzlich am Samstag, den 19. und Sonntag, den 20. Dezember 2026 zur Weihnachtsbaum-Verkaufsaktion ein. Alle Mülheimer, die einen schönen Weihnachtsbaum wollen, sollen den auch bekommen.
-Die Weihnachtsbäume stammen von einem bio-zertifizierten Forstbetrieb aus dem Sauerland. Kommen Sie zu unserem Vereinshaus am Stammheimer Ufer zum Weihnachtsbaum-Verkauf jeweils von 12:00 Uhr bis 20:00 Uhr.
-Es gibt in der Zeit auch Glühwein und andere Getränke. In der Zeit können Sie sich zusätzlich über den Sport des Wander-Kajaks informieren und sich gerne in unserem Vereinshaus umsehen. Der Verein hat seinen eigenen Zugang zum Rhein. (PR)
-Die Kölner Seilbahn (Bild Kölner Seilbahn)
-[Kölner Seilbahn](http://www.koelner-seilbahn.de/german/index.html)
-[Rheinseilbahn / Wikipedia](http://de.wikipedia.org/wiki/Rheinseilbahn_%28K%C3%B6ln%29)
-[Seilbahn - Lageplan / OSM](https://www.openstreetmap.org/)
-Kölner Seilbahn - Adventsfahrten 2026
-Riehl - Am Adventswochenende, Samstag, den 19. und Sonntag, den 20. Dezember 2026 bietet die Kölner Seilbahn von 10:00 Uhr bis 18:00 Uhr Adventsfahrten an. Die Fahrten wurden 2021 erstmalig angeboten und wurden gut angenommen.
-Für den Ein- und Ausstieg in die Seilbahn stehen die Stationen „Zoo“ und „Rheinpark“ zur Verfügung. Letzter „Eincheck“ ist jeweils um 17.45 Uhr. In etwa 15 Minuten geht es zwei Mal über den Rhein, mit Ausblick auf den herbstlichen Rheinpark und das Altstadtpanorama.
-Es gelten die normalen Fahrpreise. Dieist die letzte Sonderfahrten zum Advent in diesem Jahr. [(Kölner Seilbahn)](https://www.koelner-seilbahn.de/fahrten.html)
 Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
 [Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
 [Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
 Lichtspiele Kalk - Dune: Part Three
-Kalk - Am Sonntag, den 20. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
+Kalk - Am Montag, den 21. Dezember 2026 zeigen die Lichtspiele Kalk um 16:00 Uhr und um 19:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
 Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
 Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
-Sie wollen am vierten Advent noch ein bisschen Jazzluft tanken? Aber gerne doch.. (© rb/MF)
-[delljazz e.V. Förderverein Dellbrücker Jazzfreunde](https://www.delljazz.de/)
-delljazz - Merry Little X-mas
-Dellbrück - Am Sonntag, den 20. Dezember 2026 um 16:30 Uhr, lädt delljazz wieder zu dem beliebten Weihnachtskonzert „Merry Little Christmas“ in die Pfarrkirche St. Joseph ein. (Einlass 16:00 Uhr)
-Veranstaltungsort ist die Kirche St. Joseph, Thurner Str. 2, 51069 Köln-Dellbrück. Es gehört zum Selbstverständnis des Vereins, dass der Eintritt bei allen Veranstaltungen frei ist.
-Der Förderverein Dellbrücker Jazzfreunde e.V. - delljazz - hat sich die Belebung der Dellbrücker Kulturlandschaft mit dem Schwerpunkt Jazz zum Ziel gesetzt. Aushängeschild ist das von delljazz organisierte Festival, die "Dellbrücker Jazzmeile". (delljazz)
-Feuerzermonie im Steinbruch. (© B&B)
-[Parkplatz Sportzentrum](http://goo.gl/maps/fSFy)
-[Sinneswald / Spinnerei](http://www.sinneswald.net/)
-Feuerzeremonie zur Wintersonnenwende 2026
-Leichlingen - Am Sonntag, den 20. Dezember 2026, findet ab 18:00 Uhr, wie jedes Jahr, im Steinbruch auf dem Gelände der historischen Spinnerei eine Feuer-Zeremonie anlässlich der Sommer-Sonnenwende statt.
-Am längsten Tag feiern wir in einem Ritual, wie unsere Ahnen, am großen Feuer die Wiederkehr der dunkleren Tage. Fackeln, Lichter, Segenssprüche und der rituelle Gang um das Feuer bestärken uns für das kommende Neue.
-Bedingt durch die romantische, aber eben auch schmale Tallage gibt es nur wenige Parkplätze. Nutzen Sie bitte die Parkplätze des Sportzentrums am Taleingang. Es sind nur wenige Minuten zu Fuß. Eine Anmeldung ist erforderlich! (Spinnerei Braun & Brudes)
-Seit 2006 finden auf dem alten Gutshof Trödelmärkte statt. Engelshof, Oberstraße 96, 51149 Köln-Porz-Westhoven (Foto Engelshof)
-[Bürgerzentrum Engelshof e.V.](https://engelshof.net/)
-Trödelmarkt im Engelshof
-Porz - Am Sonntag, den 20. Dezember 2026 von 11:00 - 17:00 Uhr, findet im Bürgerzentrum Engelshof wieder der Trödelmarkt statt. Bereits seit 2006 richtet der Engelshof monatlich die beliebtenTrödelmarkte aus.
-Der Charme des alten Gutshofes passt gut zu den monatlich stattfindenden Märkten. Hier darf jeder seine Waren ausstellen, Neuwaren sind nicht gestattet. Für das leibliche Wohl ist gesorgt: Kaffee, Kuchen, Crepes oder Würstchen vom Grill runden das gemütliche Ambiente ab.
-Da es bei trockenem Wetter bei uns zumeist voll wird, kann es schwierig sein, einen Parkplatz zu finden. Sie können auch gerne mit den öffentlichen Verkehrsmitteln zu uns kommen, mit dem Rad anreisen oder ein paar Meter zu Fuß gehen. (BüZe Engelshof)
+[Der Kurzfilmtag in Köln](https://kurzfilmtag.com/index.php?node=veranstaltungsorte&ort=K%C3%B6ln)
+Kurzfilmtag 2026
+Köln - Am Montag, den 21. Dezember 2026, ist der kürzeste Tag des Jahres. Er setzt den Glanzpunkt auf das deutschlandweit größte [Kurzfilmfestival](https://kurzfilmtag.com/) des Jahres. Es findet vom 15. bis zum 21. Dezember 2026 statt.
+In vielen Kinos bestimmt das kurze Format den Spielplan. Über 25.000 Zuschauer machen sich auf den Weg, um auf professioneller oder improvisierter Leinwand in kurzfilmische Welten einzutauchen.
+Heute feiert das Publikum den Kurzfilm als Einstieg in die Filmwelt für den Nachwuchs, als Kabinettstück gestandener Filmemacher, als Spielwiese für Experimentierfreudige. (PR)
+SPD Bürgerbüro, Mülheimer Freiheit 132, 51063 Köln-Mülheim (rb/MF)
+Bürgersprechstunde der SPD
+Mülheim - Am Montag, den 21. Dezember 2026 lädt von 14:00 Uhr bis 16:00 Uhr die SPD-Landtagsabgeordnete des Stadtbezirks Mülheim, [Carolin Kirsch](https://de.wikipedia.org/wiki/Carolin_Kirsch), zu einer [Bürgersprechstunde](https://www.carolin-kirsch.de/termine/) in das Wahlkreisbüro ein.
+Bis 16:00 Uhr können die Bürger sich mit ihrer Landtagsabgeordneten über aktuelle politische Fragen und Themen austauschen. Die Bürgersprechstunden sind an jeden letzten Montag im Monat. Um Anmeldung wird gebeten:
+Per Mail an [E-Mail] oder telefonisch unter 0221-29808457 anmelden. Frau Carolin Kirsch betreibt das Bürgerbüro zusammen mit [Prof. Dr. Karl Lauterbach](https://de.wikipedia.org/wiki/Karl_Lauterbach), unseren ehemaligen Bundes-Gesundheitsminister. (PR)
+Kalk - Am Dienstag, den 22. Dezember 2026 zeigen die Lichtspiele Kalk um 16:00 Uhr und um 19:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
+Kalk - Am Mittwoch, den 23. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
+Topos, Hauptstraße 124, 51373 Leverkusen-Wiesdorf (© OSM)
+[Aktuelle Termine](https://www.jazz-lev.de/vorschau-2026.html)
+[Jazz Leverkusen e.V.](http://www.jazz-lev.de/)
+Ralf Hermanns Duett im Topos
+Leverkusen - Am Mittwoch den 23. Dezember 2026 ist das [Ralf Hermanns Duett](https://www.jazz-lev.de/23.12.-26-ralf-hermanns.html) zu Gast im Topos, dem Vereinslokal des Jazz e.V. Einlass ist um 19:00 Uhr, Konzertbeginn um 20:00 Uhr.
+In unserem Vereinslokal topos bieten wir von Jazz und Blues - Konzerten, Lesungen, Jazzfestivals, Riverboatshuffles, Street Life und dem Leverkusener Kneipenfestival ein vielfältiges Programm an.
+Wir verfolgen auschließlich gemeinnützige Zwecke zur Förderung von Kunst und Kultur, besonders aller live dargestellten Musikrichtungen, um ihren Freunden lebendige Konzerte bieten zu können. (PR)
+Aufgrund von Unstimmigkeiten soll jetzt auch bei Brettspielen der Videobeweis eingeführt werden.. (Scherz, © rb/MF)
+[Et Kapellche e.V.](http://etkapellche.de/)
+Et Kapellche e.V. - Spieleabend
+Mülheim - Am Mittwoch, den 23. Dezember 2026 ist ab 18:00 Uhr wieder der beliebte Spieleabend im Kapellchen. Ihr könnt auch gerne Freunde mitbringen, aber nur, wenn ihr sie am Ende des Abends auch wieder mitnehmt..
+Gespielt wird, was gefällt: Skat, Doppelkopf, Rommé, Canasta, Mühle, Dame, Schach, Halma, Mensch-ärgere-dich-nicht und Malefiz sind da. Andere Spiele für vier Personen an einem Tisch können mitgebracht werden.
+Die Teilnahme ist kostenlos und unverbindlich. Eine kleine Spende ist gerne gesehen. Getränke sind im Kapellche vorhanden, eingeheizt wurde auch bereits. Kontakt [E-Mail]. (Et Kapellche e.V.)
+Wochenmarkt Buchforst, Waldecker Straße (Bild Britta Schlier, Rheinisches Bildarchiv)
+[Marktverwaltung / Stadt Köln](http://www.stadt-koeln.de/service/adressen/marktverwaltung)
+[Märkte / allgemeine Termine](https://koeln-muelheim.de/termine.php?KatID=64)
+Wochenmarkt in Buchforst
+Buchforst - Am Mittwoch, den 23. Dezember 2026 ist von 07:00 Uhr bis 13.00 Uhr [Wochenmarkt](https://www.stadt-koeln.de/wirtschaft/maerkte/wochenmaerkte/buchforst-waldecker-strasse) an der Waldecker Straße. Der Markt findet auch samstags statt. Sie erreichen ihn mit der KVB-Linie 3 oder dem Bus 159.
+In Köln gibt es 66 Wochenmärkte an 39 Standorten. Hier finden Sie frisches Obst, Gemüse, Fleisch, Fisch, Blumen und vieles mehr und natürlich auch einen Treffpunkt im Veedel. Auf den Seiten der Stadt Köln können Sie gezielt suchen:
+Nach Stadtbezirken, Wochentagen und Schwerpunkten, wie z.B. Ökomärkten. Im Stadtbezirk 9 (Mülheim) sind regelmäßige Wochenmärkte in Buchforst, Dellbrück, Flittard, Mülheim, Holweide und Stammheim. [(Stadt Köln)](https://www.stadt-koeln.de/wirtschaft/maerkte/wochenmaerkte/)
+Julaftonen (Der Heilige Abend), Aquarell von Carl Larsson (Wikipedia)
+[Feiertage](https://koeln-muelheim.de/termine.php?KatID=190)
+[Kleine Weihnachtsmusik?](https://www.youtube.com/watch?v=xMtuVP8Mj4o)
+Heiligabend 2026
+Mülheim - Am Donnerstag, den 24. Dezember 2026 ist Heiligabend, der Vorabend des Weihnachtsfestes. In Europa findet die familiäre Weihnachtsfeier mit Bescherung und Festessen meist am frühen Abend statt.
+★ In vielen Familien gehört auch der Besuch eines Gottesdienstes zum gewohnten Ritual. So sind die Gottesdienste am Heiligen Abend die am besten besuchten im ganzen Jahr. [(Wikipedia)](http://de.wikipedia.org/wiki/Heiliger_Abend)
+★ Kommentar: Wir wollen mehr Weihnachten: Ruhige, vergnügte Abende mit der Familie ohne Streit. Den Duft von Tannenbaum und Plätzchen. Die Freude an schönen Geschenken und leckerem Essen.. (rb/MF)
+Kommentar von Redaktion am 24.12.2020
+★ Dieses Jahr ist fast alles anders. Wir haben uns angesichts der Corona-Ansteckungsmuster entschieden, nicht in die Kirche zu gehen. Auch Feiern im größeren Kreis fallen aus. Das ist, ehrlich gesagt, ein kleiner Preis dafür, dass Familie und Verwandschaft nächstes Jahr hoffentlich noch vollzählig sind..
+Kommentar von Redaktion am 24.12.2021
+Update 2021: Erfreulicherweise sind wir noch vollzählig und geimpft und geboostert. Was für ein blödes Wort. Aber Auffrischungsimpfung ist auch nicht besser: "Ich hätte gerne eine Auffrischungsimpfung mit Colageschmack". Soweit kommt's noch.. Wir gehen inzwischen jedem Gespräch mit Impfgegnern aus dem Weg. Es ist mittlerweile ein Glaubenskrieg, bei dem sachliche Argumente nicht mehr zählen. Aber was soll's, wir sind alle nur sterblich. Der eine früher, der andere später..
+Kommentar von Redaktion am 24.12.2022
+Die Coronaeinschränkungen sind erst einmal vorbei. Wir feiern Weihnachten endlich wieder, wie früher. Das fällt uns aber mit dem Kanonendonner im Hintergrund nicht leicht. Der wird nicht leiser, wenn wir noch schnell eine Spende an das Blau-Gelbe Kreuz anweisen. Aber das schlechte Gewissen lässt nach, wenn auch nur ein wenig..
+Kommentar von Redaktion am 24.12.2024
+Gestern in den Nachrichten: Eine Gemeinde hat sich was Neues einfallen lassen und feiert am 23.12. in den Heiligen Abend "hinein." Das ist originell, denn der "Heilige Abend" ist selber ja schon ein Reinfeiern in das Weihnachtsfest am nächsten Tag..
+Kommentar von Redaktion am 22.03.2025
+Streng genommen, ist der Heilige Abend laut Bundesurlaubsgesetz kein Feiertag. Aber viele Betriebe handhaben das großzügiger. Hat da jemand "Gott sei Dank!" gesagt? Also, "Chef sei Dank" trifft es wohl eher..
+Geburt Jesu Christi, Fra Bartolomeo, gemeinfrei, Wikipedia
+[Islam / Wikipedia](http://de.wikipedia.org/wiki/Islam)
+[Judentum / Wikipedia](http://de.wikipedia.org/wiki/Judentum)
+[Sumer / Wikipedia](http://de.wikipedia.org/wiki/Sumer)
+[Weihnachten / Wikipedia](http://de.wikipedia.org/wiki/Weihnachten)
+Weihnachtsfest 2026 (§)
+★ Mülheim - Am Freitag, den 25. und Samstag, den 26. Dezember 2026 ist Weihnachten, ein Hauptfest des Kirchenjahres. Martin Luther förderte den Brauch des Beschenkens als Alternative zur Geschenksitte am Nikolaustag.
+★ So wollte er das Interesse der Kinder von Nikolaus weg auf Christus lenken. Es gibt pastorale Kritik am heutigen Weihnachtsfest: Es sei durch religionsfremde Motive verunreinigt, kommerzialisiert und profanisiert. Ein schlechtes Beispiel sei der Coca-Cola-Weihnachtsmann.
+Sind die Weihnachtsmärkte dann das gute Beispiel? Und was heißt religionsfremd? Juden, Christen und Muslime haben alle fröhlich vom Vorgänger abgeschrieben, etwas Neues dazu gerührt und fertig war eine neue Geschäftsidee. Frohe Weihnachten! (rb/MF)
+Kommentar von Jesses am 24.12.2021
+Unsere Religionen sind Erzählungen, die der Orientierung und Organisation dienen. Man darf sie nicht wörtlich nehmen, sondern soll dem verborgenen Sinn hinter den Worten folgen. Allerdings könnte man mit der Logik auch aus Harry-Potter-Romanen ein ganz neues Testament machen. Warum versucht es denn niemand mit einfachem Klartext? Aber wo bleibt dann der Raum für Auslegungen, Verdrehungen und Lügen? Nein, das wäre dann doch zu langweilig..
+Kommentar von Korrektor am 24.12.2022
+Hallo Jesses, ich stoße mich an deiner Vermutung, der Glaube diene dazu, Lügen zu verbreiten. Allerdings dient er offensichtlich auch nicht der Wahrheitsfindung. Anders lassen sich die verschiedenen Richtungen nicht erklären, die, jeder für sich, behaupten, einzig im Besitz der "Wahrheit" zu sein: Katholiken, Protestanten, Orthodoxe, Juden, Schiiten, Sunniten.. ich könnte jetzt noch eine Weile weiter aufzählen. Insofern hast du leider recht: Wenn Dutzende von Leuten gleichzeitig von sich behaupten, als einzige im Besitz der Wahrheit zu sein, hat mit Sicherheit keiner recht..
 Lade weitere Termine...
 Bitte alle Felder ausfüllen
 Name

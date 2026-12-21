@@ -19,13 +19,10 @@ MO
 17
 18
 19
+20
 25
 26
 28
-SO 20.12.
-[SO 20.12. Verein für deutsch-kurdische Freundschaft 14:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/verein-fuer-deutsch-kurdische-freundschaft-11/)
-[SO 20.12. Narcotics Anonymous | persisch 14:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-persisch-12/)
-[SO 20.12. Narcotics Anonymous 18:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-5/)
 MO 21.12.
 [MO 21.12. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-392/)
 ★ [MO 21.12. Eltern-Kind-Treff 09:30 Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/eltern-kind-treff-8/)

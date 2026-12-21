@@ -6,7 +6,29 @@ Foto: IMAGO / Eibner
 ★ Kindersachen sind teuer – und Kinder wachsen schnell! Wie gut, dass es Kinderflohmärkte gibt. Hier bekommt ihr günstig gebrauchte Kleidung, Schuhe und Spielsachen sowie die benötigte Ausstattung für Babys und Kleinkinder. Das spart bares Geld – und entlastet die Umwelt.
 ★ Deine KiTa, deine Schule oder deine Kirchengemeinde veranstaltet auch einen Kinderflohmarkt? Dann schreib uns über das Formular und wir nehmen den Flohmarkt gerne in unsere Übersicht auf.
 ★ Die Kinderflohmärkte und Familienflohmärkte in Köln und Umgebung:
-Es sind keine anstehenden Veranstaltungen vorhanden.
+31. Januar 2027
+9:00
+★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-01-31/)
+28. Februar 2027
+★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-02-28/)
+21. März 2027
+★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-03-21/)
+25. April 2027
+★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-04-25/)
+30. Mai 2027
+★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-05-30/)
+27. Juni 2027
+★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-06-27/)
+25. Juli 2027
+★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-07-25/)
+28. August 2027
+★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-08-28/)
+25. September 2027
+★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-09-25/)
+30. Oktober 2027
+★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-10-30/)
+27. November 2027
+★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-11-27/)
 ★ Ich kenne noch einen Kinderflohmarkt:
 Dieses Feld dient zur Validierung und sollte nicht verändert werden.
 Name (erforderlich)

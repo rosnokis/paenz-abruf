@@ -12,6 +12,7 @@ Sing mit!
 Von Musischer Vorschule bis zu Erwachsenenchören: Werde Teil der Kölner Dommusik.
 [Zur Übersicht](https://www.koelner-dommusik.de/sing-mit)
 Aktuelles
+[21.12.2026 Weihnachtsgruß von Schulseelsorger Burkhard Hofer](https://www.koelner-dommusik.de/grundschule/weihnachtsgruss-von-schulseelsorger-burkhard-hofer)
 [20.11.2026 Vokalensemble Kölner Dom führt Mozart-Requiem auf: „In dieser Musik geht es um Glauben und Hoffnung“](https://www.koelner-dommusik.de/choere/vokalensemble-koelner-dom-fuehrt-mozart-requiem-auf-in-dieser-musik-geht-es-um-glauben-und-hoffnung)
 [19.11.2026 Von der Kölner Dommusik an die Musikhochschule - Schüler/innen starten Jungstudium in Oboe, Gesang und Orgel](https://www.koelner-dommusik.de/musikschule/von-der-koelner-dommusik-an-die-musikhochschule-schueler-innen-starten-jungstudium-in-oboe-gesang-und-orgel)
 [17.11.2026 Zum Tod von Peter Dicke – ein engagierter Wegbereiter der Orgelpädagogik](https://www.koelner-dommusik.de/musikschule/zum-tod-von-peter-dicke-zum-tod-von-peter-dicke-ein-engagierter-wegbereiter-der-orgelpaedagogik)
@@ -21,4 +22,3 @@ Aktuelles
 [11.09.2026 Erzbischöfliche Musiktage vom 10. – 14. Februar 2027: Fünf Tage Singen, Musizieren und Gemeinschaft in Altenberg](https://www.koelner-dommusik.de/musikschule/erzbischoefliche-musiktage-vom-10-14-februar-2027-fuenf-tage-singen-musizieren-und-gemeinschaft-in-altenberg)
 [17.07.2026 Feriengruß von Schulseelsorger Burkhard Hofer](https://www.koelner-dommusik.de/grundschule/feriengruss-von-schulseelsorger-burkhard-hofer-1)
 [16.07.2026 Stellenangebot: Schulhausmeister/in (m, w, d) zum 01. Oktober 2026](https://www.koelner-dommusik.de/choere/stellenangebot-schulhausmeister-in-m-w-d-zum-01-juni-2026-oder-frueher-1)
-[15.07.2026 Freiwilliges Soziales Jahr (FSJ/BFD) bei der Kölner Dommusik – Starte mit uns ab dem 1. September 2026!](https://www.koelner-dommusik.de/choere/freiwilliges-soziales-jahr-fsj-bfd-bei-der-koelner-dommusik-starte-mit-uns-ab-dem-1-september-2026)

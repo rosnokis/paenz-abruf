@@ -2,7 +2,7 @@
 
 ## Quelle: https://eventguide.ai/de/koeln/mit-kindern
 ★ Events mit Kindern in Köln
-★ 254 Veranstaltungen für Familien
+★ 238 Veranstaltungen für Familien
 ★ Was kannst du in Köln mit Kindern unternehmen? Hier findest du aktuelle Veranstaltungen mit Familienbezug. Prüfe auf der Eventseite Altersempfehlung, Zeiten und Eintritt, bevor ihr loszieht.
 [Das kleine Zottel Mottel feiert Weihnachten, Mo., 21. Dezember – Mi., 23. Dezember](https://eventguide.ai/de/event/das-kleine-zottel-mottel-feiert-weihnachten-2026-12-21-3f46bc1cc2d0a1c6)
 Mo., 21. Dezember – Mi., 23. Dezember
@@ -17,8 +17,8 @@ ab 18,70 €
 Weihnachten in Gefahr
 Weihnachtsmarkt am Kölner Dom, Bühne
 Gratis
-[Die Weihnachtsgeschichte - erzählt vom Engel und vom Esel, So., 20. Dezember – Do., 24. Dezember](https://eventguide.ai/de/event/die-weihnachtsgeschichte-erza-hlt-vom-engel-und-vom-esel-2026-12-20)
-So., 20. Dezember – Do., 24. Dezember
+[Die Weihnachtsgeschichte - erzählt vom Engel und vom Esel, Mi., 23. Dezember – Do., 24. Dezember](https://eventguide.ai/de/event/die-weihnachtsgeschichte-erza-hlt-vom-engel-und-vom-esel-2026-12-23)
+Mi., 23. Dezember – Do., 24. Dezember
 Die Weihnachtsgeschichte - erzählt vom Engel und vom Esel
 Volksbühne am Rudolfplatz
 ★ [Ein Weihnachtsmärchen, Do., 24. Dezember – So., 27. Dezember](https://eventguide.ai/de/event/ein-weihnachtsma-rchen-2026-12-24)
@@ -31,8 +31,8 @@ Fr., 25. Dezember · 14:00 Uhr
 11. Kölner Weihnachtscircus
 Palastzelt Schanzenviertel
 ab 24,90 €
-[China Lights, So., 20. Dezember – Mo., 18. Januar 2027](https://eventguide.ai/de/event/china-lights-2026-12-20)
-So., 20. Dezember – Mo., 18. Januar 2027
+[China Lights, Mo., 21. Dezember – Mo., 18. Januar 2027](https://eventguide.ai/de/event/china-lights-2026-12-21)
+Mo., 21. Dezember – Mo., 18. Januar 2027
 China Lights
 Kölner Zoo
 ★ [Heinzels Wintermärchen, Sa., 26. Dezember · 11:00 Uhr](https://eventguide.ai/de/event/heinzels-winterma-rchen-2026-12-26)
@@ -40,6 +40,7 @@ Sa., 26. Dezember · 11:00 Uhr
 ★ Heinzels Wintermärchen
 Heumarkt
 [Der König verschenkt was, Mo., 21. Dezember – Sa., 02. Januar 2027](https://eventguide.ai/de/event/der-ko-nig-verschenkt-was-2026-12-21-31722f9ce5d04dd6)
+Ortsbild
 Mo., 21. Dezember – Sa., 02. Januar 2027
 Der König verschenkt was
 Oper Köln
@@ -48,8 +49,7 @@ So., 27. Dezember · 11:00 Uhr
 Ein Pferd kommt selten allein
 Museum für Ostasiatische Kunst
 ab 7,50 €
-[Weihnachtsmarkt am Kölner Dom, So., 20. Dezember – Mi., 23. Dezember](https://eventguide.ai/de/event/weihnachtsmarkt-am-ko-lner-dom-2026-12-20)
-So., 20. Dezember – Mi., 23. Dezember
+[Weihnachtsmarkt am Kölner Dom, Mo., 21. Dezember – Mi., 23. Dezember](https://eventguide.ai/de/event/weihnachtsmarkt-am-ko-lner-dom-2026-12-21)
 Weihnachtsmarkt am Kölner Dom
 Roncalliplatz
 [Weihnachts-Brunch im Eltzhof, Fr., 25. Dezember – Sa., 26. Dezember](https://eventguide.ai/de/event/weihnachts-brunch-im-eltzhof-2026-12-25)
@@ -65,16 +65,9 @@ Kölner Stadtgebiet
 Mo., 17. Mai 2027 · ganztägig
 DFB-Pokalfinale der Frauen
 RheinEnergieSTADION
-★ [Kölsche Tön för Pänz mit LUPO, So., 20. Dezember · 15:00 Uhr](https://eventguide.ai/de/event/ko-lsche-to-n-fo-r-pa-nz-lupo-in-der-zirkusfabrik-2026-12-20-4a2a85d5bc783f78)
-So., 20. Dezember · 15:00 Uhr
-★ Kölsche Tön för Pänz mit LUPO
-Zirkusfabrik Köln Dellbrück
-ab 19,50 €
-★ [Familienfilm MALI NANA – OMAS HAUS, So., 20. Dezember · 15:00 Uhr](https://eventguide.ai/de/event/familienfilm-mali-nana-omas-haus-2026-12-20-40d4a60cb108dee7)
-★ Familienfilm MALI NANA – OMAS HAUS
-Museum Ludwig
 ★ [Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme kostenlos) Jahresausklang:, So., 27. Dezember · 11:00 Uhr](https://eventguide.ai/de/event/familienfu-hrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilna-a1106b8fbad15891)
 ★ Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme kostenlos) Jahresausklang:
+Museum Ludwig
 ★ [Spukgeschichten an Silvester - Familienführung -1,5 Std. Stadtführung, Do., 31. Dezember · 14:30 Uhr](https://eventguide.ai/de/event/spukgeschichten-an-silvester-familienfu-hrung-1-5-std-stadtfu-hrung-2026-12-31)
 Do., 31. Dezember · 14:30 Uhr
 ★ Spukgeschichten an Silvester - Familienführung -1,5 Std. Stadtführung
@@ -103,4 +96,13 @@ Museum Schnütgen
 So., 10. Januar 2027 · 11:00 Uhr
 Engel&Esel-Produktionen
 Senftöpfchen
+[14. Pfannekuchensitzung - Krickel Krakel Kreideback - Rita + der kleine SCHOSCH, Sa., 23. Januar 2027 – So., 24. Januar 2027](https://eventguide.ai/de/event/14-pfannekuchensitzung-krickel-krakel-kreideback-rita-der-kleine-schosch-2027-01-23)
+Sa., 23. Januar 2027 – So., 24. Januar 2027
+14. Pfannekuchensitzung - Krickel Krakel Kreideback - Rita + der kleine SCHOSCH
+Bürgerzentrum Nippes
+★ [14. Pfannekuchensitzung – die Karnevalsshow für alle ab 4 Jahren, Sa., 30. Januar 2027 – So., 31. Januar 2027](https://eventguide.ai/de/event/14-pfannekuchensitzung-die-karnevalsshow-fu-r-alle-ab-4-jahren-2027-01-30)
+Sa., 30. Januar 2027 – So., 31. Januar 2027
+★ 14. Pfannekuchensitzung – die Karnevalsshow für alle ab 4 Jahren
+Comedia Theater
+ab 12 €
 ★ [Mehr laden](https://eventguide.ai/de/koeln/mit-kindern?page=2)

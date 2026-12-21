@@ -1,5 +1,5 @@
 URL: https://www.horizont-theater.de/produktionen/kuhswantje.html
-ABGERUFEN: 2026-12-20T23:19
+ABGERUFEN: 2026-12-21T22:05
 VON: tickets.yml
 
 Die Kuh Swantje

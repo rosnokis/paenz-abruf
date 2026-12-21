@@ -1,5 +1,33 @@
 [
  {
+  "name": "Kostenfreier Eintritt für ein Kind in die MutReiferei (5-12 J.)",
+  "startDate": "2027-01-09T11:00:00+01:00",
+  "endDate": "2027-01-09T18:00:00+01:00",
+  "offers": [
+   {
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://naturgut-ophoven.de/events/kleine-gespenster-machen-ferien-kursnr-67-538-942-164-922-658-281-330-985-555-637-613-290-187-376-162-704-963-264-351-596-731-891-531-218-677-722-854-229-300/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://naturgut-ophoven.de/"
+ },
+ {
+  "name": "Kostenfreier Eintritt für ein Kind in die MutReiferei (5-12 J.)",
+  "startDate": "2027-01-10T11:00:00+01:00",
+  "endDate": "2027-01-10T18:00:00+01:00",
+  "offers": [
+   {
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://naturgut-ophoven.de/events/kleine-gespenster-machen-ferien-kursnr-67-538-942-164-922-658-281-330-985-555-637-613-290-187-376-162-704-963-264-351-596-731-891-531-218-677-722-854-229-300-768/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://naturgut-ophoven.de/"
+ },
+ {
   "name": "Die Glücksbande &#8211; Nachhaltigkeit in Kita und Grundschule leicht gemacht (Kursnr. 1F)",
   "startDate": "2027-01-13T09:00:00+01:00",
   "endDate": "2027-01-13T12:00:00+01:00",
@@ -14,43 +42,15 @@
   "quelle": "https://naturgut-ophoven.de/"
  },
  {
-  "name": "Neujahrsempfang",
-  "startDate": "2027-01-17T11:00:00+01:00",
-  "endDate": "2027-01-17T14:00:00+01:00",
+  "name": "Kostenfreier Eintritt für ein Kind in die MutReiferei (5-12 J.)",
+  "startDate": "2027-01-16T11:00:00+01:00",
+  "endDate": "2027-01-16T18:00:00+01:00",
   "offers": [
    {
     "priceCurrency": "EUR"
    }
   ],
-  "url": "https://naturgut-ophoven.de/events/neujahrsempfang/",
-  "eventStatus": "EventScheduled",
-  "kinder": true,
-  "quelle": "https://naturgut-ophoven.de/"
- },
- {
-  "name": "Machen Sie Ihre Schule zur „Schule der Zukunft“ &#8211; jetzt informieren! (Kursnr. 2F)",
-  "startDate": "2027-01-18T15:00:00+01:00",
-  "endDate": "2027-01-18T16:30:00+01:00",
-  "offers": [
-   {
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://naturgut-ophoven.de/events/kleine-gespenster-machen-ferien-kursnr-67-538-942-164-922-658-281-330-610-932-428-867-143-853-589-221-989-520-711-281-995-295-987-710-284-990-823-747-129-947-285-931-364-626-246-978-955-984-297-535-10/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://naturgut-ophoven.de/"
- },
- {
-  "name": "Eisvergnügen für coole Socken (6-10J.)",
-  "startDate": "2027-01-22T16:00:00+01:00",
-  "endDate": "2027-01-22T18:00:00+01:00",
-  "offers": [
-   {
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://naturgut-ophoven.de/events/kleine-gespenster-machen-ferien-kursnr-67-538-942-164-922-658-281-330-985-555-637-613-290-187-376-162-704-963-264-351-596-731-891-531-218-677-722-854-806-301-808-231-199/",
+  "url": "https://naturgut-ophoven.de/events/kleine-gespenster-machen-ferien-kursnr-67-538-942-164-922-658-281-330-985-555-637-613-290-187-376-162-704-963-264-351-596-731-891-531-218-677-722-854-229-300-768-283/",
   "eventStatus": "EventScheduled",
   "kinder": true,
   "quelle": "https://naturgut-ophoven.de/"

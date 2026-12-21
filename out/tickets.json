@@ -21,7 +21,7 @@
   "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/": {
    "art": "ticketliste",
    "folge": "Shop-Seite nicht lesbar: robots.txt verbietet den Abruf",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "unklar",
    "txt": ""
   },
@@ -39,12 +39,10 @@
   },
   "https://diezirkusfabrik.com/veranstaltungen-in-der-zirkusfabrik/": {
    "art": "ticketliste",
-   "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-19T23:04",
+   "geprueft": "2026-12-21T22:05",
    "s": "unklar",
-   "txt": "",
-   "versucht": "2026-12-20T23:19"
+   "txt": ""
   },
   "https://engelshof.net/": {
    "art": "detailseite",
@@ -66,16 +64,15 @@
   },
   "https://eventfrog.de/de/p/fasnacht-fasching-karneval/party/kinderkarneval-koeln-vogelsang-2027-koeln-7524866664887762556.html": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "teilweise",
    "txt": "Da wir immer schnell ausverkauft sind, sichert euch eure Tickets am So.10.01.2027 ab 20:11 Uhr solange der Vorrat reicht. Die Karten sind nur online und max. 5  / Tickets: Tickets kaufen für Kinderkar"
   },
   "https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html": {
    "art": "ticketliste",
-   "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-20T23:19",
-   "s": "unklar",
-   "txt": ""
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "📞 JETZT KARTEN RESERVIEREN:"
   },
   "https://eventfrog.de/de/p/gruppen/peppa-feiert-weihnachten-tanztheater-clowneske-ab-3-jahr-7391967514643714747.html": {
    "art": "detailseite",
@@ -140,9 +137,10 @@
   },
   "https://eventfrog.de/de/p/kinderveranstaltungen/kurs/workshop-offener-kreativraum-fuer-kinder-ab-1-jahr-koeln-7517244742163237767.html": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
-   "s": "knapp",
-   "txt": "[Wenige Tickets Eventgruppe bis Sep 17 Luftakrobatikkurs für Kinder ab 6 Jahre in Dortmund 117 Events Tanzstudio VI-Dance, Dortmund (DE)](https://eventfrog.de/d"
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Tickets: Tickets kaufen für PhysioDino – Das GPS-Bewegungsabenteuer für Kinder, Kinderveranstaltungen / Familienveranstaltungen, Online-Event",
+   "ueber": "https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/physiodino-das-gps-bewegungsabenteuer-fuer-kinder-7540714635269297205.html"
   },
   "https://eventfrog.de/de/p/kinderveranstaltungen/puppentheater/warten-auf-das-christkind-kindertheater-zauberfloeckchen-koeln-7512530605977946251.html": {
    "art": "detailseite",
@@ -155,12 +153,6 @@
    "geprueft": "2026-12-19T23:04",
    "s": "knapp",
    "txt": "Tickets online kaufen oder Restkarten an der Tageskasse"
-  },
-  "https://familienhopper.de/events/deine-schokoladentafel-koeln-2026-11-29": {
-   "art": "detailseite",
-   "geprueft": "2026-11-29T04:36",
-   "s": "ausverkauft",
-   "txt": "Ausgebucht"
   },
   "https://familienhopper.de/events/deine-schokoladentafel-koeln-2026-12-04": {
    "art": "detailseite",
@@ -185,6 +177,18 @@
    "geprueft": "2026-12-19T23:04",
    "s": "ausverkauft",
    "txt": "Ausgebucht"
+  },
+  "https://familienhopper.de/events/der-fliegende-koffer-koeln-2026-12-27": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2026-12-27T10:00+01:00 | Der fliegende Koffer | Horizont Theater | Thürmchenswall 25, 50668 Köln | 10 EUR InStock | EventScheduled"
+  },
+  "https://familienhopper.de/events/der-kleine-weihnachtsbaum-koeln-2026-12-21": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2026-12-21T16:00+01:00 | Der kleine Weihnachtsbaum | Horizont Theater | Thürmchenswall 25, 50668 Köln | 10 EUR InStock | EventScheduled"
   },
   "https://familienhopper.de/events/der-koenig-verschenkt-was-koeln-2026-12-10": {
    "art": "detailseite",
@@ -216,6 +220,18 @@
    "s": "verfuegbar",
    "txt": "🎫 Tickets: [online](https://shop.oper.koeln/webshop/webticket/bestseatselect?eventId=2238)"
   },
+  "https://familienhopper.de/events/der-koenig-verschenkt-was-koeln-2026-12-21": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "🎫 Tickets: [online](https://shop.oper.koeln/webshop/webticket/bestseatselect?eventId=2239)"
+  },
+  "https://familienhopper.de/events/familienfuehrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilnahme-kostenlos-koeln-2026-12-27": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2026-12-27T11:00+01:00 | Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme kostenlos) | Museum Ludwig | Heinr"
+  },
   "https://familienhopper.de/events/family-night-weihnachtslieder-singen-santa-treffen-koeln-2026-12-12": {
    "art": "detailseite",
    "geprueft": "2026-12-12T18:00",
@@ -240,11 +256,11 @@
    "s": "ausverkauft",
    "txt": "Ausgebucht"
   },
-  "https://familienhopper.de/events/puppentheater-bluey-koeln-2026-11-29": {
+  "https://familienhopper.de/events/hafen-weihnachtsmarkt-am-schokoladenmuseum-koeln-2026-11-13": {
    "art": "detailseite",
-   "geprueft": "2026-11-29T04:36",
+   "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
-   "txt": "🎫 Tickets: [online](https://shop.erlebnisbauernhof-gertrudenhof.de/de/tickets)"
+   "txt": "Termin (strukturiert): 2026-12-21T11:00+01:00 | Hafen-Weihnachtsmarkt am Schokoladenmuseum | Rheinauhafen am Schokoladenmuseum | Am Schokoladenmuseum, 50678 Köl"
   },
   "https://familienhopper.de/events/puppentheater-das-grueffelokind-koeln-2026-12-12": {
    "art": "detailseite",
@@ -264,17 +280,17 @@
    "s": "verfuegbar",
    "txt": "🎫 Tickets: [online](https://shop.erlebnisbauernhof-gertrudenhof.de/de/tickets)"
   },
-  "https://familienhopper.de/events/schokoladig-bunt-und-lecker-koeln-2026-11-29": {
-   "art": "detailseite",
-   "geprueft": "2026-11-29T04:36",
-   "s": "ausverkauft",
-   "txt": "Ausgebucht"
-  },
   "https://familienhopper.de/events/schokoladig-bunt-und-lecker-koeln-2026-12-20": {
    "art": "detailseite",
    "geprueft": "2026-12-20T23:19",
    "s": "ausverkauft",
    "txt": "Ausgebucht"
+  },
+  "https://familienhopper.de/events/weihnachtskonzert-koeln-2026-12-21": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2026-12-21T16:00+01:00 | Weihnachtskonzert | Senftöpfchen-Theater | Große Neugasse 2-4, 50667 Köln | 18.7 EUR InStock | EventScheduled"
   },
   "https://familienhopper.de/koeln/indoor/": {
    "art": "detailseite",
@@ -296,7 +312,7 @@
   },
   "https://franzosensitzung.koeln": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "ausverkauft",
    "txt": "Bonjour! Die Sitzung am 7.1.27 ist bereits ausverkauft. Wir sind überwältigt von der Resonanz – Merci! Es gibt nun einen Zusatztermin am 6.1.27. VVK ab sofort! "
   },
@@ -326,7 +342,7 @@
   },
   "https://lossmersinge.ticket.io/": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
    "txt": "Karten gibt es gestaffelt nach Sitzblöcken von 33 bis 39 Euro plus Gebühren - max. sechs Karten pro Bestellung. Bitte beachtet, dass möglichst nur Karten pärche"
   },
@@ -353,12 +369,6 @@
    "geprueft": "2026-12-19T23:04",
    "s": "verfuegbar",
    "txt": "[Jetzt Tickets sichern Tickets](https://leverkusen-kultur.reservix.de/p/reservix/event/2521094)"
-  },
-  "https://lust-auf-leverkusen.de/veranstaltung/hoehner-weihnacht/": {
-   "art": "detailseite",
-   "geprueft": "2026-11-29T04:36",
-   "s": "verfuegbar",
-   "txt": "[Jetzt Tickets sichern Tickets](https://www.eventim.de/event/hoehner-hoehner-weihnacht-2026-forum-leverkusen-21013125)"
   },
   "https://lust-auf-leverkusen.de/veranstaltung/jimmy-kelly-the-streetorchestra-celebrate-a-kelly-christmas/": {
    "art": "detailseite",
@@ -483,7 +493,7 @@
   "https://studioelfkoeln.de/die-sendung-mit-der-nudel/": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "unklar",
    "txt": ""
   },
@@ -525,9 +535,10 @@
   },
   "https://theaterimwalzwerk.de/familienprogramm/": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
-   "s": "knapp",
-   "txt": "Nur noch wenige Karten"
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2026-12-23T11:00:00+01:00 | Familien Weihnachtsspecial - Tobis kleines Weihnachtswunder | Theater im Walzwerk | Rommerskirchener Straße 2",
+   "ueber": "https://www.eventbrite.de/e/1100-familien-weihnachtsspecial-tobis-kleines-weihnachtswunder-tickets-2002282891027"
   },
   "https://vbnlev.de/maerchen": {
    "art": "ticketliste",
@@ -652,7 +663,7 @@
   "https://volksbuehne-rudolfplatz.de/programm/linus-faber-elfenmission-2026-12-30/": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "unklar",
    "txt": ""
   },
@@ -809,32 +820,32 @@
   "https://www.horizont-theater.de/produktionen/kuhswantje.html": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "unklar",
    "txt": ""
   },
   "https://www.horizont-theater.de/produktionen/maryhappy.html": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "unklar",
    "txt": ""
   },
   "https://www.k-k-t.de/stuecke/das-kleine-zottel-mottel-feiert-weihnachten": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
-   "s": "knapp",
-   "txt": "nur noch Restkarten"
+   "geprueft": "2026-12-21T22:05",
+   "s": "unklar",
+   "txt": ""
   },
   "https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "unklar",
    "txt": ""
   },
   "https://www.kindaling.de/indoorspielplaetze/freies-spiel-mitmachtheater-kreative-workshops/koeln-nippes": {
    "art": "detailseite",
-   "geprueft": "2026-12-17T01:55",
+   "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
    "txt": "[Jetzt buchen*](https://littlemindsstudio.de)"
   },
@@ -864,7 +875,7 @@
   },
   "https://www.kindaling.de/kindertheater-shows/der-feuervogel-koeln-holweide/koeln-holweide": {
    "art": "detailseite",
-   "geprueft": "2026-12-17T01:55",
+   "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
    "txt": "[Jetzt buchen*](https://www.cassiopeia-buehne.de)"
   },
@@ -964,23 +975,83 @@
    "s": "verfuegbar",
    "txt": "[Jetzt buchen](https://www.kindaling.de/tickets/100192/bookings/new)"
   },
-  "https://www.kindaling.de/sonstige-veranstaltungen/fahrtage-dampfbahn-leverkusen/leverkusen": {
-   "art": "detailseite",
-   "geprueft": "2026-11-29T04:36",
-   "s": "verfuegbar",
-   "txt": "[Jetzt buchen 6 - 10 J](https://www.kindaling.de/kinderyoga/eltern-kind-yoga-workshop-yoga-studio-ashtanga-connection/koeln-ehrenfeld) [4 - 99 J](https://www.ki"
-  },
   "https://www.kindaling.de/sonstige-veranstaltungen/grosser-familientag-weihnachts-kreativwerkstatt-nikolaus/koeln-ehrenfeld": {
    "art": "detailseite",
    "geprueft": "2026-12-01T04:39",
    "s": "verfuegbar",
    "txt": "[Jetzt buchen 7 - 12 J](https://www.kindaling.de/klettercamps/x4kids-entdeckercamp-4-tage-von-krankenkassen-anerkannt-x4kids-am-blackfoot-beach/koeln-chorweiler"
   },
+  "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-01-31/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2027-01-31T09:00:00+01:00 | Kinderflohmarkt im Krewelshof Lohmar | Krewelshof Lohmar | Krewelshof 1, 53797 Lohmar | 0 EUR inStock | Event"
+  },
+  "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-02-28/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2027-02-28T09:00:00+01:00 | Kinderflohmarkt im Krewelshof Lohmar | Krewelshof Lohmar | Krewelshof 1, 53797 Lohmar | 0 EUR inStock | Event"
+  },
+  "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-03-21/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2027-03-21T09:00:00+01:00 | Kinderflohmarkt im Krewelshof Lohmar | Krewelshof Lohmar | Krewelshof 1, 53797 Lohmar | 0 EUR inStock | Event"
+  },
+  "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-04-25/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2027-04-25T09:00:00+02:00 | Kinderflohmarkt im Krewelshof Lohmar | Krewelshof Lohmar | Krewelshof 1, 53797 Lohmar | 0 EUR inStock | Event"
+  },
+  "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-05-30/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2027-05-30T09:00:00+02:00 | Kinderflohmarkt im Krewelshof Lohmar | Krewelshof Lohmar | Krewelshof 1, 53797 Lohmar | 0 EUR inStock | Event"
+  },
+  "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-06-27/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2027-06-27T09:00:00+02:00 | Kinderflohmarkt im Krewelshof Lohmar | Krewelshof Lohmar | Krewelshof 1, 53797 Lohmar | 0 EUR inStock | Event"
+  },
+  "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-07-25/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2027-07-25T09:00:00+02:00 | Kinderflohmarkt im Krewelshof Lohmar | Krewelshof Lohmar | Krewelshof 1, 53797 Lohmar | 0 EUR inStock | Event"
+  },
+  "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-08-28/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2027-08-28T09:00:00+02:00 | Kinderflohmarkt im Krewelshof Lohmar | Krewelshof Lohmar | Krewelshof 1, 53797 Lohmar | 0 EUR inStock | Event"
+  },
+  "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-09-25/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2027-09-25T09:00:00+02:00 | Kinderflohmarkt im Krewelshof Lohmar | Krewelshof Lohmar | Krewelshof 1, 53797 Lohmar | 0 EUR inStock | Event"
+  },
+  "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-10-30/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2027-10-30T09:00:00+02:00 | Kinderflohmarkt im Krewelshof Lohmar | Krewelshof Lohmar | Krewelshof 1, 53797 Lohmar | 0 EUR inStock | Event"
+  },
+  "https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-11-27/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2027-11-27T09:00:00+01:00 | Kinderflohmarkt im Krewelshof Lohmar | Krewelshof Lohmar | Krewelshof 1, 53797 Lohmar | 0 EUR inStock | Event"
+  },
   "https://www.koelner-philharmonie.de/en/events/philharmonieveedel-panz/9540": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
-   "s": "ausverkauft",
-   "txt": "Schaltfläche: Soldout"
+   "geprueft": "2026-12-21T22:05",
+   "s": "teilweise",
+   "txt": "Schaltfläche: Soldout / Termin (strukturiert): 2027-02-14T11:00:00+01:00 | PhilharmonieVeedel Pänz | COMEDIA Theater | Vondelstr. 4-8, 50677 Köln | 8.00 EUR InStock | 4.00 EUR InStock "
   },
   "https://www.kollwitz.de/default.aspx?s=5744&id=183&vt=219": {
    "art": "detailseite",
@@ -997,7 +1068,7 @@
   "https://www.kollwitz.de/default.aspx?s=6309&vt_id=224": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "unklar",
    "txt": ""
   },
@@ -1045,7 +1116,7 @@
   },
   "https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
    "txt": "[Zum Ticketshop](https://www.eventim.de/noapp/event/21660323/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
   },
@@ -1055,15 +1126,9 @@
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2638061)"
   },
-  "https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-remmidemmi-unter-baum-nr-5/": {
-   "art": "detailseite",
-   "geprueft": "2026-11-29T04:36",
-   "s": "verfuegbar",
-   "txt": "[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2638047)"
-  },
   "https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2578807)"
   },
@@ -1145,18 +1210,6 @@
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/22319371/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
   },
-  "https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren-buergerhaus-kalk/": {
-   "art": "detailseite",
-   "geprueft": "2026-11-29T04:36",
-   "s": "verfuegbar",
-   "txt": "[Zum Ticketshop](https://www.eventim.de/noapp/event/22319366/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
-  },
-  "https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren-koeln-buergerzentrum/": {
-   "art": "detailseite",
-   "geprueft": "2026-11-29T04:36",
-   "s": "verfuegbar",
-   "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/22319361/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
-  },
   "https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren/": {
    "art": "detailseite",
    "geprueft": "2026-11-30T02:18",
@@ -1171,9 +1224,15 @@
   },
   "https://www.mvp.de/koeln/veranstaltungen/zauberfloete-fuer-die-ganze-familie-mit-erzaehler-koeln/": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2540806)"
+  },
+  "https://www.mvp.de/nordrhein-westfalen/veranstaltungen/kinderkonzert-der-knuffelschnuffelwolf-der-nicht-boese-sein-kann-pulheim/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "teilweise",
+   "txt": "Es werden Ihnen nur verfügbare Ticketkategorien angezeigt. Werden z.B. nur noch die Kategorien \"Rollstuhl (R)\" und \"Begleitperson von R\" angezeigt, sind keine P / [Tickets kaufen](https://mvp.reservix"
   },
   "https://www.mvp.de/nordrhein-westfalen/veranstaltungen/schneekoenigin-das-musical-theater-am-tanzbrunnen-koeln-deutz/": {
    "art": "detailseite",
@@ -1181,12 +1240,17 @@
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/21202076/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
   },
+  "https://www.mvp.de/nordrhein-westfalen/veranstaltungen/zippel-das-wirklich-wahre-schlossgespenst-szenische-lesung-fuer-die-ganze-pulheim/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2658128)"
+  },
   "https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623": {
    "art": "ticketliste",
-   "folge": "Shop-Seite nicht lesbar: robots.txt verbietet den Abruf",
-   "geprueft": "2026-12-20T23:19",
-   "s": "unklar",
-   "txt": ""
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "[buy ticket Der König verschenkt was December 26, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2240)"
   },
   "https://www.oper.koeln/produktion/der-koenig-verschenkt-was": {
    "art": "detailseite",
@@ -1244,7 +1308,7 @@
   },
   "https://www.qultor.de/veranstaltungen/das-kleine-zottel-mottel-feiert-weihnachten": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
    "txt": "[Ticketlink](https://k-k-t.de/tickets-preise)"
   },
@@ -1256,10 +1320,9 @@
   },
   "https://www.qultor.de/veranstaltungen/das-schneemaedchen": {
    "art": "ticketliste",
-   "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-20T23:19",
-   "s": "unklar",
-   "txt": ""
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "ab 10,00 € / Tickets"
   },
   "https://www.qultor.de/veranstaltungen/der-zauber-von-oz": {
    "art": "detailseite",
@@ -1276,17 +1339,15 @@
   },
   "https://www.qultor.de/veranstaltungen/die-schoene-und-das-biest": {
    "art": "ticketliste",
-   "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-20T23:19",
-   "s": "unklar",
-   "txt": ""
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "ab 10,00 € / Tickets"
   },
   "https://www.qultor.de/veranstaltungen/ein-weihnachtsmaerchen": {
    "art": "ticketliste",
-   "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-20T23:19",
-   "s": "unklar",
-   "txt": ""
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "ab 9,30 € / Tickets"
   },
   "https://www.qultor.de/veranstaltungen/erinnerung-eines-maedchens": {
    "art": "detailseite",
@@ -1350,7 +1411,7 @@
   },
   "https://www.qultor.de/veranstaltungen/peppa-feiert-weihnachten-tanztheater-clowneske-fuer-kinder-ab-3-jahren": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
    "txt": "TICKETS: [disdanceproject.de/reservierung/peppa-feiert-weihnachten-family](https://disdanceproject.de/reservierung/peppa-feiert-weihnachten-family)"
   },
@@ -1510,6 +1571,24 @@
    "s": "verfuegbar",
    "txt": "[Zur Anmeldung](https://stadt-koeln.easy2book.de/?s=schach)"
   },
+  "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/workshop-digitales-zeichnen-43": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "[Zur Anmeldung](https://stadt-koeln.easy2book.de/?s=TagTool)"
+  },
+  "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/workshop-digitales-zeichnen-44": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "[Zur Anmeldung](https://stadt-koeln.easy2book.de/?s=TagTool)"
+  },
+  "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/workshop-digitales-zeichnen-45": {
+   "art": "detailseite",
+   "geprueft": "2026-12-21T22:05",
+   "s": "verfuegbar",
+   "txt": "[Zur Anmeldung](https://stadt-koeln.easy2book.de/?s=TagTool)"
+  },
   "https://www.theater-klapperkasten.de/": {
    "art": "detailseite",
    "geprueft": "2026-12-05T02:46",
@@ -1530,7 +1609,7 @@
   },
   "https://www.weisshaus-kino.de/event/128320": {
    "art": "ticketliste",
-   "geprueft": "2026-12-20T23:19",
+   "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
    "txt": "Schaltfläche: Jetzt buchen"
   },
@@ -1560,7 +1639,7 @@
   },
   "https://www.westticket.de/artist/cirque-bouffon/": {
    "fehler": "robots.txt nicht erreichbar (Timeout)",
-   "versucht": "2026-12-20T23:19"
+   "versucht": "2026-12-21T22:05"
   },
   "https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=10": {
    "art": "detailseite",
@@ -1605,5 +1684,5 @@
    "txt": "Drinnen und draußen · Schloss Türnich 1, Kerpen. Samstag 14 bis 21 Uhr, Sonntag 12 bis 20 Uhr. Zwei Erwachsene mit zwei Kindern unter 18 zahlen 18 Euro, ohne An"
   }
  },
- "stand": "2026-12-20T23:19"
+ "stand": "2026-12-21T22:05"
 }

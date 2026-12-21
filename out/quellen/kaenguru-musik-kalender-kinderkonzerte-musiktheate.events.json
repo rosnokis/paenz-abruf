@@ -27,15 +27,6 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
-  "name": "Höhner Weihnacht 2026",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/hoehner-weihnacht-2026/2026-12-20",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
   "name": "Kinder singen hier & jetzt",
   "location": {
    "name": "Köln"
@@ -45,11 +36,29 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
+  "name": "Kinder singen hier & jetzt",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/kinder-singen-hier-jetzt-1/2027-02-20",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
   "name": "Tanz mal mit der Maus",
   "location": {
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/tanz-mal-mit-der-maus/2027-01-29",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "Tanz mal mit der Maus",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/tanz-mal-mit-der-maus/2027-01-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
@@ -77,6 +86,15 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/alles-was-klingt/2027-01-29",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "„Arielle! Unter Wasser ist was los\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/arielle-unter-wasser-ist-was-los/2027-02-27",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
@@ -148,15 +166,6 @@
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-20",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Hänsel und Gretel\"",
-  "location": {
-   "name": "Bonn"
-  },
   "url": "https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-23",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
@@ -167,15 +176,6 @@
    "name": "Bonn"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-25",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "„Kling, Glöckchen, kling\"",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/kling-gloeckchen-kling/2026-12-20",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  }

@@ -3,17 +3,11 @@
 ## Quelle: https://www.haenneschen.de/spillplan/programmuebersicht/
 Spillplan
 Wählen Sie einen Monat:
-So.
-20. Dez. 2026
-Hänneschen Theater | 15:00 Uhr, 17:30 Uhr
-E Leech zom Chressfess
-★ [Kaate](https://www.koelnticket.de/city/koeln-9/venue/puppenspiele-der-stadt-koeln-4881/?affiliate=5HT)
-★ Ein Weihnachtsmärchen von Heike Huhmann
-[Mehr](https://www.haenneschen.de/spillplan/auffuehrung/e-leech-zom-chressfess/)
 Mi.
 13. Jan. 2027
 Hänneschen Theater | 19:30 Uhr
 ★ Puppensitzung 2027
+★ [Kaate](https://www.koelnticket.de/city/koeln-9/venue/puppenspiele-der-stadt-koeln-4881/?affiliate=5HT)
 Eine Ensembleproduktion
 ★ [Mehr](https://www.haenneschen.de/spillplan/auffuehrung/puppensitzung-2027/)
 Do.
@@ -27,6 +21,7 @@ Hänneschen Theater | 16:00 Uhr
 ★ [Mehr](https://www.haenneschen.de/spillplan/auffuehrung/kinderpuppensitzung-2027/)
 Sa.
 16. Jan. 2027
+So.
 17. Jan. 2027
 20. Jan. 2027
 21. Jan. 2027
@@ -48,6 +43,7 @@ Hännesche un dat Zauberbünnche
 ★ Ein Ostermärchen von Mareike Marx
 [Mehr](https://www.haenneschen.de/spillplan/auffuehrung/hännesche-un-dat-zauberbünnche/)
 12. März 2027
+Hänneschen Theater | 15:00 Uhr, 17:30 Uhr
 13. März 2027
 14. März 2027
 17. März 2027

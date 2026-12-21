@@ -25,11 +25,26 @@ Pädagogische Programme
 [Fortbildungen](https://naturgut-ophoven.de/kurse-buchen/fortbildungen/)
 ★ [Kindergeburtstage](https://naturgut-ophoven.de/kurse-buchen/kindergeburtstage/)
 Veranstaltungen
+Samstag 09. Januar
+11:00 - 18:00
+★ Kostenfreier Eintritt für ein Kind in die MutReiferei (5-12 J.)
+Freie Plätze
+Kategorie
+★ [Kinder mit Erwachsenen](https://naturgut-ophoven.de/mec-category/kinder-mit-erwachsenen/)
+★ Wie fühlt sich Mut an? Was können wir selbst bewegen? Und was passiert, wenn wir unseren Ideen freien Lauf lassen? Im Kinder- und Jugendmuseum MutReiferei können Kinder zwischen fünf und zwölf Jahren ausprobieren, spielen, experimentieren, basteln, gestalten und eigene Ideen entwickeln.
+★ Dank der Förderung durch die „Kober-Stiftung für Kinder“ können an jedem Aktionstag 15 Kinder kostenfrei teilnehmen. Das Besondere: neben dem kostenfreien Eintritt gibt es jedes Wochenende für die Kinder ein thematisch passendes Bastel- und Kreativangebot wie etwa Skisportler aus Wäscheklammern, Axolotl aus Eisstielen, Vogelfutteranhänger, Frühlingsvögel aus Flaschendeckeln, um nur einige zu nennen.
+★ Für Kinder von 5-12 Jahren mit Erwachsenen.
+Treffpunkt: Stauffenbergstraße 17, 51379 Leverkusen
+★ Kinder Kostenfrei.
+[Hier zur Buchung](https://ophoven.recras.nl/onlineboeking?package=2233)
+★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kostenfreier+Eintritt+f%C3%BCr+ein+Kind+in+die+MutReiferei+%285-12+J.%29&dates=20270109T100000Z/20270109T170000Z&details=Wie+f%C3%BChlt+sich+Mut+an%3F+Was+k%C3%B6nnen+wir+selbst+bewegen%3F+Und+was+passiert%2C+wenn+wir+unseren+Ideen+freien+Lauf+lassen%3F+Im+Kinder-+und+Jugendmuseum+MutReiferei+k%C3%B6nnen+Kinder+zwischen+f%C3%BCnf+und+zw%C3%B6lf+Jahren+ausprobieren%2C+spielen%2C+experimentieren%2C+basteln%2C+gestalten+und+eigene+Ideen+entwickeln.%0D%0A%0D%0ADank+der+F%C3%B6rderung+durch+die+%E2%80% …
+[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20107)
+Sonntag 10. Januar
+★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kostenfreier+Eintritt+f%C3%BCr+ein+Kind+in+die+MutReiferei+%285-12+J.%29&dates=20270110T100000Z/20270110T170000Z&details=Wie+f%C3%BChlt+sich+Mut+an%3F+Was+k%C3%B6nnen+wir+selbst+bewegen%3F+Und+was+passiert%2C+wenn+wir+unseren+Ideen+freien+Lauf+lassen%3F+Im+Kinder-+und+Jugendmuseum+MutReiferei+k%C3%B6nnen+Kinder+zwischen+f%C3%BCnf+und+zw%C3%B6lf+Jahren+ausprobieren%2C+spielen%2C+experimentieren%2C+basteln%2C+gestalten+und+eigene+Ideen+entwickeln.%0D%0A%0D%0ADank+der+F%C3%B6rderung+durch+die+%E2%80% …
+[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20627)
 Mittwoch 13. Januar
 9:00 - 12:00
 ★ Die Glücksbande – Nachhaltigkeit in Kita und Grundschule leicht gemacht (Kursnr. 1F)
-Freie Plätze
-Kategorie
 [Fortbildungen](https://naturgut-ophoven.de/mec-category/fortbildungen/)
 ★ In turbulenten Zeiten fällt es Kindern nicht immer leicht, mit Zuversicht in die Zukunft zu blicken. Das neue Praxisbuch „Die GlücksBande“ zeigt, wie Glück und Nachhaltigkeit Hand in Hand gehen und erlebbar gemacht werden können.
 ★ Auf Grundlage des Handbuchs vermitteln wir praxisnahe Ideen um Kinder im Alter von vier bis acht Jahren dazu einladen zu können, die großen Themen unserer Welt mit Freude, Neugier und Selbstwirksamkeit zu erforschen. Zusätzlich wird Fachwissen zu Nachhaltigkeit und Bildung für nachhaltige Entwicklung vermittelt und erfahrbar gemacht, wie diese Themen den Alltag von Kindern beeinflussen.
@@ -40,35 +55,9 @@ Veranstaltungsort: online
 [Hier zur Buchung](https://ophoven.recras.nl/onlineboeking?package=2085)
 ★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Die+Gl%C3%BCcksbande+-+Nachhaltigkeit+in+Kita+und+Grundschule+leicht+gemacht+%28Kursnr.+1F%29&dates=20270113T080000Z/20270113T110000Z&details=In+turbulenten+Zeiten+f%C3%A4llt+es+Kindern+nicht+immer+leicht%2C+mit+Zuversicht+in+die+Zukunft+zu+blicken.+Das+neue+Praxisbuch+%E2%80%9EDie+Gl%C3%BCcksBande%E2%80%9C+zeigt%2C+wie+Gl%C3%BCck+und+Nachhaltigkeit+Hand+in+Hand+gehen+und+erlebbar+gemacht+werden+k%C3%B6nnen.%0D%0A%0D%0AAuf+Grundlage+des+Handbuchs+vermitteln+wir+praxisnahe+Ideen+um+Kinder+im+Alter+ …
 [iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=19668)
-Sonntag 17. Januar
-11:00 - 14:00
-Neujahrsempfang
-Ohne Anmeldung
-[Erwachsene](https://naturgut-ophoven.de/mec-category/erwachsene/)
-★ Gemeinsam ins neue Jahr starten! Wir laden alle Mitglieder des Fördervereins und ihre Familien herzlich zu unserem Traditionellen Neujahrsempfang ein: Auf ein neues Jahr voller Ideen für eine nachhaltige Zukunft!
-Treffpunkt: Stauffenbergstr. 17
-kostenfrei
-Keine Anmeldung erforderlich.
-★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Neujahrsempfang&dates=20270117T100000Z/20270117T130000Z&details=Gemeinsam+ins+neue+Jahr+starten%21+Wir+laden+alle+Mitglieder+des+F%C3%B6rdervereins+und+ihre+Familien+herzlich+zu+unserem+Traditionellen+Neujahrsempfang+ein%3A+Auf+ein+neues+Jahr+voller+Ideen+f%C3%BCr+eine+nachhaltige+Zukunft%21%0D%0A%0D%0ATreffpunkt%3A+Stauffenbergstr.+17%0D%0A%0D%0Akostenfrei%0D%0A%0D%0AKeine+Anmeldung+erforderlich.)
-[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20533)
-Montag 18. Januar
-15:00 - 16:30
-Machen Sie Ihre Schule zur „Schule der Zukunft“ – jetzt informieren! (Kursnr. 2F)
-Wie gelingt es, Bildung für nachhaltige Entwicklung (BNE) dauerhaft in der Schule zu verankern und sich dafür vom Land auszeichnen zu lassen? In dieser Online-Infoveranstaltung stellen wir das Landesprogramm „Schule der Zukunft“ (SdZ) vor und zeigen, wie Schulen teilnehmen, ihre BNE-Arbeit weiterentwickeln und sich zertifizieren lassen können. Das Programm ist eine gemeinsame Initiative des Schul- und des Umweltministeriums NRW. Es unterstützt Schulen dabei, Nachhaltigkeit als durchgängiges Prinzip im Unterricht, im Schulleben und in der Zusammenarbeit mit Partnern zu etablieren.
-[Hier zur Buchung](https://ophoven.recras.nl/onlineboeking?package=2136)
-[Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Machen+Sie+Ihre+Schule+zur+%E2%80%9ESchule+der+Zukunft%E2%80%9C+-+jetzt+informieren%21+%28Kursnr.+2F%29&dates=20270118T140000Z/20270118T153000Z&details=Wie+gelingt+es%2C+Bildung+f%C3%BCr+nachhaltige+Entwicklung+%28BNE%29+dauerhaft+in+der+Schule+zu+verankern+und+sich+daf%C3%BCr+vom+Land+auszeichnen+zu+lassen%3F+In+dieser+Online-Infoveranstaltung+stellen+wir+das+Landesprogramm+%E2%80%9ESchule+der+Zukunft%E2%80%9C+%28SdZ%29+vor+und+zeigen%2C+wie+Schulen+teilnehmen%2C+ihre+BNE-Arbeit+weiterentwickeln+ …
-[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20566)
-Freitag 22. Januar
-16:00 - 18:00
-Eisvergnügen für coole Socken (6-10J.)
-★ [Kinder von 6-10 Jahren](https://naturgut-ophoven.de/mec-category/kinder-von-6-10-jahren/)
-Hui, wie frostig! Wir lassen Eis knacken, knistern und klirren, erforschen die Geheimnisse des Wassers und bauen eigene Handwärmer. Dabei entdecken wir, wie wir Wärme clever nutzen können.
-★ Für Kinder im Grundschulalter.
-Treffpunkt: Talstraße 62
-★ Kinder 6 Euro
-[Hier anmelden](https://ophoven.recras.nl/onlineboeking?package=1563)
-★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Eisvergn%C3%BCgen+f%C3%BCr+coole+Socken+%286-10J.%29&dates=20270122T150000Z/20270122T170000Z&details=Hui%2C+wie+frostig%21+Wir+lassen+Eis+knacken%2C+knistern+und+klirren%2C+erforschen+die+Geheimnisse+des+Wassers+und+bauen+eigene+Handw%C3%A4rmer.+Dabei+entdecken+wir%2C+wie+wir+W%C3%A4rme+clever+nutzen+k%C3%B6nnen.%0D%0A%0D%0A%26nbsp%3B%0D%0A%0D%0AF%C3%BCr+Kinder+im+Grundschulalter.%0D%0A%0D%0ATreffpunkt%3A+Talstra%C3%9Fe+62%0D%0A%0D%0AKinder+6+Euro%0D%0A%0D%0AHier+anmelden+%28+https%3A%2F%2Fophoven …
-[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20504)
+Samstag 16. Januar
+★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kostenfreier+Eintritt+f%C3%BCr+ein+Kind+in+die+MutReiferei+%285-12+J.%29&dates=20270116T100000Z/20270116T170000Z&details=Wie+f%C3%BChlt+sich+Mut+an%3F+Was+k%C3%B6nnen+wir+selbst+bewegen%3F+Und+was+passiert%2C+wenn+wir+unseren+Ideen+freien+Lauf+lassen%3F+Im+Kinder-+und+Jugendmuseum+MutReiferei+k%C3%B6nnen+Kinder+zwischen+f%C3%BCnf+und+zw%C3%B6lf+Jahren+ausprobieren%2C+spielen%2C+experimentieren%2C+basteln%2C+gestalten+und+eigene+Ideen+entwickeln.%0D%0A%0D%0ADank+der+F%C3%B6rderung+durch+die+%E2%80% …
+[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20628)
 Keine Veranstaltung gefunden
 [weitere Veranstaltungen](https://naturgut-ophoven.de/kurse-buchen/veranstaltungsprogramm/)
 NaturGut entdecken

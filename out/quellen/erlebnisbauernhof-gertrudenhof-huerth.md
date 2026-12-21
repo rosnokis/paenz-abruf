@@ -19,18 +19,17 @@ Tierpatenschaft
 übernehmen
 Print@home Gutschein
 verschenken
-Gans, Ente & Pute
-vorbestellen
-Weihnachtsbaum
-Verkauf ab dem 19.11.26
-Heutige Öffnungszeiten
-Sonntag, 20.12.2026
 Erlebnisgelände
+Garantierter Einlass mit Online-Ticket
+Bauernmarkt
+entdecken
+Heutige Öffnungszeiten
+Montag, 21.12.2026
 10.00 – 19.00 Uhr
 Bauernmarktgelände
-11.00 – 16.00 Uhr
-23. bis 26. Dezember 2026
-Unsere Öffnungszeiten zu Weihnachten
+9.30 – 18.30 Uhr
+23.–26.12.2026 · 31.12.2026 · 01.01.2027
+Unsere Öffnungszeiten zu Weihnachten & zum Jahreswechsel
 Mi, 23.12.
 10.00 – 21.00 Uhr
 Christmas Come Together
@@ -41,11 +40,17 @@ Eintritt für alle kostenlos!
 Fr, 25.12.
 11.00 – 18.00 Uhr
 Sa, 26.12.
+Do, 31.12.
+Silvester
+Fr, 01.01.
+Neujahr
 Kostenlos zugänglich
 08.30 – 18.30 Uhr
 08.00 – 14.00 Uhr
 Hofladen geschlossen
 Hofladen-Café geöffnet:
+11.00 – 16.00 Uhr
+09.30 – 18.00 Uhr
 An allen anderen Tagen gelten die regulären Öffnungszeiten.
 [Alle Öffnungszeiten ansehen](https://erlebnisbauernhof-gertrudenhof.de/oeffnungszeiten/)
 Erlebnis-Gelände auf dem Gertrudenhof
@@ -72,14 +77,18 @@ Nichts verpassen
 Unsere nächsten Events auf dem Erlebnis-Gelände
 Weihnachtspark 2026
 🎄 vom 19.11.26 bis 03.01.27 Weihnachtszauber erleben
-Gertrudenhof Karnevalspark 2027
-🗓️ ab dem 9. Januar bis zum 8. Februar
-Weihnachtspark Take your Bestie Night
-🗓️ immer freitags im Weihnachtspark, von 18 - 21 Uhr
-Family Night – Weihnachtslieder singen & Santa treffen
-🗓️ immer samstags von 18 - 21 Uhr
 Micky & Minnie Maus live im Weihnachtspark
 🗓️ am 28. & 29. Dezember 2026
+Walking Act: Peppa Wutz live
+🗓️ am 31.12.26 & 1.01.27, 13–17 Uhr
+Gertrudenhof Karnevalspark 2027
+🗓️ ab dem 9. Januar bis zum 8. Februar
+Karnevalspark Hero Days mit Batman & Spiderman
+🗓️ am 16. & 17.01.27 | 6. & 7.02.27
+Karnevalspark Magic Days Feen & Einhörner
+🗓️ am 23. & 24.01.27, Pummeleinhorn: 13–17 Uhr
+Karnevalspark Clowns-Wochenende
+🗓️ am 30. & 31.01.27
 Weihnachtshof auf dem Bauernmarkt-Gelände
 Geländebereich B
 Unser 1200 m² großes Bauernmarktgelände ist täglich & ohne Ticket frei zugänglich
@@ -97,9 +106,14 @@ Sonn- & Feiertage: 10.30 – 17.30 Uhr
 Unsere nächsten Events auf dem Bauernmarkt-Gelände
 ★ Puppentheater mit Peppa Wutz in der Strohtenne
 🗓️ am 2. & 3.01. ab 15 Uhr
+Gertrudenhof Grünkohlfest mit tollen Highlights
+🗓️ am 3. Januar 2027
+[Mehr Infos](https://erlebnisbauernhof-gertrudenhof.de/event/gertrudenhof-gruenkohlfest-2027-01-03/)
 ★ Puppentheater "Das NEINhorn" in der Strohtenne
 🗓️ am 23. & 24. Januar ab 15 Uhr
 ★ [Jetzt vormerken](https://erlebnisbauernhof-gertrudenhof.de/event/puppentheater-das-neinhorn-2027-01-23/)
+★ Puppentheater Prinz Karneval Alaaf in der Strohtenne
+🗓️ am 30. & 31.01.27 ab 15 Uhr
 Mehr als nur ein Bauernhof
 Erlebnis, Genuss & Natur – Die vielfältigen Bereiche vom Gertrudenhof
 Bauernmarkt-Gelände

@@ -11,7 +11,7 @@ Sonderausstellung
 Zeitraum
 DEZEMBER 2026
 Sonntag
-20
+27
 Dez
 Öffentliche Führung
 15:00 – 16:00
@@ -24,8 +24,6 @@ Zielgruppe: Alle
 Kosten: nur Eintritt
 Rahmenprogramm zu: Hanna Nagel — Wiederentdeckung einer Pionierin feministischer Kunst
 Ohne Anmeldung, Teilnahmetickets ab 60 Minuten vor Beginn an der Museumskasse
-[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=194) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
-27
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=195) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 JANUAR 2027
 03
@@ -121,3 +119,9 @@ Kosten: 10,00 € / erm. 7,00 €
 Anmeldeschluss: 19.01.2027
 Online-Tickets erhältlich bis 3 Werktage vorher
 [Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=167&vt=213) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=213) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
+23
+SCHREIBEN IM KOLLWITZ
+Wenn die Seele ins Schwingen kommt — Kreatives Schreiben
+Der Workshop »Kreatives Schreiben« bietet Ihnen die Möglichkeit, mit den Werken von Käthe Kollwitz in einen besonderen, vielleicht neuen Dialog zu treten. Wir werden eine ihrer Arbeiten als Impuls nutzen, selbst schöpferisch tätig zu werden. Inspiriert von einem Bild, einer Plastik, machen wir uns auf die Reise, uns selbst und die Welt von Käthe Kollwitz zu entdecken und dabei vielleicht besser zu verstehen. Papier und Stift werden unsere Werkzeuge sein. Bringen Sie gerne Ihre Lieblingsschreibutensilien mit, wenn Sie möchten.
+Anmeldeschluss: 20.01.2027
+[Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=168&vt=214) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=214) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)

@@ -110,20 +110,24 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Finanzwissen: Neuer Kurs der FBS Köln zu modernen Geldanlagen](https://www.kirche-koeln.de/finanzwissen-fuer-frauen-neuer-kurs-der-fbs-koeln-zu-modernen-geldanlagen/)
+21. Dezember 2026
+★ Die FBS Köln, die Familienbildungsstätte Köln, erweitert ihr Angebot im Fachbereich Frauenleben um die neuen Module „Finanzwissen für Frauen“. Im 2-teiligen Basiskurs lernst du verständlich und praxisnah, wie ETFs funktionieren, …
+[weiterlesen](https://www.kirche-koeln.de/finanzwissen-fuer-frauen-neuer-kurs-der-fbs-koeln-zu-modernen-geldanlagen/)
 [Old school oder ganz schön modern? Die Weihnachtsgeschichte im Fakten-Check](https://www.kirche-koeln.de/old-school-oder-ganz-schoen-modern-die-weihnachtsgeschichte-im-fakten-check/)
 20. Dezember 2026
-Jedes Jahr im Dezember begegnet sie uns wieder: in Krippenspielen, auf Weihnachtskarten, in Kirchen und Schaufenstern. Die Weihnachtsgeschichte gehört zu den bekanntesten Erzählungen der Welt. Aber ist sie heute eigentlich …
+Jedes Jahr im Dezember begegnet sie uns wieder: in Krippenspielen, auf Weihnachtskarten, in Kirchen und Schaufenstern. Die Weihnachtsgeschichte gehört zu …
 [weiterlesen](https://www.kirche-koeln.de/old-school-oder-ganz-schoen-modern-die-weihnachtsgeschichte-im-fakten-check/)
 [Heiligabend im Zirkuszelt: Weihnachtsgottesdienste in der Manege](https://www.kirche-koeln.de/heiligabend-im-zirkuszelt-weihnachtsgottesdienste-in-der-manege/)
 Weihnachten in der Manege statt in der Kirche: In Pulheim und Widdersdorf feiert die Evangelische Heilig-Geist-Gemeinde in diesem Jahr Heiligabend …
 [weiterlesen](https://www.kirche-koeln.de/heiligabend-im-zirkuszelt-weihnachtsgottesdienste-in-der-manege/)
-[Frohes Fest! Kirchengemeinden laden zu Weihnachtsgottesdiensten ein](https://www.kirche-koeln.de/frohes-fest-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein-6/)
-19. Dezember 2026
-Ob voller Vorfreude, mit einem schweren Herzen oder auf der Suche nach einem Moment der Ruhe: Weihnachten ist für alle …
-[weiterlesen](https://www.kirche-koeln.de/frohes-fest-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein-6/)
 [Israel im Jahr 2027: MAK-Veranstaltung lädt am 25. Januar ein](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
+19. Dezember 2026
 Israel erlebt wieder einmal und in mehrerlei Hinsicht immer noch sehr dynamische Zeiten. Mehr als drei Jahre sind seit dem …
 [weiterlesen](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
+[Frohes Fest! Kirchengemeinden laden zu Weihnachtsgottesdiensten ein](https://www.kirche-koeln.de/frohes-fest-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein-6/)
+Ob voller Vorfreude, mit einem schweren Herzen oder auf der Suche nach einem Moment der Ruhe: Weihnachten ist für alle …
+[weiterlesen](https://www.kirche-koeln.de/frohes-fest-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein-6/)
 [Feiern der Ungewissheit zum Trotz – 60 Jahre Johann-Bugenhagen-Kirche in Kerpen-Blatzheim](https://www.kirche-koeln.de/feiern-der-ungewissheit-zum-trotz-60-jahre-johann-bugenhagen-kirche-in-kerpen-blatzheim/)
 18. Dezember 2026
 Die spektakuläre zeltförmige Architektur fällt auch heute noch ins Auge, und die Verwendung von Holz als vorherrschendes Material im Innenraum …
@@ -132,9 +136,6 @@ Die spektakuläre zeltförmige Architektur fällt auch heute noch ins Auge, und 
 17. Dezember 2026
 Das neue Programm der Melanchthon-Akademie für die erste Jahreshälfte 2027 ist nun erschienen und an mehr als 4300 Haushalte, an …
 [weiterlesen](https://www.kirche-koeln.de/ein-neuer-raum-fuer-neue-und-alte-fragen-neues-programm-der-melanchthon-akademie-laedt-ein/)
-[Orange Days in Kalk: Gottesdienst setzt Zeichen gegen Gewalt an Frauen](https://www.kirche-koeln.de/orange-days-in-kalk-gottesdienst-setzt-zeichen-gegen-gewalt-an-frauen/)
-Der Altarraum ist mit orangefarbenen Tüchern geschmückt, Schuhe, ebenfalls in Orange, scheinen sich in Richtung Altar zu bewegen. Auf den …
-[weiterlesen](https://www.kirche-koeln.de/orange-days-in-kalk-gottesdienst-setzt-zeichen-gegen-gewalt-an-frauen/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und
@@ -237,7 +238,7 @@ Skip to Main Content
 [Büros und Öffnungszeiten](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/kontakt/index.html)
 [Veranstaltungen](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/veranstaltungen/)
 [Archiv](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/archiv/)
-["Miteinander"](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/Pfarrnachrichten_2026/pfarrnachrichten_2026_49-50.pdf)
+["Miteinander"](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/Pfarrnachrichten_2026/pfarrnachrichten_2026_51-52.pdf)
 Aktuelle Wochenmitteilungen
 [Pastoralkonzept MauNieWei](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/Pastoralkonzept_online.pdf)
 [Caritas in MauNieWei](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/2023_aktuell/2023_Flyer_Caritas.pdf)
@@ -259,12 +260,12 @@ ist online
 16.08.2020
 Firmung - Wiedereintritt/Konversion - Erwachsenentaufe
 Der Pfarrverband MauNieWei im Kölner Norden umfasst die katholischen Kirchengemeinden der Stadtteile Mau enheim, Nie hl und Wei denpesch: [St. Qurinus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/quirinus/index.html), [Salvator](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/salvator/index.html), [St. Katharina](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/st_katharina/index.html), [St. Clemens](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/s …
-Erster Adventssonntag
-1. Lesung: Jesaja 63,16b-17.19b; 64, 3-7
-2. Lesung: 1. Korinther 1,3-9
+Heiligabend
+1. Lesung: Jesaja 62,1-5
+2. Lesung: Apostelgeschichte 13,16-17.22-25
 [Erläuterungen zu den Sonntagslesungen](https://www.bibelwerk.de/verein/was-wir-bieten/sonntagslesungen/6-sonntagslesungen/)
-Evangelium: Lesejahr B - Markus 13,33-37
-[Erläuterung zum Sonntagsevangelium](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/1Adv_B_Mk13_33-37_Ernst.pdf)
+Evangelium: Lesejahr ABC - Matthäus 1,1-25
+[Erläuterung zum Sonntagsevangelium](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/W_Abend_Mt1_1-25_Stowasser.pdf)
 Bibelprojekt des Erzbistums Köln mit den
 Auslegungen der Sonntagslesungen
 [in-principio.de](https://www.in-principio.de/sonntags-lesungen/jahr-uebersicht/Lesejahr-A-2025-2026/)

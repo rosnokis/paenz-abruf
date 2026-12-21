@@ -13,6 +13,19 @@
   "quelle": "https://kinderflohmarkt.com/de/koeln/"
  },
  {
+  "name": "Kinderkleider Trödelmarkt, BÜRGERHAUS BAUMBERG",
+  "startDate": "2027-02-13T11:00:00+01:00",
+  "endDate": "2027-02-13T14:00:00+01:00",
+  "location": {
+   "name": "BÜRGERHAUS BAUMBERG",
+   "address": "Humboldtstr.8, 40789 Monheim am Rhein"
+  },
+  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/monheim-am-rhein/buergerhaus-baumberg-40789-monheim-am-rhein-11638/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://kinderflohmarkt.com/de/koeln/"
+ },
+ {
   "name": "Flohmarkt „Rund ums Kind“ – der KiTa Regebogen, Bonn-Venusberg, Gemeindehaus Auferstehungskirche Bonn Venusberg",
   "startDate": "2027-02-20T14:00:00+01:00",
   "endDate": "2027-02-20T16:30:00+01:00",

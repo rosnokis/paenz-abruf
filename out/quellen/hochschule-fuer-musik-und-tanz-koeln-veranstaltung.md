@@ -2,26 +2,17 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Flötenmatinée](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-02-2024-floetenabend-1-1-3-1-2-2-1/)
-20.12.2026
-11:00
-Uhr
-Konzertsaal Wuppertal
-Wuppertal
-Flötenmatinée
-[Domstädter](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/20-12-2026-domstaedter/)
-16:00
-Konzertsaal
-Köln
-Domstädter
 [Neue-Musik-Abend 2/2](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-12-2026-neue-musik-abend-2/2/)
 21.12.2026
 19:00
+Uhr
+Konzertsaal
 Aachen
 Neue-Musik-Abend 2/2
 [Guitar Night #3](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-12-2026-guitar-night-3/)
 20:00
 King Georg
+Köln
 Guitar Night #3
 [Musik zur Heiligen Nacht](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/24-12-2026-musik-zur-heiligen-nacht/)
 24.12.2026
@@ -45,6 +36,7 @@ Klassenabend Master Neue Musik
 Studiotheater ZZT
 JOIN US
 [Harfenmatinee](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-harfenmatinee/)
+11:00
 Harfenmatinee
 [Violinnachmittag](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-violinnachmittag/)
 15:00
@@ -52,6 +44,8 @@ Violinnachmittag
 [Prof. Vassily Lobanov – Jubiläumskonzert zum 80. Geburtstag](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-prof-vassily-lobanov-jubilaeumskonzert-zum-80-geburtstag/)
 Prof. Vassily Lobanov – Jubiläumskonzert zum 80. Geburtstag
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-01-2024-gitarrenabend-1-2-1-1-1/)
+Konzertsaal Wuppertal
+Wuppertal
 Gitarrenabend
 [JOIN US](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/10-01-2027-join-us/)
 10.01.2027

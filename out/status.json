@@ -1,25 +1,17 @@
 {
- "stand": "2026-12-20T23:19",
- "anfragen": 332,
+ "stand": "2026-12-21T22:05",
+ "anfragen": 324,
  "wetter_fehler": null,
  "quellen": [
   {
    "id": "freizeitkalender-bezirk-nippes-woechentliches-pdf",
    "url": "https://bilderstoeckchen.sozialraumkoordination.koeln/",
-   "abgerufen_um": "2026-12-20T23:19",
+   "abgerufen_um": "2026-12-21T22:05",
    "letzter_erfolg": null,
    "sha256": null,
    "geaendert": false,
    "fehler": null,
    "urls": [
-    {
-     "url": "https://bilderstoeckchen.sozialraumkoordination.koeln/downloads/2026/Freizeitkalender_14_Dezember_2026.pdf",
-     "http_status": 404,
-     "bytes": 31480,
-     "zeilen": 0,
-     "termine": 0,
-     "leer": true
-    },
     {
      "url": "https://bilderstoeckchen.sozialraumkoordination.koeln/downloads/2026/Freizeitkalender_21_Dezember_2026.pdf",
      "http_status": 404,
@@ -27,18 +19,27 @@
      "zeilen": 0,
      "termine": 0,
      "leer": true
+    },
+    {
+     "url": "https://bilderstoeckchen.sozialraumkoordination.koeln/downloads/2026/Freizeitkalender_28_Dezember_2026.pdf",
+     "http_status": 404,
+     "bytes": 31478,
+     "zeilen": 0,
+     "termine": 0,
+     "leer": true
     }
    ],
    "http_status": 404,
-   "bytes": 62959,
-   "hinweis": "keine aktuelle Ausgabe gefunden (geprüft: Freizeitkalender_14_Dezember_2026.pdf, Freizeitkalender_21_Dezember_2026.pdf)",
-   "status": "ok"
+   "bytes": 62957,
+   "hinweis": "keine aktuelle Ausgabe gefunden (geprüft: Freizeitkalender_21_Dezember_2026.pdf, Freizeitkalender_28_Dezember_2026.pdf)",
+   "status": "ok",
+   "leer_seit": "2026-12-21"
   },
   {
    "id": "buergerzentrum-nippes-altenberger-hof",
    "url": "https://www.buergerzentrum-nippes.de",
-   "abgerufen_um": "2026-12-20T23:20",
-   "letzter_erfolg": "2026-12-20T23:20",
+   "abgerufen_um": "2026-12-21T22:05",
+   "letzter_erfolg": "2026-12-21T22:05",
    "sha256": "d54a7d2c4cc2054d5b4e5e750e5e2fdc8c8f87ac015e29e89ad0fdb73bf31711",
    "geaendert": false,
    "fehler": null,
@@ -67,8 +68,8 @@
   {
    "id": "verein-klug-nippes",
    "url": "https://klugev.de",
-   "abgerufen_um": "2026-12-20T23:20",
-   "letzter_erfolg": "2026-12-20T23:20",
+   "abgerufen_um": "2026-12-21T22:05",
+   "letzter_erfolg": "2026-12-21T22:05",
    "sha256": "1a1ff5b5eb0cbb814943d7b66f4f066e117daa4cc552c7349758117c63aa7955",
    "geaendert": false,
    "fehler": null,
@@ -76,13 +77,13 @@
     {
      "url": "https://klugev.de",
      "http_status": 200,
-     "bytes": 179550,
+     "bytes": 179270,
      "zeilen": 19,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 179550,
+   "bytes": 179270,
    "status": "ok",
    "zeilen": 19,
    "termine": 0
@@ -90,38 +91,38 @@
   {
    "id": "stadtbibliothek-koeln-nippes-chorweiler",
    "url": "https://www.stbib-koeln.de",
-   "abgerufen_um": "2026-12-20T23:20",
-   "letzter_erfolg": "2026-12-20T23:20",
-   "sha256": "d3712b94c9d16d40d3004e933f584f4145dd285b9921111c0df6ff7960d41491",
+   "abgerufen_um": "2026-12-21T22:05",
+   "letzter_erfolg": "2026-12-21T22:05",
+   "sha256": "f7de1535e14ab5ddb5d05f34ad681b88c3f40d8c9900d5426eaa22174b0f1bbf",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.stbib-koeln.de",
      "http_status": 200,
-     "bytes": 77524,
+     "bytes": 77544,
      "zeilen": 53,
      "termine": 0
     },
     {
      "url": "https://www.stadt-koeln.de/artikel/73374/index.html",
      "http_status": 200,
-     "bytes": 408583,
-     "zeilen": 171,
-     "termine": 104
+     "bytes": 409572,
+     "zeilen": 172,
+     "termine": 105
     }
    ],
    "http_status": 200,
-   "bytes": 486107,
+   "bytes": 487116,
    "status": "ok",
-   "zeilen": 224,
-   "termine": 104
+   "zeilen": 225,
+   "termine": 105
   },
   {
    "id": "programmheft-katholische-familienzentren-koeln-mit",
    "url": "https://www.katholisch-in-koeln.de/export/sites/katholisch-in-koeln/.galleries/Familienzentren-Dokumente/Webversion-KIKM-Familienzentren-2-2026.pdf",
-   "abgerufen_um": "2026-12-20T23:20",
-   "letzter_erfolg": "2026-12-20T23:20",
+   "abgerufen_um": "2026-12-21T22:06",
+   "letzter_erfolg": "2026-12-21T22:06",
    "sha256": "b4413dba0192fe2333422c53d305729e6ed236d879440423919685cc782bd9f7",
    "geaendert": false,
    "fehler": null,
@@ -141,34 +142,10 @@
    "termine": 0
   },
   {
-   "id": "martinszuege-nach-stadtbezirk-koeln-de-stadt-koeln",
-   "url": "https://www.koeln.de/leben/ll/martinszuege-koeln-termine/martinszuege-koeln-nippes/",
-   "abgerufen_um": "2026-12-20T23:20",
-   "letzter_erfolg": "2026-12-19T23:05",
-   "sha256": "797a2c2d2d2d4f0ccd6e59c64612377a37e3a628ba11461af088d5f730dcb9df",
-   "geaendert": false,
-   "fehler": "https://www.koeln.de/leben/ll/martinszuege-koeln-termine/martinszuege-koeln-nippes/: Timeout",
-   "urls": [
-    {
-     "url": "https://www.koeln.de/leben/ll/martinszuege-koeln-termine/martinszuege-koeln-nippes/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "Timeout"
-    }
-   ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-20",
-   "fehler_tage": 1
-  },
-  {
    "id": "koelner-philharmonie-philharmonieveedel-baby-paenz",
    "url": "https://www.koelner-philharmonie.de/en/d/fuer-familien/philharmonieveedel-panz/503",
-   "abgerufen_um": "2026-12-20T23:21",
-   "letzter_erfolg": "2026-12-20T23:21",
+   "abgerufen_um": "2026-12-21T22:06",
+   "letzter_erfolg": "2026-12-21T22:06",
    "sha256": "c5fec5d82b6d3fb7d8dc48f6474116a3e8129a2ff97262b939a43b1c7180bb7c",
    "geaendert": false,
    "fehler": null,
@@ -176,20 +153,20 @@
     {
      "url": "https://www.koelner-philharmonie.de/en/d/fuer-familien/philharmonieveedel-panz/503",
      "http_status": 200,
-     "bytes": 513425,
+     "bytes": 513473,
      "zeilen": 63,
      "termine": 0
     },
     {
      "url": "https://www.koelner-philharmonie.de/en/events?tags=26",
      "http_status": 200,
-     "bytes": 456628,
+     "bytes": 456626,
      "zeilen": 48,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 970053,
+   "bytes": 970099,
    "status": "ok",
    "zeilen": 111,
    "termine": 0
@@ -197,10 +174,10 @@
   {
    "id": "guerzenich-orchester-angebote-fuer-familien",
    "url": "https://www.guerzenich-orchester.de/de/programm",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
+   "abgerufen_um": "2026-12-21T22:06",
+   "letzter_erfolg": "2026-12-21T22:06",
    "sha256": "6d08f9839af978916490368fc6f5ec2957d9a201d9c0bd64b4e5fe2bd051ff35",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
@@ -220,31 +197,31 @@
   {
    "id": "kkt-koelner-kuenstler-innen-theater",
    "url": "https://www.k-k-t.de",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
-   "sha256": "7b103e05843038763c76e885ecad5538544b4bc8306d7a196d8b98bc364cdfd7",
+   "abgerufen_um": "2026-12-21T22:06",
+   "letzter_erfolg": "2026-12-21T22:06",
+   "sha256": "36747203d6e5e4c2980a3c823ded12bfb1af87c55180e3d30b657c587f2b9a09",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.k-k-t.de",
      "http_status": 200,
-     "bytes": 18694,
-     "zeilen": 43,
+     "bytes": 18555,
+     "zeilen": 41,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 18694,
+   "bytes": 18555,
    "status": "ok",
-   "zeilen": 43,
+   "zeilen": 41,
    "termine": 0
   },
   {
    "id": "horizont-theater",
    "url": "https://www.horizont-theater.de",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
+   "abgerufen_um": "2026-12-21T22:06",
+   "letzter_erfolg": "2026-12-21T22:06",
    "sha256": "26622238378a2cc9dc23f31cedb39b4616104c3f0b79ce0b6f8fe3abdb6e3e2e",
    "geaendert": false,
    "fehler": null,
@@ -266,8 +243,8 @@
   {
    "id": "ehrenfeldstudios",
    "url": "https://www.ehrenfeldstudios.de",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
+   "abgerufen_um": "2026-12-21T22:06",
+   "letzter_erfolg": "2026-12-21T22:06",
    "sha256": "e4b027034b87467bad5aa2b02bd14152d10ac60c8acb0f1c11882cd49e0da03d",
    "geaendert": false,
    "fehler": null,
@@ -275,13 +252,13 @@
     {
      "url": "https://www.ehrenfeldstudios.de",
      "http_status": 200,
-     "bytes": 254833,
+     "bytes": 254542,
      "zeilen": 24,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 254833,
+   "bytes": 254542,
    "status": "ok",
    "zeilen": 24,
    "termine": 0
@@ -289,31 +266,31 @@
   {
    "id": "freies-werkstatt-theater-babybuehne",
    "url": "https://www.fwt-koeln.de",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
-   "sha256": "5a7910ad2d81a87ac3186702423e316be1bf74e58aba542cf65e162225962268",
+   "abgerufen_um": "2026-12-21T22:06",
+   "letzter_erfolg": "2026-12-21T22:06",
+   "sha256": "74ddb114ef6132c35e2da58125fa79be9f3ef9e20eb90c09dd9ca69b378a73ba",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.fwt-koeln.de",
      "http_status": 200,
-     "bytes": 32464,
-     "zeilen": 58,
+     "bytes": 33416,
+     "zeilen": 60,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 32464,
+   "bytes": 33416,
    "status": "ok",
-   "zeilen": 58,
+   "zeilen": 60,
    "termine": 0
   },
   {
    "id": "stadthalle-koeln-muelheim",
    "url": "https://stadthalle.koeln",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
+   "abgerufen_um": "2026-12-21T22:06",
+   "letzter_erfolg": "2026-12-21T22:06",
    "sha256": "b8ba2ae609dea8e52ba53273e1ea23295134944b6a3c7163e6cf9553553d755d",
    "geaendert": false,
    "fehler": null,
@@ -321,13 +298,13 @@
     {
      "url": "https://stadthalle.koeln",
      "http_status": 200,
-     "bytes": 83379,
+     "bytes": 83240,
      "zeilen": 10,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 83379,
+   "bytes": 83240,
    "status": "ok",
    "zeilen": 10,
    "termine": 0
@@ -335,8 +312,8 @@
   {
    "id": "tante-astrid-e-v-ehrenfeld",
    "url": "https://tante-astrid.de/eventkalender-kindertheater-puppenspiele/",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
+   "abgerufen_um": "2026-12-21T22:06",
+   "letzter_erfolg": "2026-12-21T22:06",
    "sha256": "52a0c670031f94e5ea4c2bad7547b592da8e84e0872a678e24508da2a2a56158",
    "geaendert": false,
    "fehler": null,
@@ -344,20 +321,20 @@
     {
      "url": "https://tante-astrid.de/eventkalender-kindertheater-puppenspiele/",
      "http_status": 200,
-     "bytes": 640695,
+     "bytes": 640197,
      "zeilen": 14,
      "termine": 0
     },
     {
      "url": "https://tante-astrid.de/eventkalender/",
      "http_status": 200,
-     "bytes": 477749,
+     "bytes": 722604,
      "zeilen": 44,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 1118444,
+   "bytes": 1362801,
    "status": "ok",
    "zeilen": 58,
    "termine": 0
@@ -365,22 +342,22 @@
   {
    "id": "gut-leidenhausen",
    "url": "https://www.gut-leidenhausen.de",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
    "sha256": "b41cbf9c584789f45933a0d901e428a859ad30bc2411d9687a5476ec6c4f1029",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.gut-leidenhausen.de",
      "http_status": 200,
-     "bytes": 159344,
+     "bytes": 159342,
      "zeilen": 11,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 159344,
+   "bytes": 159342,
    "status": "ok",
    "zeilen": 11,
    "termine": 0
@@ -388,22 +365,22 @@
   {
    "id": "krewelshof-lohmar-eifel",
    "url": "https://krewelshof.de",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
-   "sha256": "93b254fd1c4ee5ab1abcb926197f3a4cb910b1cc0b7d198f6406fca47bdae6fb",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
+   "sha256": "45e6787f2dc457f2e34d7fe4e23511fc21dd0b16283be5d318f34f9318a719ac",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://krewelshof.de",
      "http_status": 200,
-     "bytes": 416815,
+     "bytes": 417623,
      "zeilen": 20,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 416815,
+   "bytes": 417623,
    "status": "ok",
    "zeilen": 20,
    "termine": 0
@@ -411,17 +388,17 @@
   {
    "id": "erlebnisbauernhof-gertrudenhof-huerth",
    "url": "http://www.erlebnisbauernhof-gertrudenhof.de",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
-   "sha256": "3da80a73728ce727da62b139b65cb2269cbea0aa149d6192a1efb1835364ce93",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
+   "sha256": "5471ca2f6df7c0052e0f9a28f6bacb5ab982e9ca5599c0910b5e01e33b52d814",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "http://www.erlebnisbauernhof-gertrudenhof.de",
      "http_status": 200,
-     "bytes": 422196,
-     "zeilen": 129,
+     "bytes": 427887,
+     "zeilen": 143,
      "termine": 0,
      "hinweise": [
       "Hauptbereich fast leer, ganze Seite verwendet"
@@ -429,30 +406,30 @@
     }
    ],
    "http_status": 200,
-   "bytes": 422196,
+   "bytes": 427887,
    "status": "ok",
-   "zeilen": 129,
+   "zeilen": 143,
    "termine": 0
   },
   {
    "id": "familienhopper-koeln",
    "url": "https://familienhopper.de/koeln/",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
-   "sha256": "b544d8fec7dffb63a5369769d3ee4806c80d0351a403a5a27b5f85add441f3f7",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
+   "sha256": "3cc66269a0dd2bc42e42a37781d175cb27a2d34d1ff249a860b185bc3e31b62f",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://familienhopper.de/koeln/",
      "http_status": 200,
-     "bytes": 275857,
+     "bytes": 298987,
      "zeilen": 172,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 275857,
+   "bytes": 298987,
    "status": "ok",
    "zeilen": 172,
    "termine": 0
@@ -460,56 +437,56 @@
   {
    "id": "kaenguru-familienmagazin-koeln-bonn",
    "url": "https://www.kaenguru-online.de/kalender",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
-   "sha256": "e173317150b55de685fb5bfe87a30cbec1cca561741ff3387a1a7ff0670ff625",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
+   "sha256": "357f9f229d2c515141a22ea6fb9c256f2803b0515acfd6ba43e25a53620442d0",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kaenguru-online.de/kalender",
      "http_status": 200,
-     "bytes": 106363,
-     "zeilen": 100,
+     "bytes": 106329,
+     "zeilen": 83,
      "termine": 20
     }
    ],
    "http_status": 200,
-   "bytes": 106363,
+   "bytes": 106329,
    "status": "ok",
-   "zeilen": 100,
+   "zeilen": 83,
    "termine": 20
   },
   {
    "id": "koeln-de-tageskalender-kinderflohmaerkte",
    "url": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/",
-   "abgerufen_um": "2026-12-20T23:22",
-   "letzter_erfolg": "2026-12-20T23:22",
-   "sha256": "5773bb0fc78bc18f1c619fe46f3ba7f9f23c6845631fa39a5e2daf8da4887d97",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
+   "sha256": "de4f4f39894766bd72230c42d4fb41150a3b32158b16f5be777cbf2e86782c3d",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/",
      "http_status": 200,
-     "bytes": 321275,
-     "zeilen": 35,
-     "termine": 0
+     "bytes": 342572,
+     "zeilen": 57,
+     "termine": 11
     }
    ],
    "http_status": 200,
-   "bytes": 321275,
+   "bytes": 342572,
    "status": "ok",
-   "zeilen": 35,
-   "termine": 0
+   "zeilen": 57,
+   "termine": 11
   },
   {
    "id": "kindaling-koeln",
    "url": "https://www.kindaling.de/koeln",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-20T23:23",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
    "sha256": "f9f56667fcfd04a0bf979895f782016bd924781c4796177424fe741c41116175",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
@@ -529,17 +506,17 @@
   {
    "id": "mvp-de-kinder-events-koeln",
    "url": "https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-20T23:23",
-   "sha256": "968b5b707a1d72836ce20964a5d4769d852034e5c3aaadb9ad35cb63108c9a4a",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
+   "sha256": "774dbb6effb314df00fdb308a6adae0897d3566093f61a3db2ea56f77899bafe",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/",
      "http_status": 200,
-     "bytes": 430143,
-     "zeilen": 406,
+     "bytes": 430981,
+     "zeilen": 410,
      "termine": 0,
      "hinweise": [
       "Hauptbereich fast leer, ganze Seite verwendet"
@@ -547,16 +524,16 @@
     }
    ],
    "http_status": 200,
-   "bytes": 430143,
+   "bytes": 430981,
    "status": "ok",
-   "zeilen": 406,
+   "zeilen": 410,
    "termine": 0
   },
   {
    "id": "mit-vergnuegen-koeln-familien-events",
    "url": "https://koeln.mitvergnuegen.com/2026/events-kinder-familien/",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-20T23:23",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
    "sha256": "3cd7e815b1596aa529d19abe025a0f20b9b40d3ad490a0d8b13076c38a846e92",
    "geaendert": false,
    "fehler": null,
@@ -564,7 +541,7 @@
     {
      "url": "https://koeln.mitvergnuegen.com/2026/events-kinder-familien/",
      "http_status": 200,
-     "bytes": 163499,
+     "bytes": 163580,
      "zeilen": 98,
      "termine": 0,
      "hinweise": [
@@ -573,7 +550,7 @@
     }
    ],
    "http_status": 200,
-   "bytes": 163499,
+   "bytes": 163580,
    "status": "ok",
    "zeilen": 98,
    "termine": 0
@@ -581,81 +558,94 @@
   {
    "id": "verliebtinkoeln-wochenendtipps",
    "url": "https://verliebtinkoeln.com/",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-20T23:23",
-   "sha256": "07d6d6aa7d33e4f99d791c2fe67ef30706bff9fa33e57449ce77530afcd6188f",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
+   "sha256": "5676bc962a4490a2e87480c15ecb57f82a58c6c640e70ce979830c94f0a2371b",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://verliebtinkoeln.com/",
      "http_status": 200,
-     "bytes": 220447,
-     "zeilen": 90,
+     "bytes": 219776,
+     "zeilen": 91,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 220447,
+   "bytes": 219776,
    "status": "ok",
-   "zeilen": 90,
+   "zeilen": 91,
    "termine": 0
   },
   {
    "id": "rausgegangen-koeln",
    "url": "https://rausgegangen.de/",
-   "abgerufen_um": "2026-12-20T23:23",
+   "abgerufen_um": "2026-12-21T22:07",
    "letzter_erfolg": null,
    "sha256": null,
    "geaendert": false,
-   "fehler": null,
-   "status": "skip",
-   "hinweis": "robots.txt verbietet den Abruf; wird montags erneut geprüft",
+   "fehler": "https://rausgegangen.de/: robots.txt verbietet den Abruf",
+   "selten_versuch": "2026-12-22",
+   "urls": [
+    {
+     "url": "https://rausgegangen.de/",
+     "http_status": null,
+     "bytes": 0,
+     "zeilen": 0,
+     "termine": 0,
+     "fehler": "robots.txt verbietet den Abruf",
+     "blocked": true
+    }
+   ],
    "http_status": null,
-   "bytes": 0
+   "bytes": 0,
+   "status": "blocked",
+   "fehler_seit": "2026-12-21",
+   "fehler_tage": 1
   },
   {
    "id": "haenneschen-puppenspiele-der-stadt-koeln",
    "url": "https://www.haenneschen.de/spillplan/programmuebersicht/",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-20T23:23",
-   "sha256": "5253d6ae32e2a039e50f3bf646fb800c03fc2f1193bf5bb98a6f53cb9a60cca7",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
+   "sha256": "103eafa2b8ebab93caf6898f855014990141bf4a7397bb7eb4334ca7161ca990",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.haenneschen.de/spillplan/programmuebersicht/",
      "http_status": 200,
-     "bytes": 169736,
-     "zeilen": 116,
-     "termine": 130
+     "bytes": 168392,
+     "zeilen": 112,
+     "termine": 129
     }
    ],
    "http_status": 200,
-   "bytes": 169736,
+   "bytes": 168392,
    "status": "ok",
-   "zeilen": 116,
-   "termine": 130
+   "zeilen": 112,
+   "termine": 129
   },
   {
    "id": "cassiopeia-buehne-holweide",
    "url": "https://www.kindaling.de/theater-kinos/cassiopeias-trailerbuehne-puppenspielsommer/koeln-holweide",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-20T23:23",
-   "sha256": "166662f9a4461eb7a1326574e59f44f1eea42042a6dd20fd6691ad05a2c8a6bd",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
+   "sha256": "000ee10b8e116f913283c063b3635dbc018158b3d230787f1aeeabb8bdec41d7",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kindaling.de/theater-kinos/cassiopeias-trailerbuehne-puppenspielsommer/koeln-holweide",
      "http_status": 200,
-     "bytes": 394499,
+     "bytes": 394717,
      "zeilen": 57,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 394499,
+   "bytes": 394717,
    "status": "ok",
    "zeilen": 57,
    "termine": 0
@@ -663,31 +653,31 @@
   {
    "id": "museen-koeln-veranstaltungskalender",
    "url": "https://www.museen.koeln/besuchen/veranstaltungen",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-20T23:23",
-   "sha256": "2645e2511531a59221550ca58b6297c52f85bcbc09aa9a213c1f90d7d164ab50",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
+   "sha256": "6fb34013bc58e0f0c495171d5e76cde55effcc830eb46776347e25361f816939",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.museen.koeln/besuchen/veranstaltungen",
      "http_status": 200,
-     "bytes": 135273,
-     "zeilen": 56,
+     "bytes": 134526,
+     "zeilen": 55,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 135273,
+   "bytes": 134526,
    "status": "ok",
-   "zeilen": 56,
+   "zeilen": 55,
    "termine": 0
   },
   {
    "id": "stadt-koeln-veranstaltungskalender",
    "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-20T23:23",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
    "sha256": "7ae3f46d6ba876fb3439d2f5912dbc2ed451572a23943ff115e377af965f79cb",
    "geaendert": false,
    "fehler": null,
@@ -707,58 +697,33 @@
    "termine": 0
   },
   {
-   "id": "koeln-interaktiv-weihnachtsmaerkte-koeln",
-   "url": "https://koeln-interaktiv.de/weihnachtsmaerkte-koeln/",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-15T21:27",
-   "sha256": "50f44419031723e7fb3e044231c675ccb467bbe1c613a153fe0f3c26d5f1e420",
-   "geaendert": false,
-   "fehler": "https://koeln-interaktiv.de/weihnachtsmaerkte-koeln/: gesperrt (HTTP 403)",
-   "urls": [
-    {
-     "url": "https://koeln-interaktiv.de/weihnachtsmaerkte-koeln/",
-     "http_status": 403,
-     "bytes": 5674,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "gesperrt (HTTP 403)",
-     "blocked": true
-    }
-   ],
-   "http_status": 403,
-   "bytes": 5674,
-   "status": "blocked",
-   "fehler_seit": "2026-12-17",
-   "fehler_tage": 4
-  },
-  {
    "id": "kaenguru-maerkte-kalender-kinderflohmaerkte-basare",
    "url": "https://www.kaenguru-online.de/kalender/maerkte",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-20T23:23",
-   "sha256": "6681af50efe34f4b7297e007f85594835b34b0aa1e7b25219612582876330cda",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
+   "sha256": "13221ff4a941f17d9974368f0a0a76b554874aa79a5a66d93295eb07f3e7aebe",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kaenguru-online.de/kalender/maerkte",
      "http_status": 200,
-     "bytes": 51066,
-     "zeilen": 23,
-     "termine": 3
+     "bytes": 48526,
+     "zeilen": 18,
+     "termine": 2
     }
    ],
    "http_status": 200,
-   "bytes": 51066,
+   "bytes": 48526,
    "status": "ok",
-   "zeilen": 23,
-   "termine": 3
+   "zeilen": 18,
+   "termine": 2
   },
   {
    "id": "kinderbasar-online-de-koeln-20-km",
    "url": "https://www.kinderbasar-online.de/Kinderbasar/Termine/Liste/l-K%C3%B6ln/r-20",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-20T23:23",
+   "abgerufen_um": "2026-12-21T22:07",
+   "letzter_erfolg": "2026-12-21T22:07",
    "sha256": "33efd11cee0345bc1bd5eba7cf244f5c6c3291e6f89bd96b5eebdf078cfe9819",
    "geaendert": false,
    "fehler": null,
@@ -780,69 +745,68 @@
   {
    "id": "kinderflohmarkt-com-koeln",
    "url": "https://kinderflohmarkt.com/de/koeln/",
-   "abgerufen_um": "2026-12-20T23:23",
-   "letzter_erfolg": "2026-12-20T23:23",
-   "sha256": "8ae6693d52c30bd98e811dbef42dfe6ac71e0cad60bab4ad153d0936e4fe2f36",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
+   "sha256": "f6093b787e63e691479c19cd4b62d3e19b9662ba16cf824720eb339ad4622c4e",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://kinderflohmarkt.com/de/koeln/",
      "http_status": 200,
-     "bytes": 130484,
-     "zeilen": 276,
-     "termine": 11
+     "bytes": 141917,
+     "zeilen": 345,
+     "termine": 12
     }
    ],
    "http_status": 200,
-   "bytes": 130484,
+   "bytes": 141917,
    "status": "ok",
-   "zeilen": 276,
-   "termine": 11
+   "zeilen": 345,
+   "termine": 12
   },
   {
    "id": "barber-s-puppentheater-fuer-kinder-tourneetheater",
    "url": "https://www.puppentheater-fuer-kinder.de",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-19T23:07",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
    "sha256": "d5b29722247f5e15b49d282538cb26af0baa3a3404052fb608d24c3912f5521d",
    "geaendert": false,
-   "fehler": "https://www.puppentheater-fuer-kinder.de: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://www.puppentheater-fuer-kinder.de",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "http_status": 200,
+     "bytes": 10716,
+     "zeilen": 17,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-20",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 10716,
+   "status": "ok",
+   "zeilen": 17,
+   "termine": 0
   },
   {
    "id": "lust-auf-leverkusen-familie-kinder",
    "url": "https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
-   "sha256": "e6a91175c62fadde08a88af5174bc60fb66a975c0fca22d55fef4c926d7cf4f1",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
+   "sha256": "72c823b020dc412fc41d63eedfa1b325905c0ee99437942d035b878aa262047d",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/",
      "http_status": 200,
-     "bytes": 785434,
+     "bytes": 785439,
      "zeilen": 69,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 785434,
+   "bytes": 785439,
    "status": "ok",
    "zeilen": 69,
    "termine": 0
@@ -850,22 +814,22 @@
   {
    "id": "theater-im-walzwerk-pulheim-familienprogramm",
    "url": "https://theaterimwalzwerk.de/familienprogramm/",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
-   "sha256": "dcc957871de66ba51ee471c2dbd301d317f93e67ca7813ff82d12fb07bca81c8",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
+   "sha256": "9ec48f65b3d3c3f03a08105a42f4baf141c1434729013047eebe4cd5b4e0812a",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://theaterimwalzwerk.de/familienprogramm/",
      "http_status": 200,
-     "bytes": 199753,
+     "bytes": 199743,
      "zeilen": 43,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 199753,
+   "bytes": 199743,
    "status": "ok",
    "zeilen": 43,
    "termine": 0
@@ -873,8 +837,8 @@
   {
    "id": "buergerportal-bergisch-gladbach-kinder-familie",
    "url": "https://in-gl.de/event-type/kinder/",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
    "sha256": "ff205bf19b61e6189737c874af406d8ab42b0710cfa3259f46bbdbd7171721b3",
    "geaendert": false,
    "fehler": null,
@@ -882,13 +846,13 @@
     {
      "url": "https://in-gl.de/event-type/kinder/",
      "http_status": 200,
-     "bytes": 699156,
+     "bytes": 699024,
      "zeilen": 969,
      "termine": 6
     }
    ],
    "http_status": 200,
-   "bytes": 699156,
+   "bytes": 699024,
    "status": "ok",
    "zeilen": 969,
    "termine": 6
@@ -896,31 +860,31 @@
   {
    "id": "kaenguru-kalender-fuer-minis-babys-kleinkinder",
    "url": "https://www.kaenguru-online.de/kalender/fuer-minis",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
-   "sha256": "77ea651c482ec22c3b79778bbdae7e0ef7f18a6c0f8605133353556be871548f",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
+   "sha256": "565089ed414255efae5b365c196f68424aeefd8e1465d363455c801a03687ae8",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kaenguru-online.de/kalender/fuer-minis",
      "http_status": 200,
-     "bytes": 97067,
-     "zeilen": 53,
+     "bytes": 96877,
+     "zeilen": 54,
      "termine": 20
     }
    ],
    "http_status": 200,
-   "bytes": 97067,
+   "bytes": 96877,
    "status": "ok",
-   "zeilen": 53,
+   "zeilen": 54,
    "termine": 20
   },
   {
    "id": "kath-familienzentrum-nippes-bilderstoeckchen-progr",
    "url": "https://www.kathfz-nippesbilderstoeckchen.de/programm-00001/index.html",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
    "sha256": "402094c007580b02b96f948d9678df2879b269c514897919bd33769ae5ae5b7f",
    "geaendert": false,
    "fehler": null,
@@ -952,8 +916,8 @@
   {
    "id": "kath-familienzentrum-mauenheim-niehl-weidenpesch",
    "url": "https://www.erzbistum-koeln.de/kirche_vor_ort/familienzentren/netzwerke_in_ihrer_region/koeln/mauenheim-niel-weidenpesch/angebote/index.html",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
    "sha256": "7064bf82af093f38a2d5645732ccc66e7a3a6ff7e7f47c49fa5a963fd4993dba",
    "geaendert": false,
    "fehler": null,
@@ -975,8 +939,8 @@
   {
    "id": "weihnachtsmarkt-stadtgarten-kinderprogramm",
    "url": "https://www.weihnachtsmarkt-stadtgarten.de/kinderprogramm/",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
    "sha256": "5cf6ad65b16806e881bdeff45f9e50216d1edb006af5cd5949e61339fe641148",
    "geaendert": false,
    "fehler": null,
@@ -998,21 +962,34 @@
   {
    "id": "tus-koeln-nippes-1919-eltern-kind-turnen",
    "url": "https://www.tusnippes.de/",
-   "abgerufen_um": "2026-12-20T23:24",
+   "abgerufen_um": "2026-12-21T22:08",
    "letzter_erfolg": null,
    "sha256": null,
    "geaendert": false,
-   "fehler": null,
-   "status": "skip",
-   "hinweis": "Seite sperrt automatische Abrufe (HTTP 403); wird montags erneut geprüft",
-   "http_status": null,
-   "bytes": 0
+   "fehler": "https://www.tusnippes.de/: gesperrt (HTTP 403)",
+   "selten_versuch": "2026-12-22",
+   "urls": [
+    {
+     "url": "https://www.tusnippes.de/",
+     "http_status": 403,
+     "bytes": 4543,
+     "zeilen": 0,
+     "termine": 0,
+     "fehler": "gesperrt (HTTP 403)",
+     "blocked": true
+    }
+   ],
+   "http_status": 403,
+   "bytes": 4543,
+   "status": "blocked",
+   "fehler_seit": "2026-12-21",
+   "fehler_tage": 1
   },
   {
    "id": "disdance-project-tanztheater-fuer-familien-alte-wu",
    "url": "https://disdanceproject.de/",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
    "sha256": "3db917150b93e665de838d99ce122d6d0534f04faa4f7808ef9276ceb5435071",
    "geaendert": false,
    "fehler": null,
@@ -1034,8 +1011,8 @@
   {
    "id": "buergerhaus-kalk-programm-fuer-kinder",
    "url": "https://buergerhauskalk.de/veranstaltungen/fuer-kinder/",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
    "sha256": "588a49d4a96bcd445235ccc0f190698c7e8fc05445327942c77afe962bbaae6f",
    "geaendert": false,
    "fehler": null,
@@ -1057,17 +1034,17 @@
   {
    "id": "hochschule-fuer-musik-und-tanz-koeln-veranstaltung",
    "url": "https://www.hfmt-koeln.de/aktuelles/veranstaltungen/",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
-   "sha256": "9f7199e616d8b5d84e793541b73e94b3aabac39e69dc9e290e833f48d855929a",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
+   "sha256": "99bb4604b9aa2ddf24e379b9ad41ab9e6fdc9846cf1a0e4e7e3f595750ea9b3f",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.hfmt-koeln.de/aktuelles/veranstaltungen/",
      "http_status": 200,
-     "bytes": 442926,
-     "zeilen": 320,
+     "bytes": 439067,
+     "zeilen": 314,
      "termine": 0
     },
     {
@@ -1082,16 +1059,16 @@
     }
    ],
    "http_status": 200,
-   "bytes": 614059,
+   "bytes": 610200,
    "status": "ok",
-   "zeilen": 392,
+   "zeilen": 386,
    "termine": 0
   },
   {
    "id": "familienhopper-st-martin-koeln",
    "url": "https://familienhopper.de/koeln/st-martin/",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
    "sha256": "fa275b2f5e5e4356a2407eab66a56c4c5a82ed0466f005f9b17f7f48b4c7cc40",
    "geaendert": false,
    "fehler": null,
@@ -1113,39 +1090,39 @@
   {
    "id": "kaenguru-musik-kalender-kinderkonzerte-musiktheate",
    "url": "https://www.kaenguru-online.de/kalender/musik",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
-   "sha256": "3f305ae491343a68472e7bd2ad97b06ae74ae59c1a37e1fc0f4fb3fbad26832b",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
+   "sha256": "fcf9e95c7e299e2ca6d5abb7c534644bb08684352656a1e54ae14cae8dad32d7",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kaenguru-online.de/kalender/musik",
      "http_status": 200,
-     "bytes": 96672,
-     "zeilen": 68,
+     "bytes": 96875,
+     "zeilen": 67,
      "termine": 20
     }
    ],
    "http_status": 200,
-   "bytes": 96672,
+   "bytes": 96875,
    "status": "ok",
-   "zeilen": 68,
+   "zeilen": 67,
    "termine": 20
   },
   {
    "id": "foerderverein-kirchenmusik-in-porz-angebote-fuer-k",
    "url": "https://www.kirchenmusik-porz.de/spezielle-musikalische-angebote-fuer-kleinkinder",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
    "sha256": "4c74513aaf1cfc34a5a6793bc60ba75878ccd329ff8120dc089ae184f94b9680",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kirchenmusik-porz.de/spezielle-musikalische-angebote-fuer-kleinkinder",
      "http_status": 200,
-     "bytes": 73116,
+     "bytes": 73065,
      "zeilen": 19,
      "termine": 0
     },
@@ -1158,7 +1135,7 @@
     }
    ],
    "http_status": 200,
-   "bytes": 198022,
+   "bytes": 197971,
    "status": "ok",
    "zeilen": 103,
    "termine": 0
@@ -1166,8 +1143,8 @@
   {
    "id": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
    "url": "https://www.wirsindlosgezogen.de/",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
    "sha256": "ca8e5fee925829ce40896fbcc9375a00c326904a72123e444efd0e86671c0e6d",
    "geaendert": false,
    "fehler": null,
@@ -1203,22 +1180,22 @@
   {
    "id": "rodenkirchen-de-veranstaltungskalender-kinder-fami",
    "url": "https://www.rodenkirchen.de/kalender?kinder=1",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
-   "sha256": "6bd70ee83b7785ca6f1fc4b9ebdb2b1164adaa2f7175d6b44ba47b50764ff967",
+   "abgerufen_um": "2026-12-21T22:08",
+   "letzter_erfolg": "2026-12-21T22:08",
+   "sha256": "2d72b7e2545307142a3b1224465575d7d26382fdfc8b0612ceef569249ebd3e7",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.rodenkirchen.de/kalender?kinder=1",
      "http_status": 200,
-     "bytes": 53697,
+     "bytes": 53696,
      "zeilen": 48,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 53697,
+   "bytes": 53696,
    "status": "ok",
    "zeilen": 48,
    "termine": 0
@@ -1226,98 +1203,98 @@
   {
    "id": "muelheimer-freiheit-termine",
    "url": "https://koeln-muelheim.de/termine.php",
-   "abgerufen_um": "2026-12-20T23:24",
-   "letzter_erfolg": "2026-12-20T23:24",
-   "sha256": "df5ee6308a30ed6575145c7eabebe2e6d33dd9fba884bdd50109ed10a0ae1fe8",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
+   "sha256": "ecddc5845a57dc65edd1f71c0a66d0b2dc969e27c3d20482c1e0e414a543988b",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://koeln-muelheim.de/termine.php",
      "http_status": 200,
-     "bytes": 92555,
-     "zeilen": 97,
+     "bytes": 95185,
+     "zeilen": 94,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 92555,
+   "bytes": 95185,
    "status": "ok",
-   "zeilen": 97,
+   "zeilen": 94,
    "termine": 0
   },
   {
    "id": "weisshaus-kino-kidskino",
    "url": "https://www.weisshaus-kino.de/",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
-   "sha256": "afab45196a8d7a3c5ff045d0dc0250d81669ab05d667398e9990b52d9946edd3",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
+   "sha256": "62d01da3ef9ed08154b6bbe92b026b585476b44890740dd536e10caa7ebe2c59",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.weisshaus-kino.de/",
      "http_status": 200,
-     "bytes": 35714,
-     "zeilen": 49,
+     "bytes": 32730,
+     "zeilen": 42,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 35714,
+   "bytes": 32730,
    "status": "ok",
-   "zeilen": 49,
+   "zeilen": 42,
    "termine": 0
   },
   {
    "id": "eventfrog-koeln-kinder-familie",
    "url": "https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien.html",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
-   "sha256": "a3d1350c05a4682f66e4f925689af82459173245c71f4201d647b21af45041df",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
+   "sha256": "637c84b6b1d6d6fb6138a035827dbb706a709abe319606c9dbe4eee3f7ad99eb",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien.html",
      "http_status": 200,
-     "bytes": 556600,
+     "bytes": 558289,
      "zeilen": 21,
      "termine": 0
     },
     {
      "url": "https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/heute.html",
      "http_status": 200,
-     "bytes": 588393,
-     "zeilen": 9,
+     "bytes": 586061,
+     "zeilen": 6,
      "termine": 0
     },
     {
      "url": "https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/morgen.html",
      "http_status": 200,
-     "bytes": 584655,
-     "zeilen": 6,
+     "bytes": 588011,
+     "zeilen": 7,
      "termine": 0
     },
     {
      "url": "https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/wochenende.html",
      "http_status": 200,
-     "bytes": 515806,
-     "zeilen": 7,
+     "bytes": 525860,
+     "zeilen": 6,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 2245454,
+   "bytes": 2258221,
    "status": "ok",
-   "zeilen": 43,
+   "zeilen": 40,
    "termine": 0
   },
   {
    "id": "metropol-theater-koeln",
    "url": "https://www.metropol-theater-koeln.de/spielplan/",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
    "sha256": "3668ea13c410a4980e14d37f627889871c588f806b6b6453412975683a559f26",
    "geaendert": false,
    "fehler": null,
@@ -1339,55 +1316,54 @@
   {
    "id": "zirkusfabrik-dellbrueck",
    "url": "https://diezirkusfabrik.com",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-19T23:08",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
    "sha256": "da009faa50a9b6815c0f2fcfa98f1f9b29e7182b2f825d8e8d64aa7637c56c42",
    "geaendert": false,
-   "fehler": "https://diezirkusfabrik.com: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://diezirkusfabrik.com",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "http_status": 200,
+     "bytes": 124357,
+     "zeilen": 129,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-20",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 124357,
+   "status": "ok",
+   "zeilen": 129,
+   "termine": 0
   },
   {
    "id": "comedia-theater",
    "url": "https://www.comedia-koeln.de/",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
-   "sha256": "445176155a2a945005298b4e63862d879fc9e6c407df0fccc35e1fe8d65bb5db",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
+   "sha256": "4f95c9f5d4f602fc4cd4b750bb404d4aa4286d608903d3ed72f2559aa271ff51",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.comedia-koeln.de/",
      "http_status": 200,
-     "bytes": 116378,
-     "zeilen": 110,
-     "termine": 12
+     "bytes": 120160,
+     "zeilen": 111,
+     "termine": 15
     }
    ],
    "http_status": 200,
-   "bytes": 116378,
+   "bytes": 120160,
    "status": "ok",
-   "zeilen": 110,
-   "termine": 12
+   "zeilen": 111,
+   "termine": 15
   },
   {
    "id": "casamax-theater",
    "url": "https://www.casamax-theater.de/",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
    "sha256": "a77d960cd215f8959204ef6d31211e20a0c89eb04272b2bd7c421f04dde80f31",
    "geaendert": false,
    "fehler": null,
@@ -1395,13 +1371,13 @@
     {
      "url": "https://www.casamax-theater.de/",
      "http_status": 200,
-     "bytes": 157850,
+     "bytes": 157843,
      "zeilen": 40,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 157850,
+   "bytes": 157843,
    "status": "ok",
    "zeilen": 40,
    "termine": 0
@@ -1409,8 +1385,8 @@
   {
    "id": "kinderoper-koeln",
    "url": "https://www.oper.koeln/de/kinderoper",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
    "sha256": "b6e780c104e2b44f85c1db9650e73ad18e56a5e8262103610d5fc63ee6aa33b6",
    "geaendert": false,
    "fehler": null,
@@ -1432,22 +1408,22 @@
   {
    "id": "volksbuehne-am-rudolfplatz",
    "url": "https://volksbuehne-rudolfplatz.de/",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
-   "sha256": "f6ce485c1d6ba775b57f2c7104451445c4a02d7153ee05fb77aca23f2c9978c5",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
+   "sha256": "c7c4dbb689f7071073ef61e6f9f872ae863fb4b2eaf691394cee2bfa61493ed0",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://volksbuehne-rudolfplatz.de/",
      "http_status": 200,
-     "bytes": 27367,
+     "bytes": 27466,
      "zeilen": 23,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 27367,
+   "bytes": 27466,
    "status": "ok",
    "zeilen": 23,
    "termine": 0
@@ -1455,22 +1431,22 @@
   {
    "id": "qultor-kinder",
    "url": "https://www.qultor.de/veranstaltungen",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
-   "sha256": "112f7857571a0722c87a7ecd58c8cdd5653f75e3fe25194e57ebc0ad1202b09a",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
+   "sha256": "d11eee558b1156dccb4c1205b4ab3f85b699b147a4db6dabce57d557c6614f7b",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.qultor.de/veranstaltungen",
      "http_status": 200,
-     "bytes": 292193,
+     "bytes": 294238,
      "zeilen": 42,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 292193,
+   "bytes": 294238,
    "status": "ok",
    "zeilen": 42,
    "termine": 0
@@ -1478,8 +1454,8 @@
   {
    "id": "cinenova-kinderkino",
    "url": "https://www.cinenova.de/",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
    "sha256": "8738600ed3ef23c8b8939af702688f08ccecca0dc775bd8cd72c559e6f788e64",
    "geaendert": false,
    "fehler": null,
@@ -1487,13 +1463,13 @@
     {
      "url": "https://www.cinenova.de/",
      "http_status": 200,
-     "bytes": 116728,
+     "bytes": 116682,
      "zeilen": 31,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 116728,
+   "bytes": 116682,
    "status": "ok",
    "zeilen": 31,
    "termine": 0
@@ -1501,22 +1477,22 @@
   {
    "id": "koelner-dommusik",
    "url": "https://www.koelner-dommusik.de/",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
-   "sha256": "224fbc260a5bf6cd8b8c13d452d63d03ea378031263559c48454aae3c05a8029",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
+   "sha256": "3ff0e11025dbf207c26b9eca37dfc373eead2176fc059db1e0f37b122d608a6b",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.koelner-dommusik.de/",
      "http_status": 200,
-     "bytes": 162759,
+     "bytes": 162591,
      "zeilen": 21,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 162759,
+   "bytes": 162591,
    "status": "ok",
    "zeilen": 21,
    "termine": 0
@@ -1524,8 +1500,8 @@
   {
    "id": "kunstfreunde-koeln-familie",
    "url": "https://kunstfreunde.koeln/familiekunstfreunde",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
+   "abgerufen_um": "2026-12-21T22:09",
+   "letzter_erfolg": "2026-12-21T22:09",
    "sha256": "be174c60b2de571a2d8e9a8426600cee18143cc554eaedfd4f11e4d8bf5b2afc",
    "geaendert": false,
    "fehler": null,
@@ -1547,44 +1523,56 @@
   {
    "id": "odysseum-museum-mit-der-maus",
    "url": "https://www.odysseum.de/",
-   "abgerufen_um": "2026-12-20T23:25",
+   "abgerufen_um": "2026-12-21T22:10",
    "letzter_erfolg": null,
    "sha256": null,
    "geaendert": false,
-   "fehler": null,
-   "status": "skip",
-   "hinweis": "Seite antwortet nicht auf automatische Abrufe; wird montags erneut geprüft",
+   "fehler": "https://www.odysseum.de/: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "selten_versuch": "2026-12-22",
+   "urls": [
+    {
+     "url": "https://www.odysseum.de/",
+     "http_status": null,
+     "bytes": 0,
+     "zeilen": 0,
+     "termine": 0,
+     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+    }
+   ],
    "http_status": null,
-   "bytes": 0
+   "bytes": 0,
+   "status": "fehler",
+   "fehler_seit": "2026-12-21",
+   "fehler_tage": 1
   },
   {
    "id": "koelner-zoo-veranstaltungen",
    "url": "https://www.koelnerzoo.de/",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
-   "sha256": "ba64e833a8a75a696544207ff6685263f938df9ba7ac30327544dd3bb2b5b551",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-21T22:10",
+   "letzter_erfolg": "2026-12-21T22:10",
+   "sha256": "e5a0f74392afa29c10616f724d9dcf2388c8b50504bc19b9f19803c59d4d8ae5",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.koelnerzoo.de/",
      "http_status": 200,
-     "bytes": 260350,
-     "zeilen": 134,
+     "bytes": 261948,
+     "zeilen": 136,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 260350,
+   "bytes": 261948,
    "status": "ok",
-   "zeilen": 134,
+   "zeilen": 136,
    "termine": 0
   },
   {
    "id": "schokoladenmuseum",
    "url": "https://www.schokoladenmuseum.de/",
-   "abgerufen_um": "2026-12-20T23:25",
-   "letzter_erfolg": "2026-12-20T23:25",
+   "abgerufen_um": "2026-12-21T22:10",
+   "letzter_erfolg": "2026-12-21T22:10",
    "sha256": "4e49929587fbfbbf1d75ba4099d2a2a155ab052f2bd94101401980fa20282c22",
    "geaendert": false,
    "fehler": null,
@@ -1606,7 +1594,7 @@
   {
    "id": "finkens-garten",
    "url": "http://www.finkensgarten.org",
-   "abgerufen_um": "2026-12-20T23:25",
+   "abgerufen_um": "2026-12-21T22:10",
    "letzter_erfolg": "2026-12-17T23:52",
    "sha256": "0362f2dd67e3accc88f75def78369a21d7370e5866052b4c736da22ac068bcc1",
    "geaendert": false,
@@ -1625,13 +1613,13 @@
    "bytes": 0,
    "status": "fehler",
    "fehler_seit": "2026-12-18",
-   "fehler_tage": 3
+   "fehler_tage": 4
   },
   {
    "id": "querwaldein",
    "url": "https://www.querwaldein.de/",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
+   "abgerufen_um": "2026-12-21T22:10",
+   "letzter_erfolg": "2026-12-21T22:10",
    "sha256": "a64ef105bd0978860657fd9a439e82e2c864c8f6bf16d0eb9a0f95c4df5e727e",
    "geaendert": false,
    "fehler": null,
@@ -1653,8 +1641,8 @@
   {
    "id": "wildpark-duennwald",
    "url": "http://www.wildpark-duennwald.de/",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
+   "abgerufen_um": "2026-12-21T22:10",
+   "letzter_erfolg": "2026-12-21T22:10",
    "sha256": "697ad5684ed3c14e1ca81c5e341c88aa872717c6c9df167d4d88763fc7e7d538",
    "geaendert": false,
    "fehler": null,
@@ -1676,8 +1664,8 @@
   {
    "id": "glessener-muehlenhof",
    "url": "https://www.glessener-muehlenhof.de",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
+   "abgerufen_um": "2026-12-21T22:10",
+   "letzter_erfolg": "2026-12-21T22:10",
    "sha256": "fb1fb87427a194fb58088347576aa8ddb1aa018c647dbd47bea5f35c3f550934",
    "geaendert": false,
    "fehler": null,
@@ -1699,8 +1687,8 @@
   {
    "id": "bueze-ehrenfeld",
    "url": "https://www.bueze.de/",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
+   "abgerufen_um": "2026-12-21T22:10",
+   "letzter_erfolg": "2026-12-21T22:10",
    "sha256": "ce31bed4261d0a4a555028f6ca2ff0d2177fe4bf5c010b134c8883078455a2ea",
    "geaendert": false,
    "fehler": null,
@@ -1722,8 +1710,8 @@
   {
    "id": "buergerzentrum-chorweiler",
    "url": "https://www.buergerzentrum-chorweiler.de/",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
+   "abgerufen_um": "2026-12-21T22:10",
+   "letzter_erfolg": "2026-12-21T22:10",
    "sha256": "4f36e3803e0128c38ed95652b7bce1be266118d015700d429402efe56f9010f4",
    "geaendert": false,
    "fehler": null,
@@ -1745,55 +1733,55 @@
   {
    "id": "alte-feuerwache-koeln",
    "url": "https://altefeuerwachekoeln.de/gesamtprogramm",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
-   "sha256": "1ee1f94c292977fef022fab25f4d042b27dee7c83aaad5e79c05e35269e95043",
+   "abgerufen_um": "2026-12-21T22:10",
+   "letzter_erfolg": "2026-12-21T22:10",
+   "sha256": "d232efeb1c2181ba086e30ba8a612751a10de31e2c775fc769e86511155a4f25",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://altefeuerwachekoeln.de/gesamtprogramm",
      "http_status": 200,
-     "bytes": 88823,
-     "zeilen": 61,
+     "bytes": 86513,
+     "zeilen": 58,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 88823,
+   "bytes": 86513,
    "status": "ok",
-   "zeilen": 61,
+   "zeilen": 58,
    "termine": 0
   },
   {
    "id": "lutherkirche-nippes",
    "url": "https://www.lutherkirche-nippes.de/",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
-   "sha256": "c9b5517967064f94f31d44c5c85e8579ce61cdaeee9af64ac9aa02a0e29270aa",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-21T22:10",
+   "letzter_erfolg": "2026-12-21T22:10",
+   "sha256": "fd7212ff83457e258375f9096dff05d371e28f08b5b2f530dc881c48a145aa78",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.lutherkirche-nippes.de/",
      "http_status": 200,
-     "bytes": 78641,
-     "zeilen": 63,
+     "bytes": 78923,
+     "zeilen": 61,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 78641,
+   "bytes": 78923,
    "status": "ok",
-   "zeilen": 63,
+   "zeilen": 61,
    "termine": 0
   },
   {
    "id": "koelner-karneval-kinderkarneval",
    "url": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
-   "sha256": "d5d74309dd821e7efe9b0a49b4c32003f0489de6a795ad3e334a597aaab945de",
+   "abgerufen_um": "2026-12-21T22:10",
+   "letzter_erfolg": "2026-12-21T22:10",
+   "sha256": "6d6084d1fc739751978e7fba1b3f8d8f41ae96b2d9a21a9005f7b510376a8021",
    "geaendert": true,
    "fehler": null,
    "urls": [
@@ -1814,8 +1802,8 @@
   {
    "id": "koeln-deutz-de-events",
    "url": "https://www.koeln-deutz.de/events.html",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
+   "abgerufen_um": "2026-12-21T22:10",
+   "letzter_erfolg": "2026-12-21T22:10",
    "sha256": "396c9bc258b1e7f15f116715fbc326f69cf36b175d264af843a9012049691dd6",
    "geaendert": false,
    "fehler": null,
@@ -1823,7 +1811,7 @@
     {
      "url": "https://www.koeln-deutz.de/events.html",
      "http_status": 200,
-     "bytes": 21243,
+     "bytes": 21295,
      "zeilen": 28,
      "termine": 0,
      "hinweise": [
@@ -1832,7 +1820,7 @@
     }
    ],
    "http_status": 200,
-   "bytes": 21243,
+   "bytes": 21295,
    "status": "ok",
    "zeilen": 28,
    "termine": 0
@@ -1840,8 +1828,8 @@
   {
    "id": "theater-wolkenstein",
    "url": "https://www.wolkenstein-theater.de/",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
    "sha256": "baf568956ead7201568bbb21f6f5f62fb3859be4f155e55ebb922a497a84da88",
    "geaendert": false,
    "fehler": null,
@@ -1863,22 +1851,22 @@
   {
    "id": "museum-ludwig-familienprogramm",
    "url": "https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
-   "sha256": "71e6db4fd30011f8fee67f76cedec85496be99142438a1ec306f6dba81d4f031",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
+   "sha256": "83261fac766f06bf7d6083fa29900f377a0b01c995944d5a88cb6d9ed04fbdba",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen",
      "http_status": 200,
-     "bytes": 116640,
+     "bytes": 116581,
      "zeilen": 43,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 116640,
+   "bytes": 116581,
    "status": "ok",
    "zeilen": 43,
    "termine": 0
@@ -1886,8 +1874,8 @@
   {
    "id": "barnes-crossing-kunstzentrum-wachsfabrik-rodenkirc",
    "url": "https://barnescrossing.de/programm/",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
    "sha256": "11a92c8ca3fb2a23343cc691a54704786c0b0247913cb99c69f40b8a1c6ca2e0",
    "geaendert": false,
    "fehler": null,
@@ -1909,33 +1897,33 @@
   {
    "id": "bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder",
    "url": "https://www.bumannundsohn.de/programm",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
-   "sha256": "8dda274b4c5b0e498315cc08fbfe76b0ee062d14f34d94d7131998679d737d89",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
+   "sha256": "ea4c81e52889fccc16386bbeaeda626c9d3340c777c2775f2b0f01130b0c7d94",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.bumannundsohn.de/programm",
      "http_status": 200,
-     "bytes": 282863,
-     "zeilen": 475,
+     "bytes": 287031,
+     "zeilen": 486,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 282863,
+   "bytes": 287031,
    "status": "ok",
-   "zeilen": 475,
+   "zeilen": 486,
    "termine": 0
   },
   {
    "id": "max-ernst-museum-bruehl-familienworkshops",
    "url": "https://maxernstmuseum.lvr.de",
-   "abgerufen_um": "2026-12-20T23:26",
-   "letzter_erfolg": "2026-12-20T23:26",
-   "sha256": "72ed811b2a4c0baaef6fce9b290014709ab1d8a7ca8da5ff35fcf539a7ce45dc",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
+   "sha256": "ee6fc8c2ac8f3ea39dcee049cc1aa68b4b4527a1d4794b3e029cd8d67a054126",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
@@ -1955,32 +1943,31 @@
   {
    "id": "maerchenwald-altenberg-odenthal-winterzauber",
    "url": "https://www.maerchenwald-altenberg.de",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-19T23:10",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
    "sha256": "aec0605189682709333a1c92710cab6221b5dfbc958f2bb05b5028781e06e960",
    "geaendert": false,
-   "fehler": "https://www.maerchenwald-altenberg.de: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://www.maerchenwald-altenberg.de",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "http_status": 200,
+     "bytes": 19922,
+     "zeilen": 23,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-20",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 19922,
+   "status": "ok",
+   "zeilen": 23,
+   "termine": 0
   },
   {
    "id": "koelner-seilbahn",
    "url": "https://www.koelner-seilbahn.de/fahrten.html",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-20T23:27",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
    "sha256": "d11dd59130f6683d318f6f4423167df677fac64138e68d30b816ec36b18e76cc",
    "geaendert": false,
    "fehler": null,
@@ -2002,55 +1989,54 @@
   {
    "id": "porzer-rheinkirchen-katholische-gemeinden-porz",
    "url": "https://www.porzer-rheinkirchen.de/",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-20T23:27",
-   "sha256": "a5123dca8633e1aedea22b3c2f5575731db0a5379b6d812a296694d43ea228cf",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
+   "sha256": "198f200d5cf50035534f5855ce6fbd498eb21b3b9e782a72b2dfa1471b834370",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.porzer-rheinkirchen.de/",
      "http_status": 200,
-     "bytes": 72736,
-     "zeilen": 43,
+     "bytes": 74072,
+     "zeilen": 44,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 72736,
+   "bytes": 74072,
    "status": "ok",
-   "zeilen": 43,
+   "zeilen": 44,
    "termine": 0
   },
   {
    "id": "bauspielplatz-merheim",
    "url": "https://bauspielplatz-merheim.de/veranstaltungskalender/",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-19T23:10",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
    "sha256": "41d27b29a8bb97698363964fb7144768b72f685db7e7b207e44432be68f75fda",
    "geaendert": false,
-   "fehler": "https://bauspielplatz-merheim.de/veranstaltungskalender/: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://bauspielplatz-merheim.de/veranstaltungskalender/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "http_status": 200,
+     "bytes": 56216,
+     "zeilen": 9,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-20",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 56216,
+   "status": "ok",
+   "zeilen": 9,
+   "termine": 0
   },
   {
    "id": "buergerzentrum-engelshof-porz-westhoven",
    "url": "https://engelshof.net/familienangebote/",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-20T23:27",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
    "sha256": "22e885a5caaabab131a66a6e35ecd6b4341cd825bf545a3804bf01cedc4a1a73",
    "geaendert": false,
    "fehler": null,
@@ -2058,13 +2044,13 @@
     {
      "url": "https://engelshof.net/familienangebote/",
      "http_status": 200,
-     "bytes": 67732,
+     "bytes": 67752,
      "zeilen": 19,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 67732,
+   "bytes": 67752,
    "status": "ok",
    "zeilen": 19,
    "termine": 0
@@ -2072,8 +2058,8 @@
   {
    "id": "katholische-familienbildung-koeln",
    "url": "https://www.familienbildung-koeln.de/",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-20T23:27",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
    "sha256": "31e3a79bc53b1888ba28d9c72e6a22e32e51830ca7c0a76124c2a0a44dc3a15a",
    "geaendert": false,
    "fehler": null,
@@ -2081,13 +2067,13 @@
     {
      "url": "https://www.familienbildung-koeln.de/",
      "http_status": 200,
-     "bytes": 90488,
+     "bytes": 90685,
      "zeilen": 37,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 90488,
+   "bytes": 90685,
    "status": "ok",
    "zeilen": 37,
    "termine": 0
@@ -2095,8 +2081,8 @@
   {
    "id": "theater-im-puppenpavillon-bergisch-gladbach-bensbe",
    "url": "https://www.theater-im-puppenpavillon.de/spielplan/",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-20T23:27",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
    "sha256": "aa3c17f70631a6492442af9d3b04044cd3b569f0c85e727db0a737fe97129bb5",
    "geaendert": false,
    "fehler": null,
@@ -2118,32 +2104,31 @@
   {
    "id": "kammerpuppenspiele-koeln-klettenberg",
    "url": "https://kammerpuppenspiele.de/koeln/",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-19T23:10",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
    "sha256": "47517f546236611f8c8b5598161b2fa02c44ee9cbb45a435cd219049713b8cbe",
    "geaendert": false,
-   "fehler": "https://kammerpuppenspiele.de/koeln/: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://kammerpuppenspiele.de/koeln/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "http_status": 200,
+     "bytes": 148200,
+     "zeilen": 42,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-20",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 148200,
+   "status": "ok",
+   "zeilen": 42,
+   "termine": 0
   },
   {
    "id": "haus-der-familie-e-v-rondorf",
    "url": "https://hdf.koeln/12-veranstaltungen.html",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-20T23:27",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
    "sha256": "3ce240c421fe508c32aa2554fd89e6887abde2ae5c8accf7666ac2eb05e8902b",
    "geaendert": false,
    "fehler": null,
@@ -2165,22 +2150,22 @@
   {
    "id": "kunstmuseum-bonn-kalender-mit-mal-atelier",
    "url": "https://www.kunstmuseum-bonn.de/de/besuch/kalender/",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-20T23:27",
+   "abgerufen_um": "2026-12-21T22:11",
+   "letzter_erfolg": "2026-12-21T22:11",
    "sha256": "b97d2102154bf07f177860d6cab9f6595d582d787000ccb4ddb23d73426b88e7",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kunstmuseum-bonn.de/de/besuch/kalender/",
      "http_status": 200,
-     "bytes": 293627,
+     "bytes": 293613,
      "zeilen": 166,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 293627,
+   "bytes": 293613,
    "status": "ok",
    "zeilen": 166,
    "termine": 0
@@ -2188,8 +2173,8 @@
   {
    "id": "kammeroper-koeln-spieltermine-huerth",
    "url": "https://www.kammeroper-koeln.de/gastspieltermine/",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-20T23:27",
+   "abgerufen_um": "2026-12-21T22:12",
+   "letzter_erfolg": "2026-12-21T22:12",
    "sha256": "16b18c0b4d712628685b50d9f947962ef4fa146374df986f32f5a134b1787b21",
    "geaendert": false,
    "fehler": null,
@@ -2211,78 +2196,77 @@
   {
    "id": "kaethe-kollwitz-museum-koeln-kalender",
    "url": "https://www.kollwitz.de/kalender",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-20T23:27",
-   "sha256": "d2c5bbf7737b31ff2ad24fdcd0a2376fc25dc524dc805f0ee42fc8b57f0fe294",
+   "abgerufen_um": "2026-12-21T22:12",
+   "letzter_erfolg": "2026-12-21T22:12",
+   "sha256": "9484254a3aa3a8da53ef4ab555018622dacc643cf88adc7666420b954341f97b",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kollwitz.de/kalender",
      "http_status": 200,
-     "bytes": 140815,
-     "zeilen": 120,
+     "bytes": 141902,
+     "zeilen": 124,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 140815,
+   "bytes": 141902,
    "status": "ok",
-   "zeilen": 120,
+   "zeilen": 124,
    "termine": 0
   },
   {
    "id": "babykonzert-bonn",
    "url": "https://babykonzert.de/",
-   "abgerufen_um": "2026-12-20T23:27",
-   "letzter_erfolg": "2026-12-19T23:11",
+   "abgerufen_um": "2026-12-21T22:12",
+   "letzter_erfolg": "2026-12-21T22:12",
    "sha256": "685225a506b1eb665d94a1b5a6fd9fee771070b6d702d561827eec1163d416f5",
    "geaendert": false,
-   "fehler": "https://babykonzert.de/: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://babykonzert.de/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "http_status": 200,
+     "bytes": 44451,
+     "zeilen": 59,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-20",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 44451,
+   "status": "ok",
+   "zeilen": 59,
+   "termine": 0
   },
   {
    "id": "naturgut-ophoven-leverkusen",
    "url": "https://naturgut-ophoven.de/",
-   "abgerufen_um": "2026-12-20T23:28",
-   "letzter_erfolg": "2026-12-20T23:28",
-   "sha256": "0f8f8cae73e524fa58084ef6d4ccd314f0b4615cd44459a7bbbd350f01bdf679",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-21T22:12",
+   "letzter_erfolg": "2026-12-21T22:12",
+   "sha256": "4f5cb3708e96aab449061225268294686e9ff88cb379b6e00c2557efffa0e491",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://naturgut-ophoven.de/",
      "http_status": 200,
-     "bytes": 147445,
-     "zeilen": 169,
+     "bytes": 152752,
+     "zeilen": 158,
      "termine": 4
     }
    ],
    "http_status": 200,
-   "bytes": 147445,
+   "bytes": 152752,
    "status": "ok",
-   "zeilen": 169,
+   "zeilen": 158,
    "termine": 4
   },
   {
    "id": "domforum-familienzeit",
    "url": "https://www.domforum.de",
-   "abgerufen_um": "2026-12-20T23:28",
-   "letzter_erfolg": "2026-12-20T23:28",
+   "abgerufen_um": "2026-12-21T22:12",
+   "letzter_erfolg": "2026-12-21T22:12",
    "sha256": "cc606d9e86b695689c412bc752d0f6848a3fbae6ddb02895582399e53d8384e6",
    "geaendert": false,
    "fehler": null,
@@ -2304,9 +2288,9 @@
   {
    "id": "krippenfeiern-kindergottesdienste-heiligabend",
    "url": "https://www.koeln.de/weihnachten/weihnachten-gottesdienste-koeln",
-   "abgerufen_um": "2026-12-20T23:28",
-   "letzter_erfolg": "2026-12-20T23:28",
-   "sha256": "8a0e498a5ece3d5ff2453b237d5b8c4ce37bcd3483dbeff3d6602724b143900c",
+   "abgerufen_um": "2026-12-21T22:12",
+   "letzter_erfolg": "2026-12-21T22:12",
+   "sha256": "a612774cd962bb127eb1caca8fab0a2dd6c175c6cd2394b501d521d3ea9cb213",
    "geaendert": true,
    "fehler": null,
    "urls": [
@@ -2320,8 +2304,8 @@
     {
      "url": "https://www.kirche-koeln.de/",
      "http_status": 200,
-     "bytes": 155481,
-     "zeilen": 30,
+     "bytes": 155389,
+     "zeilen": 31,
      "termine": 0
     },
     {
@@ -2336,16 +2320,16 @@
     }
    ],
    "http_status": 200,
-   "bytes": 506000,
+   "bytes": 505908,
    "status": "ok",
-   "zeilen": 268,
+   "zeilen": 269,
    "termine": 0
   },
   {
    "id": "rochus-musikschule-bickendorf",
    "url": "https://www.rochusmusikschule.de/ueber-uns/termine-und-veranstaltungen/termine/",
-   "abgerufen_um": "2026-12-20T23:28",
-   "letzter_erfolg": "2026-12-20T23:28",
+   "abgerufen_um": "2026-12-21T22:12",
+   "letzter_erfolg": "2026-12-21T22:12",
    "sha256": "175d05a7a582c6a267380eecd80dddf341113de67cb42e66c8a5ae4aa4b45e27",
    "geaendert": false,
    "fehler": null,
@@ -2367,8 +2351,8 @@
   {
    "id": "freie-waldorfschule-koeln-aktuelles",
    "url": "https://www.waldorfschule-koeln.de/aktuelles/",
-   "abgerufen_um": "2026-12-20T23:28",
-   "letzter_erfolg": "2026-12-20T23:28",
+   "abgerufen_um": "2026-12-21T22:12",
+   "letzter_erfolg": "2026-12-21T22:12",
    "sha256": "f324638def7d69dc8f35a10d480538bdc3efd1289ea01a2497dc24c64d78042b",
    "geaendert": false,
    "fehler": null,
@@ -2376,13 +2360,13 @@
     {
      "url": "https://www.waldorfschule-koeln.de/aktuelles/",
      "http_status": 200,
-     "bytes": 317666,
+     "bytes": 317668,
      "zeilen": 2,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 317666,
+   "bytes": 317668,
    "status": "ok",
    "zeilen": 2,
    "termine": 0
@@ -2390,25 +2374,48 @@
   {
    "id": "eventguide-koeln-mit-kindern",
    "url": "https://eventguide.ai/de/koeln/mit-kindern",
-   "abgerufen_um": "2026-12-20T23:28",
-   "letzter_erfolg": "2026-12-20T23:28",
-   "sha256": "5fbe2c01e69f7850186a5c366679d418963b8e5e864872fbaa63752e2e42188d",
+   "abgerufen_um": "2026-12-21T22:12",
+   "letzter_erfolg": "2026-12-21T22:12",
+   "sha256": "fe0015b7b701965308e5d3bfc382343f3e1e09d89797c6c6b314f735de7e5ef5",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://eventguide.ai/de/koeln/mit-kindern",
      "http_status": 200,
-     "bytes": 320004,
-     "zeilen": 103,
+     "bytes": 321519,
+     "zeilen": 105,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 320004,
+   "bytes": 321519,
    "status": "ok",
-   "zeilen": 103,
+   "zeilen": 105,
    "termine": 0
+  },
+  {
+   "id": "engel-esel-produktionen-koeln",
+   "url": "https://www.engelundesel.de",
+   "abgerufen_um": "2026-12-21T22:12",
+   "letzter_erfolg": "2026-12-21T22:12",
+   "sha256": "7d93a3240299601f11cc4a85db01a6f5eb2d76d9dc6b77338b4820ee9efb9bd2",
+   "geaendert": true,
+   "fehler": null,
+   "urls": [
+    {
+     "url": "https://www.engelundesel.de",
+     "http_status": 200,
+     "bytes": 149586,
+     "zeilen": 33,
+     "termine": 6
+    }
+   ],
+   "http_status": 200,
+   "bytes": 149586,
+   "status": "ok",
+   "zeilen": 33,
+   "termine": 6
   }
  ]
 }

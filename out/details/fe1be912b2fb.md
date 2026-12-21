@@ -1,5 +1,5 @@
 URL: https://lossmersinge.ticket.io/
-ABGERUFEN: 2026-12-20T23:19
+ABGERUFEN: 2026-12-21T22:05
 VON: tickets.yml
 
 Veranstaltung
@@ -78,17 +78,17 @@ info Der Vorverkauf für die Loss mer singe Sitzung 2027 im Theater im Tanzbrunn
 Karten gibt es gestaffelt nach Sitzblöcken von 33 bis 39 Euro plus Gebühren - max. sechs Karten pro Bestellung. Bitte beachtet, dass möglichst nur Karten pärchensweise abgegeben werden, die Sitzplätze sollten gegenüberliegen. Wir versuchen vor allem zu vermeiden, dass einzelne Plätze frei bleiben. So können wir mehr Menschen unterbringen und niemand muss alleine kommen. Danke! Euer Loss mer singe Team.
 Einlass: 17:30 Uhr
 [Tickets Tickets arrow_forward_ios](https://lossmersinge.ticket.io/3JvNsByK/)
-Termin (strukturiert): 2027-02-05T19:00:00+01:00 | Loss mer singe Party am Karnevalsfreitag | BALLONI Event I BALLONI Hallen Köln | Ehrenfeldgürtel 96, 50823 Köln | 0 EUR | EventScheduled
-Termin (strukturiert): 2027-01-07T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027- Singe för Jod in Zimmermanns Jassweetschaff | Zimmermanns Jassweetschaff | Subbelrather Straße 543, 50827 Köln | 0 EUR | EventScheduled
-Termin (strukturiert): 2027-01-08T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Em Ahle Kohberg | em ahle Kohberg | Ostmerheimer Straße 455, 51109 Köln | 0 EUR | EventScheduled
-Termin (strukturiert): 2027-01-08T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod in der BRAUWELT Köln | BRAUWELT KÖLN | Kalker Hauptstraße 260, 51103 Köln | 0 EUR | EventScheduled
-Termin (strukturiert): 2027-01-09T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Piranha | Piranha | Kyffhäuserstraße 28A, 50674 Köln | 0 EUR | EventScheduled
-Termin (strukturiert): 2027-01-13T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Zum Kornbrenner | Zum Kornbrenner | Neusser Straße 171, 50733 Köln | 0 EUR | EventScheduled
-Termin (strukturiert): 2027-01-15T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod in der Alteburg | Alteburg | Alteburger Straße 139, 50968 Köln | 0 EUR | EventScheduled
-Termin (strukturiert): 2027-01-16T12:30:00+01:00 | Loss mer singe för Pänz 2027 - 12:30 Uhr | Domforum | Domkloster 3, 50667 Köln | 6 EUR | EventScheduled
-Termin (strukturiert): 2027-01-16T15:00:00+01:00 | Loss mer singe för Pänz 2027 - 15:00 Uhr | Domforum | Domkloster 3, 50667 Köln | 6 EUR | EventScheduled
-Termin (strukturiert): 2027-01-16T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027- Singe för Jod im Backes | Backes | Darmstädter Straße 6, 50678 Köln | 0 EUR | EventScheduled
-Termin (strukturiert): 2027-01-20T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Marie & Johann | Marie & Johann | Aachener Straße 78, 50674 Köln | 0 EUR | EventScheduled
-Termin (strukturiert): 2027-01-27T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Osters Rudi | Osters Rudi | Hartwichstraße 26-28, 50733 Köln | 0 EUR | EventScheduled
-Termin (strukturiert): 2027-01-28T19:30:00+01:00 | Zeddelweetschaff Kneipentour 202z - Singe för Jod in der Gaststätte B. Burger | Gaststätte B. Burger | Eiler Straße 145, 51107 Köln | 0 EUR | EventScheduled
-Termin (strukturiert): 2027-02-02T18:30:00+01:00 | Loss mer singe - Sitzung 2027 | Tanzbrunnen Köln | Rheinparkweg 1, 50679 Köln | 33 EUR | EventScheduled
+Termin (strukturiert): 2027-02-05T19:00:00+01:00 | Loss mer singe Party am Karnevalsfreitag | BALLONI Event I BALLONI Hallen Köln | Ehrenfeldgürtel 96, 50823 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-01-07T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027- Singe för Jod in Zimmermanns Jassweetschaff | Zimmermanns Jassweetschaff | Subbelrather Straße 543, 50827 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-01-08T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Em Ahle Kohberg | em ahle Kohberg | Ostmerheimer Straße 455, 51109 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-01-08T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod in der BRAUWELT Köln | BRAUWELT KÖLN | Kalker Hauptstraße 260, 51103 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-01-09T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Piranha | Piranha | Kyffhäuserstraße 28A, 50674 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-01-13T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Zum Kornbrenner | Zum Kornbrenner | Neusser Straße 171, 50733 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-01-15T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod in der Alteburg | Alteburg | Alteburger Straße 139, 50968 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-01-16T12:30:00+01:00 | Loss mer singe för Pänz 2027 - 12:30 Uhr | Domforum | Domkloster 3, 50667 Köln | 6 EUR InStock | EventScheduled
+Termin (strukturiert): 2027-01-16T15:00:00+01:00 | Loss mer singe för Pänz 2027 - 15:00 Uhr | Domforum | Domkloster 3, 50667 Köln | 6 EUR InStock | EventScheduled
+Termin (strukturiert): 2027-01-16T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027- Singe för Jod im Backes | Backes | Darmstädter Straße 6, 50678 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-01-20T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Marie & Johann | Marie & Johann | Aachener Straße 78, 50674 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-01-27T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Osters Rudi | Osters Rudi | Hartwichstraße 26-28, 50733 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-01-28T19:30:00+01:00 | Zeddelweetschaff Kneipentour 202z - Singe för Jod in der Gaststätte B. Burger | Gaststätte B. Burger | Eiler Straße 145, 51107 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-02-02T18:30:00+01:00 | Loss mer singe - Sitzung 2027 | Tanzbrunnen Köln | Rheinparkweg 1, 50679 Köln | 33 EUR InStock | EventScheduled

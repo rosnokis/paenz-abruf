@@ -58,23 +58,33 @@ TOO HOT
 DJ: JULES MILANO
 MUSIC: HIPHOP x R&B x HOUSE x LATE 90s x EARLY 00s
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
-[Dec 26 6:00 PM 18:00](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
+[Dec 26 to Dec 27](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
 [Party](https://www.bumannundsohn.de/programm?category=Party)
-[PARTY // FELIZ BUMIDAD (indoor)](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
-Saturday, December 26, 2026
-6:00 PM
-18:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD%20%28indoor%29&dates=20261226T170000Z/20261226T210000Z)
+[PARTY // FELIZ BUMIDAD](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
+Sun, Dec 27, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD&dates=20261226T180000Z/20261227T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2?format=ical)
-SAMSTAG / 26.12.26 / 18:00 - 05:00
+SAMSTAG / 26.12.26 / 19:00 - 05:00
 FELIZ BUMIDAD VOL. 2
-BUMITANGO CHRISTMAS SPECIAL
+LA VENGANZA DE SANTA
 PERREO x CUMBIA x REGGAETON x BAILE
 FREE ENTRY - INDOOR
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
+[Dec 27 1:00 PM 13:00](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency)
+[DJ](https://www.bumannundsohn.de/programm?category=DJ), [Party](https://www.bumannundsohn.de/programm?category=Party)
+[Coffee Frequency](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency)
+Sunday, December 27, 2026
+1:00 PM
+6:00 PM
+13:00
+18:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Coffee%20Frequency&dates=20261227T120000Z/20261227T170000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency?format=ical)
+SONNTAG / 27.12.26 / 13:00 - 18:00
+GOOD COFFEE x GOOD MUSIC x GOOD ENERGY
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency)
 [Dec 27 to Dec 28](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
-Sun, Dec 27, 2026
 Mon, Dec 28, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261227T180000Z/20261228T000000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/27/karaoke?format=ical)
@@ -303,6 +313,7 @@ Saturday, December 12, 2026
 [ICS](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad?format=ical)
 SAMSTAG / 12.12.26 / 18:00 - 22:00
 FELIZ BUMIDAD
+BUMITANGO CHRISTMAS SPECIAL
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
 [Dec 12 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)
 [1. FC Köln - Leipzig](https://www.bumannundsohn.de/programm/2026/12/12/koelnleipzig)

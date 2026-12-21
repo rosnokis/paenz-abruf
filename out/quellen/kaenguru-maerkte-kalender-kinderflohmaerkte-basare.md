@@ -7,17 +7,12 @@
 ★ Wenn ihr hier nicht fündig werdet, schaut doch mal in unsere [Übersicht der Baby & Kinder Second Hand Läden in Köln und Bonn](https://www.kaenguru-online.de/themen/familienleben/secondhand-kaufen). Auch hier gibt es tolle Secondhand Sachen und das fast jeden Tag.
 Trödelmarkt-Termine in Köln, Bonn und der Region:
 [Flohmärkte](https://www.kaenguru-online.de/kalender/maerkte)
-[Trödelmarkt](https://www.kaenguru-online.de/kalender/maerkte/troedelmarkt/2026-12-20)
-innen und außen!
-20.12.2026
-11:00 - 17:00 Uhr
-Bürgerzentrum Engelshof
-Köln
 [Kostümtausch](https://www.kaenguru-online.de/kalender/maerkte/kostuemtausch/2027-01-03)
 Tausche Peter Pan gegen Zauberer, Pappnas gegen Papajeieflöjel!
 03.01.2027
 15:00 Uhr
 Gloria Theater
+Köln
 ★ [Kinderflohmarkt](https://www.kaenguru-online.de/kalender/maerkte/86-kinderflohmarkt/2027-01-23)
 ★ Flohmarkt mit Kinder- und Babykleidung, Karnevalskostümen, Spielzeug und Büchern
 23.01.2027

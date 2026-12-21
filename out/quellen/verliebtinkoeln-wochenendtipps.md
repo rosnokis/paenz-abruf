@@ -3,26 +3,27 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
+[Kölsche Sprache: Was bedeutet das kölsche Wort maggeln?](https://verliebtinkoeln.com/koelsche-sprache-was-bedeutet-das-koelsche-wort-maggeln/)
+Kölsche Sprache, schönste Sprache. In der kölschen Sprache gibt es viele Begriffe, mit denen Menschen außerhalb von Köln nichts anfangen können. Der Ursprung vieler Wörter liegt Jahrhunderte in der Vergangenheit. Viele kölsche Wörter leben heute vor allen in Lieder von lokalen Kölner…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 21.12.2026 • 3 Min. Lesedauer
+[Kölner Hauptbahnhof wird im Januar 2027 für 11 Tage gesperrt](https://verliebtinkoeln.com/koeln-hauptbahnhof-sperrung-januar-2027/)
+21.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
 [Dat kölsche Sudoku am Montag](https://verliebtinkoeln.com/dat-koelsche-sudoku-am-montag/)
-Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn auf Trab, sondern auch ein bisschen Jeföhl in den Alltag. Willkommen beim kölschen Sudoku zum Wochenstart! Ob im Büro,…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 20.12.2026 • 2 Min. Lesedauer
-[Ming, ding oder sing? Bestehst du dieses kölsche Grammatik-Quiz?](https://verliebtinkoeln.com/koelsche-grammatik-ming-ding-sing-quiz/)
 20.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+[Ming, ding oder sing? Bestehst du dieses kölsche Grammatik-Quiz?](https://verliebtinkoeln.com/koelsche-grammatik-ming-ding-sing-quiz/)
 [Ludwig Sebus (101): Seine Rede als Ehrenbürger im Wortlaut](https://verliebtinkoeln.com/ludwig-sebus-ehrenbuerger-koeln/)
 19.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
 [Mit 1.160 Betten: Am Barbarossaplatz soll Kölns größtes Hotel entstehen](https://verliebtinkoeln.com/koeln-groesstes-hotel-barbarossaplatz-meininger/)
 19.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
 [Finale mit Bömmel und Erry: BAP begeistert bei Tourabschluss in der Lanxess Arena](https://verliebtinkoeln.com/bap-konzert-lanxess-arena/)
-[75 Jahre nach Adenauer-Ansprache: ARD überträgt Christmette aus St. Aposteln](https://verliebtinkoeln.com/ard-christmette-koeln-st-aposteln-adenauer/)
-18.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/)
-[Kölsche Sudoku am Freitag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/sudoku-koeln/)
-18.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-Ming Tant, dinge Vatter oder sing Huus: Wer mit der kölschen Sprache aufgewachsen ist, benutzt solche Ausdrücke wahrscheinlich ganz selbstverständlich. Doch wenn man einmal genauer…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 20.12.2026 • 3 Min. Lesedauer
-Ludwig Sebus ist seit Freitag (18. Dezember 2026) Ehrenbürger der Stadt Köln. Bei einem Festakt im Historischen Rathaus erhielt der 101-jährige Krätzchensänger die höchste Auszeichnung,…
-[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 19.12.2026 • 2 Min. Lesedauer
+Wer im Januar mit der Bahn in Köln und im Rheinland unterwegs ist, muss sich auf erhebliche Einschränkungen einstellen. Vom 8. bis zum 19. Januar…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 21.12.2026 • 4 Min. Lesedauer
+Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn auf Trab,…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 20.12.2026 • 2 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
 Ludwig Sebus ist seit Freitag (18. Dezember 2026) Ehrenbürger der Stadt Köln. Bei einem Festakt im Historischen Rathaus erhielt der 101-jährige Krätzchensänger die…
+[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 19.12.2026 • 2 Min. Lesedauer
+[75 Jahre nach Adenauer-Ansprache: ARD überträgt Christmette aus St. Aposteln](https://verliebtinkoeln.com/ard-christmette-koeln-st-aposteln-adenauer/)
 ★ An Heiligabend überträgt Das Erste die Christmette live aus St. Aposteln am Kölner Neumarkt. In dieser Kirche feierte Konrad Adenauer schon als Kind…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 18.12.2026 • 2 Min. Lesedauer
 [Nach China-Übernahme: Saturn-Märkte verschwinden komplett](https://verliebtinkoeln.com/saturn-koeln-porz-schliessung-hansaring/)
@@ -58,13 +59,13 @@ Hölzerne Marktstände, Gaukler, historische Handwerkskunst und eine Beleuchtung
 Einmal um die Welt reisen, ohne Köln zu verlassen: Die China Lights kehren am 11. Dezember 2026 in den Kölner Zoo zurück. Die…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 10.12.2026 • 4 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+Kölsche Sprache, schönste Sprache. In der kölschen Sprache gibt es viele Begriffe, mit denen Menschen außerhalb von Köln nichts anfangen können. Der Ursprung…
 Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn…
 Ming Tant, dinge Vatter oder sing Huus: Wer mit der kölschen Sprache aufgewachsen ist, benutzt solche Ausdrücke wahrscheinlich ganz selbstverständlich. Doch wenn man…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 20.12.2026 • 3 Min. Lesedauer
+[Kölsche Sudoku am Freitag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/sudoku-koeln/)
 Willkommen beim kölschen Sudoku am Freitag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 18.12.2026 • 3 Min. Lesedauer
-[Jangk, hür, loor – verstehst du diese 7 kölschen Verben?](https://verliebtinkoeln.com/koelsche-verben-quiz/)
-Wenn jemand „Hür ens!“ sagt, will er dir etwas erzählen. Bei „Loor ens!“ gibt es etwas zu sehen. Die beiden Aufforderungen klingen ähnlich,…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 17.12.2026 • 2 Min. Lesedauer
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/)
 [1. FC Köln nach Leizpig-Gala: Wie weit ist der FC unter René Wagner?](https://verliebtinkoeln.com/1-fc-koeln-leipzig-entwicklung-rene-wagner/)
 Fünf Tore gegen Elversberg, vier gegen Leipzig. Dazwischen schied der 1. FC Köln im DFB-Pokal bei Holstein Kiel aus und verlor in Augsburg.…

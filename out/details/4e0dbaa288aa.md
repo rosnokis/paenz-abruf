@@ -1,5 +1,5 @@
 URL: https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen
-ABGERUFEN: 2026-12-20T23:19
+ABGERUFEN: 2026-12-21T22:05
 VON: tickets.yml
 
 ★ Ein Weihnachtsmärchen

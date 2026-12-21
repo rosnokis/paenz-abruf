@@ -6,6 +6,10 @@ China Lights im Kölner Zoo
 Von 11. Dezember 2026 bis 31. Januar 2027
 [Alle Infos hier](https://koelnerzoo.de/aktuell/)
 [Tickets hier](https://www.koelnerzoo.de/besuch/)
+Kölner Zoo an den Feiertagen geöffnet
+Heiligabend und Silvester schließt der Zoo ausnahmsweise um 14 Uhr
+Nur an diesen beiden Tagen kein China Lights – an allen anderen Tagen finden die China Lights statt
+[Mehr erfahren](https://koelnerzoo.de/aktuellartical/zoo-du-froehliche/)
 Papa, können wir uns das schnappen?
 Tierpatenschaften verschenken – und zu Weihnachten für große Münder sorgen
 [Mehr Infos](https://foerdern.koelnerzoo.de/patenschaften)
@@ -61,8 +65,6 @@ Ihr Weg zum Kölner Zoo.
 So finden Sie uns.
 [Wegbeschreibung](https://koelnerzoo.de/besuch/)
 Neues aus dem Zoo
-Giraffenhaus am 18.12. geschlossen
-Das Giraffenhaus muss am Freitag, 18.12., leider geschlossen bleiben. Unsere Giraffen sind von den Außenbereichen aus wie gewohnt zu sehen.
 Herbst- und Frühjahrsstürme
 Der Kölner Zoo pflegt seinen wertvollen Baumbestand mit größter Sorgfalt gemäß den gesetzlichen Vorschriften.
 In Zeiten sich ändernder klimatischer Bedingungen und zunehmender Stürme können herunterfallende Äste oder gar umstürzende Bäume jedoch nie gänzlich ausgeschlossen werden. Wir bitten um Ihr Verständnis.

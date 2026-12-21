@@ -49,34 +49,35 @@ bis 50 €
 ab 200 €
 ★ Kinder-Events in Köln
 Link kopiert!
-1 - 40 von 71
+1 - 40 von 72
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Kartenausschnitt geändert.
-[Die Weihnachtsgeschichte erzählt vom Engel und vom Esel](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
-★ Kinderfreundliches Event
-Volksbühne am Rudolfplatz, KÖLN
-Sonntag, 20. Dezember 2026 bis Donnerstag, 24. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
-20.12. bis 24.12.26
+[Engel&Esel-Produktionen - Weihnachtskonzert](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/)
+★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
+Senftöpfchen-Theater, Köln
+Montag, 21. Dezember 2026 und Dienstag, 22. Dezember 2026 - Senftöpfchen-Theater - Köln - Engel&Esel-Produktionen - Weihnachtskonzert
+21.12. bis 22.12.26
 (heute)
 ab
-12 €
-[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
-★ [Weihnachtsmärchen: 'E Leech zom Chressfess](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
+18,70 €
+[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/)
+[Aladin - das Musical - HÜRTH](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-buergerhaus-huerth-huerth/)
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
-★ Puppenspiele der Stadt Köln, KÖLN
-★ bis Sonntag, 20. Dezember 2026 - Puppenspiele der Stadt Köln - Weihnachtsmärchen: 'E Leech zom Chressfess - Weihnachtsmärchen: 'E Leech zom Chressfess | Puppenspiele...
-20.12.2026
-17,50 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/weihnachtsmaerchen-e-leech-zom-chressfess-koeln/)
+Bürgerhaus Hürth, HÜRTH
+Montag, 21. Dezember 2026 - Bürgerhaus Hürth - Aladin - das Musical - Aladin - das Musical | Theater Liberi
+21.12.2026
+26,50 €
+[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-buergerhaus-huerth-huerth/)
+[Tickets kaufen](https://www.eventim.de/noapp/event/21162736/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-21&checkout=2026-12-25&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-22&checkout=2026-12-26&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
 Reisedaten:
-21.12. bis 25.12.26
+22.12. bis 26.12.26
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-21&checkout=2026-12-25&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-22&checkout=2026-12-26&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
@@ -84,29 +85,17 @@ Anzeigen zu einer Pause.
 [Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
 Anzeigen finanzieren dieses Portal.
 ★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
+★ Kinderfreundliches Event
 ★ Kinderoper, KÖLN
-★ bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
+★ Montag, 21. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
 21.12.26 - 02.01.27
-(morgen)
-26,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
-[Engel&Esel-Produktionen - Weihnachtskonzert](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/)
-★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
-Senftöpfchen-Theater, Köln
-Montag, 21. Dezember 2026 und Dienstag, 22. Dezember 2026 - Senftöpfchen-Theater - Köln - Engel&Esel-Produktionen - Weihnachtskonzert
-21.12. bis 22.12.26
-18,70 €
-[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/)
-[Aladin - das Musical - HÜRTH](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-buergerhaus-huerth-huerth/)
-Bürgerhaus Hürth, HÜRTH
-Montag, 21. Dezember 2026 - Bürgerhaus Hürth - Aladin - das Musical - Aladin - das Musical | Theater Liberi
-21.12.2026
-[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-buergerhaus-huerth-huerth/)
-[Tickets kaufen](https://www.eventim.de/noapp/event/21162736/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
+[Die Weihnachtsgeschichte erzählt vom Engel und vom Esel](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
+Volksbühne am Rudolfplatz, KÖLN
+Sonntag, 20. Dezember 2026 bis Donnerstag, 24. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
+23.12. bis 24.12.26
+12 €
+[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
 ★ [Familienprogramm - Tobis kleines Weihnachtswunder - Figurentheater Seifenblasen](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienprogramm-tobis-kleines-weihnachtswunder-figurentheater-pulheim/)
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event
 Theater im Walzwerk, Pulheim
@@ -115,6 +104,10 @@ Theater im Walzwerk, Pulheim
 14,75 €
 ★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienprogramm-tobis-kleines-weihnachtswunder-figurentheater-pulheim/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2618894)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 [Linus Faber - Eine magische Elfenmission - KÖLN](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
 Mittwoch, 30. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Linus Faber - Eine magische Elfenmission
 30.12.2026
@@ -146,6 +139,7 @@ LANXESS arena, KÖLN
 ★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienspecial-youtuber-matthias-berger-uncut-keine-kameratricks-pulheim/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2620760)
 ★ [Ensembleproduktion: Puppensitzung 2027](https://www.mvp.de/koeln/veranstaltungen/ensembleproduktion-puppensitzung-2027/)
+★ Puppenspiele der Stadt Köln, KÖLN
 ★ Mittwoch, 13. Januar 2027 bis Samstag, 6. Februar 2027 - Puppenspiele der Stadt Köln - Ensembleproduktion: Puppensitzung 2027
 13.01. bis 06.02.27
 39 €
@@ -153,6 +147,7 @@ LANXESS arena, KÖLN
 ★ [PänzParty im Foyer](https://www.mvp.de/koeln/veranstaltungen/paenzparty-im-foyer-puppenspiele-der-stadt-koeln/)
 ★ Freitag, 15. Januar 2027 bis Freitag, 29. Januar 2027 - Puppenspiele der Stadt Köln - PänzParty im Foyer
 15.01. bis 29.01.27
+17,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/paenzparty-im-foyer-puppenspiele-der-stadt-koeln/)
 [Ein Koffer voll Dornröschen](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/ein-koffer-voll-dornroeschen-pulheim/)
 Sonntag, 17. Januar 2027 - Theater im Walzwerk - Pulheim - Ein Koffer voll Dornröschen - Seifenblasen Figurentheater
@@ -242,6 +237,12 @@ Freitag, 19. Februar 2027 - Bürgerhaus Bergischer Löwe - BERGISCH GLADBACH - A
 34 €
 [zur Veranstaltung](https://www.mvp.de/bergisch-gladbach/veranstaltungen/aladin-das-musical-buergerhaus-bergischer-loewe-bergisch-gladbach/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21274286/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+★ [Zippel – das wirklich wahre Schlossgespenst - Szenische Lesung für die ganze Familie](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/zippel-das-wirklich-wahre-schlossgespenst-szenische-lesung-fuer-die-ganze-pulheim/)
+LVR-Kulturzentrum Abtei Brauweiler - Kellerklause, Pulheim
+Freitag, 19. Februar 2027 - LVR-Kulturzentrum Abtei Brauweiler - Kellerklause - Pulheim - Zippel – das wirklich wahre Schlossgespenst - Szenische Lesung für die ganze...
+10,50 €
+[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/zippel-das-wirklich-wahre-schlossgespenst-szenische-lesung-fuer-die-ganze-pulheim/)
+[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2658128)
 ★ [Engel&Esel-Produktionen - Fridolino in Köln - eine musikalische Entdeckungsreise für Kinder ab 5 Jahren und die ganze Familie](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-fridolino-in-koeln-eine-musikalische-entdeckungsreise/)
 ★ Sonntag, 21. Februar 2027 - Senftöpfchen-Theater - Köln - Engel&Esel-Produktionen - Fridolino in Köln - eine musikalische Entdeckungsreise für Kinder ab 5 Jahren und...
 21.02.2027
@@ -253,6 +254,13 @@ Samstag, 27. Februar 2027 - Bürgerhaus Bergischer Löwe - BERGISCH GLADBACH - P
 17,20 €
 [zur Veranstaltung](https://www.mvp.de/bergisch-gladbach/veranstaltungen/pinocchio-buergerhaus-bergischer-loewe-bergisch-gladbach/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21594129/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+★ [Kinderkonzert Der Knuffelschnuffelwolf, der nicht böse sein kann](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/kinderkonzert-der-knuffelschnuffelwolf-der-nicht-boese-sein-kann-pulheim/)
+★ Konzert - Klassik, Kinderfreundliches Event
+LVR-Kulturzentrum Abtei Brauweiler - Kaisersaal, Pulheim
+★ Samstag, 27. Februar 2027 - LVR-Kulturzentrum Abtei Brauweiler - Kaisersaal - Pulheim - Kinderkonzert Der Knuffelschnuffelwolf, der nicht böse sein kann - Chris...
+14,40 €
+★ [zum Konzert](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/kinderkonzert-der-knuffelschnuffelwolf-der-nicht-boese-sein-kann-pulheim/)
+[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2658043)
 [Heldinnen](https://www.mvp.de/koeln/veranstaltungen/heldinnen-koelner-philharmonie/)
 Kölner Philharmonie, KÖLN
 ★ Sonntag, 28. Februar 2027 - Kölner Philharmonie - Heldinnen - Für alle - Familienkonzerte | Gürzenich Orchester
@@ -300,10 +308,6 @@ Aula der Rheinischen Musikschule, KÖLN
 18.03.2027
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-blueten-graeser-sonnenstaeubchen-fuer-kinder-bis-2-j-18/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/22319376/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
-★ [PhilharmonieVeedel Baby - Blüten, Gräser & Sonnenstäubchen - für Kinder bis 2 J. - Bürgerzentrum Nippes- Altenberger Hof](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-blueten-graeser-sonnenstaeubchen-fuer-kinder-bis-2-j-19/)
-★ Freitag, 19. März 2027 und Freitag, 19. März 2027 - Bürgerzentrum Nippes- Altenberger Hof - KÖLN - PhilharmonieVeedel Baby - Blüten, Gräser & Sonnenstäubchen - für...
-19.03.2027
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-blueten-graeser-sonnenstaeubchen-fuer-kinder-bis-2-j-19/)
 Karte schließen
 vorherige Seite
 Beim Verschieben der Karte automatisch suchen
