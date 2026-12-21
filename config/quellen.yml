@@ -5,10 +5,9 @@ quellen:
   harvest: true
   name: Freizeitkalender Bezirk Nippes (wöchentliches PDF)
   group: Köln-Nord & Veedel
-  url: https://bilderstoeckchen.sozialraumkoordination.koeln/
-  note: 'Erscheint montags, Datei-Muster …/downloads/2026/Freizeitkalender_TT_Monat_2026.pdf. Sehr gut für Nippes,
-    Niehl und Bilderstöckchen: Bibliotheken, Bürgerzentrum, KluG. Aktuell: Ausgabe 02_November_2026 (Woche 2.–8.11.),
-    komplett ausgewertet; laut PDF Pause bis 23.11. (nächste Ausgabe: Freizeitkalender_23_November_2026.pdf).'
+  url: https://bilderstoeckchen.sozialraumkoordination.koeln/aktuelles/freizeitkalender-praxis-jugendhilfe.html
+  note: 'Erscheint montags als PDF, mit Pausen (Ferien). Die zwei neuesten Ausgaben der Liste werden mitgelesen.
+    Sehr gut für Nippes, Niehl und Bilderstöckchen: Bibliotheken, Bürgerzentrum, KluG.'
   typ: nippes_pdf
 - id: buergerzentrum-nippes-altenberger-hof
   name: Bürgerzentrum Nippes – Altenberger Hof

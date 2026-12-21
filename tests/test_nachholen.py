@@ -129,6 +129,14 @@ class Platz(unittest.TestCase):
 
 
 class DefekteDaten(unittest.TestCase):
+    def test_freizeitkalender_liste_mit_base(self):
+        pdf = "files/2026/Freizeitkalender_{}_2026.pdf"
+        seite = '<head><base href="https://sozial.koeln/"></head>' + "".join(
+            f'<a href="{pdf.format(d)}">x</a>' for d in ("30_November", "07_Dezember", "02_November", "14_Dezember"))
+        self.assertEqual(main.nippes_editions(seite.encode(), "https://sozial.koeln/aktuelles/liste.html", date(2026, 12, 21)),
+                         ["https://sozial.koeln/" + pdf.format(d) for d in ("14_Dezember", "07_Dezember")])
+        self.assertEqual(main.nippes_editions(seite.encode(), "https://sozial.koeln/", date(2027, 2, 1)), [])
+
     def test_kaputter_link_verwirft_nur_sich_selbst(self):
         seite = '<main><p>Kindertheater</p><a href="http://[Anmeldung]/x">hier</a> <a href="/ok">weiter</a></main>'
         lines, _, _ = extract.html_to_lines(seite, "https://a.de/")

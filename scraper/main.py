@@ -199,26 +199,22 @@ def fetch_paged(f: Fetcher, url: str, opts: dict, ignore) -> Section:
     return first
 
 
-def nippes_candidates(f: Fetcher, src: dict, today: date) -> list[str]:
-    def pdf_url(monday: date) -> str:
-        return (f"https://bilderstoeckchen.sozialraumkoordination.koeln/downloads/{monday.year}/"
-                f"Freizeitkalender_{monday.day:02d}_{MONATE[monday.month - 1]}_{monday.year}.pdf")
+NIPPES_PDF = re.compile(r"Freizeitkalender_(\d{1,2})_([A-Za-zä]+)_(\d{4})\.pdf$", re.IGNORECASE)
 
+
+def nippes_editions(html: bytes, base_url: str, today: date) -> list[str]:
+    """The newest editions linked on the list page (at most 2, not older than 3 weeks)."""
     monday = today - timedelta(days=today.weekday())
-    urls = [pdf_url(monday), pdf_url(monday + timedelta(days=7))]
-    # Also look at links on the homepage (editions sometimes cover several weeks).
-    r = f.get(src["url"], "html")
-    if r.ok:
-        pat = re.compile(r"Freizeitkalender_(\d{1,2})_([A-Za-zä]+)_(\d{4})\.pdf$", re.IGNORECASE)
-        for u in extract.links_matching(r.content, r.final_url, pat):
-            m = pat.search(u)
-            try:
-                d = date(int(m.group(3)), MONATE.index(m.group(2).capitalize()) + 1, int(m.group(1)))
-            except ValueError:
-                continue
-            if d >= monday - timedelta(days=21) and u not in urls:
-                urls.append(u)
-    return urls
+    found = []
+    for u in extract.links_matching(html, base_url, NIPPES_PDF):
+        m = NIPPES_PDF.search(u)
+        try:
+            d = date(int(m.group(3)), MONATE.index(m.group(2).capitalize()) + 1, int(m.group(1)))
+        except ValueError:
+            continue
+        if d >= monday - timedelta(days=21):
+            found.append((d, u))
+    return [u for _, u in sorted(found, reverse=True)[:2]]
 
 
 # ======================================================================= per source
@@ -231,15 +227,16 @@ def process(f: Fetcher, src: dict, today: date, old_md: str) -> tuple[list[Secti
     hint = None
 
     if src.get("typ") == "nippes_pdf":
-        secs = []
-        for u in nippes_candidates(f, src, today):
-            s = fetch_one(f, u, {"typ": "pdf"}, ignore)
-            if s.status == 404:
-                s.error, s.empty = None, True
-            secs.append(s)
-        if all(s.empty for s in secs):
-            hint = "keine aktuelle Ausgabe gefunden (geprüft: " + ", ".join(
-                urlsplit(s.url).path.rsplit("/", 1)[-1] for s in secs) + ")"
+        liste = Section(src["url"])
+        r = f.get(src["url"], "html")
+        liste.status = r.status
+        if not r.ok:
+            liste.error, liste.blocked = r.error, r.blocked
+            return [liste], None
+        secs = [fetch_one(f, u, {"typ": "pdf"}, ignore) for u in nippes_editions(r.content, r.final_url, today)]
+        if not secs:
+            liste.empty = True
+            return [liste], "keine Ausgabe der letzten drei Wochen verlinkt"
         return secs, hint
 
     entries: list[tuple[str, dict]] = [(src["url"], base_opts)]

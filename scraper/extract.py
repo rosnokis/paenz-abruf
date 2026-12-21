@@ -180,13 +180,18 @@ def cut(lines: list[str], ab: str | None, bis: str | None) -> tuple[list[str], l
     return lines, hints
 
 
+def page_base(soup: BeautifulSoup, url: str) -> str:
+    """Relative links count from <base href> if the page has one."""
+    tag = soup.find("base", href=True)
+    return (_absolute(tag["href"], url) if tag else None) or url
+
+
 def html_to_lines(html: bytes | str, base_url: str, selector: str | None = None,
                   ignore: list[re.Pattern] | None = None, doppelt: bool = False) -> tuple[list[str], list[dict], list[str]]:
     """Return (lines, events, hints)."""
     soup = BeautifulSoup(html, "lxml")
     hints: list[str] = []
-    base_tag = soup.find("base", href=True)
-    base = (_absolute(base_tag["href"], base_url) if base_tag else None) or base_url
+    base = page_base(soup, base_url)
 
     events = extract_events(soup, base)
     _clean(soup)
@@ -417,9 +422,10 @@ def pdf_to_lines(data: bytes, ignore: list[re.Pattern] | None = None) -> tuple[l
 
 def links_matching(html: bytes, base_url: str, pattern: re.Pattern) -> list[str]:
     soup = BeautifulSoup(html, "lxml")
+    base = page_base(soup, base_url)
     out = []
     for a in soup.find_all("a", href=True):
-        u = _absolute(a["href"], base_url)
+        u = _absolute(a["href"], base)
         if u and pattern.search(u) and u not in out:
             out.append(u)
     return out

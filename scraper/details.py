@@ -44,6 +44,7 @@ NO_KANDIDAT = (
     "eventim.de", "koelnticket.de", "reservix.de", "eventbrite.de", "eventbrite.com", "ticketmaster.de",
     "bonnticket.de", "westticket.de", "adticket.de", "pretix.eu", "eveeno.com", "rausgegangen.de",
     "ksta.de", "rundschau-online.de", "express.de", "wdr.de", "t-online.de", "nrw-tourismus.de",
+    "koeln.de", "koeln-interaktiv.de",
 )
 SKIP_EXT = (".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".zip", ".ics", ".mp3", ".mp4", ".doc",
             ".docx", ".xls", ".xlsx")
