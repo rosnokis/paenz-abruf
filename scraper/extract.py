@@ -4,6 +4,7 @@ Only parsing happens here: no eval, no execution, no further downloads.
 """
 from __future__ import annotations
 
+import html
 import io
 import json
 import re
@@ -265,10 +266,12 @@ def _text(v) -> str | None:
         return None
     if isinstance(v, dict):
         v = v.get("name") or v.get("@value") or v.get("@id")
-    if v is None:
+    if v is None or isinstance(v, bool):  # some calendars write "name": false for a missing place
         return None
-    s = " ".join(str(v).split())
-    return s or None
+    s = str(v)
+    if not s.lstrip().startswith(("http://", "https://")):  # "&copy=" in an address is a parameter
+        s = html.unescape(s)
+    return " ".join(s.split()) or None
 
 
 def _address(a) -> str | None:

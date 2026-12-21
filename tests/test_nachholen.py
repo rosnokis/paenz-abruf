@@ -160,6 +160,13 @@ class DefekteDaten(unittest.TestCase):
         self.assertEqual(s("Termine und Tickets", "Tickets"), "unklar")
         self.assertEqual(s("Termin (strukturiert): 2026-12-21 | Zirkus | 12 EUR SoldOut"), "ausverkauft")
 
+    def test_zeichencodes_in_termindaten(self):
+        ev = extract.normalize_event({"name": "&#8222;Toni singt&#8220; Baby &amp; Beat", "location": {"name": False},
+                                      "url": "https://a.de/e?x=1&copy=2"}, "https://a.de/")
+        self.assertEqual(ev["name"], "\u201eToni singt\u201c Baby & Beat")
+        self.assertEqual(ev["url"], "https://a.de/e?x=1&copy=2")
+        self.assertNotIn("False", str(ev.get("location")))
+
     def test_kursliste_bricht_nicht_ein(self):
         alt = [{"id": f"ff-{i}", "ende": "2027-02-01"} for i in range(20)] + [{"id": "bw-1", "ende": "2027-02-01"}]
         self.assertEqual(kurse.einbruch(alt, alt[:12], date(2026, 12, 21)), [])

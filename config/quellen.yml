@@ -626,3 +626,27 @@ quellen:
   url: https://www.engelundesel.de
   note: Kölner Kindertheater und Familienkonzerte
   seit: '2026-12-21'
+- id: toni-singt-baby-beat-koeln
+  name: Toni singt (Baby Beat, Köln)
+  group: Musik & Bühne
+  url: https://www.toni-singt.de/events/
+  note: Musikkurse für Babys und Eltern, z. B. Baby Beat im Musikhaus Süd
+  seit: '2026-12-21'
+- id: literaturhaus-koeln-junges-literaturhaus
+  name: Literaturhaus Köln – Junges Literaturhaus
+  group: Köln-Nord & Veedel
+  url: https://literaturhaus-koeln.de/programm/
+  note: Lesungen und Mitmachangebote für Kinder, gemischt mit Erwachsenenprogramm
+  seit: '2026-12-21'
+- id: vaeter-in-koeln-e-v
+  name: Väter in Köln e.V.
+  group: Köln-Nord & Veedel
+  url: https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/
+  note: Väter-Kinder-Café Humboldt-Gremberg (Kinder bis 4 J.), Elternzeit-Vätertreff und weitere Angebote
+  seit: '2026-12-21'
+- id: zirkusyogakids-koeln
+  name: ZirkusYogaKids (Köln)
+  group: Draußen & Höfe
+  url: https://zirkusyogakids.de/?page_id=109
+  note: Zirkus-Yoga-Kurse in Mülheim und Nippes (ab 4 J.), Park-Workshops, Kita-Projekte
+  seit: '2026-12-21'
