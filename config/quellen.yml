@@ -633,3 +633,9 @@ quellen:
   note: Sammelkalender mit Familienbezug, gemischt (auch Erwachsenen-Events). Termine einzeln beim Veranstalter
     prüfen.
   seit: '2026-12-15'
+- id: engel-esel-produktionen-koeln
+  name: Engel & Esel Produktionen (Köln)
+  group: Musik & Bühne
+  url: https://www.engelundesel.de
+  note: Kölner Kindertheater und Familienkonzerte
+  seit: '2026-12-21'
