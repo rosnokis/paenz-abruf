@@ -54,20 +54,29 @@ RESERVED_HOST = re.compile(r"(^|\.)(example|test|invalid|localhost)$|(^|\.)examp
 
 TICKET_RULES = [  # first match wins, strongest first
     ("ausverkauft", re.compile(r"ausverkauft|ausgebucht|sold\s*out|keine\s+(karten|tickets|plätze)\s+mehr|"
-                               r"restlos\s+vergriffen|fully\s+booked|no\s+tickets\s+available", re.I)),
+                               r"restlos\s+vergriffen|fully\s+booked|no\s+tickets\s+available|\bSoldOut\b", re.I)),
     ("knapp", re.compile(r"warteliste|restkarten|restplätze|wenige\s+(rest)?(karten|tickets|plätze)|"
                          r"fast\s+ausverkauft|nur\s+noch\s+\d+\s+(karten|tickets|plätze)|waiting\s+list|"
-                         r"(remaining|few|last)\s+tickets", re.I)),
+                         r"(remaining|few|last)\s+tickets|\bLimitedAvailability\b", re.I)),
     ("tageskasse", re.compile(r"nur\s+(an\s+der\s+)?(tages|abend)kasse|kein\s+vorverkauf", re.I)),
-    ("verfuegbar", re.compile(r"(tickets?|karten)\s+(kaufen|buchen|bestellen|sichern|verfügbar|erhältlich)|"
+    ("verfuegbar", re.compile(r"(tickets?|karten)\s+(kaufen|buchen|bestellen|reservieren|sichern|verfügbar|erhältlich)|"
                               r"jetzt\s+buchen|in\s+den\s+warenkorb|zum\s+ticketshop|plätze\s+frei|"
-                              r"anmeldung\s+möglich|zur\s+anmeldung|ticketlink|tickets:|buy\s+tickets|book\s+(now|tickets)|"
+                              r"anmeldung\s+möglich|zur\s+anmeldung|ticketlink|tickets:|buy\s+tickets?\b|\bInStock\b|book\s+(now|tickets)|"
                               r"add\s+to\s+(cart|basket)", re.I)),
 ]
 
 
+# A price directly followed by a bare "Tickets" button (qultor.de shows "Ausverkauft" in that place).
+PRICE_LINE = re.compile(r"^(ab\s+)?\d+([.,]\d{2})?\s*(€|EUR)$", re.I)
+TICKET_BUTTON = re.compile(r"^\[?(tickets?|karten)(\]\([^)]*\))?$", re.I)
+
+
 def domain(url: str) -> str:
-    host = urlsplit(url).netloc.lower().split(":")[0]
+    """Host without www.; "" for a broken address."""
+    try:
+        host = urlsplit(url).netloc.lower().split(":")[0]
+    except ValueError:
+        return ""
     return host[4:] if host.startswith("www.") else host
 
 
@@ -77,7 +86,7 @@ def _in(dom: str, group: tuple[str, ...] | set[str]) -> bool:
 
 def links_in(lines: list[str]) -> list[tuple[str, str, str]]:
     """(text, url, line) for every markdown link."""
-    return [(m.group(1).strip(), m.group(2), l) for l in lines for m in LINK.finditer(l)]
+    return [(m.group(1).strip(), m.group(2), l) for l in lines for m in LINK.finditer(l) if domain(m.group(2))]
 
 
 def _read(path: Path, default):
@@ -104,6 +113,12 @@ def ticket_status(lines: list[str]) -> tuple[str, str]:
         for l in lines:
             if pat.search(l):
                 hits[status] = l.removeprefix(extract.MARK)[:160]
+                break
+    if "verfuegbar" not in hits:
+        plain = [l.removeprefix(extract.MARK).strip() for l in lines]
+        for a, b in zip(plain, plain[1:]):
+            if PRICE_LINE.match(a) and TICKET_BUTTON.match(b):
+                hits["verfuegbar"] = f"{a} / {b}"[:160]
                 break
     if "ausverkauft" in hits and "verfuegbar" in hits:
         # several dates on one page: some sold out, some bookable
@@ -146,7 +161,8 @@ def fetch_page(f, url: str, js: bool = False) -> tuple[list[str] | None, str | N
             for e in events[:20]:
                 bits = [e.get("startDate"), e.get("name"), (e.get("location") or {}).get("name"),
                         (e.get("location") or {}).get("address")]
-                bits += [f"{o.get('price')} {o.get('priceCurrency', '')}".strip() for o in (e.get("offers") or [])[:3]]
+                bits += [f"{o.get('price')} {o.get('priceCurrency', '')} {o.get('availability', '')}".strip()
+                         for o in (e.get("offers") or [])[:3]]
                 bits += [e.get("typicalAgeRange"), e.get("audience"), e.get("eventStatus")]
                 lines.append("Termin (strukturiert): " + " | ".join(str(b) for b in bits if b))
     except Exception as exc:  # hostile/broken input: report, don't crash
@@ -157,7 +173,9 @@ def fetch_page(f, url: str, js: bool = False) -> tuple[list[str] | None, str | N
 
 
 # ======================================================================= details + tickets
-def run_details(f, results: list[dict], sources: dict, out: Path, stand: datetime, root: Path) -> dict:
+def run_details(f, results: list[dict], sources: dict, out: Path, stand: datetime, root: Path,
+                nachholen: bool = False) -> dict:
+    """nachholen: second attempt in the same night; only ticket pages that failed before."""
     today = stand.date()
     stamp = f"{stand:%Y-%m-%dT%H:%M}"
     ddir = out / "details"
@@ -187,7 +205,7 @@ def run_details(f, results: list[dict], sources: dict, out: Path, stand: datetim
     entries = [t for t in entries if t["url"] not in expired]
     ticket_urls = [t["url"] for t in entries]
     js_urls = {t["url"] for t in entries if t.get("js")}
-    queue += [(u, "tickets.yml") for u in ticket_urls]
+    queue += [(u, "tickets.yml") for u in ticket_urls if not nachholen or tickets.get(u, {}).get("fehler")]
     for r in results:
         if not r.get("geaendert") or r.get("erstabruf") or sources[r["id"]].get("details") is False:
             continue

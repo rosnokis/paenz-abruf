@@ -46,7 +46,10 @@ def address_problem(url: str, resolve=None) -> str | None:
     Only http(s) and only hosts whose every address is public. This blocks requests to the runner
     itself, to private networks and to cloud metadata services (SSRF), also after a redirect.
     """
-    p = urlsplit(url)
+    try:
+        p = urlsplit(url)
+    except ValueError:
+        return "ungültige Adresse"
     if p.scheme not in ("http", "https"):
         return f"nur http/https erlaubt ({p.scheme or 'ohne Schema'})"
     host = p.hostname
@@ -108,8 +111,10 @@ class Fetcher:
         self._host_ok: dict[str, str | None] = {}
 
     def _address_problem(self, url: str) -> str | None:
-        p = urlsplit(url)
-        key = f"{p.scheme}://{p.netloc}"
+        try:
+            key = _origin(url)
+        except ValueError:
+            return "ungültige Adresse"
         if key in self._host_ok:
             return self._host_ok[key]
         problem = address_problem(url)
@@ -194,6 +199,9 @@ class Fetcher:
             return res
         except requests.exceptions.RequestException as exc:
             res.error = f"Netzwerkfehler: {type(exc).__name__}"
+            return res
+        except ValueError:  # broken Location header or address
+            res.error = "ungültige Adresse oder Weiterleitung"
             return res
 
         if res.status in BLOCK_CODES or (res.status and res.status >= 400 and _is_challenge(res.content)):

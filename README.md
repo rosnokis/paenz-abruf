@@ -1,9 +1,11 @@
 # paenz-abruf
 
 Nächtlicher Abruf der Quellen für den Pänz-Kalender (Kinder-Termine 0–6 Jahre in Köln), **ohne KI**.
-Die GitHub Action `.github/workflows/abruf.yml` startet nachts zu fünf Zeiten zwischen 01:17 und 04:07 UTC,
-weil GitHub geplante Läufe oft verspätet startet. Der erste Lauf des Tages ruft die Quellen ab, spätere Läufe
-am selben Tag brechen sofort ab. Per Hand: *Actions → Quellen abrufen → Run workflow* (ruft immer ab).
+Die GitHub Action `.github/workflows/abruf.yml` startet abends und nachts zu sieben Zeiten
+zwischen 19:13 und 04:07 UTC, weil GitHub geplante Läufe oft verspätet startet. Ein Abruf ab 18:00 Uhr (Berlin)
+zählt schon für den nächsten Tag. Der erste Lauf ruft alle Quellen ab. Spätere Läufe derselben Nacht versuchen
+nur die Quellen erneut, die vorübergehend ausgefallen sind (siehe „Fehler und Ausfälle“), sonst brechen sie
+sofort ab. Per Hand: *Actions → Quellen abrufen → Run workflow* (ruft immer ab).
 Die Action legt das Ergebnis in `out/` ab und committet. Die Git-Historie ist damit das Archiv.
 Samstags ruft `.github/workflows/kurse.yml` die Kursanbieter ab (`out/kurse/`).
 Der Morgenlauf des Pänz-Kalenders (geplante Claude-Aufgabe, 06:16 Uhr) liest dieses Repository.
@@ -16,6 +18,7 @@ Der Morgenlauf des Pänz-Kalenders (geplante Claude-Aufgabe, 06:16 Uhr) liest di
 | `out/quellen/<id>.md` | bereinigter Text je Quelle, ein Abschnitt `## Quelle: <url>` pro URL, Links als `[Text](URL)` |
 | `out/quellen/<id>.events.json` | schema.org-Termine (JSON-LD/Microdata), falls die Seite welche hat |
 | `out/status.json` | je Quelle: Status, URLs, HTTP-Status, Bytes, sha256, geändert, Fehler, letzter Erfolg |
+| `out/lauf.json` | vollständiges Ergebnis der Nacht, nur für das Nachholen ausgefallener Quellen |
 | `out/wetter.json` | 10-Tage-Vorhersage Köln von MET Norway (yr.no) |
 | `out/details/index.json` + `out/details/<hash>.md` | **Detailseiten.** Die in neuen Zeilen/Terminen verlinkten Veranstaltungsseiten, bereinigt als Text (Kopf: `URL`, `ABGERUFEN`, `VON`). `index.json` ordnet URL → Datei zu. Höchstens 60 pro Nacht, 12 je Quelle, dieselbe Seite frühestens nach 3 Tagen erneut, nach 30 Tagen gelöscht. |
 | `out/tickets.json` | **Ticketstatus** je Seite: `s` = `ausverkauft` / `knapp` / `tageskasse` / `verfuegbar` / `unklar`, `txt` = die Fundzeile, `geprueft`. Geprüft werden jede Nacht die Seiten aus `config/tickets.yml` und nebenbei alle geladenen Detailseiten. Reine Stichwortsuche, also ein Hinweis, kein Beweis. |
@@ -105,7 +108,18 @@ vor dem Abruf und nimmt bei einem Fehler den letzten gültigen Stand.
 ## Fehler und Ausfälle
 
 Dauerhaft gesperrte Quellen bekommen in `config/quellen.yml` das Feld `selten: <Grund>`. Sie bleiben notiert,
-werden aber nur montags erneut versucht und stehen an den übrigen Tagen als übersprungen in `out/heute.md`.
+werden aber nur einmal pro Woche erneut versucht (im Abruf für Montag, auch wenn er am Sonntagabend läuft) und stehen an den übrigen Tagen als übersprungen in `out/heute.md`.
+
+**Nachholen:** Fällt eine Quelle vorübergehend aus (Netzwerkfehler, Timeout, HTTP 5xx), versucht ein späterer
+Lauf derselben Nacht sie auf einem anderen Runner erneut, höchstens zweimal und nur bis 05:45 Uhr
+(`scraper/nachholen.py`). `out/heute.md` wird dann aus beiden Läufen neu gebaut, der `STAND` bleibt der des
+ersten Laufs. Sperren (HTTP 403, robots.txt) und HTTP 404 werden nicht erneut versucht.
+
+**Ohne Inhalt:** Antwortet eine Quelle, liefert aber nie etwas (z. B. ein Wochen-PDF, das nicht mehr erscheint),
+steht sie ab 14 Tagen ebenfalls unter „Dauerfehler“ (`leer_seit` in `out/status.json`).
+
+**Kursliste:** Verliert ein Anbieter mehr als die Hälfte seiner noch gültigen Kurse, bricht `scraper.kurse` ab
+und der alte Stand bleibt. Meist hat sich dann der Aufbau der Seite geändert.
 
 `out/status.json` führt je Quelle `fehler_seit` und `fehler_tage`. Ab drei Tagen ohne Erfolg steht die
 Quelle in `out/heute.md` unter „Dauerfehler“ (am dritten Tag mit dem Zusatz NEU).
@@ -159,7 +173,7 @@ Wenn trotzdem zu viel Rauschen in `out/quellen/<id>.md` steht:
   WebSockets und Service Worker sind im Browser gesperrt, weil sie an der Prüfung vorbeilaufen würden.
 - **DNS-Fehler:** Lässt sich ein Name nicht auflösen, lädt der Fetcher nichts. Das Ergebnis speichert er
   nicht, der nächste Versuch prüft die Adresse neu.
-- **Token nur im eigenen Job:** `abruf.yml` und `kurse.yml` haben zwei Jobs. Der Job `abruf` bzw. `kurse`
+- **Token nur im eigenen Job:** `abruf.yml`, `kurse.yml` und `orte.yml` haben zwei Jobs. Der Job `abruf`, `kurse` bzw. `orte`
   lädt fremde Seiten und hat nur Leserecht. Er übergibt `out/` und die Commit-Nachricht als Artifact. Der Job
   `commit` läuft auf einem frischen Runner, übernimmt nur diese Dateien und hat als einziger Schreibrecht.
   Code, der beim Abruf läuft, erreicht den Token so nicht, auch nicht über Git-Hooks, `GITHUB_ENV` oder

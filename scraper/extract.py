@@ -82,8 +82,13 @@ def _absolute(href: str, base: str) -> str | None:
     href = (href or "").strip()
     if not href or href.startswith(("#", "javascript:", "mailto:", "tel:", "data:")):
         return None
-    url = urldefrag(urljoin(base, href))[0]
-    if urlsplit(url).scheme not in ("http", "https"):
+    try:
+        url = urldefrag(urljoin(base, href))[0]
+        p = urlsplit(url)
+        p.port  # raises on an invalid port
+    except ValueError:  # e.g. "http://[Link]": drop this one link, keep the page
+        return None
+    if p.scheme not in ("http", "https") or not p.hostname:
         return None
     return url
 
@@ -181,7 +186,7 @@ def html_to_lines(html: bytes | str, base_url: str, selector: str | None = None,
     soup = BeautifulSoup(html, "lxml")
     hints: list[str] = []
     base_tag = soup.find("base", href=True)
-    base = urljoin(base_url, base_tag["href"]) if base_tag else base_url
+    base = (_absolute(base_tag["href"], base_url) if base_tag else None) or base_url
 
     events = extract_events(soup, base)
     _clean(soup)
@@ -291,7 +296,9 @@ def _offers(v) -> list[dict] | None:
         if not isinstance(o, dict):
             continue
         price = o.get("price", o.get("lowPrice"))
-        entry = {"price": _text(price), "priceCurrency": _text(o.get("priceCurrency"))}
+        avail = _text(o.get("availability"))
+        entry = {"price": _text(price), "priceCurrency": _text(o.get("priceCurrency")),
+                 "availability": avail.rsplit("/", 1)[-1] if avail else None}
         entry = {k: x for k, x in entry.items() if x is not None}
         if entry and entry not in res:
             res.append(entry)

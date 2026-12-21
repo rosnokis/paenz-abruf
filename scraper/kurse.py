@@ -202,17 +202,38 @@ def bauen(root: Path, heute: dt.date, jetzt: str) -> dict:
     return {"stand": jetzt, "anbieter": anbieter, "kurse": kurse}
 
 
-def main() -> None:
+MIN_VERGLEICH = 10  # below this many courses a drop is not meaningful
+
+
+def einbruch(alt: list[dict], neu: list[dict], heute: dt.date) -> list[str]:
+    """Providers whose list lost more than half of its still valid courses (probably a changed page)."""
+    out = []
+    for f, (_, anb, _) in QUELLEN.items():
+        vorher = sum(1 for k in alt if k["id"].startswith(f + "-") and k.get("ende", "") >= heute.isoformat())
+        jetzt = sum(1 for k in neu if k["id"].startswith(f + "-"))
+        if vorher >= MIN_VERGLEICH and jetzt < vorher / 2:
+            out.append(f"{anb}: {jetzt} statt {vorher} Kurse")
+    return out
+
+
+def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--heute")
     a = ap.parse_args()
     now = dt.datetime.now(ZoneInfo("Europe/Berlin"))
     heute = dt.date.fromisoformat(a.heute) if a.heute else now.date()
-    data = bauen(ROOT, heute, now.strftime("%Y-%m-%dT%H:%M"))
     ziel = ROOT / "out/kurse/kurse.json"
+    alt = json.loads(ziel.read_text(encoding="utf-8")).get("kurse", []) if ziel.exists() else []
+    data = bauen(ROOT, heute, now.strftime("%Y-%m-%dT%H:%M"))
+    weg = einbruch(alt, data["kurse"], heute)
+    if weg:
+        # Nothing is written: the weekly check then reports the old "stand" as outdated.
+        print("::error::Kursliste eingebrochen, alter Stand bleibt: " + "; ".join(weg))
+        return 1
     ziel.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(data['kurse'])} Kurse in {ziel.relative_to(ROOT)}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

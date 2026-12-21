@@ -5,8 +5,9 @@ on:
     # Ziel: fertig vor dem Morgenlauf um 06:16 Europe/Berlin (05:16 UTC im Winter).
     # GitHub startet geplante Läufe oft stark verspätet (im Nov. 2026 meist 7–10 Stunden) oder gar
     # nicht, deshalb mehrere Termine zu ungeraden Minuten, seit 29.11.2026 auch am Vorabend.
-    # Der erste, der durchläuft, zählt; spätere desselben Abruftags brechen sofort ab
-    # (Schritt "Heute schon abgerufen?"), die Quellen werden also nur einmal pro Nacht besucht.
+    # Der erste, der durchläuft, zählt; spätere desselben Abruftags versuchen bis 05:45 Uhr nur noch
+    # die Quellen erneut, die vorübergehend ausgefallen sind (höchstens zweimal, scraper/nachholen.py).
+    # Ist nichts ausgefallen, brechen sie sofort ab: Jede erreichbare Quelle wird nur einmal besucht.
     # Abruftag: ein Abruf ab 18:00 Uhr (Berlin) gilt schon für den nächsten Tag.
     - cron: "13 19 * * *"
     - cron: "47 20 * * *"
@@ -61,8 +62,13 @@ jobs:
           fi
           echo "Abruftag jetzt: $jetzt, letzter Abruf: ${stand:-unbekannt} (Abruftag ${letzter:-?})"
           if { [ "$EREIGNIS" = "schedule" ] || [ "$WENN_NOETIG" = "true" ]; } && [ "$letzter" = "$jetzt" ]; then
-            echo "Abruf für diesen Abruftag liegt schon vor, nichts zu tun."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
+            if [ "$(python3 -m scraper.nachholen)" = "ja" ]; then
+              echo "Abruf liegt vor, ausgefallene Quellen werden nachgeholt."
+              echo "option=--nachholen" >> "$GITHUB_OUTPUT"
+            else
+              echo "Abruf für diesen Abruftag liegt schon vor, nichts zu tun."
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+            fi
           fi
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -104,7 +110,9 @@ jobs:
 
       - name: Quellen abrufen
         if: steps.heute.outputs.skip != 'true'
-        run: python -m scraper.main --commit-msg-file commit-msg.txt
+        env:
+          OPTION: ${{ steps.heute.outputs.option }}
+        run: python -m scraper.main $OPTION --commit-msg-file commit-msg.txt
 
       - name: Ergebnis übergeben
         if: steps.heute.outputs.skip != 'true'

@@ -14,32 +14,38 @@ on:
         type: boolean
         default: false
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: orte
   cancel-in-progress: false
 
+# Wie abruf.yml: Suche mit Leserecht, Commit auf einem frischen Runner mit Schreibrecht.
 jobs:
   orte:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: read
+    outputs:
+      sha: ${{ steps.stand.outputs.sha }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # Neuesten Stand des Zweigs holen, nicht den beim Auslösen: wartende Läufe sollen
           # die Ergebnisse des vorherigen Laufs schon sehen.
           ref: ${{ github.ref_name }}
-          fetch-depth: 20
           persist-credentials: false
+      - name: Stand merken (der Commit setzt genau darauf auf)
+        id: stand
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: requirements*.txt
-      - name: Pakete installieren
-        run: pip install -r requirements.txt
+          cache-dependency-path: requirements*.lock
+      - name: Pakete installieren (nur mit geprüften Hashes)
+        run: pip install --require-hashes -r requirements.lock
       - name: Orte nachschlagen
         run: python -m scraper.orte suche
       - name: Straßen laden
@@ -48,21 +54,54 @@ jobs:
         run: python -m scraper.orte strassen
       - name: Prüfen
         run: python -m scraper.orte pruefe
+      - name: Ergebnis übergeben
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: orte
+          path: |
+            config/orte.yml
+            out/orte.json
+            out/geo/
+          if-no-files-found: error
+          retention-days: 3
+
+  commit:
+    needs: orte
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.orte.outputs.sha }}
+          fetch-depth: 20
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: orte
+          path: neu
       - name: Ergebnis committen
         env:
           GH_TOKEN: ${{ github.token }}
+          ZWEIG: ${{ github.ref_name }}
         run: |
+          if find neu -type l | grep -q .; then echo "::error::Symlink im Ergebnis"; exit 1; fi
+          # Nur genau diese Dateien übernehmen.
+          for f in config/orte.yml out/orte.json out/geo/strassen.json; do
+            if [ -f "neu/$f" ]; then mkdir -p "$(dirname "$f")"; cp "neu/$f" "$f"; git add "$f"; fi
+          done
+          rm -rf neu
           git config --local http.https://github.com/.extraheader \
             "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add config/orte.yml out/orte.json
-          if [ -d out/geo ]; then git add out/geo; fi
           if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
-          git commit -q -m "Orte nachgeschlagen ($(python -c 'import json;print(len(json.load(open("out/orte.json"))["orte"]))') mit Koordinaten)"
+          git -c core.hooksPath=/dev/null commit -q -m "Orte nachgeschlagen ($(python3 -c 'import json;print(len(json.load(open("out/orte.json"))["orte"]))') mit Koordinaten)"
           for i in 1 2 3; do
-            git push && exit 0
+            git -c core.hooksPath=/dev/null push origin "HEAD:refs/heads/$ZWEIG" && exit 0
             sleep $((i * 5))
-            git pull --rebase --autostash -q
+            git -c core.hooksPath=/dev/null fetch -q origin "$ZWEIG"
+            git -c core.hooksPath=/dev/null rebase -q FETCH_HEAD
           done
           exit 1

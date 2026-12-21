@@ -186,7 +186,7 @@ def suche() -> int:
     for o in orte:
         if o.get("lat") is not None or o.get("versuche", 0) >= MAX_VERSUCHE:
             continue
-        treffer = None
+        treffer, netzfehler = None, False
         for q in anfragen(o["place"], o.get("veedel", "")):
             if n >= MAX_SUCHE:
                 break
@@ -199,6 +199,7 @@ def suche() -> int:
                 res = r.json()
             except Exception as exc:  # Netz, Sperre: beim nächsten Lauf erneut
                 print(f"Fehler bei {q!r}: {exc}")
+                netzfehler = True
                 continue
             for x in res:
                 lat, lon = float(x["lat"]), float(x["lon"])
@@ -212,7 +213,7 @@ def suche() -> int:
             o.pop("versuche", None)
             o.pop("grund", None)
             gefunden += 1
-        elif n < MAX_SUCHE:
+        elif n < MAX_SUCHE and not netzfehler:  # an outage says nothing about the place
             o["versuche"] = o.get("versuche", 0) + 1
             o["grund"] = "kein passender Treffer nahe " + (o.get("veedel") or "Köln")
         if n >= MAX_SUCHE:
@@ -228,6 +229,11 @@ def schreibe_out(orte: list[dict]) -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     data = {"stand": heute(), "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
             "orte": {o["place"]: [o["lat"], o["lon"]] for o in orte if o.get("lat") is not None}}
+    try:  # "stand" alone is no change (keeps the working copy clean)
+        if json.loads(OUT.read_text(encoding="utf-8")).get("orte") == data["orte"]:
+            return
+    except (OSError, ValueError, AttributeError):
+        pass
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
 
 
