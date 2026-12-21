@@ -187,12 +187,6 @@ quellen:
   url: https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/
   note: Alle Bibliotheksangebote mit Einzelseite (Alter, Anmeldung). Suche nach „Stadtteilbibliothek Nippes“ bzw.
     „Chorweiler“ lohnt.
-- id: koeln-interaktiv-weihnachtsmaerkte-koeln
-  harvest: true
-  name: koeln-interaktiv – Weihnachtsmärkte Köln
-  group: Übersichten
-  url: https://koeln-interaktiv.de/weihnachtsmaerkte-koeln/
-  note: Übersicht mit Zeiträumen und Öffnungszeiten aller großen Märkte.
 - id: kaenguru-maerkte-kalender-kinderflohmaerkte-basare
   harvest: true
   name: KÄNGURU – Märkte-Kalender (Kinderflohmärkte & Basare)
