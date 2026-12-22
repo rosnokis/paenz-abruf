@@ -891,18 +891,6 @@
    "s": "verfuegbar",
    "txt": "[Jetzt buchen*](https://www.eventim-light.com/de/a/5b8e38d8ce8e2b0001fd8228/s/64147317a6146c26ef204d65)"
   },
-  "https://www.kindaling.de/kindertheater-shows/der-kleinste-engel-und-sein-groesster-wunsch-mimikry-theater/koeln-kalk": {
-   "art": "detailseite",
-   "geprueft": "2026-11-30T02:18",
-   "s": "verfuegbar",
-   "txt": "[Jetzt buchen*](http://www.buergerhauskalk.de)"
-  },
-  "https://www.kindaling.de/kindertheater-shows/kasperle-und-der-weihnachtsroboter-luk-puppentheater-buergerhaus-kalk/koeln-kalk": {
-   "art": "detailseite",
-   "geprueft": "2026-11-30T02:18",
-   "s": "verfuegbar",
-   "txt": "[Jetzt buchen*](http://www.buergerhauskalk.de)"
-  },
   "https://www.kindaling.de/kindertheater-shows/kasperle-vermisst-seinen-weihnachtsengel-luk-puppentheater-buergerhaus-kalk/koeln-kalk": {
    "art": "detailseite",
    "geprueft": "2026-12-08T04:39",
@@ -938,12 +926,6 @@
    "geprueft": "2026-12-08T04:39",
    "s": "verfuegbar",
    "txt": "[Jetzt buchen](https://www.kindaling.de/eltern-coaching/einzelcoach-ikaika-resilienz-training-kinder-mit-eltern/online) [Jetzt buchen mit Gutscheinoption](https"
-  },
-  "https://www.kindaling.de/musik/beatbox-schnupperkurs/online": {
-   "art": "detailseite",
-   "geprueft": "2026-11-30T02:18",
-   "s": "verfuegbar",
-   "txt": "[Jetzt buchen*](https://razzz.de/workshops/)"
   },
   "https://www.kindaling.de/naturcamps/englisches-reitcamp-wiehl/wiehl": {
    "art": "detailseite",
@@ -1090,18 +1072,6 @@
    "s": "verfuegbar",
    "txt": "Zu den Tickets: [www.eventim-light.com/de/a/69198f9599dbb333026be98b/e/6accd87084ed3c6a8a6524db](https://www.eventim-light.com/de/a/69198f9599dbb333026be98b/e/6"
   },
-  "https://www.moyland.de/": {
-   "art": "detailseite",
-   "geprueft": "2026-11-30T02:18",
-   "s": "verfuegbar",
-   "txt": "[Ticket kaufen](https://shop.moyland.de/collections/fuehrungen)"
-  },
-  "https://www.moyland.de/veranstaltungen/": {
-   "art": "detailseite",
-   "geprueft": "2026-11-30T02:18",
-   "s": "ausverkauft",
-   "txt": "[/ Workshop, Veranstaltung, Kinder AUSGEBUCHT Workshop: Weihnachtswunder Sa., 05.12.2026 11:00-12:30 Uhr](https://moyland.de/veranstaltungen/workshop-weihnachts"
-  },
   "https://www.mvp.de/bergisch-gladbach/veranstaltungen/aladin-das-musical-buergerhaus-bergischer-loewe-bergisch-gladbach/": {
    "art": "detailseite",
    "geprueft": "2026-12-05T02:46",
@@ -1149,12 +1119,6 @@
    "geprueft": "2026-12-03T21:10",
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/22485210/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
-  },
-  "https://www.mvp.de/koeln/veranstaltungen/galileo-kids-live-on-tour-koeln/": {
-   "art": "detailseite",
-   "geprueft": "2026-11-30T02:18",
-   "s": "verfuegbar",
-   "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/22164700/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
   },
   "https://www.mvp.de/koeln/veranstaltungen/heldinnen-koelner-philharmonie/": {
    "art": "detailseite",
@@ -1209,12 +1173,6 @@
    "geprueft": "2026-12-04T08:29",
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/22319371/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
-  },
-  "https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-paenz-so-bin-ich-fuer-kinder-ab-2-jahren/": {
-   "art": "detailseite",
-   "geprueft": "2026-11-30T02:18",
-   "s": "verfuegbar",
-   "txt": "[Zum Ticketshop](https://www.eventim.de/noapp/event/22319367/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
   },
   "https://www.mvp.de/koeln/veranstaltungen/schwippschwapp-aula-der-rheinischen-musikschule-koeln/": {
    "art": "detailseite",
@@ -1639,7 +1597,7 @@
   },
   "https://www.westticket.de/artist/cirque-bouffon/": {
    "fehler": "robots.txt nicht erreichbar (Timeout)",
-   "versucht": "2026-12-21T22:05"
+   "versucht": "2026-12-22T02:22"
   },
   "https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=10": {
    "art": "detailseite",
@@ -1684,5 +1642,5 @@
    "txt": "Drinnen und draußen · Schloss Türnich 1, Kerpen. Samstag 14 bis 21 Uhr, Sonntag 12 bis 20 Uhr. Zwei Erwachsene mit zwei Kindern unter 18 zahlen 18 Euro, ohne An"
   }
  },
- "stand": "2026-12-21T22:05"
+ "stand": "2026-12-22T02:22"
 }
