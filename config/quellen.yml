@@ -650,3 +650,15 @@ quellen:
   url: https://zirkusyogakids.de/?page_id=109
   note: Zirkus-Yoga-Kurse in Mülheim und Nippes (ab 4 J.), Park-Workshops, Kita-Projekte
   seit: '2026-12-21'
+- id: theater-marabu-bonn
+  name: Theater Marabu (Bonn)
+  group: Musik & Bühne
+  url: https://www.theater-marabu.de
+  note: Kindertheater ab 3 Jahren in Bonn (u. a. Summ & Brumm, BlauPause)
+  seit: '2026-12-22'
+- id: familienbildung-leverkusen
+  name: Familienbildung Leverkusen
+  group: Köln-Nord & Veedel
+  url: https://www.familienseminar.info/kurse
+  note: Eltern-Kind-Kurse, PEKiP, Spieltreffs, Musikalische Frühförderung in Leverkusen
+  seit: '2026-12-22'
