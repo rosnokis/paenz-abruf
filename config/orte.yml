@@ -8,7 +8,8 @@ orte:
   grund: kein passender Treffer nahe Ehrenfeld
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Bonn
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
