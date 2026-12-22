@@ -1,16 +1,17 @@
 {
  "stand": "2026-12-21T22:05",
- "versuche": 1,
+ "versuche": 2,
  "wetter_fehler": null,
  "extra": {
   "details": 87,
-  "details_fehler": 7,
+  "details_fehler": 8,
   "tickets": 272,
   "tickets_abgelaufen": [],
   "kandidaten": 10,
   "kandidaten_wartend": 258,
   "nachgeholt": [
-   "02:22 Uhr: 0 von 1 Quellen"
+   "02:22 Uhr: 0 von 1 Quellen",
+   "03:26 Uhr: 0 von 1 Quellen"
   ]
  },
  "results": [

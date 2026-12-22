@@ -5,7 +5,7 @@ Quellen: 99 | ok: 95 | geändert: 41 | Fehler: 2 | blockiert: 2 | übersprungen:
 Wetter: ok (out/wetter.json)
 Legende: ★ = Kleinkind-Stichwort gefunden (nur Markierung, nichts gefiltert). Volltext je Quelle: out/quellen/<id>.md, Termine: out/quellen/<id>.events.json
 Detailseiten: 87 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 272 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
-Ausgefallene Quellen erneut versucht: 02:22 Uhr: 0 von 1 Quellen
+Ausgefallene Quellen erneut versucht: 02:22 Uhr: 0 von 1 Quellen; 03:26 Uhr: 0 von 1 Quellen
 
 ## Geändert (nur neue Zeilen/Termine gegenüber dem letzten erfolgreichen Abruf)
 Nur Zeilen entfallen oder umsortiert, nichts Neues: haenneschen-puppenspiele-der-stadt-koeln, museen-koeln-veranstaltungskalender, kaenguru-maerkte-kalender-kinderflohmaerkte-basare, hochschule-fuer-musik-und-tanz-koeln-veranstaltung
