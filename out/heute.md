@@ -6,6 +6,7 @@ Wetter: ok (out/wetter.json)
 Legende: ★ = Kleinkind-Stichwort gefunden (nur Markierung, nichts gefiltert). Volltext je Quelle: out/quellen/<id>.md, Termine: out/quellen/<id>.events.json
 Detailseiten: 86 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 259 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
 Abgelaufene Ticketseiten (nicht mehr geprüft, bitte aus config/tickets.yml entfernen): https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/
+Ausgefallene Quellen erneut versucht: 01:47 Uhr: 0 von 2 Quellen
 
 ## Geändert (nur neue Zeilen/Termine gegenüber dem letzten erfolgreichen Abruf)
 Nur Zeilen entfallen oder umsortiert, nichts Neues: stadtbibliothek-koeln-nippes-chorweiler, kkt-koelner-kuenstler-innen-theater

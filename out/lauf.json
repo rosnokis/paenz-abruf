@@ -1,16 +1,19 @@
 {
  "stand": "2026-12-23T00:48",
- "versuche": 0,
+ "versuche": 1,
  "wetter_fehler": null,
  "extra": {
   "details": 86,
-  "details_fehler": 9,
+  "details_fehler": 10,
   "tickets": 259,
   "tickets_abgelaufen": [
    "https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/"
   ],
   "kandidaten": 10,
-  "kandidaten_wartend": 222
+  "kandidaten_wartend": 222,
+  "nachgeholt": [
+   "01:47 Uhr: 0 von 2 Quellen"
+  ]
  },
  "results": [
   {
