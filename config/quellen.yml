@@ -21,8 +21,10 @@ quellen:
 - id: verein-klug-nippes
   name: Verein KluG Nippes
   group: Köln-Nord & Veedel
-  url: https://klugev.de
-  note: Eltern-Kind-Café jeden Mittwoch, Bastelaktionen.
+  url: https://klugev.de/kalender/
+  note: Vereinskalender und Familienprojekt. Liebig257 geschlossen, Umzug in die Escher Straße 160 (Bilderstöckchen).
+  urls:
+  - https://klugev.de/projekte/familien-gestalten-die-stadt/
 - id: stadtbibliothek-koeln-nippes-chorweiler
   name: Stadtbibliothek Köln (Nippes, Chorweiler)
   group: Köln-Nord & Veedel
