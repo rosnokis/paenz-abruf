@@ -1,39 +1,12 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 21 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
-[Event](https://www.bumannundsohn.de/programm?category=Event)
-[Kölschmas Club - Mitsingkonzert](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
-Monday, December 21, 2026
-7:00 PM
-11:00 PM
-19:00
-23:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=K%C3%B6lschmas%20Club%20-%20Mitsingkonzert&dates=20261221T180000Z/20261221T220000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert?format=ical)
-MONTAG / 21.12.26 / 19:00
-[TICKETS](https://t.rausgegangen.de/tickets/kolschmas-club-mitsingkonzert)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
-[Dec 22 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
-[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
-Tuesday, December 22, 2026
-6:30 PM
-10:00 PM
-18:30
-22:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261222T173000Z/20261222T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo?format=ical)
-DIENSTAG / 22.12.26 / 18:30 - 22:00
-★ Bringt gerne eure eigenen Tassen & Stifte mit – so seid ihr bestens vorbereitet. Für Tassen von uns verlangen wir 2,50€ Pfand pro Tasse. Teilnahme ab 18 Jahren.
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-10)
-Auch ohne Reservierung dürft ihr mitspielen.
-Eintritt ist frei.
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
 [Dec 23 to Dec 24](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 [Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 Wed, Dec 23, 2026
+7:00 PM
+19:00
 Thu, Dec 24, 2026
 1:00 AM
 01:00
@@ -48,6 +21,8 @@ FREE ENTRY
 [Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // TOO HOT](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
 Fri, Dec 25, 2026
+10:00 PM
+22:00
 Sat, Dec 26, 2026
 5:00 AM
 05:00
@@ -94,21 +69,27 @@ SONNTAG / 27.12.26 / 19:00
 [Konzert](https://www.bumannundsohn.de/programm?category=Konzert)
 [OK KID Jahresabschluss-Zusatzkonzert](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
 Monday, December 28, 2026
+6:30 PM
 9:00 PM
+18:30
 21:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=OK%20KID%20Jahresabschluss-Zusatzkonzert&dates=20261228T173000Z/20261228T200000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert?format=ical)
 MONTAG / 28.12.26 / 18:30 - 21:00
 Einlass: 18:30 Uhr
 Beginn: 19:00 Uhr
-[TICKETS](https://www.okkidmusik.de)
+SOLD OUT
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
 [Dec 28 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261228T173000Z/20261228T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo?format=ical)
 MONTAG / 28.12.26 / 18:30 - 22:00
+★ Bringt gerne eure eigenen Tassen & Stifte mit – so seid ihr bestens vorbereitet. Für Tassen von uns verlangen wir 2,50€ Pfand pro Tasse. Teilnahme ab 18 Jahren.
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-11)
+Auch ohne Reservierung dürft ihr mitspielen.
+Eintritt ist frei.
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
 [Dec 29 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
 [OK KID Jahresabschluss-Konzert](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
@@ -192,6 +173,25 @@ Wed, Feb 10, 2027
 DIENSTAG / 09.02.2027 / 16:00 - 03:00
 [TICKETS](https://t.rausgegangen.de/tickets/karneval-dienstag-2027)
 [View Event →](https://www.bumannundsohn.de/programm/2027/02/09/karnevaldienstag2027)
+[Dec 22 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
+[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
+Tuesday, December 22, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261222T173000Z/20261222T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo?format=ical)
+DIENSTAG / 22.12.26 / 18:30 - 22:00
+[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-10)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
+[Dec 21 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
+[Event](https://www.bumannundsohn.de/programm?category=Event)
+[Kölschmas Club - Mitsingkonzert](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
+Monday, December 21, 2026
+11:00 PM
+23:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=K%C3%B6lschmas%20Club%20-%20Mitsingkonzert&dates=20261221T180000Z/20261221T220000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert?format=ical)
+MONTAG / 21.12.26 / 19:00
+[TICKETS](https://t.rausgegangen.de/tickets/kolschmas-club-mitsingkonzert)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/21/koelschmas-club-mitsingkonzert)
 [Dec 20 4:30 PM 16:30](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
 [Sing doch eine met](https://www.bumannundsohn.de/programm/2026/12/20/singdocheinemet)
 Sunday, December 20, 2026
@@ -468,22 +468,3 @@ LIVE im BACKYARD
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/dfb-pokal-kiel-1-fc-koln)
 Auch ohne Reservierung könnt ihr das Spiel bei uns gucken.
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
-★ [Nov 29 2:45 PM 14:45](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
-★ [VORLESENACHMITTAG FÜR KINDER](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
-Sunday, November 29, 2026
-★ [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=VORLESENACHMITTAG%20F%C3%9CR%20KINDER&dates=20261129T134500Z/20261129T150000Z)
-★ [ICS](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna?format=ical)
-SONNTAG / 29.11.26 / 14:45 - 16:00
-★ VORLESENACHMITTAG MIT ANNA
-★ 🎟️✨ [TICKETS](https://t.rausgegangen.de/tickets/vorlesenachmittag-mit-anna-fur-kinder-familien)
-★ [View Event →](https://www.bumannundsohn.de/programm/2026/11/29/vorlesenachmittagmitanna)
-[Nov 28 to Nov 29](https://www.bumannundsohn.de/programm/2026/11/28/touch)
-[PARTY w/ TOUCH](https://www.bumannundsohn.de/programm/2026/11/28/touch)
-Sat, Nov 28, 2026
-Sun, Nov 29, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20w%2F%20TOUCH&dates=20261128T210000Z/20261129T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/11/28/touch?format=ical)
-SAMSTAG / 28.11.26 / 23:00 - 05:00
-DJs: TOUCH
-MUSIC: HOUSE x DISCO
-[View Event →](https://www.bumannundsohn.de/programm/2026/11/28/touch)

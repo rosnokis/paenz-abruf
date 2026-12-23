@@ -1,5 +1,5 @@
 URL: https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hennef-sieg/gesamtschule-hennef-west-53773-hennef-1001/
-ABGERUFEN: 2026-11-30T02:18
+ABGERUFEN: 2026-12-23T00:48
 VON: kinderflohmarkt-com-koeln
 
 zur Übersicht:
@@ -182,7 +182,7 @@ Schaltfläche: 📬 Verpasse mit unserem Newsletter keine Termine!
 Schaltfläche: Anfahrt ›
 Schaltfläche: Termin im Kalender speichern ›
 Schaltfläche: Nachricht absenden »
-Termin (strukturiert): 2027-03-06T12:30:00+01:00 | Kindersachen Basar &quot;Rund ums Kind&quot;, Gesamtschule-Hennef-West | Gesamtschule-Hennef-West | Fritz-Jacobi-Straße 10, 53773 Hennef | EventScheduled
-Termin (strukturiert): 2027-06-05T12:30:00+02:00 | Kindersachen Basar &quot;Rund ums Kind&quot;, Gesamtschule-Hennef-West | Gesamtschule-Hennef-West | Fritz-Jacobi-Straße 10, 53773 Hennef | EventScheduled
-Termin (strukturiert): 2027-09-04T12:30:00+02:00 | Kindersachen Basar &quot;Rund ums Kind&quot;, Gesamtschule-Hennef-West | Gesamtschule-Hennef-West | Fritz-Jacobi-Straße 10, 53773 Hennef | EventScheduled
-Termin (strukturiert): 2027-11-20T12:30:00+01:00 | Kindersachen Basar &quot;Rund ums Kind&quot;, Gesamtschule-Hennef-West | Gesamtschule-Hennef-West | Fritz-Jacobi-Straße 10, 53773 Hennef | EventScheduled
+Termin (strukturiert): 2027-03-06T12:30:00+01:00 | Kindersachen Basar "Rund ums Kind", Gesamtschule-Hennef-West | Gesamtschule-Hennef-West | Fritz-Jacobi-Straße 10, 53773 Hennef | EventScheduled
+Termin (strukturiert): 2027-06-05T12:30:00+02:00 | Kindersachen Basar "Rund ums Kind", Gesamtschule-Hennef-West | Gesamtschule-Hennef-West | Fritz-Jacobi-Straße 10, 53773 Hennef | EventScheduled
+Termin (strukturiert): 2027-09-04T12:30:00+02:00 | Kindersachen Basar "Rund ums Kind", Gesamtschule-Hennef-West | Gesamtschule-Hennef-West | Fritz-Jacobi-Straße 10, 53773 Hennef | EventScheduled
+Termin (strukturiert): 2027-11-20T12:30:00+01:00 | Kindersachen Basar "Rund ums Kind", Gesamtschule-Hennef-West | Gesamtschule-Hennef-West | Fritz-Jacobi-Straße 10, 53773 Hennef | EventScheduled

@@ -6,26 +6,22 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [„Das kleine Zottel Mottel feiert Weihnachten"](https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-21)
-★ Ein Stück zum Mitfiebern und Mitsingen für Kinder ab 3 Jahren
-21.12.2026
-10:00 Uhr
-KKT Kölner Künstler:innen Theater
-Köln
-★ [„Das kleine Zottel Mottel feiert Weihnachten"](https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-22)
-22.12.2026
 ★ [„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel"](https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel/2026-12-23)
 ★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
 23.12.2026
 11:00 Uhr
 Volksbühne am Rudolfplatz
+Köln
 ★ [„Das kleine Zottel Mottel feiert Weihnachten"](https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-23)
+★ Ein Stück zum Mitfiebern und Mitsingen für Kinder ab 3 Jahren
 15:00 Uhr
+KKT Kölner Künstler:innen Theater
 ★ [„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel"](https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel/2026-12-24)
 24.12.2026
 ★ [„Moby Dünn"](https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-26)
 ★ Ein Krabbeltheaterstück für Kinder von 2 bis 5 Jahren
 26.12.2026
+10:00 Uhr
 Horizont Theater
 ★ [„BlubberBlasen SeifenZauber"](https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-12-26)
 ★ Krabbeltheater für die Kleinsten ab 2 Jahren
@@ -55,3 +51,8 @@ So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzi
 ★ Ein Krabbeltheater für Kinder ab 2 Jahren
 03.01.2027
 ★ [„BlubberBlasen SeifenZauber"](https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2027-01-03)
+★ [„BlubberBlasen SeifenZauber"](https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2027-01-09)
+09.01.2027
+★ [„Kalophonios Clown"](https://www.kaenguru-online.de/kalender/fuer-minis/kalophonios-clown/2027-01-10)
+★ Ein Stück für Kinder ab 2 Jahren
+10.01.2027

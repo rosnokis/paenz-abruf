@@ -2,31 +2,26 @@
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
 Dezember 2026
-[Neue-Musik-Abend 2/2](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-12-2026-neue-musik-abend-2/2/)
-21.12.2026
-19:00
-Uhr
-Konzertsaal
-Aachen
-Neue-Musik-Abend 2/2
-[Guitar Night #3](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-12-2026-guitar-night-3/)
-20:00
-King Georg
-Köln
-Guitar Night #3
 [Musik zur Heiligen Nacht](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/24-12-2026-musik-zur-heiligen-nacht/)
 24.12.2026
 23:59
+Uhr
 Aachener Dom
+Aachen
 Musik zur Heiligen Nacht
 Januar 2027
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-01-2027-ringvorlesung-kanons-in-der-krise/)
 06.01.2027
 18:00
 Kammermusiksaal
+Köln
 Ringvorlesung - KANONS IN DER KRISE
-[Klassenabend Master Neue Musik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-01-2027-klassenabend-master-neue-musik/)
+[Die Zauberflöte (Werkstattproduktion)](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-01-2027-die-zauberfloete-werkstattproduktion/)
 08.01.2027
+19:00
+Konzertsaal
+Die Zauberflöte (Werkstattproduktion)
+[Klassenabend Master Neue Musik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-01-2027-klassenabend-master-neue-musik/)
 19:30
 Konzertsaal Neubau
 Klassenabend Master Neue Musik
@@ -43,6 +38,7 @@ Harfenmatinee
 Violinnachmittag
 [Prof. Vassily Lobanov – Jubiläumskonzert zum 80. Geburtstag](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-prof-vassily-lobanov-jubilaeumskonzert-zum-80-geburtstag/)
 Prof. Vassily Lobanov – Jubiläumskonzert zum 80. Geburtstag
+[Die Zauberflöte (Werkstattproduktion)](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/09-01-2027-die-zauberfloete-werkstattproduktion/)
 [Gitarrenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/28-01-2024-gitarrenabend-1-2-1-1-1/)
 Konzertsaal Wuppertal
 Wuppertal
@@ -108,6 +104,7 @@ Klarinettenabend
 Immanuelskirche
 Kammerkonzert
 [Kit Downes - Deep Dive Cologne](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/16-01-2027-kit-downes-deep-dive-cologne/)
+20:00
 Stadtgarten
 Kit Downes - Deep Dive Cologne
 [Violoncellomatinée](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-01-2026-violoncelloabend-1-1-1/)
@@ -138,6 +135,7 @@ Bläser-Kammermusik
 [Kammer­musik­abend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-01-2027-kammermusikabend/)
 Kammer­musik­abend
 [ROY MEETS WAYNE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/19-01-2027-roy-meets-wayne/)
+King Georg
 ROY MEETS WAYNE
 [Collage Concert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/20-01-2027-collage-concert/)
 20.01.2027

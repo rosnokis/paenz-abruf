@@ -1,24 +1,5 @@
 [
  {
-  "name": "Christin Jugsch & Sebastian 23: FUN FACTS witzig, wichtig, richtig",
-  "startDate": "2026-12-22T19:00:00+01:00",
-  "endDate": "2026-12-22T21:00:00+01:00",
-  "location": {
-   "name": "Comedia Theater (Roter Saal)",
-   "address": "Vondelstraße 4–8, 50677 Köln"
-  },
-  "offers": [
-   {
-    "price": "5.00",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-mit-christin-jugsch-sebastian23/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.comedia-koeln.de/"
- },
- {
   "name": "Der Zauber von Oz",
   "startDate": "2026-12-24T14:00:00+01:00",
   "endDate": "2026-12-24T16:00:00+01:00",
@@ -89,8 +70,8 @@
     "priceCurrency": "EUR"
    }
   ],
-  "url": "https://comedia-koeln.de/programm/unsere-gaeste/anette-dowideit-ich-bin-doch-kein-rassist-aber/",
-  "eventStatus": "EventScheduled",
+  "url": "https://comedia-koeln.de/programm/unsere-gaeste/anette-dowideit-ich-bin-doch-kein-rassist-aber-abgesagt/",
+  "eventStatus": "EventCancelled",
   "kinder": false,
   "quelle": "https://www.comedia-koeln.de/"
  },
@@ -108,8 +89,8 @@
     "priceCurrency": "EUR"
    }
   ],
-  "url": "https://comedia-koeln.de/programm/unsere-gaeste/can-duendar-und-marcus-bensmann-warnung-an-deutschland/",
-  "eventStatus": "EventScheduled",
+  "url": "https://comedia-koeln.de/programm/unsere-gaeste/can-duendar-und-marcus-bensmann-warnung-an-deutschland-abgesagt/",
+  "eventStatus": "EventCancelled",
   "kinder": false,
   "quelle": "https://www.comedia-koeln.de/"
  },
@@ -280,6 +261,63 @@
    }
   ],
   "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/du-musst-tanzen/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Der Zauber von Oz",
+  "startDate": "2027-01-21T11:00:00+01:00",
+  "endDate": "2027-01-21T13:00:00+01:00",
+  "location": {
+   "name": "Comedia Theater (Roter Saal)",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "5.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Titanic",
+  "startDate": "2027-01-21T20:00:00+01:00",
+  "endDate": "2027-01-21T21:05:00+01:00",
+  "location": {
+   "name": "Halle",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "5.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/titanic/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Der Zauber von Oz",
+  "startDate": "2027-01-22T09:00:00+01:00",
+  "endDate": "2027-01-22T11:00:00+01:00",
+  "location": {
+   "name": "Comedia Theater (Roter Saal)",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "5.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/",
   "eventStatus": "EventScheduled",
   "kinder": false,
   "quelle": "https://www.comedia-koeln.de/"

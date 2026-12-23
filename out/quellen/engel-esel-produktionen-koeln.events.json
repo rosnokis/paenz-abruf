@@ -1,42 +1,6 @@
 [
  {
-  "name": "Das Weihnachtskonzert",
-  "startDate": "2026-12-21",
-  "endDate": "2026-12-21",
-  "location": {
-   "name": "Senftöpfchen",
-   "address": "Senftöpfchen, Große Neugasse 2-4, 50667 Köln"
-  },
-  "offers": [
-   {
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://engelundesel.de/events/remmidemmi-unter-baum-nummer-5-793-824-563-943-998-484-620-754-460-841-858-473-270-401-380-956/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.engelundesel.de"
- },
- {
-  "name": "Das Weihnachtskonzert",
-  "startDate": "2026-12-22",
-  "endDate": "2026-12-22",
-  "location": {
-   "name": "Senftöpfchen",
-   "address": "Senftöpfchen, Große Neugasse 2-4, 50667 Köln"
-  },
-  "offers": [
-   {
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://engelundesel.de/events/remmidemmi-unter-baum-nummer-5-793-824-563-943-998-484-620-754-460-841-858-473-270-401-380/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.engelundesel.de"
- },
- {
-  "name": "Die Weihnachtsgeschichte erzählt vom Engel &#038; vom Esel",
+  "name": "Die Weihnachtsgeschichte erzählt vom Engel & vom Esel",
   "startDate": "2026-12-23",
   "endDate": "2026-12-23",
   "location": {
@@ -54,7 +18,7 @@
   "quelle": "https://www.engelundesel.de"
  },
  {
-  "name": "Die Weihnachtsgeschichte erzählt vom Engel &#038; vom Esel",
+  "name": "Die Weihnachtsgeschichte erzählt vom Engel & vom Esel",
   "startDate": "2026-12-24",
   "endDate": "2026-12-24",
   "location": {
@@ -103,6 +67,42 @@
    }
   ],
   "url": "https://engelundesel.de/events/premiere-fridolino-allaaf-515-624-789-864-257-570/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.engelundesel.de"
+ },
+ {
+  "name": "Fridolino Al(l)aaf",
+  "startDate": "2027-01-20",
+  "endDate": "2027-01-20",
+  "location": {
+   "name": "Bürgerzentrum Nippes",
+   "address": "Bürgerzentrum Nippes, Altenberger Hof, Mauenheimer Straße 92, Köln"
+  },
+  "offers": [
+   {
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://engelundesel.de/events/premiere-fridolino-allaaf-515-624-789-864-257-570-703/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.engelundesel.de"
+ },
+ {
+  "name": "Fridolino Al(l)aaf",
+  "startDate": "2027-01-23",
+  "endDate": "2027-01-23",
+  "location": {
+   "name": "Haus der Springmaus",
+   "address": "Haus der Springmaus e.V. Frongasse 8 -10 53121 Bonn (Endenich)"
+  },
+  "offers": [
+   {
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.springmaus-theater.de/events/engelesel-produktionen-allaaf-fridolino-entdeckt-den-karneval-1817.html",
   "eventStatus": "EventScheduled",
   "kinder": false,
   "quelle": "https://www.engelundesel.de"

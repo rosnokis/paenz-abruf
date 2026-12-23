@@ -46,6 +46,6 @@ Sa 11 Sep.
 Musik · 15:00 Uhr [Ackerparty](https://www.rodenkirchen.de/termin/377-ackerparty)
 Samstag, 11. September 2027, Kapellenstraße 50997 Köln · Rondorf · kostenlos
 Termine nach Veedel
-[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Rodenkirchen 37](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 22](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 31](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 9](https://www.rodenkirchen.de/kalender/zollstock)
+[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Rodenkirchen 36](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 22](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 31](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 8](https://www.rodenkirchen.de/kalender/zollstock)
 Termine nach Thema
-[Markt 34](https://www.rodenkirchen.de/kalender/markt) [Kultur 6](https://www.rodenkirchen.de/kalender/kultur) [Musik 3](https://www.rodenkirchen.de/kalender/musik) [Senioren 16](https://www.rodenkirchen.de/kalender/senioren) [Karneval 25](https://www.rodenkirchen.de/kalender/karneval) [Workshop 1](https://www.rodenkirchen.de/kalender/workshop) [Sonstiges 16](https://www.rodenkirchen.de/kalender/sonstiges)
+[Markt 32](https://www.rodenkirchen.de/kalender/markt) [Kultur 6](https://www.rodenkirchen.de/kalender/kultur) [Musik 3](https://www.rodenkirchen.de/kalender/musik) [Senioren 16](https://www.rodenkirchen.de/kalender/senioren) [Karneval 25](https://www.rodenkirchen.de/kalender/karneval) [Workshop 1](https://www.rodenkirchen.de/kalender/workshop) [Sonstiges 16](https://www.rodenkirchen.de/kalender/sonstiges)

@@ -5,82 +5,85 @@
 Was ist los in Köln, Bonn und der Region? Schaut auch mal in unsere ausgewählten [Wochenend-Tipps mit Kids](https://www.kaenguru-online.de/themen/ausflug/sechs-tipps-fuer-das-wochenende).
 Informiert euch vor eurem Besuch, ob ihr euch anmelden oder Tickets reservieren müsst!
 Viel Vergnügen!
-© Anna Rehkämper
-★ [Engel&Esel Weihnachtskonzert Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie 21.12.2026, 16:00 Uhr Senftöpfchen Theater, 50667 Köln](https://www.kaenguru-online.de/kalender/musik/engel-esel-weihnachtskonzert-1/2026-12-21)
+Oper Bonn © Bettina Stöß
+★ [„Hänsel und Gretel" Opernklassiker für Familien ab 6 Jahren 23.12.2026, 18:00 Uhr Oper Bonn, 53111 Bonn](https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-23)
 Veranstaltung suchen
 Onlineangebot
 [Theater](https://www.kaenguru-online.de/kalender/theater)
-[„Pippi Langstrumpf"](https://www.kaenguru-online.de/kalender/theater/pippi-langstrumpf-2/2026-12-21)
-★ Das Buch „Pippi Langstrumpf" war auf Anhieb ein Erfolg und machte Astrid Lindgren zur beliebtesten Kinderbuchautorin der Welt
-21.12.2026
-09:00 Uhr
-11:00 Uhr
-Junges Theater Bonn
-Bonn
-[„Mary, Happy und der Weihnachtsmann"](https://www.kaenguru-online.de/kalender/theater/mary-happy-und-der-weihnachtsmann/2026-12-21)
+[„Mary, Happy und der Weihnachtsmann"](https://www.kaenguru-online.de/kalender/theater/mary-happy-und-der-weihnachtsmann/2026-12-23)
 ★ Die Geschwister Mary und Happy planen die berühmte Weihnachtsgeschichte für ihre Eltern und Verwandten einzustudieren.
+23.12.2026
 10:00 Uhr
+11:30 Uhr
 Horizont Theater
 Köln
+[Natur und Umwelt](https://www.kaenguru-online.de/kalender/natur-und-umwelt)
+[Der Regenbogenfisch und seine Freunde](https://www.kaenguru-online.de/kalender/natur-und-umwelt/der-regenbogenfisch-und-seine-freunde/2026-12-23)
+★ 360°-Kinoabenteuer nach den Bilderbüchern von Markus Pfister für Kinder ab 4 Jahren
+10:30 - 11:30 Uhr
+Planetarium Erkrath
+Erkrath
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [„Das kleine Zottel Mottel feiert Weihnachten"](https://www.kaenguru-online.de/kalender/fuer-minis/das-kleine-zottel-mottel-feiert-weihnachten/2026-12-21)
-★ Ein Stück zum Mitfiebern und Mitsingen für Kinder ab 3 Jahren
-KKT Kölner Künstler:innen Theater
-[„Radio 350 Hertz"](https://www.kaenguru-online.de/kalender/theater/radio-350-hertz/2026-12-21)
-★ Eine interaktive Musiktheaterperformance als Radioshow für Kinder ab 6 Jahren & ihre Kuscheltiere
-Theater Marabu Bonn
-[„Pinocchio"](https://www.kaenguru-online.de/kalender/theater/pinocchio-1/2026-12-21)
-Pop-Opera für Groß und Klein nach Carlo Collodi
-10:30 Uhr
-Schauspiel Köln
-[Feste und Märkte](https://www.kaenguru-online.de/kalender/feste-und-maerkte)
-[Mittelalterlicher Markt zur Weihnachtszeit](https://www.kaenguru-online.de/kalender/feste-und-maerkte/mittelalterlicher-markt-zur-weihnachtszeit/2026-12-21)
-★ Mittelalterlicher Weihnachtsmarkt mit Gaukler:innen, Musik und Karussell für die ganze Familie
-11:00 - 20:00 Uhr
-Mittelalterlicher Markt Siegburg
-Siegburg
-[„Der Zauberer von Oz“](https://www.kaenguru-online.de/kalender/theater/der-zauberer-von-oz-3/2026-12-21)
-★ Familienstück für Kinder ab 10 Jahren
-Schauspielhaus Bonn
-[Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-21)
-★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
-11:30 Uhr
-★ Kinderoper Köln
+★ [„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel"](https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel/2026-12-23)
+★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
+11:00 Uhr
+Volksbühne am Rudolfplatz
+[Museum](https://www.kaenguru-online.de/kalender/museum)
+★ [Mitmach-Rallye für Familien](https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-23)
+★ Mitmach-Rallye für Familien mit Kindern ab dem Vorschulalter
+11:00 - 18:00 Uhr
+Arithmeum Bonn
+Bonn
+[Olympia hautnah](https://www.kaenguru-online.de/kalender/museum/olympia-hautnah/2026-12-23)
+Öffentliche Führung durch das Deutsche Sport & Olympia Museum
+11:30 - 12:30 Uhr
+Deutsches Sport & Olympia Museum
 [Kino](https://www.kaenguru-online.de/kalender/kino)
-[„Festtagsspaß mit Peppa"](https://www.kaenguru-online.de/kalender/kino/festtagsspass-mit-peppa-3/2026-12-21)
-★ Ein festliches Kinoabenteuer, in dem Peppa Wutz und ihre Familie Evies erstes Weihnachtsfest feiern
-13:45 Uhr
+★ [„Lustiges Pettersson und Findus Mitmachkino 2"](https://www.kaenguru-online.de/kalender/kino/lustiges-pettersson-und-findus-mitmachkino-2/2026-12-23)
+Der alte Pettersson und sein Kater Findus sind zurück auf der großen Leinwand
+11:45 Uhr
 WOKI
-[„Die Eiskönigin"](https://www.kaenguru-online.de/kalender/theater/die-eiskoenigin/2026-12-21)
-★ Ein spannendes Märchen für Kinder ab 5 Jahren
-14:00 Uhr
-★ [Stockpuppen Hänneschen und Bärbelchen](https://www.kaenguru-online.de/kalender/feste-und-maerkte/stockpuppen-haenneschen-und-baerbelchen/2026-12-21)
-★ Lebensgroße Stockpuppen des Hänneschen-Theaters auf dem Weihnachtsmarkt Heinzels Wintermärchen
-14:00 - 16:00 Uhr
-★ Weihnachtsmarkt Heinzel Wintermärchen
-[Dies und Das](https://www.kaenguru-online.de/kalender/dies-und-das)
-[Hürther Wintercircus](https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-21)
-★ Wintercircus vom 17. Dezember bis zum 4. Januar mit internationaler Artistik, Comedy und Unterhaltung für die ganze Familie
-19:00 Uhr
-Hürther Wintercircus
-Hürth
-[„Wie verhext“](https://www.kaenguru-online.de/kalender/kino/wie-verhext-1/2026-12-21)
+[„Wie verhext“](https://www.kaenguru-online.de/kalender/kino/wie-verhext-1/2026-12-23)
 ★ Familiengeheimnisse, Hexenzauber und eine Reise, die alles verändert
-[„Wie verhext“](https://www.kaenguru-online.de/kalender/kino/wie-verhext-2/2026-12-21)
+[„Peppa feiert Weihnachten“](https://www.kaenguru-online.de/kalender/theater/peppa-feiert-weihnachten-1/2026-12-23)
+★ Clowneskes Tanztheater für Kinder ab 3 Jahren von disdance project
+12:00 Uhr
+15:00 Uhr
+Studiotheater in der Alten Wursterei
+[Dies und Das](https://www.kaenguru-online.de/kalender/dies-und-das)
+★ [Märchenwald-Winterzauber](https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-23)
+★ Winterlicher Lichterzauber mit Märchenfiguren und Weihnachtsmarkt für die ganze Familie
+12:00 - 19:00 Uhr
+★ Märchenwald Altenberg
+Odenthal
+★ [360° - Kino für Kinder](https://www.kaenguru-online.de/kalender/natur-und-umwelt/360-kino-fuer-kinder/2026-12-23)
+★ Zwei spannende Weltraumabenteuer als 360°-Kinoerlebnis für Kinder ab 6 Jahren
+12:00 - 13:00 Uhr
+[„Asterix und das Königreich Nubien“](https://www.kaenguru-online.de/kalender/kino/asterix-und-das-koenigreich-nubien-2/2026-12-23)
+Wir befinden uns im Jahre 50 vor Christus. Ganz Gallien ist von den Römern besetzt. Ganz Gallien?
+[„Emil und die Detektive“](https://www.kaenguru-online.de/kalender/kino/emil-und-die-detektive-9/2026-12-23)
+★ Eine zeitgemäße Adaption des weltberühmten Kinderbuchklassikers von Erich Kästner
+12:30 Uhr
+[„Angry Birds 3“](https://www.kaenguru-online.de/kalender/kino/angry-birds-3-1/2026-12-23)
+Red steht vor seinem bisher größten Abenteuer: Er ist Vater geworden!
+13:15 Uhr
+14:45 Uhr
+★ [neander*Sternchen - Der aktuelle Sternenhimmel für Kinder](https://www.kaenguru-online.de/kalender/natur-und-umwelt/neandersternchen-der-aktuelle-sternenhimmel-fuer-kinder/2026-12-23)
+★ Live moderierte Reise durch den Sternenhimmel für Kinder von 4 bis 11 Jahren
+13:30 - 14:30 Uhr
+[„Der kleine Weihnachtsbaum"](https://www.kaenguru-online.de/kalender/theater/der-kleine-weihnachtsbaum/2026-12-23)
+Ein Baum kann doch nicht fühlen oder denken
+14:00 Uhr
+16:00 Uhr
+[„Das Schneemädchen"](https://www.kaenguru-online.de/kalender/theater/das-schneemaedchen-1/2026-12-23)
+★ Winterliches Theaterstück über Freundschaft und Mut für Kinder ab 4 Jahren
+Metropol Theater
+[„Wie verhext“](https://www.kaenguru-online.de/kalender/kino/wie-verhext-2/2026-12-23)
 Rex am Ring
-[„Mathilda und der Weihnachtsesel"](https://www.kaenguru-online.de/kalender/theater/mathilda-und-der-weihnachtsesel/2026-12-21)
+[„Mathilda und der Weihnachtsesel"](https://www.kaenguru-online.de/kalender/theater/mathilda-und-der-weihnachtsesel/2026-12-23)
 ★ Eine musikalische Weihnachtsgeschichte für Kinder ab 3 Jahren
 Theater im Hof
-[„Shaun das Schaf - Spuk im Kürbisfeld“](https://www.kaenguru-online.de/kalender/kino/shaun-das-schaf-spuk-im-kuerbisfeld-6/2026-12-21)
+[„Shaun das Schaf - Spuk im Kürbisfeld“](https://www.kaenguru-online.de/kalender/kino/shaun-das-schaf-spuk-im-kuerbisfeld-6/2026-12-23)
 Am Halloween-Abend auf der Mossy Bottom Farm verwandelt sich die Aufregung in Bestürzung, als der tollpatschige Farmer das Kürbisfeld ruiniert
 14:15 Uhr
-[„Asterix und das Königreich Nubien“](https://www.kaenguru-online.de/kalender/kino/asterix-und-das-koenigreich-nubien/2026-12-21)
-Wir befinden uns im Jahre 50 vor Christus. Ganz Gallien ist von den Römern besetzt. Ganz Gallien?
-[„Der Regenbogenfisch“](https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-5/2026-12-21)
-Der Regenbogenfisch ist mit seinen schillernden Schuppen der schönste Fisch im ganzen Ozean
-14:30 Uhr
-[„Asterix und das Königreich Nubien“](https://www.kaenguru-online.de/kalender/kino/asterix-und-das-koenigreich-nubien-1/2026-12-21)
-Filmpalast Cineplex Köln
-[„Wie verhext“](https://www.kaenguru-online.de/kalender/kino/wie-verhext/2026-12-21)
-14:40 Uhr
+[„Asterix und das Königreich Nubien“](https://www.kaenguru-online.de/kalender/kino/asterix-und-das-koenigreich-nubien/2026-12-23)

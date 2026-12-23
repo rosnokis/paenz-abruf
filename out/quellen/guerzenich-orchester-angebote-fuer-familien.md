@@ -262,6 +262,7 @@ Werke von Carl Maria von Weber, Johannes Brahms, Sergej Prokofjew und Nikolai Ka
 03.07.
 Sa., 17:00
 [JSO meets GO](https://www.guerzenich-orchester.de/de/event-detail/jso-meets-go)
+Werke von Beethoven und Dvořák
 [Tickets](https://shop.guerzenich-orchester.de/webshop/webticket/shop?event=26345&language=de)
 Sa., 18:00
 Singen mit Klasse!

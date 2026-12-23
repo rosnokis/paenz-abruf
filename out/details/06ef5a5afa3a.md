@@ -1,5 +1,5 @@
 URL: https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623
-ABGERUFEN: 2026-12-21T22:05
+ABGERUFEN: 2026-12-23T00:48
 VON: tickets.yml
 
 Der König verschenkt was
@@ -68,8 +68,7 @@ to
 12:40 PM
 ★ Kinderoper
 ★ Keine Pause | Für alle ab 6 Jahren
-[buy ticket Der König verschenkt was December 26, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2240)
-23.00 €
+sold out
 Sat, 26.12.2026, 11:30
 ★ Libretto von Martin Baltscheit
 ★ Auftragswerk der Kinderoper Köln
@@ -85,6 +84,7 @@ Sun
 27
 [Der König verschenkt was](https://www.oper.koeln/en/production/der-konig-verschenkt-was)
 [buy ticket Der König verschenkt was December 27, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2241)
+23.00 €
 Sun, 27.12.2026, 11:30
 [Ferhat Baday](https://www.oper.koeln/baday-ferhat)
 [Wonjun Kim](https://www.oper.koeln/kim-wonjun)

@@ -1,17 +1,17 @@
-STAND: 2026-12-21T22:05
+STAND: 2026-12-23T00:48
 # Veranstalter-Kandidaten (noch keine Quelle)
 
 Domains, die auf Übersichtsseiten in Zeilen mit Kleinkind-Stichwort verlinkt sind und noch nicht in config/quellen.yml stehen. Jede Domain erscheint nur einmal (danach in kandidaten-gesehen.json). Nur Hinweise: vor Aufnahme prüfen.
 
-- **gymnichermuehle.de** (4× bei kaenguru-familienmagazin-koeln-bonn): [www.gymnichermuehle.de](http://www.gymnichermuehle.de) – Detailseite https://www.kaenguru-online.de/kalender/natur-und-umwelt/familienbacktag-an-der-gymnicher-muehle/2026-12-06: Natur und Umwelt
-- **kommern.lvr.de** (4× bei kaenguru-familienmagazin-koeln-bonn): [www.kommern.lvr.de](http://www.kommern.lvr.de) – Detailseite https://www.kaenguru-online.de/kalender/museum/fest-verknuepft/2026-12-06: Museum
-- **mondomio.de** (4× bei kaenguru-familienmagazin-koeln-bonn): [www.mondomio.de](http://www.mondomio.de) – Detailseite https://www.kaenguru-online.de/kalender/museum/was-duftet-denn-da/2026-12-20: Museum
-- **schloss-luentenbeck.de** (4× bei kaenguru-familienmagazin-koeln-bonn): [www.schloss-luentenbeck.de/weihnachtsmarkt](http://www.schloss-luentenbeck.de/weihnachtsmarkt) – Detailseite https://www.kaenguru-online.de/kalender/feste-und-maerkte/weihnachtsmarkt-auf-schloss-luentenbeck/2026-12-11: Feste und Märkte
-- **stiftung-schloss-dyck.de** (4× bei kaenguru-familienmagazin-koeln-bonn): [www.stiftung-schloss-dyck.de](http://www.stiftung-schloss-dyck.de) – Detailseite https://www.kaenguru-online.de/kalender/feste-und-maerkte/2-schlossweihnacht/2026-12-12: Feste und Märkte
-- **studiobuehne-leverkusen.de** (4× bei lust-auf-leverkusen-familie-kinder): [Tickets](https://www.studiobuehne-leverkusen.de) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-2026-12-03-16-00/: © Stadtbibliothek Leverkusen
-- **theater-marabu.de** (4× bei kaenguru-familienmagazin-koeln-bonn): [www.theater-marabu.de](http://www.theater-marabu.de) – Detailseite https://www.kaenguru-online.de/kalender/theater/hast-du-schon-gehoert-2/2026-11-30: Theater
-- **ticket-onlineshop.com** (4× bei mit-vergnuegen-koeln-familien-events): [Premium ab 35.00 €](https://www.ticket-onlineshop.com/ols/lanxessarena/de/lka/channel/shop/areaplan/venue/event/651796) – Detailseite https://www.lanxess-arena.de/veranstaltungsreihe/lachende-paenzarena: Tickets
-- **familienseminar.info** (3× bei lust-auf-leverkusen-familie-kinder): [www.familienseminar.info/kurse](https://www.familienseminar.info/kurse) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/einfach-singen-schwangerenedition/2026-12-08-17-00/: © Stadtmarketing Leverkusen
-- **karneval-in-bonn.de** (3× bei verliebtinkoeln-wochenendtipps): [„Bönnsch füe Pänz“](https://karneval-in-bonn.de/mitmachen/boennsch-fuee-paenz) – Detailseite https://verliebtinkoeln.com/spricht-man-in-bonn-noch-koelsch-eine-erklaerung/: Anzeige
+- **funtastico-musical.de** (4× bei kaenguru-musik-kalender-kinderkonzerte-musiktheate): [www.funtastico-musical.de](http://www.funtastico-musical.de) – Detailseite https://www.kaenguru-online.de/kalender/musik/arielle-unter-wasser-ist-was-los/2027-02-28: Musik
+- **kinoheld.de** (3× bei familienhopper-koeln): [online](https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellung/92681000023MHWBOTF?target=self&mode=widget&change=0&rb=1) – Detailseite https://familienhopper.de/events/auf-der-suche-nach-der-weihnachtswerkstatt-koeln-2026-12-20: Symbolbild
+- **litlev.wordpress.com** (3× bei lust-auf-leverkusen-familie-kinder): [Förderverein Literatur in Leverkusen e.V.](https://litlev.wordpress.com/) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/lara-hoert-zu/2026-12-15-16-00/: © Stadtbibliothek Leverkusen
+- **morsbroich.de** (3× bei lust-auf-leverkusen-familie-kinder): [www.morsbroich.de](https://www.morsbroich.de) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/museumsfloehe/2026-12-09-09-30/: © Museum Morsbroich
+- **odeon-koeln.de** (3× bei kaenguru-familienmagazin-koeln-bonn): [www.odeon-koeln.de](http://www.odeon-koeln.de) – Detailseite https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-3/2026-11-25: Kino
+- **rotary-rhein-wupper.de** (3× bei lust-auf-leverkusen-familie-kinder): [Rotary Clubs Rhein-Wupper](https://rotary-rhein-wupper.de/) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/lara-hoert-zu/2026-12-15-16-00/: © Stadtbibliothek Leverkusen
+- **seniorenportal.stadt-hennef.de** (3× bei kaenguru-familienmagazin-koeln-bonn): [seniorenportal.stadt-hennef.de](http://seniorenportal.stadt-hennef.de) – Detailseite https://www.kaenguru-online.de/kalender/fuer-minis/baby-massage/2026-11-23: Für Minis
+- **treffpunkt-rodenkirchen.koeln** (3× bei verliebtinkoeln-wochenendtipps): [Weitere Infos](https://treffpunkt-rodenkirchen.koeln/event/rodenkirchener-winterzauber-auf-dem-maternusplatz?utm_source=chatgpt.com) – Detailseite https://verliebtinkoeln.com/weihnachtsmaerkte-koeln-veedel-2026/: Anzeige
+- **airbnb.de** (2× bei verliebtinkoeln-wochenendtipps): [Airbnb](https://www.airbnb.de/rooms/5997179?utm_source=chatgpt.com) – Detailseite https://verliebtinkoeln.com/7-aussergewoehnliche-orte-um-in-koeln-und-umgebung-zu-uebernachten/: Anzeige
+- **aok.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.aok.de/pk/rh](http://www.aok.de/pk/rh) – Detailseite https://www.kaenguru-online.de/kalender/fuer-minis/ich-werde-vater-bloss-kein-stress-4/2026-12-05: Für Minis
 
-… 258 weitere warten bis zur nächsten Nacht.
+… 222 weitere warten bis zur nächsten Nacht.

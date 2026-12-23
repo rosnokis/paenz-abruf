@@ -8,38 +8,17 @@
 [Termine](https://koeln-muelheim.de/termine.php)
 Filter
 Suche
-Händler auf dem Mittelalterlichen Weihnachtsmarkt Siegburg (© Stadtmarketing Siegburg GmbH)
-[Kreisstadt Siegburg](https://siegburg.de/)
-[Lageplan / OSM](https://www.openstreetmap.org/)
-[Mittelalterlicher Markt](https://mittelalterlicher-markt-siegburg.de/)
-Mittelalterlicher Markt Siegburg 2026
-Siegburg - Von Freitag, den 20. November bis Dienstag, den 22. Dezember 2026 taucht die Kreisstadt Siegburg ins Mittelalter ab. "Seyd herzlich willkommen geheißen, Ihr lieben Leute von Nah und Fern, auf dem Marktplatz."
-★ Um Jahrhunderte zurückversetzt fühlt sich, wer jetzt über den Siegburger Marktplatz schlendert. Dort trifft man auf Gaukler, Büttel und Handwerker und erlebt Mittelalter zum Staunen, Anfassen, Riechen, Schmecken und Mitmachen.
-Mittelalterliche Marktstände füllen den Platz, Handwerksmeister sind bei der Arbeit, liebliche und derbe Lieder des Mittelalters werden vorgetragen,Gaukelei und Schabernack unterhalten das Publikum auf dem zentral gelegenen Marktplatz. (PR)
-Kommentar von Redaktion am 09.12.2024
-Wir kommen gerne hierher. Die Anfahrt mit der Bahn ist auch vom Mülheimer Bahnhof schnell gemacht, das Auto kann definitiv stehen bleiben. Die Verbindung zwischen Markt und Mittelalter ist stimmig. Die Preise passen, es gibt für jeden Geschmack etwas zu essen. Die Spanferkel am Drehspieß sind sehr beliebt. Unsere Reibekuchen kriegen wir etwas versteckt am Nordrand des Platzes. Auf der Marktübersicht ist der Stand leider nicht drauf. Wer Samstags kommt, freut sich über ein noch breiteres Angebot: Dann ist zusätzlich der Wochenmarkt..
 Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
 [Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
 [Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
 Lichtspiele Kalk - Dune: Part Three
-Kalk - Am Montag, den 21. Dezember 2026 zeigen die Lichtspiele Kalk um 16:00 Uhr und um 19:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
+Kalk - Am Mittwoch, den 23. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
 Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
 Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
-[Der Kurzfilmtag in Köln](https://kurzfilmtag.com/index.php?node=veranstaltungsorte&ort=K%C3%B6ln)
-Kurzfilmtag 2026
-Köln - Am Montag, den 21. Dezember 2026, ist der kürzeste Tag des Jahres. Er setzt den Glanzpunkt auf das deutschlandweit größte [Kurzfilmfestival](https://kurzfilmtag.com/) des Jahres. Es findet vom 15. bis zum 21. Dezember 2026 statt.
-In vielen Kinos bestimmt das kurze Format den Spielplan. Über 25.000 Zuschauer machen sich auf den Weg, um auf professioneller oder improvisierter Leinwand in kurzfilmische Welten einzutauchen.
-Heute feiert das Publikum den Kurzfilm als Einstieg in die Filmwelt für den Nachwuchs, als Kabinettstück gestandener Filmemacher, als Spielwiese für Experimentierfreudige. (PR)
-SPD Bürgerbüro, Mülheimer Freiheit 132, 51063 Köln-Mülheim (rb/MF)
-Bürgersprechstunde der SPD
-Mülheim - Am Montag, den 21. Dezember 2026 lädt von 14:00 Uhr bis 16:00 Uhr die SPD-Landtagsabgeordnete des Stadtbezirks Mülheim, [Carolin Kirsch](https://de.wikipedia.org/wiki/Carolin_Kirsch), zu einer [Bürgersprechstunde](https://www.carolin-kirsch.de/termine/) in das Wahlkreisbüro ein.
-Bis 16:00 Uhr können die Bürger sich mit ihrer Landtagsabgeordneten über aktuelle politische Fragen und Themen austauschen. Die Bürgersprechstunden sind an jeden letzten Montag im Monat. Um Anmeldung wird gebeten:
-Per Mail an [E-Mail] oder telefonisch unter 0221-29808457 anmelden. Frau Carolin Kirsch betreibt das Bürgerbüro zusammen mit [Prof. Dr. Karl Lauterbach](https://de.wikipedia.org/wiki/Karl_Lauterbach), unseren ehemaligen Bundes-Gesundheitsminister. (PR)
-Kalk - Am Dienstag, den 22. Dezember 2026 zeigen die Lichtspiele Kalk um 16:00 Uhr und um 19:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
-Kalk - Am Mittwoch, den 23. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
 Topos, Hauptstraße 124, 51373 Leverkusen-Wiesdorf (© OSM)
 [Aktuelle Termine](https://www.jazz-lev.de/vorschau-2026.html)
 [Jazz Leverkusen e.V.](http://www.jazz-lev.de/)
+[Lageplan / OSM](https://www.openstreetmap.org/)
 Ralf Hermanns Duett im Topos
 Leverkusen - Am Mittwoch den 23. Dezember 2026 ist das [Ralf Hermanns Duett](https://www.jazz-lev.de/23.12.-26-ralf-hermanns.html) zu Gast im Topos, dem Vereinslokal des Jazz e.V. Einlass ist um 19:00 Uhr, Konzertbeginn um 20:00 Uhr.
 In unserem Vereinslokal topos bieten wir von Jazz und Blues - Konzerten, Lesungen, Jazzfestivals, Riverboatshuffles, Street Life und dem Leverkusener Kneipenfestival ein vielfältiges Programm an.
@@ -87,6 +66,41 @@ Kommentar von Jesses am 24.12.2021
 Unsere Religionen sind Erzählungen, die der Orientierung und Organisation dienen. Man darf sie nicht wörtlich nehmen, sondern soll dem verborgenen Sinn hinter den Worten folgen. Allerdings könnte man mit der Logik auch aus Harry-Potter-Romanen ein ganz neues Testament machen. Warum versucht es denn niemand mit einfachem Klartext? Aber wo bleibt dann der Raum für Auslegungen, Verdrehungen und Lügen? Nein, das wäre dann doch zu langweilig..
 Kommentar von Korrektor am 24.12.2022
 Hallo Jesses, ich stoße mich an deiner Vermutung, der Glaube diene dazu, Lügen zu verbreiten. Allerdings dient er offensichtlich auch nicht der Wahrheitsfindung. Anders lassen sich die verschiedenen Richtungen nicht erklären, die, jeder für sich, behaupten, einzig im Besitz der "Wahrheit" zu sein: Katholiken, Protestanten, Orthodoxe, Juden, Schiiten, Sunniten.. ich könnte jetzt noch eine Weile weiter aufzählen. Insofern hast du leider recht: Wenn Dutzende von Leuten gleichzeitig von sich behaupten, als einzige im Besitz der Wahrheit zu sein, hat mit Sicherheit keiner recht..
+Planeten - Expedition ins Sonnensystem LWL-Planetarium Münster
+[Aktuelle Termine](https://galileum.ticketfritz.de/Event/Kalender/0/6268?Typ=Stichwort&Wert=%C3%B6ffentlich)
+[Galileum Solingen](http://galileum-solingen.de/)
+[Wikipedia](https://de.wikipedia.org/wiki/Galileum_Solingen)
+Planeten - Expedition ins Sonnensystem
+Solingen - Am Samstag, den 26. Dezember 2026 lädt das Galileum um 18:30 Uhr zu der Planetariumsshow ["Planeten - Expedition ins Sonnensystem"](https://galileum.ticketfritz.de/Event/Kalender/3586/11795?typ=Vorlage) ein. Erleben Sie diese Orte so, wie die Raumfahrer der Zukunft sie sehen werden.
+Im Juli 2019 wurde das Planetarium für's Publikum geöffnet. Viele Jahre sammelte der Verein Walter-Horn-Gesellschaft Geld. Entstanden ist ein hochmodernes Planetarium, das in Europa einzigartig sein dürfte.
+Der Leiter der Solinger Sternwarte, Frank Lungenstraß, war begeistert: "Noch nie wurde in einen freistehenden Kugelgas-Behälter ein Planetarium eingebaut.“ Durch zwei nur 4 m große Öffnungen wurde das Bau-Material in die Kugel bugsiert. (WDR)
+Boogie Woogie meets Rock n Roll im Topos
+[Aktuelle Termine](http://www.jazz-lev.de/)
+Boogie Woogie meets Rock n Roll
+Leverkusen - Am Samstag, den 26. Dezember 2026 heißt es ab 20:00 Uhr im Topos [Boogie Woogie meets Rock n Roll](https://www.jazz-lev.de/26.12.-26-christian-christel.html). Einlass ist ab 19:30 Uhr. Der Eintritt kostet 20,00 Euro.
+Im Topos in Leverkusen sind unter der Woche kleine, aber feine Konzerte. Ein Highlight ist die Freiluftveranstaltung Streetlife, die jedes Jahr im August stattfindet.
+Das Topos (griechisch für Ort, Stelle) ist das Vereinslokal des Vereins Jazz Lev e.V. zur Förderung der Jazzmusik, Hauptstraße 124, Leverkusen-Wiesdorf, Tel 0214/41555 (ab 19:00 Uhr). (Topos)
+Schallplatten-Börse in der Stadthalle Köln, Jan-Wellem-Straße 2, 51065 Köln-Mülheim (Bild Schallplattenbörse)
+[Schallplatten-Börsen](https://www.schallplatten-boersen.de/)
+[Stadthalle Köln](https://www.stadthalle-koeln.de/)
+Schallplattenbörse in der Stadthalle Köln
+Mülheim - Am Sonntag, den 27. Dezember 2026 von 11:00 - 16:00 Uhr, findet in der Stadthalle wieder die Schallplatten- & CD-Börse Köln statt. Auch im Börsenangebot sind Musik -DVDs, Kassetten, Poster, Books, Sammlerzubehör und Fan-Souvenirs.
+★ Über 50 Aussteller bieten an diesem Tag ein riesiges Angebot an Tonträgern jeder Art und Stilrichtung seit den 50er Jahren bis zu den aktuellsten Neuerscheinungen. Der Eintritt kostet 5,- Euro, Kinder bis 12 Jahre frei.
+Ab den 90er Jahren begann der Siegeszug der CD's, die die Platten verdrängten. Heute hat sich der Wind wieder gedreht und CD's wiederum sind auf dem Rückzug. Nun sind etwa zwei Drittel des Börsenangebotes aus Vinyl. (PR)
+Die Rettung der Sternenfee Mira © Scimmedia
+Polaris und das Geheimnis der Polarnacht
+★ Solingen - Am Sonntag, den 27. Dezember 2026 seht ihr im Galileum um 16:30 Uhr [Polaris und das Geheimnis der Polarnacht](https://galileum-solingen.de/shows/polaris-und-das-geheimnis-der-polarnacht/), eine liebevolle und unterhaltsame Entdeckungsreise für die ganze Familie!
+Im Juli 2019 wurde das Planetarium das erste Mal geöffnet. Viele Jahre sammelte der Verein Walter-Horn-Gesellschaft Geld. Jetzt ist das Planetarium fertig. Entstanden ist ein hochmodernes Planetarium, das in Europa einzigartig ist.
+Der Leiter der Solinger Sternwarte, Frank Lungenstraß, ist begeistert: "Noch nie wurde in einen freistehenden Kugelgas-Behälter ein Planetarium eingebaut.“ Durch zwei nur 4 m große Öffnungen wurde das Bau-Material in die Kugel bugsiert. (WDR)
+Bergisches Museum, Burggraben 9–21, 51429 Bergisch-Gladbach (Pingsjong, Wikipedia)
+[Aktuelle Termine](https://www.bergisches-museum.de/veranstaltungen.aspx)
+[Bergisches Museum](http://www.bergisches-museum.de/)
+[Lageplan / OSM](http://www.openstreetmap.org/)
+[Wikipedia](https://de.wikipedia.org/wiki/Bergisches_Museum_f%C3%BCr_Bergbau%2C_Handwerk_und_Gewerbe)
+Öffentliche Führung im Bergischen Museum - Neues Programm
+Bensberg - Am Sonntag, den 27. Dezember 2026 laden fachkundige Museumkenner des Bergischen Museums von 14:00 Uhr bis 15:00 Uhr wieder zu einem unterhaltsamen und informativen Spaziergang ein.
+Das Bergische Museum für Bergbau, Handwerk und Gewerbe widmet sich dem früheren Erzbergbau im Bensberger Erzrevier und dem handwerklich-ländlichen Leben der Bevölkerung.
+Dabei liegt der Schwerpunkt auf dem 19. und frühen 20. Jhdt. In Handwerker- Vorführungen wird geschmiedet, gebacken und gesponnen. Es gibt Schul- Unterricht wie zu Kaisers Zeiten und Führungen durch die Bergbauabteilung. (rb/MF)
 Lade weitere Termine...
 Bitte alle Felder ausfüllen
 Name

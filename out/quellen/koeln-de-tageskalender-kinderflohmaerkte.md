@@ -30,6 +30,7 @@ Foto: IMAGO / Eibner
 27. November 2027
 ★ [Kinderflohmarkt im Krewelshof Lohmar](https://www.koeln.de/event/kinderflohmarkt-im-krewelshof-lohmar-4/2027-11-27/)
 ★ Ich kenne noch einen Kinderflohmarkt:
+Phone
 Dieses Feld dient zur Validierung und sollte nicht verändert werden.
 Name (erforderlich)
 Name

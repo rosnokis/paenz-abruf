@@ -1,5 +1,5 @@
 URL: https://www.rodenkirchen.de/kalender/zollstock
-ABGERUFEN: 2026-12-19T23:04
+ABGERUFEN: 2026-12-23T00:48
 VON: rodenkirchen-de-veranstaltungskalender-kinder-fami
 
 Veranstaltungen in Zollstock
@@ -11,12 +11,12 @@ Stadtteil
 ★ [Für Kinder](https://www.rodenkirchen.de/kalender/zollstock?kinder=1)
 [Jeden Tag einzeln](https://www.rodenkirchen.de/kalender/zollstock?einzeln=1)
 [Veranstaltungsorte](https://www.rodenkirchen.de/adressen?orte=1)
-Morgen, Sonntag, 20. Dezember 2026
-So 20 Dez.
-Markt · 12:00 Uhr [VeedelsAdvent Zollstock](https://www.rodenkirchen.de/termin/191-veedelsadvent-zollstock)
-Sonntag, 20. Dezember 2026, Marktplatz, Höninger Weg / Herthastraße · Zollstock
-Seit 18. Nov. · noch 4 Termine bis 23. Dez.
-Donnerstag, 24. Dezember 2026
+Heute, Mittwoch, 23. Dezember 2026
+Mi 23 Dez.
+Markt · 12:00 Uhr [VeedelsAdvent Zollstock](https://www.rodenkirchen.de/termin/194-veedelsadvent-zollstock)
+Mittwoch, 23. Dezember 2026, Marktplatz, Höninger Weg / Herthastraße · Zollstock
+Seit 18. Nov. · letzter Termin
+Morgen, Donnerstag, 24. Dezember 2026
 Do 24 Dez.
 Markt · 7:00 Uhr [Wochenmarkt Zollstock](https://www.rodenkirchen.de/termin/100-wochenmarkt-zollstock)
 Donnerstag, 24. Dezember 2026, Marktplatz, Höninger Weg / Herthastraße · Zollstock
@@ -45,9 +45,9 @@ Di 9 Feb.
 Karneval · 0:00 Uhr [Zollstocker Dienstagszug](https://www.rodenkirchen.de/termin/321-zollstocker-dienstagszug)
 Dienstag, 9. Februar 2027, Markusstraße 50968 Köln · Zollstock · kostenlos
 Termine nach Veedel
-[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Rodenkirchen 41](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 22](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 31](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 11](https://www.rodenkirchen.de/kalender/zollstock)
+[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Rodenkirchen 36](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 22](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 31](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 8](https://www.rodenkirchen.de/kalender/zollstock)
 Termine nach Thema in Zollstock
-[Markt 10](https://www.rodenkirchen.de/kalender/zollstock/markt) [Karneval 1](https://www.rodenkirchen.de/kalender/zollstock/karneval)
+[Markt 7](https://www.rodenkirchen.de/kalender/zollstock/markt) [Karneval 1](https://www.rodenkirchen.de/kalender/zollstock/karneval)
 Schaltfläche: Veedel wählen
 Schaltfläche: Filter (1)
 Schaltfläche: Filtern

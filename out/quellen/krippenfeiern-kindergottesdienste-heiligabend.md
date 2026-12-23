@@ -110,9 +110,17 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Unsere Wochentipps: Kirchengemeinden laden zu Weihnachtsgottesdiensten ein](https://www.kirche-koeln.de/unsere-wochentipps-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein/)
+23. Dezember 2026
+★ Natürlich haben wir heute besondere Wochentipps: Die evangelischen Kirchengemeinden in Köln und Region laden dazu ein, gemeinsam Weihnachten zu feiern. Von stimmungsvollen Christmetten über Familiengottesdienste mit Krippenspiel bis hin zu …
+[weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein/)
+[Wenn Weihnachten wehtut: Ein offenes Ohr für Sorgen und Ängste](https://www.kirche-koeln.de/evangelische-telefonseelsorge-koeln-ist-rund-um-die-uhr-da-auch-an-weihnachten-2/)
+22. Dezember 2026
+Während andere Weihnachtsgeschenke aussuchen, suchen manche Menschen einen Blumenstrauß für ein Grab aus. Während sich viele auf gemeinsame Stunden mit …
+[weiterlesen](https://www.kirche-koeln.de/evangelische-telefonseelsorge-koeln-ist-rund-um-die-uhr-da-auch-an-weihnachten-2/)
 [Finanzwissen: Neuer Kurs der FBS Köln zu modernen Geldanlagen](https://www.kirche-koeln.de/finanzwissen-fuer-frauen-neuer-kurs-der-fbs-koeln-zu-modernen-geldanlagen/)
 21. Dezember 2026
-★ Die FBS Köln, die Familienbildungsstätte Köln, erweitert ihr Angebot im Fachbereich Frauenleben um die neuen Module „Finanzwissen für Frauen“. Im 2-teiligen Basiskurs lernst du verständlich und praxisnah, wie ETFs funktionieren, …
+★ Die FBS Köln, die Familienbildungsstätte Köln, erweitert ihr Angebot im Fachbereich Frauenleben um die neuen Module „Finanzwissen für Frauen“. Im …
 [weiterlesen](https://www.kirche-koeln.de/finanzwissen-fuer-frauen-neuer-kurs-der-fbs-koeln-zu-modernen-geldanlagen/)
 [Old school oder ganz schön modern? Die Weihnachtsgeschichte im Fakten-Check](https://www.kirche-koeln.de/old-school-oder-ganz-schoen-modern-die-weihnachtsgeschichte-im-fakten-check/)
 20. Dezember 2026
@@ -121,21 +129,13 @@ Jedes Jahr im Dezember begegnet sie uns wieder: in Krippenspielen, auf Weihnacht
 [Heiligabend im Zirkuszelt: Weihnachtsgottesdienste in der Manege](https://www.kirche-koeln.de/heiligabend-im-zirkuszelt-weihnachtsgottesdienste-in-der-manege/)
 Weihnachten in der Manege statt in der Kirche: In Pulheim und Widdersdorf feiert die Evangelische Heilig-Geist-Gemeinde in diesem Jahr Heiligabend …
 [weiterlesen](https://www.kirche-koeln.de/heiligabend-im-zirkuszelt-weihnachtsgottesdienste-in-der-manege/)
-[Israel im Jahr 2027: MAK-Veranstaltung lädt am 25. Januar ein](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
-19. Dezember 2026
-Israel erlebt wieder einmal und in mehrerlei Hinsicht immer noch sehr dynamische Zeiten. Mehr als drei Jahre sind seit dem …
-[weiterlesen](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
 [Frohes Fest! Kirchengemeinden laden zu Weihnachtsgottesdiensten ein](https://www.kirche-koeln.de/frohes-fest-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein-6/)
+19. Dezember 2026
 Ob voller Vorfreude, mit einem schweren Herzen oder auf der Suche nach einem Moment der Ruhe: Weihnachten ist für alle …
 [weiterlesen](https://www.kirche-koeln.de/frohes-fest-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein-6/)
-[Feiern der Ungewissheit zum Trotz – 60 Jahre Johann-Bugenhagen-Kirche in Kerpen-Blatzheim](https://www.kirche-koeln.de/feiern-der-ungewissheit-zum-trotz-60-jahre-johann-bugenhagen-kirche-in-kerpen-blatzheim/)
-18. Dezember 2026
-Die spektakuläre zeltförmige Architektur fällt auch heute noch ins Auge, und die Verwendung von Holz als vorherrschendes Material im Innenraum …
-[weiterlesen](https://www.kirche-koeln.de/feiern-der-ungewissheit-zum-trotz-60-jahre-johann-bugenhagen-kirche-in-kerpen-blatzheim/)
-[Ein neuer Raum für neue – und alte – Fragen: Neues Programm der Melanchthon-Akademie lädt ein](https://www.kirche-koeln.de/ein-neuer-raum-fuer-neue-und-alte-fragen-neues-programm-der-melanchthon-akademie-laedt-ein/)
-17. Dezember 2026
-Das neue Programm der Melanchthon-Akademie für die erste Jahreshälfte 2027 ist nun erschienen und an mehr als 4300 Haushalte, an …
-[weiterlesen](https://www.kirche-koeln.de/ein-neuer-raum-fuer-neue-und-alte-fragen-neues-programm-der-melanchthon-akademie-laedt-ein/)
+[Israel im Jahr 2027: MAK-Veranstaltung lädt am 25. Januar ein](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
+Israel erlebt wieder einmal und in mehrerlei Hinsicht immer noch sehr dynamische Zeiten. Mehr als drei Jahre sind seit dem …
+[weiterlesen](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

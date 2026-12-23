@@ -1,0 +1,224 @@
+[
+ {
+  "name": "AUSVERKAUFT: „Toni singt“ Baby Beat in Pulheim für Babys von 10-18 Monate",
+  "startDate": "2026-12-04T09:30:00+01:00",
+  "endDate": "2027-03-05T10:15:00+01:00",
+  "location": {
+   "name": "Caritas Jugendzentrum Pogo",
+   "address": "Zur Offenen Tür 10, 50259 Pulheim"
+  },
+  "offers": [
+   {
+    "price": "70",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/toni-singt-baby-beat-in-pulheim-fuer-babys-von-10-18-monate/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.toni-singt.de/events/"
+ },
+ {
+  "name": "AUSVERKAUFT: „Toni singt“ Baby Beat in Pulheim für Babys von 4-11 Monate",
+  "startDate": "2027-01-08T10:30:00+01:00",
+  "endDate": "2027-03-12T11:15:00+01:00",
+  "location": {
+   "name": "Caritas Jugendzentrum Pogo",
+   "address": "Zur Offenen Tür 10, 50259 Pulheim"
+  },
+  "offers": [
+   {
+    "price": "70",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/toni-singt-baby-beat-in-pulheim-fuer-babys-von-4-11-monate-2/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.toni-singt.de/events/"
+ },
+ {
+  "name": "„Toni singt“ Baby Beat in Essen",
+  "startDate": "2027-01-08T14:30:00+01:00",
+  "endDate": "2027-03-12T15:15:00+01:00",
+  "location": {
+   "name": null
+  },
+  "offers": [
+   {
+    "price": "70",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/toni-singt-baby-beat-in-essen-22/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.toni-singt.de/events/"
+ },
+ {
+  "name": "„Toni singt“ Baby Beat in Köln",
+  "startDate": "2027-01-11T10:30:00+01:00",
+  "endDate": "2027-04-05T11:15:00+02:00",
+  "location": {
+   "name": "Musikhaus Süd",
+   "address": "Annostraße 37b, 50678 Köln"
+  },
+  "offers": [
+   {
+    "price": "70",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/toni-singt-baby-beat-in-koeln/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.toni-singt.de/events/"
+ },
+ {
+  "name": "„Toni singt“ Baby Beat in Essen Kray",
+  "startDate": "2027-01-12T14:30:00+01:00",
+  "endDate": "2027-03-16T15:15:00+01:00",
+  "location": {
+   "name": "Julius-Leber-Haus",
+   "address": "Meistersingerstraße 50, 45307 Essen-Stadtbezirk VII"
+  },
+  "offers": [
+   {
+    "price": "70",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/toni-singt-baby-beat-in-essen-kray/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.toni-singt.de/events/"
+ },
+ {
+  "name": "„Toni singt“ Baby Beat in Essen",
+  "startDate": "2027-01-12T15:45:00+01:00",
+  "endDate": "2027-04-13T16:30:00+02:00",
+  "location": {
+   "name": null
+  },
+  "offers": [
+   {
+    "price": "70",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/toni-singt-baby-beat-in-essen-23/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.toni-singt.de/events/"
+ },
+ {
+  "name": "Vokalpädagogische Grundlagen I „Toni singt“ in Löhne",
+  "startDate": "2027-01-21T10:00:00+01:00",
+  "endDate": "2027-03-18T15:00:00+01:00",
+  "location": {
+   "name": "Gemeindehaus Obernbeck",
+   "address": "Kirchstraße 16, 32584 Löhne"
+  },
+  "offers": [
+   {
+    "price": "45",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/interne-vokalpaedagogische-grundlagen-i-toni-singt-in-loehne/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.toni-singt.de/events/"
+ },
+ {
+  "name": "Vokalpädagogische Grundlagen I „Toni singt“ in Wuppertal",
+  "startDate": "2027-01-30T10:00:00+01:00",
+  "endDate": "2027-02-27T15:00:00+01:00",
+  "location": {
+   "name": "Kurrende e.V.",
+   "address": "Mozartstraße 35, 42115 Wuppertal"
+  },
+  "offers": [
+   {
+    "price": "45",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/vokalpaedagogische-grundlagen-i-toni-singt-in-wuppertal-2/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.toni-singt.de/events/"
+ },
+ {
+  "name": "Vokalpädagogische Grundlagen II „Toni singt“ in Menden",
+  "startDate": "2027-03-15T09:00:00+01:00",
+  "endDate": "2027-03-17T14:00:00+01:00",
+  "location": {
+   "name": "Hönne Berufskolleg Menden",
+   "address": "Werler Str. 4, 58706 Menden"
+  },
+  "offers": [
+   {
+    "price": "45",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/vokalpaedagogische-grundlagen-ii-toni-singt-in-menden/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.toni-singt.de/events/"
+ },
+ {
+  "name": "Vokalpädagogische Grundlagen II „Toni singt“ in Löhne",
+  "startDate": "2027-04-15T10:00:00+02:00",
+  "endDate": "2027-06-17T15:00:00+02:00",
+  "location": {
+   "name": "Gemeindehaus Obernbeck",
+   "address": "Kirchstraße 16, 32584 Löhne"
+  },
+  "offers": [
+   {
+    "price": "45",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/interne-vokalpaedagogische-grundlagen-ii-toni-singt-in-loehne/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.toni-singt.de/events/"
+ },
+ {
+  "name": "Vokalpädagogische Grundlagen I „Toni singt“ in Detmold",
+  "startDate": "2027-04-17T09:30:00+02:00",
+  "endDate": "2027-06-05T14:30:00+02:00",
+  "location": {
+   "name": "Kindertagesstätte Pippi Langstrumpf",
+   "address": "Heidenoldendorfer Str. 94, 32758 Detmold"
+  },
+  "offers": [
+   {
+    "price": "45",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/vokalpaedagogische-grundlagen-i-toni-singt-in-detmold-7/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://www.toni-singt.de/events/"
+ },
+ {
+  "name": "Musik bewegt – Dein Zukunftstag Musikpädagogik 2027",
+  "startDate": "2027-04-22T09:00:00+02:00",
+  "endDate": "2027-04-22T14:30:00+02:00",
+  "offers": [
+   {
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://www.toni-singt.de/event/musik-bewegt-dein-zukunftstag-musikpaedagogik-2027/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.toni-singt.de/events/"
+ }
+]

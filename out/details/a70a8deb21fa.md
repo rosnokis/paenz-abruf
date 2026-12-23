@@ -1,5 +1,5 @@
 URL: https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-blueten-graeser-sonnenstaeubchen-fuer-kinder-bis-2-j-19/
-ABGERUFEN: 2026-12-14T18:41
+ABGERUFEN: 2026-12-23T00:48
 VON: mvp-de-kinder-events-koeln
 
 [Urlaub & Freizeit in Deutschland Urlaub & Freizeit](https://www.mvp.de/)

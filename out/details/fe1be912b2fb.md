@@ -1,5 +1,5 @@
 URL: https://lossmersinge.ticket.io/
-ABGERUFEN: 2026-12-21T22:05
+ABGERUFEN: 2026-12-23T00:48
 VON: tickets.yml
 
 Veranstaltung
@@ -74,7 +74,7 @@ Di. 02.02.2027
 18:30 Uhr
 location_on Adresse/Location: Tanzbrunnen Köln, Köln
 confirmation_number Tickets ab 33,00 Euro
-info Der Vorverkauf für die Loss mer singe Sitzung 2027 im Theater im Tanzbrunnen beginnt am 12.12.26 um 11 Uhr.
+info Der Vorverkauf für die Loss mer singe Sitzung 2027 im Theater am Tanzbrunnen beginnt am 12.12.26 um 11 Uhr.
 Karten gibt es gestaffelt nach Sitzblöcken von 33 bis 39 Euro plus Gebühren - max. sechs Karten pro Bestellung. Bitte beachtet, dass möglichst nur Karten pärchensweise abgegeben werden, die Sitzplätze sollten gegenüberliegen. Wir versuchen vor allem zu vermeiden, dass einzelne Plätze frei bleiben. So können wir mehr Menschen unterbringen und niemand muss alleine kommen. Danke! Euer Loss mer singe Team.
 Einlass: 17:30 Uhr
 [Tickets Tickets arrow_forward_ios](https://lossmersinge.ticket.io/3JvNsByK/)

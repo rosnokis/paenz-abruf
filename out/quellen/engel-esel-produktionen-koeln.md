@@ -7,16 +7,8 @@ Engel&Esel-Produktionen
 ★ Theater. Aus Köln. Für Kinder und Familien.
 TERMINE
 Dezember 2026
-21
-Dez.
-[Das Weihnachtskonzert](https://engelundesel.de/events/remmidemmi-unter-baum-nummer-5-793-824-563-943-998-484-620-754-460-841-858-473-270-401-380-956/)
-Montag, Senftöpfchen
-[Info](https://engelundesel.de/events/remmidemmi-unter-baum-nummer-5-793-824-563-943-998-484-620-754-460-841-858-473-270-401-380-956/)
-22
-[Das Weihnachtskonzert](https://engelundesel.de/events/remmidemmi-unter-baum-nummer-5-793-824-563-943-998-484-620-754-460-841-858-473-270-401-380/)
-Dienstag, Senftöpfchen
-[Info](https://engelundesel.de/events/remmidemmi-unter-baum-nummer-5-793-824-563-943-998-484-620-754-460-841-858-473-270-401-380/)
 23
+Dez.
 [Die Weihnachtsgeschichte erzählt vom Engel & vom Esel](https://www.koelnticket.de/eventseries/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-4153968/)
 Mittwoch, Volksbühne am Rudolfplatz
 [Info](https://www.koelnticket.de/eventseries/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-4153968/)
@@ -32,5 +24,10 @@ Sonntag, Senftöpfchen
 [Fridolino Al(l)aaf](https://engelundesel.de/events/premiere-fridolino-allaaf-515-624-789-864-257-570/)
 Mittwoch, Bürgerzentrum Nippes
 [Info](https://engelundesel.de/events/premiere-fridolino-allaaf-515-624-789-864-257-570/)
+[Fridolino Al(l)aaf](https://engelundesel.de/events/premiere-fridolino-allaaf-515-624-789-864-257-570-703/)
+[Info](https://engelundesel.de/events/premiere-fridolino-allaaf-515-624-789-864-257-570-703/)
+[Fridolino Al(l)aaf](https://www.springmaus-theater.de/events/engelesel-produktionen-allaaf-fridolino-entdeckt-den-karneval-1817.html)
+Samstag, Haus der Springmaus
+[Info](https://www.springmaus-theater.de/events/engelesel-produktionen-allaaf-fridolino-entdeckt-den-karneval-1817.html)
 Keine Veranstaltung gefunden!
 Mehr laden

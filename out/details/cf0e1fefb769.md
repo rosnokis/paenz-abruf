@@ -1,5 +1,5 @@
 URL: https://theaterimwalzwerk.de/familienprogramm/
-ABGERUFEN: 2026-12-21T22:05
+ABGERUFEN: 2026-12-23T00:48
 VON: tickets.yml
 
 05 · Programm

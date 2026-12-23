@@ -3,7 +3,7 @@
 ## Quelle: https://familienhopper.de/koeln/
 ★ [← Alle Familien-Events](https://familienhopper.de/index.html)
 Hier besonders oft angesehen
-5 ausgewählte Veranstaltungen
+4 ausgewählte Veranstaltungen
 Mehrere
 Termine
 Theater
@@ -17,17 +17,12 @@ So, 27. Dez. | 11 Uhr Köln · Museum für Ostasiatische Kunst
 ★ ab 5 Jahren Indoor
 ★ Markt/Flohmarkt
 ★ [Heinzels Wintermärchen](https://familienhopper.de/events/heinzels-wintermaerchen-koeln-2026-11-23)
-Mo, 21. Dez. | 11 Uhr Ruhetage: Donnerstag, 24. Dezember 2026 und Freitag, 25. Dezember 2026 · weitere Termine Köln · Heumarkt / Alter Markt
+Di, 22. Dez. | 11 Uhr Ruhetage: Donnerstag, 24. Dezember 2026 und Freitag, 25. Dezember 2026 · weitere Termine Köln · Heumarkt / Alter Markt
 Outdoor
 Führung
 ★ [Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme)](https://familienhopper.de/events/familienfuehrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilnahme-kostenlos-koeln-2026-12-27)
 So, 27. Dez. | 11 Uhr Köln · Museum Ludwig
 ★ ab 5 Jahren Anmeldung
-21 DEZ
-Musik/Konzert
-★ [Der König verschenkt was](https://familienhopper.de/events/der-koenig-verschenkt-was-koeln-2026-12-21)
-★ Mo, 21. Dez. | 11:30 Uhr Köln · Kinderoper
-★ ab 6 Jahren Tickets
 Weihnachtszauber
 10 ausgewählte Veranstaltungen
 ★ [Alle Weihnachtsmärkte in Köln →](https://familienhopper.de/koeln/weihnachtsmarkt/)
@@ -36,28 +31,29 @@ Museum/Ausstellung
 ★ [Familien-Weihnachtspark 2026/2027](https://familienhopper.de/events/familien-weihnachtspark-2026-2027-koeln-2026-11-19)
 ★ Laufend | [Uhrzeit beim Veranstalter](https://erlebnisbauernhof-gertrudenhof.de/event/familien-weihnachtspark-2026-uebersicht/) Köln · Gertrudenhof
 Tickets
-★ [Der kleine Weihnachtsbaum](https://familienhopper.de/events/der-kleine-weihnachtsbaum-koeln-2026-12-21)
-Mo, 21. Dez. | 16 Uhr · weitere Termine Köln · Horizont Theater
+★ [Der kleine Weihnachtsbaum](https://familienhopper.de/events/der-kleine-weihnachtsbaum-koeln-2026-12-22)
+Di, 22. Dez. | 10 Uhr · weitere Termine Köln · Horizont Theater
 ★ ab 4 Jahren Anmeldung
-★ [Das kleine Zottel Mottel feiert Weihnachten](https://familienhopper.de/events/das-kleine-zottel-mottel-feiert-weihnachten-koeln-2026-12-21)
-Mo, 21. Dez. | 10 Uhr · weitere Termine Köln · KKT. Kölner Künstler:innen Theater
+Musik/Konzert
+★ [Das kleine Zottel Mottel feiert Weihnachten](https://familienhopper.de/events/das-kleine-zottel-mottel-feiert-weihnachten-koeln-2026-12-22)
+Di, 22. Dez. | 10 Uhr · weitere Termine Köln · KKT. Kölner Künstler:innen Theater
 ★ ab 3 Jahren Anmeldung
-★ [Weihnachtskonzert](https://familienhopper.de/events/weihnachtskonzert-koeln-2026-12-21)
-Mo, 21. Dez. | 16 Uhr Köln · Senftöpfchen-Theater
-★ ab 3 Jahren Indoor
 ★ [Lindenthaler Adventstreff](https://familienhopper.de/events/lindenthaler-adventstreff-koeln-2026-11-19)
-Mo, 21. Dez. | 12 Uhr Ruhetag: Sonntag, 22. November 2026 · weitere Termine Köln
+Di, 22. Dez. | 12 Uhr Ruhetag: Sonntag, 22. November 2026 · weitere Termine Köln
 Kostenlos Outdoor
 ★ [Ehrenfelder Weihnachtsmarkt im Bumann & Sohn](https://familienhopper.de/events/ehrenfelder-weihnachtsmarkt-im-bumann-sohn-koeln-2026-11-12)
-Mo, 21. Dez. | 17 Uhr · weitere Termine Köln · Bumann & Sohn
+Di, 22. Dez. | 17 Uhr · weitere Termine Köln · Bumann & Sohn
 ★ [Weihnachtsmarkt im Stadtgarten](https://familienhopper.de/events/weihnachtsmarkt-im-stadtgarten-koeln-2026-11-13)
-Mo, 21. Dez. | 16 Uhr · weitere Termine Köln · Stadtgarten
+Di, 22. Dez. | 16 Uhr · weitere Termine Köln · Stadtgarten
 ★ [Santas Weihnachtsmarkt im MediaPark](https://familienhopper.de/events/santas-weihnachtsmarkt-im-mediapark-koeln-2026-11-19)
-Mo, 21. Dez. | 14 Uhr · weitere Termine Köln · MediaPark, Platz am KölnTower
+Di, 22. Dez. | 14 Uhr · weitere Termine Köln · MediaPark, Platz am KölnTower
 ★ [Weihnachtsmarkt an St. Aposteln](https://familienhopper.de/events/weihnachtsmarkt-an-st-aposteln-koeln-2026-11-16)
-Mo, 21. Dez. | 11 Uhr Ruhetage: Sonntag, 22. November 2026, Donnerstag, 24. Dezember 2026 und Freitag, 25. Dezember 2026 · weitere Termine Köln · an der Kirche St. Aposteln
+Di, 22. Dez. | 11 Uhr Ruhetage: Sonntag, 22. November 2026, Donnerstag, 24. Dezember 2026 und Freitag, 25. Dezember 2026 · weitere Termine Köln · an der Kirche St. Aposteln
 ★ [Hafen-Weihnachtsmarkt am Schokoladenmuseum](https://familienhopper.de/events/hafen-weihnachtsmarkt-am-schokoladenmuseum-koeln-2026-11-13)
-Mo, 21. Dez. | 11 Uhr · weitere Termine Köln · Rheinauhafen am Schokoladenmuseum
+Di, 22. Dez. | 11 Uhr · weitere Termine Köln · Rheinauhafen am Schokoladenmuseum
+★ [Weihnachtsmarkt Köln-West](https://familienhopper.de/events/weihnachtsmarkt-koeln-west-koeln-2026-11-19)
+Di, 22. Dez. | 14 Uhr · weitere Termine Köln · Quartier B, ehemaliges 4711-Gelände
+Drinnen & draußen
 Hier entsteht etwas zum Mitnehmen
 8 ausgewählte Veranstaltungen
 1 JAN
@@ -113,8 +109,6 @@ So, 10. Jan. 2027 | 14 Uhr · 3 weitere bis 28.02. Köln · Interim Zentralbibli
 Fr, 15. Jan. 2027 | 16 Uhr Köln · Stadtteilbibliothek Rodenkirchen
 ★ 6–8 Jahre Anmeldung
 Zauber & Bühne — das erste Mal
-★ [Die Eiskönigin](https://familienhopper.de/events/die-eiskoenigin-koeln-2026-12-21)
-Mo, 21. Dez. | 14 Uhr · weitere Termine Köln · Horizont Theater
 23 DEZ
 ★ [Weihnachten der Tiere](https://familienhopper.de/events/weihnachten-der-tiere-koeln-2026-12-23)
 Mi, 23. Dez. | 14:30 Uhr Köln · Weisshaus Kino
@@ -138,15 +132,20 @@ Indoor
 Sa, 26. Dez. | 10 Uhr · weitere Termine Köln · Horizont Theater
 ★ [Blubberblasen SeifenZauber](https://familienhopper.de/events/blubberblasen-seifenzauber-koeln-2026-12-26)
 Sa, 26. Dez. | 11:30 Uhr · weitere Termine Köln · Horizont Theater
-★ [Weihnachten war gestern](https://familienhopper.de/events/weihnachten-war-gestern-koeln-2026-12-27)
-So, 27. Dez. | 15 Uhr Köln · Interim Zentralbibliothek
-5–10 Jahre Kostenlos
+26 DEZ
+★ [Der König verschenkt was](https://familienhopper.de/events/der-koenig-verschenkt-was-koeln-2026-12-26)
+★ Sa, 26. Dez. | 11:30 Uhr · 5 weitere bis 02.01. Köln · Kinderoper
+★ ab 6 Jahren Tickets
+Kino
+★ [Asterix und das Königreich Nubien](https://familienhopper.de/events/asterix-und-das-koenigreich-nubien-koeln-2026-12-26)
+Sa, 26. Dez. | 15 Uhr · weitere Termine Köln · Weisshaus Kino
+★ ab 7 Jahren Anmeldung
 ★ [Alle Familien-Events in Köln →](https://familienhopper.de/alle-events/)
-★ [Alle 260 Familien-Events in Köln als Liste](https://familienhopper.de/koeln/alle/)
+★ [Alle 261 Familien-Events in Köln als Liste](https://familienhopper.de/koeln/alle/)
 Keine passenden Veranstaltungen gefunden
 Ändere deine Auswahl oder setze einzelne Filter zurück.
 Diese Woche besonders interessant
-★ [21. Dez. Die Eiskönigin](https://familienhopper.de/events/die-eiskoenigin-koeln-2026-12-21)
+★ [22. Dez. Das kleine Zottel Mottel feiert Weihnachten](https://familienhopper.de/events/das-kleine-zottel-mottel-feiert-weihnachten-koeln-2026-12-22)
 ★ [22. Dez. Edmund und Luzie - Winterabenteuer](https://familienhopper.de/events/edmund-und-luzie-winterabenteuer-koeln-2026-12-22)
 ★ [22. Dez. Spieletester*innen](https://familienhopper.de/events/spieletester-innen-koeln-2026-12-22)
 ★ Köln mit Kindern: der Guide
@@ -162,9 +161,9 @@ Indoorspielplatz [Jackelino Safari Godorf](https://www.jackelino-safari.de/preis
 Indoorspielplatz [Silly Billy's Indoor-Spielpark](https://www.silly-billy.de/preise)
 Häufige Fragen
 ★ Wo gibt es Kindertheater oder Weihnachtstheater für Kinder in Köln?
-★ Auf unserer Seite „Kindertheater in Köln“ stehen aktuell 74 Vorstellungen, der nächste am 21.12.. Alle Angaben mit Link zur Originalquelle. [Kindertheater in Köln ansehen](https://familienhopper.de/koeln/kindertheater/)
+★ Auf unserer Seite „Kindertheater in Köln“ stehen aktuell 76 Vorstellungen, der nächste am 22.12.. Alle Angaben mit Link zur Originalquelle. [Kindertheater in Köln ansehen](https://familienhopper.de/koeln/kindertheater/)
 ★ Was kann man in Köln mit Kindern unternehmen?
-★ Aktuell stehen 260 Familien-Events in Köln im Kalender, von Theater und Festen bis zu Workshops. Alle Termine verlinken auf die Originalquelle. [Ideen fürs Wochenende](https://familienhopper.de/koeln/wochenende/)
+★ Aktuell stehen 261 Familien-Events in Köln im Kalender, von Theater und Festen bis zu Workshops. Alle Termine verlinken auf die Originalquelle. [Ideen fürs Wochenende](https://familienhopper.de/koeln/wochenende/)
 ★ Gibt es kostenlose Angebote für Kinder in Köln?
 ★ Ja, 48 der aktuellen Termine sind laut Quelle kostenlos. [Kostenlose Familien-Events](https://familienhopper.de/koeln/kostenlos/)
 ★ Was tun mit Kindern in Köln bei Regen?

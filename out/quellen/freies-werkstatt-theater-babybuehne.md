@@ -1,7 +1,7 @@
 # Freies Werkstatt Theater (BabyBühne) (freies-werkstatt-theater-babybuehne)
 
 ## Quelle: https://www.fwt-koeln.de
-[MADE IN CHINA 2.0](https://www.fwt-koeln.de/veranstaltung/made-in-china-20-20270122) Von Wang Chong. Am 22., 23., 29. und 30. Januuar 2027, jeweils 20 Uhr
+[MADE IN CHINA 2.0](https://www.fwt-koeln.de/veranstaltung/made-in-china-20-20270122) Von Wang Chong. Am 22., 23., 29. und 30. Januar 2027, jeweils 20 Uhr
 Last-minute-Weihnachtsgeschenk gesucht? Verschenke einen Theaterabend! [Hier geht's zu den FWT-Gutscheinen.](https://www.qultor.de/gutscheine?haus=freies-werkstatt-theater&typ=default)
 Wir wünschen unserem Publikum eine schöne Weihnachtszeit und einen guten Start ins neue Jahr!
 Wir gratulieren:
@@ -46,7 +46,7 @@ Eine Kooperation mit der Kunsthochschule für Medien Köln | Seminar-Präsentati
 22.01.2027
 Fr, 20:00 Uhr
 ★ Performance von Wang Chong Ein überraschendes Solo über kreative Risikobereitschaft von Wang Chong, Chinas umtriebigsten Theaterregisseur. Es ist nicht nur ein erhellendes Porträt von Familie und Popkultur, sondern auch eine bewegende Betrachtung der Rolle von Künstler:innen und Provokateur:innen in unsicheren Zeiten. Heute mit Publikumsgespräch im Anschluss an die Vorstellung
-[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-20&tx_calendarize_calendar%5BstartDate%5D=2026-12-21&cHash=413f50a101c66a7dea881d7b18020f15)
+[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-21&tx_calendarize_calendar%5BstartDate%5D=2026-12-22&cHash=532a4f4f8923a4f4adc8e12963a55208)
 [Tickets](https://tickets.qultor.de/event/made-in-china-2-0/made-in-china-2-0-2027-01-22-2000)
 23.01.2027
 Sa, 20:00 Uhr
@@ -55,7 +55,7 @@ Sa, 20:00 Uhr
 24.01.2027
 So, 16:00 Uhr
 ★ Performance für Kinder und Jugendliche | Wir spüren Sehnsucht nach Veränderung, Sicherheit, Zukunftsideen und manchmal auch am liebsten nach Stillstand. Doch wie kommt das zusammen? Koproduktion pulk fiktion mit FFT Düsseldorf, Theater an der Ruhr Mülheim & FWT. Für alle ab 10 Jahren
-★ [Kinder](https://www.fwt-koeln.de/spielplan/kinder?tx_calendarize_calendar%5BendDate%5D=2027-01-20&tx_calendarize_calendar%5BstartDate%5D=2026-12-21&cHash=413f50a101c66a7dea881d7b18020f15) [Koproduktion](https://www.fwt-koeln.de/spielplan/koproduktion?tx_calendarize_calendar%5BendDate%5D=2027-01-20&tx_calendarize_calendar%5BstartDate%5D=2026-12-21&cHash=413f50a101c66a7dea881d7b18020f15)
+★ [Kinder](https://www.fwt-koeln.de/spielplan/kinder?tx_calendarize_calendar%5BendDate%5D=2027-01-21&tx_calendarize_calendar%5BstartDate%5D=2026-12-22&cHash=532a4f4f8923a4f4adc8e12963a55208) [Koproduktion](https://www.fwt-koeln.de/spielplan/koproduktion?tx_calendarize_calendar%5BendDate%5D=2027-01-21&tx_calendarize_calendar%5BstartDate%5D=2026-12-22&cHash=532a4f4f8923a4f4adc8e12963a55208)
 [Tickets](https://tickets.qultor.de/event/der-schnee-von-gestern/der-schnee-von-gestern-2027-01-24-1600)
 25.01.2027
 Mo, 10:00 Uhr

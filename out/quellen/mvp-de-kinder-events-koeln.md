@@ -49,7 +49,7 @@ bis 50 €
 ab 200 €
 ★ Kinder-Events in Köln
 Link kopiert!
-1 - 40 von 72
+1 - 40 von 71
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
@@ -58,44 +58,32 @@ Kartenausschnitt geändert.
 ★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
 Senftöpfchen-Theater, Köln
 Montag, 21. Dezember 2026 und Dienstag, 22. Dezember 2026 - Senftöpfchen-Theater - Köln - Engel&Esel-Produktionen - Weihnachtskonzert
-21.12. bis 22.12.26
+22.12.2026
 (heute)
 ab
 18,70 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/)
-[Aladin - das Musical - HÜRTH](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-buergerhaus-huerth-huerth/)
-★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
-Bürgerhaus Hürth, HÜRTH
-Montag, 21. Dezember 2026 - Bürgerhaus Hürth - Aladin - das Musical - Aladin - das Musical | Theater Liberi
-21.12.2026
-26,50 €
-[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/aladin-das-musical-buergerhaus-huerth-huerth/)
-[Tickets kaufen](https://www.eventim.de/noapp/event/21162736/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[Die Weihnachtsgeschichte erzählt vom Engel und vom Esel](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
+★ Kinderfreundliches Event
+Volksbühne am Rudolfplatz, KÖLN
+Sonntag, 20. Dezember 2026 bis Donnerstag, 24. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
+23.12. bis 24.12.26
+(morgen)
+12 €
+[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-22&checkout=2026-12-26&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-23&checkout=2026-12-27&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
 Reisedaten:
-22.12. bis 26.12.26
+23.12. bis 27.12.26
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-22&checkout=2026-12-26&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-23&checkout=2026-12-27&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
 Anzeigen zu einer Pause.
 [Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
 Anzeigen finanzieren dieses Portal.
-★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
-★ Kinderfreundliches Event
-★ Kinderoper, KÖLN
-★ Montag, 21. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
-21.12.26 - 02.01.27
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
-[Die Weihnachtsgeschichte erzählt vom Engel und vom Esel](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
-Volksbühne am Rudolfplatz, KÖLN
-Sonntag, 20. Dezember 2026 bis Donnerstag, 24. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
-23.12. bis 24.12.26
-12 €
-[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
 ★ [Familienprogramm - Tobis kleines Weihnachtswunder - Figurentheater Seifenblasen](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienprogramm-tobis-kleines-weihnachtswunder-figurentheater-pulheim/)
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event
 Theater im Walzwerk, Pulheim
@@ -104,16 +92,22 @@ Theater im Walzwerk, Pulheim
 14,75 €
 ★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienprogramm-tobis-kleines-weihnachtswunder-figurentheater-pulheim/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2618894)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
+★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
+★ Kinderoper, KÖLN
+★ bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
+26.12.26 - 02.01.27
+26,50 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 [Linus Faber - Eine magische Elfenmission - KÖLN](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
 Mittwoch, 30. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Linus Faber - Eine magische Elfenmission
 30.12.2026
 31,75 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21811448/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 [Aladin - das Musical - Leverkusen](https://www.mvp.de/leverkusen/veranstaltungen/aladin-das-musical-forum-grosser-saal-leverkusen/)
 Forum Großer Saal, Leverkusen
 Dienstag, 5. Januar 2027 - Forum Großer Saal - Leverkusen - Aladin - das Musical - Theater Liberi
@@ -145,6 +139,7 @@ LANXESS arena, KÖLN
 39 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/ensembleproduktion-puppensitzung-2027/)
 ★ [PänzParty im Foyer](https://www.mvp.de/koeln/veranstaltungen/paenzparty-im-foyer-puppenspiele-der-stadt-koeln/)
+★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event, Sonstiges Event
 ★ Freitag, 15. Januar 2027 bis Freitag, 29. Januar 2027 - Puppenspiele der Stadt Köln - PänzParty im Foyer
 15.01. bis 29.01.27
 17,50 €
@@ -308,6 +303,10 @@ Aula der Rheinischen Musikschule, KÖLN
 18.03.2027
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-blueten-graeser-sonnenstaeubchen-fuer-kinder-bis-2-j-18/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/22319376/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+★ [PhilharmonieVeedel Baby - Blüten, Gräser & Sonnenstäubchen - für Kinder bis 2 J. - Bürgerzentrum Nippes- Altenberger Hof](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-blueten-graeser-sonnenstaeubchen-fuer-kinder-bis-2-j-19/)
+★ Freitag, 19. März 2027 und Freitag, 19. März 2027 - Bürgerzentrum Nippes- Altenberger Hof - KÖLN - PhilharmonieVeedel Baby - Blüten, Gräser & Sonnenstäubchen - für...
+19.03.2027
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-blueten-graeser-sonnenstaeubchen-fuer-kinder-bis-2-j-19/)
 Karte schließen
 vorherige Seite
 Beim Verschieben der Karte automatisch suchen

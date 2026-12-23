@@ -963,10 +963,11 @@ Anmeldung erwünscht im Ticketshop – [www.shop.industriemuseum.lvr.de](https:/
 3. Januar 2027 13:00 (GMT+00:00)
 [Papiermuseum Alte Dombach](https://in-gl.de/event-organizer/papiermuseum-alte-dombach/)
 ★ [Kalender](https://in-gl.de/export-events/385987_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Kinderf%C3%BChrung+%22Kindheit+in+der+Alten+Dombach+um+1850+%22&dates=20270103T130000Z/20270103T225000Z&ctz=UTC&details=Kinderf%C3%BChrung+%22Kindheit+in+der+Alten+Dombach+um+1850+%22&location=Papiermuseum+Alte+Dombach)
-08 Jan 11:00 Ausstellungseröffnung "Probiert? Kapiert!
+08 Jan 11:00 Ausstellungseröffnung Probiert? Kapiert!
 Mit moderiertem Gespräch.Es werden Schüler*Innen einer Schulklasse vom OHG da sein, die am Tag zuvor eine besondere Kettenreaktion aufgebaut haben. Wie gut das funktioniert, erlet das Publikum live
 Mit moderiertem Gespräch.
 Es werden Schüler*Innen einer Schulklasse vom OHG da sein, die am Tag zuvor eine besondere Kettenreaktion aufgebaut haben. Wie gut das funktioniert, erlet das Publikum live am Eröffnungstag.
 Eintritt frei, Anmeldung erwünscht über [E-Mail]
+★ Mehr Infos [hier](https://in-gl.de/2026/12/22/probiert-kapiert-die-neue-mitmach-ausstellung-im-papiermuseum/).
 8. Januar 2027 11:00 (GMT+00:00)
-[Kalender](https://in-gl.de/export-events/386415_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Ausstellungser%C3%B6ffnung+%22Probiert%3F+Kapiert%21&dates=20270108T110000Z/20270108T235000Z&ctz=UTC&details=Ausstellungser%C3%B6ffnung+%22Probiert%3F+Kapiert%21&location=Papiermuseum+Alte+Dombach)
+[Kalender](https://in-gl.de/export-events/386415_0/) [GoogleCal](https://www.google.com/calendar/event?action=TEMPLATE&text=Ausstellungser%C3%B6ffnung+Probiert%3F+Kapiert%21&dates=20270108T110000Z/20270108T235000Z&ctz=UTC&details=Ausstellungser%C3%B6ffnung+Probiert%3F+Kapiert%21&location=Papiermuseum+Alte+Dombach)

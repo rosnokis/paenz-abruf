@@ -1,28 +1,19 @@
 [
  {
-  "name": "Engel&Esel Weihnachtskonzert",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/engel-esel-weihnachtskonzert-1/2026-12-21",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
-  "name": "Engel&Esel Weihnachtskonzert",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/engel-esel-weihnachtskonzert-1/2026-12-22",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/musik"
- },
- {
   "name": "Feuerwerk der Turnkunst – hope Tournee 2027",
   "location": {
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/feuerwerk-der-turnkunst-hope-tournee-2027/2027-01-10",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/musik"
+ },
+ {
+  "name": "Heldinnen",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/heldinnen/2027-02-28",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
@@ -99,11 +90,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },
  {
-  "name": "„Der König verschenkt was\"",
+  "name": "„Arielle! Unter Wasser ist was los\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-21",
+  "url": "https://www.kaenguru-online.de/kalender/musik/arielle-unter-wasser-ist-was-los/2027-02-28",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/musik"
  },

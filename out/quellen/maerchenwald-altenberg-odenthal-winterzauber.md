@@ -9,11 +9,14 @@ Weihnachtsmarkt am 2., 3. & 4. Adventswochenende
 ★ Ein magischer Ort für die ganze Familie.
 ★ Mitten im idyllischen Bergischen Land erwartet euch der Märchenwald Altenberg – eine Welt voller Fantasie und Abenteuer. Ein ideales Ausflugsziel, das sowohl Unterhaltung als auch nostalgische Erinnerungen bietet. Auf verwunschenen Pfaden begegnet ihr den unvergesslichen Figuren aus den Märchen der Brüder Grimm, die liebevoll inszeniert in nostalgischen Waldhäuschen zum Sehen und Hören einladen. Taucht ein in die zauberhaften Geschichten und entdeckt sagenhafte Gestalten und phantastische Erlebnisse.
 Unsere aktuellen Öffnungszeiten
-★ Märchenwald Winterzauber:
-Mo – Fr geschlossen
-1. – 4. Adventswochenende
-Sa 13 – 20 Uhr
-So 12 – 19 Uhr
+Weihnachtsferien 23.12. – 06.01.2027
+Mo – Fr: 12 – 19 Uhr, Sa – So: 11 – 19 Uhr
+Weihnachten:
+Heilig Abend 24. Dezember: 10 – 16 Uhr
+1. Weihnachtstag 25. Dezember: 10 – 19 Uhr
+2. Weihnachtstag 26. Dezember: 10 – 19 Uhr
+Silvester (31.12.): 10 – 17 Uhr
+Neujahr (01.01.): 12 – 19 Uhr
 Letzter Einlass bis 1 h vor Schließung
 Café:
 Winterzauber und Weihnachtsmarkt 2026

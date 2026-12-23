@@ -6,19 +6,6 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-21)
-★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
-21.12.2026
-11:30 Uhr
-★ Kinderoper Köln
-Köln
-[Engel&Esel Weihnachtskonzert](https://www.kaenguru-online.de/kalender/musik/engel-esel-weihnachtskonzert-1/2026-12-21)
-★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
-16:00 Uhr
-Senftöpfchen Theater
-[Engel&Esel Weihnachtskonzert](https://www.kaenguru-online.de/kalender/musik/engel-esel-weihnachtskonzert-1/2026-12-22)
-22.12.2026
-14:30 Uhr
 [„Hänsel und Gretel"](https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-23)
 ★ Opernklassiker für Familien ab 6 Jahren
 23.12.2026
@@ -28,7 +15,11 @@ Bonn
 [„Hänsel und Gretel"](https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-25)
 25.12.2026
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-26)
+★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
 26.12.2026
+11:30 Uhr
+★ Kinderoper Köln
+Köln
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-27)
 27.12.2026
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-29)
@@ -43,6 +34,7 @@ Bonn
 [Feuerwerk der Turnkunst – hope Tournee 2027](https://www.kaenguru-online.de/kalender/musik/feuerwerk-der-turnkunst-hope-tournee-2027/2027-01-10)
 ★ Turnshow mit Akrobatik, Artistik und Choreografien für die ganze Familie
 10.01.2027
+16:00 Uhr
 LANXESS arena
 [„Alles, was klingt"](https://www.kaenguru-online.de/kalender/musik/alles-was-klingt/2027-01-23)
 ★ Die Mini-Oper richtet sich sowohl an Familien mit Kinder unter 3 Jahren als auch an Kita-Gruppen
@@ -68,3 +60,9 @@ WDR-Funkhaus
 ★ Funtastico-Kindermusical nach dem Disney-Klassiker „Arielle“ mit 60 jungen Darsteller:innen
 27.02.2027
 Brunosaal Klettenberg
+[Heldinnen](https://www.kaenguru-online.de/kalender/musik/heldinnen/2027-02-28)
+★ Familienkonzert vom Gürzenich-Orchester für Familien mit Kindern ab 8 Jahren
+28.02.2027
+11:00 Uhr
+Philharmonie
+[„Arielle! Unter Wasser ist was los"](https://www.kaenguru-online.de/kalender/musik/arielle-unter-wasser-ist-was-los/2027-02-28)
