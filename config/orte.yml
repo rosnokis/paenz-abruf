@@ -2,35 +2,14 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Caritas Jugendzentrum Pogo, Zur Offenen Tür 10, Pulheim
-  veedel: Pulheim
-  versuche: 0
-- place: Festzelt an der Nikolauskirche, Pützstraße 21, Bonn-Kessenich
-  veedel: Bonn
-  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
-- place: Kölner Zoo, Riehler Str. 173, Riehl
-  veedel: Riehl
-  versuche: 0
-- place: Museum für Ostasiatische Kunst, Universitätsstraße 100, Lindenthal
-  veedel: Lindenthal
-  versuche: 0
-- place: Märchenwald Altenberg, Märchenwaldweg 15, Odenthal
-  veedel: Odenthal
-  versuche: 0
-- place: NaturGut Ophoven, Stauffenbergstraße 17, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Bonn
-- place: Theater im Hof, Roonstraße 54, Neustadt-Süd
-  veedel: Neustadt-Süd
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -163,6 +142,12 @@ orte:
   lon: 6.94882
   quelle: osm
   stand: '2026-12-07'
+- place: Caritas Jugendzentrum Pogo, Zur Offenen Tür 10, Pulheim
+  veedel: Pulheim
+  lat: 51.01106
+  lon: 6.80403
+  quelle: osm
+  stand: '2026-12-23'
 - place: Cassiopeia Bühne, Bergisch-Gladbacher Str. 499–501, Holweide
   veedel: Holweide
   lat: 50.96889
@@ -277,6 +262,12 @@ orte:
   lon: 6.92608
   quelle: osm
   stand: '2026-12-15'
+- place: Festzelt an der Nikolauskirche, Pützstraße 21, Bonn-Kessenich
+  veedel: Bonn
+  lat: 50.71319
+  lon: 7.10792
+  quelle: osm
+  stand: '2026-12-23'
 - place: Freies Werkstatt Theater, Zugweg 10, Südstadt
   veedel: Südstadt
   lat: 50.91943
@@ -565,6 +556,12 @@ orte:
   lon: 6.97705
   quelle: osm
   stand: '2026-12-07'
+- place: Kölner Zoo, Riehler Str. 173, Riehl
+  veedel: Riehl
+  lat: 50.96129
+  lon: 6.97657
+  quelle: osm
+  stand: '2026-12-23'
 - place: LANXESS arena, Deutz
   veedel: Deutz
   lat: 50.9385
@@ -624,6 +621,12 @@ orte:
   lon: 6.94497
   quelle: osm
   stand: '2026-12-07'
+- place: Museum für Ostasiatische Kunst, Universitätsstraße 100, Lindenthal
+  veedel: Lindenthal
+  lat: 50.9352
+  lon: 6.92587
+  quelle: osm
+  stand: '2026-12-23'
 - place: Museum Ludwig, Heinrich-Böll-Platz, Altstadt
   veedel: Altstadt
   lat: 50.94083
@@ -648,12 +651,24 @@ orte:
   lon: 6.9611
   quelle: osm
   stand: '2026-12-15'
+- place: Märchenwald Altenberg, Märchenwaldweg 15, Odenthal
+  veedel: Odenthal
+  lat: 51.05975
+  lon: 7.1317
+  quelle: osm
+  stand: '2026-12-23'
 - place: Märchenwaldweg 15, Odenthal
   veedel: Odenthal
   lat: 51.05975
   lon: 7.1317
   quelle: osm
   stand: '2026-12-07'
+- place: NaturGut Ophoven, Stauffenbergstraße 17, Leverkusen
+  veedel: Leverkusen
+  lat: 51.06928
+  lon: 7.00958
+  quelle: osm
+  stand: '2026-12-23'
 - place: Palastzelt, Peter-Huppertz-Straße 11, Mülheim
   veedel: Mülheim
   lat: 50.97119
@@ -954,6 +969,12 @@ orte:
   lon: 6.97042
   quelle: osm
   stand: '2026-12-16'
+- place: Theater im Hof, Roonstraße 54, Neustadt-Süd
+  veedel: Neustadt-Süd
+  lat: 50.93232
+  lon: 6.93607
+  quelle: osm
+  stand: '2026-12-23'
 - place: Theater im Puppenpavillon, Kaule 21, Bergisch Gladbach
   veedel: Bergisch Gladbach
   lat: 50.95277
