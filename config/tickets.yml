@@ -45,10 +45,6 @@ seiten:
   note: Die Weihnachtsgeschichte erzählt vom Engel und vom Esel, 13.12. bis 24.12.
   bis: '2026-12-24'
   seit: '2026-11-28'
-- url: https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/
-  note: Engel und Esel Weihnachtskonzert, 21.12. bis 22.12.
-  bis: '2026-12-22'
-  seit: '2026-11-29'
 - url: https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen
   note: Ein Weihnachtsmärchen KKT, bis 27.12.2026
   bis: '2026-12-27'
@@ -109,3 +105,23 @@ seiten:
   note: Kinderkarneval Köln-Vogelsang, 24.01.2027 (Online-VVK ab 10.01.)
   bis: '2027-01-24'
   seit: '2026-12-19'
+- url: https://www.koelner-philharmonie.de/en/events/flussgefluester/9216
+  note: Familienkonzert Flussgeflüster (Kölner Philharmonie), 2027-03-07
+  bis: '2027-03-07'
+  seit: '2026-12-23'
+- url: https://www.guerzenich-orchester.de/de/event-detail/schwippschwapp-wasser-marsch
+  note: SchwippSchwapp – Wasser marsch! (Gürzenich-Familienkonzert), 2027-03-21
+  bis: '2027-03-21'
+  seit: '2026-12-23'
+- url: https://www.haenneschen.de/spillplan/auffuehrung/hännesche-un-dat-zauberbünnche/
+  note: 'Hänneschen: Hännesche un dat Zauberbünnche, 2027-03-25'
+  bis: '2027-03-25'
+  seit: '2026-12-23'
+- url: https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9544
+  note: 'PhilharmonieVeedel Pänz: »So bin ich« (Bürgerzentrum Engelshof), 2027-02-17'
+  bis: '2027-02-17'
+  seit: '2026-12-23'
+- url: https://www.oper.koeln/produktion/alles-was-klingt
+  note: Alles, was klingt – Oper für die Allerkleinsten, 2027-01-29
+  bis: '2027-01-29'
+  seit: '2026-12-23'

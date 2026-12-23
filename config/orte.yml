@@ -2,14 +2,35 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
+- place: Caritas Jugendzentrum Pogo, Zur Offenen Tür 10, Pulheim
+  veedel: Pulheim
+  versuche: 0
+- place: Festzelt an der Nikolauskirche, Pützstraße 21, Bonn-Kessenich
+  veedel: Bonn
+  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
+- place: Kölner Zoo, Riehler Str. 173, Riehl
+  veedel: Riehl
+  versuche: 0
+- place: Museum für Ostasiatische Kunst, Universitätsstraße 100, Lindenthal
+  veedel: Lindenthal
+  versuche: 0
+- place: Märchenwald Altenberg, Märchenwaldweg 15, Odenthal
+  veedel: Odenthal
+  versuche: 0
+- place: NaturGut Ophoven, Stauffenbergstraße 17, Leverkusen
+  veedel: Leverkusen
+  versuche: 0
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
   versuche: 1
   grund: kein passender Treffer nahe Bonn
+- place: Theater im Hof, Roonstraße 54, Neustadt-Süd
+  veedel: Neustadt-Süd
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
