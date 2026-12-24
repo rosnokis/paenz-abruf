@@ -6,10 +6,22 @@ orte:
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
+- place: Kölner Philharmonie, Bischofsgartenstraße 1, Altstadt
+  veedel: Altstadt
+  versuche: 0
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
   versuche: 2
   grund: kein passender Treffer nahe Bonn
+- place: Stöckchen, Escher Straße 160, Bilderstöckchen
+  veedel: Bilderstöckchen
+  versuche: 0
+- place: Turnhalle Kretzerstraße, Nippes
+  veedel: Nippes
+  versuche: 0
+- place: Turnhalle Osterather Straße, Nippes
+  veedel: Nippes
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195

@@ -664,3 +664,15 @@ quellen:
   url: https://www.familienseminar.info/kurse
   note: Eltern-Kind-Kurse, PEKiP, Spieltreffs, Musikalische Frühförderung in Leverkusen
   seit: '2026-12-22'
+- id: evangelische-gemeinde-ehrenfeld-angebote-fuer-kind
+  name: Evangelische Gemeinde Ehrenfeld – Angebote für Kinder
+  group: Köln-Nord & Veedel
+  url: https://www.evangelisch-ehrenfeld.de/angebote-fuer/angebote-kinder/
+  note: Kirche für Kinder (0–6, monatlich), Spielplatzkirche im Winter mittwochs, Krabbelgruppen.
+  seit: '2026-12-24'
+- id: bundeskunsthalle-bonn-familienprogramm
+  name: Bundeskunsthalle Bonn – Familienprogramm
+  group: Übersichten
+  url: https://www.bundeskunsthalle.de/familie
+  note: Kreativwerkstätten und Kunstzwerge für Kleinkinder, freier Ausstellungseintritt bis 18 Jahre.
+  seit: '2026-12-24'
