@@ -6,17 +6,12 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel"](https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel/2026-12-24)
-★ Ein musikalisches Weihnachtsspiel für Kinder ab 3 Jahren und die ganze Familie
-24.12.2026
-11:00 Uhr
-Volksbühne am Rudolfplatz
-Köln
 ★ [„Moby Dünn"](https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-26)
 ★ Ein Krabbeltheaterstück für Kinder von 2 bis 5 Jahren
 26.12.2026
 10:00 Uhr
 Horizont Theater
+Köln
 ★ [„BlubberBlasen SeifenZauber"](https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-12-26)
 ★ Krabbeltheater für die Kleinsten ab 2 Jahren
 11:30 Uhr
@@ -57,3 +52,8 @@ So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzi
 Bundeskunsthalle Bonn
 Bonn
 ★ [„BlubberBlasen SeifenZauber"](https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2027-01-10)
+★ [Elternzeit](https://www.kaenguru-online.de/kalender/fuer-minis/elternzeit/2027-01-11)
+★ Führung für Eltern mit Baby
+11.01.2027
+11:00 - 12:30 Uhr
+Kollwitz Museum Köln

@@ -2,17 +2,8 @@
 
 ## Quelle: https://eventguide.ai/de/koeln/mit-kindern
 ★ Events mit Kindern in Köln
-★ 225 Veranstaltungen für Familien
+★ 220 Veranstaltungen für Familien
 ★ Was kannst du in Köln mit Kindern unternehmen? Hier findest du aktuelle Veranstaltungen mit Familienbezug. Prüfe auf der Eventseite Altersempfehlung, Zeiten und Eintritt, bevor ihr loszieht.
-[Die Weihnachtsgeschichte - erzählt vom Engel und vom Esel, Do., 24. Dezember · 11:00 Uhr](https://eventguide.ai/de/event/die-weihnachtsgeschichte-erza-hlt-vom-engel-und-vom-esel-2026-12-24)
-Do., 24. Dezember · 11:00 Uhr
-Die Weihnachtsgeschichte - erzählt vom Engel und vom Esel
-Volksbühne am Rudolfplatz
-★ [Ein Weihnachtsmärchen, Do., 24. Dezember – So., 27. Dezember](https://eventguide.ai/de/event/ein-weihnachtsma-rchen-2026-12-24)
-Do., 24. Dezember – So., 27. Dezember
-★ Ein Weihnachtsmärchen
-KKT Kölner Künstler:innen Theater
-ab 9,30 €
 [11. Kölner Weihnachtscircus, Fr., 25. Dezember · 14:00 Uhr](https://eventguide.ai/de/event/11-koelner-weihnachtscircus-45)
 Fr., 25. Dezember · 14:00 Uhr
 11. Kölner Weihnachtscircus
@@ -102,4 +93,13 @@ Mi., 20. Januar 2027 · 10:30 Uhr
 Bürgerzentrum Nippes – Scheune
 [14. Pfannekuchensitzung – Krickel Krakel Kreidebacke, Sa., 23. Januar 2027 – So., 24. Januar 2027](https://eventguide.ai/de/event/14-pfannekuchensitzung-krickel-krakel-kreidebacke-2027-01-23-451f122bdf55221a)
 14. Pfannekuchensitzung – Krickel Krakel Kreidebacke
+★ [Kinder-Kostüm-Fest, So., 24. Januar 2027 · 14:30 Uhr](https://eventguide.ai/de/event/kinder-kostu-m-fest-2027-01-24)
+Symbolbild
+So., 24. Januar 2027 · 14:30 Uhr
+★ Kinder-Kostüm-Fest
+Josef-Barten-Halle (Schützenheim Dünnwald)
+★ [Kinderkostümsitzung, So., 24. Januar 2027 · 15:00 Uhr](https://eventguide.ai/de/event/kinderkostu-msitzung-2027-01-24)
+So., 24. Januar 2027 · 15:00 Uhr
+★ Kinderkostümsitzung
+Apostelgymnasium
 ★ [Mehr laden](https://eventguide.ai/de/koeln/mit-kindern?page=2)

@@ -1,23 +1,5 @@
 [
  {
-  "name": "Die Weihnachtsgeschichte erzählt vom Engel & vom Esel",
-  "startDate": "2026-12-24",
-  "endDate": "2026-12-24",
-  "location": {
-   "name": "Volksbühne am Rudolfplatz",
-   "address": "Aachener Straße 5, Köln"
-  },
-  "offers": [
-   {
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://www.koelnticket.de/eventseries/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-4153968/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.engelundesel.de"
- },
- {
   "name": "Fridolino Al(l)aaf",
   "startDate": "2027-01-10",
   "endDate": "2027-01-10",
@@ -103,6 +85,24 @@
    }
   ],
   "url": "https://senftoepfchen-theater.reservix.de/p/reservix/event/2578837",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.engelundesel.de"
+ },
+ {
+  "name": "Fridolino Al(l)aaf",
+  "startDate": "2027-01-30",
+  "endDate": "2027-01-30",
+  "location": {
+   "name": "Senftöpfchen",
+   "address": "Senftöpfchen, Große Neugasse 2-4, 50667 Köln"
+  },
+  "offers": [
+   {
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://senftoepfchen-theater.reservix.de/p/reservix/event/2578838",
   "eventStatus": "EventScheduled",
   "kinder": false,
   "quelle": "https://www.engelundesel.de"

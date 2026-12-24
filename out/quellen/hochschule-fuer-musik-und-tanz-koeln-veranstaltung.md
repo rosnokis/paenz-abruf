@@ -1,18 +1,11 @@
 # Hochschule für Musik und Tanz Köln – Veranstaltungen (hochschule-fuer-musik-und-tanz-koeln-veranstaltung)
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/
-Dezember 2026
-[Musik zur Heiligen Nacht](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/24-12-2026-musik-zur-heiligen-nacht/)
-24.12.2026
-23:59
-Uhr
-Aachener Dom
-Aachen
-Musik zur Heiligen Nacht
 Januar 2027
 [Ringvorlesung - KANONS IN DER KRISE](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-01-2027-ringvorlesung-kanons-in-der-krise/)
 06.01.2027
 18:00
+Uhr
 Kammermusiksaal
 Köln
 Ringvorlesung - KANONS IN DER KRISE
@@ -20,6 +13,7 @@ Ringvorlesung - KANONS IN DER KRISE
 08.01.2027
 19:00
 Konzertsaal
+Aachen
 Die Zauberflöte (Werkstattproduktion)
 [Klassenabend Master Neue Musik](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/08-01-2027-klassenabend-master-neue-musik/)
 19:30
@@ -305,12 +299,16 @@ Sinfoniekonzert
 09.05.2027
 [Flötenabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/02-02-2024-floetenabend-1-1-3-1-1-2-2-1-1/)
 13.05.2027
+[Violinabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-11-2023-violinabend-1-1-1-1-1-1-1-1-1-1-2-1/)
+14.05.2027
 [Kammerchorkonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/24-06-2024-kammerchorkonzert-1-2/)
 21.05.2027
 Kammerchorkonzert
 [Klavierabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-12-2023-klavierabend-1-1-1-2-1-2-2-2/)
 24.05.2027
 Juni 2027
+[Violinabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/17-11-2023-violinabend-1-1-1-1-1-1-1-1-1-1-2-1-1/)
+11.06.2027
 [Musikalische Kaffeetafel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-01-2024-musikalische-kaffeetafel-1-1-1-2-2-1-1-1-1-1/)
 13.06.2027
 

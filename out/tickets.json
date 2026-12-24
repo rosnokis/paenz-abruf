@@ -21,7 +21,7 @@
   "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "unklar",
    "txt": ""
   },
@@ -34,7 +34,7 @@
   "https://diezirkusfabrik.com/veranstaltungen-in-der-zirkusfabrik/": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "unklar",
    "txt": ""
   },
@@ -58,15 +58,19 @@
   },
   "https://eventfrog.de/de/p/fasnacht-fasching-karneval/party/kinderkarneval-koeln-vogelsang-2027-koeln-7524866664887762556.html": {
    "art": "ticketliste",
+   "fehler": "gesperrt (HTTP 403)",
    "geprueft": "2026-12-24T01:53",
    "s": "teilweise",
-   "txt": "Da wir immer schnell ausverkauft sind, sichert euch eure Tickets am So.10.01.2027 ab 20:11 Uhr solange der Vorrat reicht. Die Karten sind nur online und max. 5  / Tickets: Tickets kaufen für Kinderkar"
+   "txt": "Da wir immer schnell ausverkauft sind, sichert euch eure Tickets am So.10.01.2027 ab 20:11 Uhr solange der Vorrat reicht. Die Karten sind nur online und max. 5  / Tickets: Tickets kaufen für Kinderkar",
+   "versucht": "2026-12-25T00:27"
   },
   "https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html": {
    "art": "ticketliste",
+   "fehler": "gesperrt (HTTP 403)",
    "geprueft": "2026-12-24T01:53",
    "s": "verfuegbar",
-   "txt": "📞 JETZT KARTEN RESERVIEREN:"
+   "txt": "📞 JETZT KARTEN RESERVIEREN:",
+   "versucht": "2026-12-25T00:27"
   },
   "https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html": {
    "art": "detailseite",
@@ -123,23 +127,11 @@
    "s": "verfuegbar",
    "txt": "Tickets: Tickets kaufen für Tages-Workshop Luftakrobatik in der Zirkusfabrik, Kinderveranstaltungen / Konzert, Zirkusfabrik Köln Dellbrück"
   },
-  "https://eventfrog.de/de/p/kinderveranstaltungen/konzert/tages-workshop-luftakrobatik-in-der-zirkusfabrik-koeln-7530643688789175119.html": {
-   "art": "detailseite",
-   "geprueft": "2026-12-03T21:10",
-   "s": "verfuegbar",
-   "txt": "Tickets: Tickets kaufen für Tages-Workshop Luftakrobatik in der Zirkusfabrik, Kinderveranstaltungen / Konzert, Zirkusfabrik Köln Dellbrück"
-  },
   "https://eventfrog.de/de/p/kinderveranstaltungen/konzert/tages-workshop-luftakrobatik-in-der-zirkusfabrik-koeln-7530644158874146636.html": {
    "art": "detailseite",
    "geprueft": "2026-12-12T18:00",
    "s": "verfuegbar",
    "txt": "Tickets: Tickets kaufen für Tages-Workshop Luftakrobatik in der Zirkusfabrik, Kinderveranstaltungen / Konzert, Zirkusfabrik Köln Dellbrück"
-  },
-  "https://eventfrog.de/de/p/kinderveranstaltungen/kurs/workshop-offener-kreativraum-fuer-kinder-ab-1-jahr-koeln-7517244742163237767.html": {
-   "art": "ticketliste",
-   "geprueft": "2026-12-24T01:53",
-   "s": "ausverkauft",
-   "txt": "[Ausverkauft Dez 24 \"Weihnachten mit Tiger und Bär\" Donnerstag, 24. Dezember, 11:00 Chapeau Claque Werkstatttheater, Bamberg (DE)](https://eventfrog.de/de/p/kin"
   },
   "https://eventfrog.de/de/p/kinderveranstaltungen/puppentheater/warten-auf-das-christkind-kindertheater-zauberfloeckchen-koeln-7512530605977946251.html": {
    "art": "detailseite",
@@ -201,6 +193,12 @@
    "s": "verfuegbar",
    "txt": "Termin (strukturiert): 2026-12-23T14:00+01:00 | Der kleine Weihnachtsbaum | Horizont Theater | Thürmchenswall 25, 50668 Köln | 10 EUR InStock | EventScheduled"
   },
+  "https://familienhopper.de/events/der-kleine-weihnachtsbaum-koeln-2026-12-24": {
+   "art": "detailseite",
+   "geprueft": "2026-12-25T00:27",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2026-12-24T10:00+01:00 | Der kleine Weihnachtsbaum | Horizont Theater | Thürmchenswall 25, 50668 Köln | 10 EUR InStock | EventScheduled"
+  },
   "https://familienhopper.de/events/der-koenig-verschenkt-was-koeln-2026-12-10": {
    "art": "detailseite",
    "geprueft": "2026-12-10T19:01",
@@ -245,7 +243,7 @@
   },
   "https://familienhopper.de/events/familienfuehrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilnahme-kostenlos-koeln-2026-12-27": {
    "art": "detailseite",
-   "geprueft": "2026-12-21T22:05",
+   "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
    "txt": "Termin (strukturiert): 2026-12-27T11:00+01:00 | Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme kostenlos) | Museum Ludwig | Heinr"
   },
@@ -272,6 +270,12 @@
    "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
    "txt": "Termin (strukturiert): 2026-12-21T11:00+01:00 | Hafen-Weihnachtsmarkt am Schokoladenmuseum | Rheinauhafen am Schokoladenmuseum | Am Schokoladenmuseum, 50678 Köl"
+  },
+  "https://familienhopper.de/events/kindertheater-cassiopeia-koeln-2026-12-27": {
+   "art": "detailseite",
+   "geprueft": "2026-12-25T00:27",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2026-12-27T15:00+01:00 | Kindertheater Cassiopeia | Cassiopeia Bühne | Bergisch Gladbacher Str. 499-501, 51067 Köln | 14 EUR InStock | Ev"
   },
   "https://familienhopper.de/events/puppentheater-das-grueffelokind-koeln-2026-12-12": {
    "art": "detailseite",
@@ -303,6 +307,12 @@
    "s": "verfuegbar",
    "txt": "Termin (strukturiert): 2026-12-21T16:00+01:00 | Weihnachtskonzert | Senftöpfchen-Theater | Große Neugasse 2-4, 50667 Köln | 18.7 EUR InStock | EventScheduled"
   },
+  "https://familienhopper.de/events/zirkus-paletti-koeln-2026-12-27": {
+   "art": "detailseite",
+   "geprueft": "2026-12-25T00:27",
+   "s": "verfuegbar",
+   "txt": "Termin (strukturiert): 2026-12-27T11:30+01:00 | Zirkus Paletti | Horizont Theater | Thürmchenswall 25, 50668 Köln | 10 EUR InStock | EventScheduled"
+  },
   "https://familienhopper.de/koeln/kindertheater/": {
    "art": "detailseite",
    "geprueft": "2026-12-05T06:52",
@@ -317,7 +327,7 @@
   },
   "https://franzosensitzung.koeln": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "ausverkauft",
    "txt": "Bonjour! Die Sitzung am 7.1.27 ist bereits ausverkauft. Wir sind überwältigt von der Resonanz – Merci! Es gibt nun einen Zusatztermin am 6.1.27. VVK ab sofort! "
   },
@@ -333,12 +343,6 @@
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://galileum.ticketfritz.de/Event/Detail?Event=7062)"
   },
-  "https://halle.comedia-koeln.de/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-03T21:10",
-   "s": "verfuegbar",
-   "txt": "Kostenfreie Tickets: [HIER](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/koefte-karaoke/)"
-  },
   "https://kabarett-a-z.de/start/karten/": {
    "art": "detailseite",
    "geprueft": "2026-12-17T23:46",
@@ -347,7 +351,7 @@
   },
   "https://lossmersinge.ticket.io/": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
    "txt": "Karten gibt es gestaffelt nach Sitzblöcken von 33 bis 39 Euro plus Gebühren - max. sechs Karten pro Bestellung. Bitte beachtet, dass möglichst nur Karten pärche"
   },
@@ -417,12 +421,6 @@
    "s": "verfuegbar",
    "txt": "[Jetzt Tickets sichern Tickets](https://vbnlev.de/maerchen)"
   },
-  "https://lust-auf-leverkusen.de/veranstaltung/time-for-slime-9-2026-12-16-15-30/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-03T21:10",
-   "s": "ausverkauft",
-   "txt": "Ausverkauft"
-  },
   "https://lust-auf-leverkusen.de/veranstaltung/time-for-slime-9/2027-02-03-15-30/": {
    "art": "detailseite",
    "geprueft": "2026-12-15T21:25",
@@ -438,12 +436,6 @@
   "https://lust-auf-leverkusen.de/veranstaltungen/kategorie/jugend/": {
    "art": "detailseite",
    "geprueft": "2026-12-20T23:19",
-   "s": "ausverkauft",
-   "txt": "Ausverkauft"
-  },
-  "https://lust-auf-leverkusen.de/veranstaltungen/kategorie/tipps/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-03T21:10",
    "s": "ausverkauft",
    "txt": "Ausverkauft"
   },
@@ -471,10 +463,17 @@
    "s": "knapp",
    "txt": "Eventuell werden in Kürze wieder Tickets verfügbar sein. Versuch es doch zu einem späteren Zeitpunkt noch einmal. Manchmal werden auch Restkarten an der Abendka"
   },
+  "https://stadthalle-koeln.ticket.io/wGglhtwY/": {
+   "art": "ticketliste",
+   "folge": "kein Shop-Link auf der Seite",
+   "geprueft": "2026-12-25T00:27",
+   "s": "unklar",
+   "txt": ""
+  },
   "https://studioelfkoeln.de/die-sendung-mit-der-nudel/": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "unklar",
    "txt": ""
   },
@@ -525,12 +524,6 @@
    "geprueft": "2026-12-11T19:23",
    "s": "knapp",
    "txt": "Letzter Einlass und Kassenschluss sind um 20.30 Uhr. Tickets an der Abendkasse gibt es nur, wenn noch Restplätze vorhanden sind."
-  },
-  "https://verliebtinkoeln.com/koeln-vergessene-kneipennamen/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-03T21:10",
-   "s": "verfuegbar",
-   "txt": "Der Name geht auf den halbrunden Grundriss des Lokals zurück. Früher befand sich unmittelbar vor der Kneipe eine Straßenbahnwendeschleife. In der Gaststätte kon"
   },
   "https://verliebtinkoeln.com/koeln-wochenende-18-20-dezember-2026/": {
    "art": "detailseite",
@@ -616,6 +609,12 @@
    "s": "verfuegbar",
    "txt": "TICKETS:"
   },
+  "https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-2026-12-27/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-25T00:27",
+   "s": "verfuegbar",
+   "txt": "TICKETS:"
+  },
   "https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-nachmittagsveranstaltung-2026-12-05/": {
    "art": "detailseite",
    "geprueft": "2026-12-05T02:46",
@@ -646,10 +645,16 @@
    "s": "verfuegbar",
    "txt": "TICKETS:"
   },
+  "https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-nachmittagsveranstaltung-2026-12-27/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-25T00:27",
+   "s": "verfuegbar",
+   "txt": "TICKETS:"
+  },
   "https://volksbuehne-rudolfplatz.de/programm/linus-faber-elfenmission-2026-12-30/": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "unklar",
    "txt": ""
   },
@@ -754,15 +759,9 @@
    "s": "verfuegbar",
    "txt": "Tickets kaufen"
   },
-  "https://www.guerzenich-orchester.de/de/event-detail/mysterium": {
-   "art": "detailseite",
-   "geprueft": "2026-12-03T21:10",
-   "s": "verfuegbar",
-   "txt": "Tickets kaufen"
-  },
   "https://www.guerzenich-orchester.de/de/event-detail/schwippschwapp-wasser-marsch": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
    "txt": "Tickets kaufen"
   },
@@ -776,7 +775,7 @@
   "https://www.haenneschen.de/spillplan/auffuehrung/hännesche-un-dat-zauberbünnche/": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "unklar",
    "txt": ""
   },
@@ -795,13 +794,13 @@
   "https://www.horizont-theater.de/produktionen/kuhswantje.html": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "unklar",
    "txt": ""
   },
   "https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "unklar",
    "txt": ""
   },
@@ -837,7 +836,7 @@
   },
   "https://www.kindaling.de/kindertheater-shows/der-feuervogel-koeln-holweide/koeln-holweide": {
    "art": "detailseite",
-   "geprueft": "2026-12-21T22:05",
+   "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
    "txt": "[Jetzt buchen*](https://www.cassiopeia-buehne.de)"
   },
@@ -876,12 +875,6 @@
    "geprueft": "2026-12-18T23:44",
    "s": "verfuegbar",
    "txt": "[Jetzt buchen*](https://e-shop.neanderthal.de/de/guided-tours/6568)"
-  },
-  "https://www.kindaling.de/kreatives/kinderworkshop-surrealistische-hut-welten/koeln-innenstadt": {
-   "art": "detailseite",
-   "geprueft": "2026-12-03T21:10",
-   "s": "verfuegbar",
-   "txt": "[Jetzt buchen*](https://www.temporarygallery.org/kinderworkshop-surrealistische-hut-welten/)"
   },
   "https://www.kindaling.de/magazin/paidviewpoint": {
    "art": "detailseite",
@@ -975,19 +968,19 @@
   },
   "https://www.koelner-philharmonie.de/en/events/flussgefluester/9216": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
    "txt": "Termin (strukturiert): 2027-03-07T11:00:00+01:00 | »Flussgeflüster« | Kölner Philharmonie | Bischofsgartenstraße 1, 50667 Köln | 9.00 EUR InStock | 18.00 EUR In"
   },
   "https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9544": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "teilweise",
    "txt": "Schaltfläche: Soldout / Termin (strukturiert): 2027-02-17T15:00:00+01:00 | PhilharmonieVeedel Pänz | Bürgerzentrum Engelshof e. V. | Oberstr. 96, 51149 Köln | 8.00 EUR InStock | 4.00 E"
   },
   "https://www.koelner-philharmonie.de/en/events/philharmonieveedel-panz/9540": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "teilweise",
    "txt": "Schaltfläche: Soldout / Termin (strukturiert): 2027-02-14T11:00:00+01:00 | PhilharmonieVeedel Pänz | COMEDIA Theater | Vondelstr. 4-8, 50677 Köln | 8.00 EUR InStock | 4.00 EUR InStock "
   },
@@ -1006,7 +999,7 @@
   "https://www.kollwitz.de/default.aspx?s=6309&vt_id=224": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "unklar",
    "txt": ""
   },
@@ -1040,11 +1033,11 @@
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/21594129/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
   },
-  "https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/": {
-   "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+  "https://www.mvp.de/koeln/veranstaltungen/das-grandhotel-der-gefuehle-kinderoper-koeln/": {
+   "art": "detailseite",
+   "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
-   "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/21660322/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
+   "txt": "[Zum Ticketshop](https://www.eventim.de/noapp/event/21716803/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
   },
   "https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-fridolino-in-koeln-eine-musikalische-entdeckungsreise/": {
    "art": "detailseite",
@@ -1063,12 +1056,6 @@
    "geprueft": "2026-12-17T23:46",
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/22539083/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
-  },
-  "https://www.mvp.de/koeln/veranstaltungen/fridolino-al-l-aaf-geeignet-fuer-kinder-ab-5-jahren/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-03T21:10",
-   "s": "verfuegbar",
-   "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/22485210/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
   },
   "https://www.mvp.de/koeln/veranstaltungen/heldinnen-koelner-philharmonie/": {
    "art": "detailseite",
@@ -1126,7 +1113,7 @@
   },
   "https://www.mvp.de/koeln/veranstaltungen/zauberfloete-fuer-die-ganze-familie-mit-erzaehler-koeln/": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2540806)"
   },
@@ -1150,13 +1137,13 @@
   },
   "https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
-   "s": "verfuegbar",
-   "txt": "[buy ticket Der König verschenkt was December 26, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2240)"
+   "geprueft": "2026-12-25T00:27",
+   "s": "teilweise",
+   "txt": "sold out / [buy ticket Der König verschenkt was December 29, 2026 11:12](https://shop.oper.koeln/webshop/webticket/shop?event=2242)"
   },
   "https://www.oper.koeln/produktion/alles-was-klingt": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "ausverkauft",
    "txt": "ausverkauft"
   },
@@ -1190,6 +1177,12 @@
    "s": "verfuegbar",
    "txt": "[Ticketlink](https://ensemblegarage.de/Concerts/autoplay.html)"
   },
+  "https://www.qultor.de/veranstaltungen/annette-frier-fun-facts-witzig-wichtig-richtig": {
+   "art": "detailseite",
+   "geprueft": "2026-12-25T00:27",
+   "s": "verfuegbar",
+   "txt": "[Ticketlink](https://rausgegangen.de/events/annette-frier-fun-facts-witzig-wichtig-richtig-0/)"
+  },
   "https://www.qultor.de/veranstaltungen/bam-bam-fuer-violette-naechte": {
    "art": "detailseite",
    "geprueft": "2026-12-13T06:55",
@@ -1220,6 +1213,12 @@
    "s": "verfuegbar",
    "txt": "[Ticketlink](https://orangerie-theater.reservix.de/p/reservix/group/546540)"
   },
+  "https://www.qultor.de/veranstaltungen/der-tag-an-dem-die-oma-das-internet-kaputt-gemacht-hat": {
+   "art": "detailseite",
+   "geprueft": "2026-12-25T00:27",
+   "s": "verfuegbar",
+   "txt": "ab 9,30 € / Tickets"
+  },
   "https://www.qultor.de/veranstaltungen/der-zauber-von-oz": {
    "art": "detailseite",
    "geprueft": "2026-12-20T23:19",
@@ -1241,13 +1240,13 @@
   },
   "https://www.qultor.de/veranstaltungen/die-schoene-und-das-biest": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
    "txt": "ab 10,00 € / Tickets"
   },
   "https://www.qultor.de/veranstaltungen/ein-weihnachtsmaerchen": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
    "txt": "ab 9,30 € / Tickets"
   },
@@ -1295,7 +1294,7 @@
   },
   "https://www.qultor.de/veranstaltungen/jeder-mensch-kann-koelner-werden-in-nur-60-minuten": {
    "art": "detailseite",
-   "geprueft": "2026-12-17T23:46",
+   "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
    "txt": "[Ticketlink](https://senftoepfchen-theater.reservix.de/tickets-die-koeln-show-jeder-mensch-kann-koelner-werden-in-nur-60-minuten-in-koeln-senftoepfchen-theater-"
   },
@@ -1511,7 +1510,7 @@
   },
   "https://www.weisshaus-kino.de/event/128320": {
    "art": "ticketliste",
-   "geprueft": "2026-12-24T00:44",
+   "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
    "txt": "Schaltfläche: Jetzt buchen"
   },
@@ -1541,7 +1540,7 @@
   },
   "https://www.westticket.de/artist/cirque-bouffon/": {
    "fehler": "robots.txt nicht erreichbar (Timeout)",
-   "versucht": "2026-12-24T01:53"
+   "versucht": "2026-12-25T00:27"
   },
   "https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=10": {
    "art": "detailseite",
@@ -1586,5 +1585,5 @@
    "txt": "Drinnen und draußen · Schloss Türnich 1, Kerpen. Samstag 14 bis 21 Uhr, Sonntag 12 bis 20 Uhr. Zwei Erwachsene mit zwei Kindern unter 18 zahlen 18 Euro, ohne An"
   }
  },
- "stand": "2026-12-24T01:53"
+ "stand": "2026-12-25T00:27"
 }

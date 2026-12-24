@@ -1,10 +1,10 @@
 [
  {
-  "name": "Circus Charles Monroe im Glanz der Weihnachtszeit",
+  "name": "China Light-Festival 2026",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/circus-charles-monroe-im-glanz-der-weihnachtszeit/2026-12-24",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/china-light-festival-2026/2026-12-25",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -18,21 +18,21 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Der Stern von Bethlehem",
+  "name": "Die magische Prüfung",
   "location": {
-   "name": "Solingen"
+   "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/der-stern-von-bethlehem/2026-12-24",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/die-magische-prufung/2026-12-26",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Heiligabend im AGGUA",
+  "name": "Familienführung",
   "location": {
-   "name": "Troisdorf"
+   "name": "Dortmund"
   },
-  "url": "https://www.kaenguru-online.de/kalender/sport/heiligabend-im-aggua/2026-12-24",
-  "kinder": false,
+  "url": "https://www.kaenguru-online.de/kalender/museum/familienfuehrung-5/2026-12-26",
+  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -49,16 +49,16 @@
   "location": {
    "name": "Heilig Landstichting"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/lichterfest-2026-1/2026-12-24",
+  "url": "https://www.kaenguru-online.de/kalender/museum/lichterfest-2026-1/2026-12-25",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Märchenwald-Winterzauber",
+  "name": "Mitmach-Rallye für Familien",
   "location": {
-   "name": "Odenthal"
+   "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-24",
+  "url": "https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-26",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -72,66 +72,39 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Auf der Suche nach der Weihnachtswerkstatt\"",
+  "name": "Märchenwald-Winterzauber",
   "location": {
-   "name": "Brühl"
+   "name": "Odenthal"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/auf-der-suche-nach-der-weihnachtswerkstatt/2026-12-24",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Auf der Suche nach der Weihnachtswerkstatt\"",
-  "location": {
-   "name": "Frechen"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/kino/auf-der-suche-nach-der-weihnachtswerkstatt-4/2026-12-24",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Der Feuervogel\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/der-feuervogel/2026-12-24",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Der Zauber von Oz\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/der-zauber-von-oz/2026-12-24",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Der kleine Weihnachtsbaum\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/der-kleine-weihnachtsbaum/2026-12-24",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Die Weihnachtsgeschichte erzählt vom Engel und vom Esel\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel/2026-12-24",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Ein Weihnachtsmärchen\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/ein-weihnachtsmaerchen/2026-12-24",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-26",
   "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„BlubberBlasen SeifenZauber\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-12-26",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Der König verschenkt was\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-26",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Der Regenbogenfisch“",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-2/2026-12-26",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -153,6 +126,24 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
+  "name": "„Hänsel und Gretel\"",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-25",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Moby Dünn\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-26",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
   "name": "„On Air\"",
   "location": {
    "name": "Bonn"
@@ -162,20 +153,29 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Pettersson und Findus - Das schönste Weihnachten überhaupt\"",
+  "name": "„Pinocchio\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/pettersson-und-findus-das-schoenste-weihnachten-ueberhaupt-1/2026-12-24",
+  "url": "https://www.kaenguru-online.de/kalender/theater/pinocchio-1/2026-12-25",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Shaun das Schaf - Spuk im Kürbisfeld“",
+  "name": "„Pinocchio\"",
   "location": {
-   "name": "Brühl"
+   "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/shaun-das-schaf-spuk-im-kuerbisfeld-7/2026-12-24",
+  "url": "https://www.kaenguru-online.de/kalender/theater/pinocchio-1/2026-12-26",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Titanic\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/titanic/2026-12-25",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  }

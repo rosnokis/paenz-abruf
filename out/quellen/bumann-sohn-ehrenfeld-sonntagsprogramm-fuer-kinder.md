@@ -1,22 +1,6 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 23 to Dec 24](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
-[Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
-[KARAOKE](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
-Wed, Dec 23, 2026
-7:00 PM
-19:00
-Thu, Dec 24, 2026
-1:00 AM
-01:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261223T180000Z/20261224T000000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/23/karaoke?format=ical)
-MITTWOCH / 23.12.26 / 19:00
-KARAOKE
-BRING YOUR FAVOURITE SONGS & FRIENDS!
-FREE ENTRY
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 [Dec 25 to Dec 26](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
 [Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
 [PARTY // TOO HOT](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
@@ -32,10 +16,13 @@ FREITAG / 25.12.26 / 22:00 - 05:00
 TOO HOT
 DJ: JULES MILANO
 MUSIC: HIPHOP x R&B x HOUSE x LATE 90s x EARLY 00s
+FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
 [Dec 26 to Dec 27](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
 [Party](https://www.bumannundsohn.de/programm?category=Party)
 [PARTY // FELIZ BUMIDAD](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
+7:00 PM
+19:00
 Sun, Dec 27, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD&dates=20261226T180000Z/20261227T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2?format=ical)
@@ -59,11 +46,16 @@ SONNTAG / 27.12.26 / 13:00 - 18:00
 GOOD COFFEE x GOOD MUSIC x GOOD ENERGY
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency)
 [Dec 27 to Dec 28](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
+[Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
 Mon, Dec 28, 2026
+1:00 AM
+01:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261227T180000Z/20261228T000000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/27/karaoke?format=ical)
 SONNTAG / 27.12.26 / 19:00
+KARAOKE
+BRING YOUR FAVOURITE SONGS & FRIENDS!
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
 [Dec 28 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
 [Konzert](https://www.bumannundsohn.de/programm?category=Konzert)
@@ -261,6 +253,14 @@ Wed, Feb 10, 2027
 DIENSTAG / 09.02.2027 / 16:00 - 03:00
 [TICKETS](https://t.rausgegangen.de/tickets/karneval-dienstag-2027)
 [View Event →](https://www.bumannundsohn.de/programm/2027/02/09/karnevaldienstag2027)
+[Dec 23 to Dec 24](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
+[KARAOKE](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
+Wed, Dec 23, 2026
+Thu, Dec 24, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261223T180000Z/20261224T000000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/23/karaoke?format=ical)
+MITTWOCH / 23.12.26 / 19:00
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 [Dec 22 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/22/gluhweinbingo)
 Tuesday, December 22, 2026
@@ -534,16 +534,3 @@ DIENSTAG / 01.12.26 / 19:00 - 23:30
 Power Point Dating by Rausgegangen
 [TICKETS](https://rausgegangen.de/events/queer-love-at-first-slide-koln-power-point-dating-by-rausgeg-0/)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
-[Dec 1 5:00 PM 17:00](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
-[Kiel - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
-5:00 PM
-17:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Kiel%20-%201.%20FC%20K%C3%B6ln&dates=20261201T160000Z/20261201T190000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln?format=ical)
-DIENSTAG / 01.12.26 / 17:00 - 20:00
-DFB Pokal, Achtelfinale
-Kiel - 1. FC Köln (Anstoß: 18:00 Uhr)
-LIVE im BACKYARD
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/dfb-pokal-kiel-1-fc-koln)
-Auch ohne Reservierung könnt ihr das Spiel bei uns gucken.
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)

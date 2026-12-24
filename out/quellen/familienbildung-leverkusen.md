@@ -30,8 +30,9 @@ Anmeldung auf Warteliste
 ★ [PEKiP® geb. November 2026 Wann: Do. 21.01.2027, 11.00 Uhr - Do. 11.11.2027 Wo: Gruppenraum 2 Nr.: Z1EK108](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK108/kursname/PEKiP%20geb%20November%202026/kategorie-id/81)
 ★ [PEKiP® geb. Dezember 2026 Wann: Fr. 26.02.2027, 9.00 Uhr - Fr. 19.11.2027 Wo: Gruppenraum 2 Nr.: Z1EK109](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK109/kursname/PEKiP%20geb%20Dezember%202026/kategorie-id/81)
 ★ [PEKiP® geb. Januar 2027 Wann: Fr. 12.03.2027, 10.45 Uhr - Fr. 10.12.2027 Wo: Gruppenraum 2 Nr.: Z1EK110](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK110/kursname/PEKiP%20geb%20Januar%202027/kategorie-id/81)
-PLÄTZE FREI /
+Anmeldung möglich /
 ★ [PEKiP® geb. Februar 2027 Wann: Mi. 28.04.2027, 9.00 Uhr - Mi. 12.01.2028 Wo: Gruppenraum 2 Nr.: Z1EK111](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK111/kursname/PEKiP%20geb%20Februar%202027/kategorie-id/81)
+PLÄTZE FREI /
 ★ [PEKiP® geb. März 2027 Wann: Mi. 12.05.2027, 11.00 Uhr - Mi. 26.01.2028 Wo: Gruppenraum 2 Nr.: Z1EK112](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK112/kursname/PEKiP%20geb%20Maerz%202027/kategorie-id/81)
 ★ [PEKiP® geb. April 2027 Wann: Mo. 12.07.2027, 9.00 Uhr - Mo. 08.05.2028 Wo: Gruppenraum 2 Nr.: Z3EK101](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z3EK101/kursname/PEKiP%20geb%20April%202027/kategorie-id/81)
 ★ Babymassage
@@ -43,7 +44,7 @@ Topfit nach der Geburt
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/83/orderby/ort/orderbyasc/1)
 ★ [Nr.](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/83/orderby/nr/orderbyasc/1)
 ★ [Mawiba® -Tanzen für Schwangere und Mamas Wann: Mo. 11.01.2027, 9.00 Uhr - Mo. 08.03.2027 Wo: Gymnastikhalle Nr.: Z1EK090](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK090/kursname/Mawiba%20-Tanzen%20fuer%20Schwangere%20und%20Mamas/kategorie-id/83)
-Anmeldung möglich /
+fast ausgebucht /
 ★ [Einfach singen! - Schwangerenedition Wann: Di. 12.01.2027, 17.00 Uhr - Di. 09.03.2027 Wo: Café Nr.: Z1EK763](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK763/kursname/Einfach%20singen%20-%20Schwangerenedition/kategorie-id/83)
 ★ [Yoga für Mamas mit Baby oder Krabbelkind Wann: Di. 12.01.2027, 13.30 Uhr - Di. 16.03.2027 Wo: Gymnastikhalle Nr.: Z1EK620](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK620/kursname/Yoga%20fuer%20Mamas%20mit%20Baby%20oder%20Krabbelkind/kategorie-id/83)
 ★ [Mawiba® -Tanzen für Schwangere und Mamas Wann: Mo. 05.04.2027, 9.00 Uhr - Mo. 10.05.2027 Wo: Gymnastikhalle Nr.: Z1EK091](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK091/kursname/Mawiba%20-Tanzen%20fuer%20Schwangere%20und%20Mamas/kategorie-id/83)
@@ -288,7 +289,6 @@ Kochtreffs
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/80/orderby/ort/orderbyasc/1)
 ★ [Nr.](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/80/orderby/nr/orderbyasc/1)
 ★ [Gemeinsam kochen - individueller Kochkurs Wann: Fr. 15.01.2027, 18.30 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV200](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV200/kursname/Gemeinsam%20kochen%20-%20individueller%20Kochkurs/kategorie-id/80)
-fast ausgebucht /
 ★ [Gemeinsam kochen - individueller Kochkurs Wann: Sa. 16.01.2027, 18.30 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV201](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV201/kursname/Gemeinsam%20kochen%20-%20individueller%20Kochkurs/kategorie-id/80)
 ★ [Gemeinsam kochen - individueller Kochkurs Wann: So. 17.01.2027, 11.00 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV214](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV214/kursname/Gemeinsam%20kochen%20-%20individueller%20Kochkurs/kategorie-id/80)
 ★ [Gemeinsam kochen - individueller Kochkurs Wann: Fr. 22.01.2027, 15.00 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV202](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV202/kursname/Gemeinsam%20kochen%20-%20individueller%20Kochkurs/kategorie-id/80)

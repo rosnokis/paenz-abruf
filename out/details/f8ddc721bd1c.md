@@ -1,6 +1,6 @@
 URL: https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-26
-ABGERUFEN: 2026-12-15T21:25
-VON: kaenguru-kalender-fuer-minis-babys-kleinkinder
+ABGERUFEN: 2026-12-25T00:27
+VON: kaenguru-familienmagazin-koeln-bonn
 
 ★ Für Minis
 „Moby Dünn"
@@ -33,5 +33,5 @@ Thürmchenswall 25
 Veranstalter Info
 Veranstalter Informationen
 [Auf Google Maps anzeigen](https://www.google.de/maps?q=Thürmchenswall 25+50668+Köln)
-[vorherige Veranstaltung „Pinocchio"](https://www.kaenguru-online.de/kalender/theater/pinocchio-1/2026-12-25)
+[vorherige Veranstaltung „On Air"](https://www.kaenguru-online.de/kalender/theater/on-air/2026-12-25)
 ★ [nächste Veranstaltung Familienführung](https://www.kaenguru-online.de/kalender/museum/familienfuehrung-5/2026-12-27)

@@ -23,12 +23,10 @@ MO
 21
 22
 23
+24
 25
 26
 28
-DO 24.12.
-[DO 24.12. SHGD Hansaring | Selbsthilfe Depressionen 18:00 Alte Feuerwache Köln](https://altefeuerwachekoeln.de/programm/shgd-hansaring-selbsthilfe-depressionen-16/)
-[DO 24.12. Anonyme Alkoholiker | lesbisch/schwul 19:30 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-lesbisch-schwul-16/)
 SO 27.12.
 [SO 27.12. Narcotics Anonymous | persisch 14:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-persisch-13/)
 [SO 27.12. Narcotics Anonymous 18:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-6/)

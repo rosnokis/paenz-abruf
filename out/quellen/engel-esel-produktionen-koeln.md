@@ -6,12 +6,6 @@ Wir sind
 Engel&Esel-Produktionen
 ★ Theater. Aus Köln. Für Kinder und Familien.
 TERMINE
-Dezember 2026
-24
-Dez.
-[Die Weihnachtsgeschichte erzählt vom Engel & vom Esel](https://www.koelnticket.de/eventseries/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-4153968/)
-Donnerstag, Volksbühne am Rudolfplatz
-[Info](https://www.koelnticket.de/eventseries/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-4153968/)
 Januar 2027
 10
 Jan.
@@ -28,7 +22,12 @@ Mittwoch, Bürgerzentrum Nippes
 [Fridolino Al(l)aaf](https://www.springmaus-theater.de/events/engelesel-produktionen-allaaf-fridolino-entdeckt-den-karneval-1817.html)
 Samstag, Haus der Springmaus
 [Info](https://www.springmaus-theater.de/events/engelesel-produktionen-allaaf-fridolino-entdeckt-den-karneval-1817.html)
+24
 [Fridolino Al(l)aaf](https://senftoepfchen-theater.reservix.de/p/reservix/event/2578837)
 [Info](https://senftoepfchen-theater.reservix.de/p/reservix/event/2578837)
+30
+[Fridolino Al(l)aaf](https://senftoepfchen-theater.reservix.de/p/reservix/event/2578838)
+Samstag, Senftöpfchen
+[Info](https://senftoepfchen-theater.reservix.de/p/reservix/event/2578838)
 Keine Veranstaltung gefunden!
 Mehr laden

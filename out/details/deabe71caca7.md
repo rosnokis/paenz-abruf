@@ -1,14 +1,14 @@
 URL: https://www.qultor.de/veranstaltungen/jeder-mensch-kann-koelner-werden-in-nur-60-minuten
-ABGERUFEN: 2026-12-17T23:46
+ABGERUFEN: 2026-12-25T00:27
 VON: qultor-kinder
 
 Die Köln-Show: Jeder Mensch kann Kölner werden - in nur 60 Minuten
 Vorschaubild © Senftöpfchen Theater | Veranstaltungsbild © Senftöpfchen Theater
 Beschreibung Spieltermine Barriereinformationen Themen und Schlagwörter
 Nächster Termin
-Samstag 19.12.2026, 15:00 Uhr
+Dienstag 29.12.2026, 15:00 Uhr
 Senftöpfchen Theater
-Alle 3 Termine & Tickets
+Alle 2 Termine & Tickets
 Beschreibung
 ca. 60 Minuten
 Mit Pause
@@ -23,11 +23,9 @@ Do laachste disch kapott!!!
 Termine und Tickets
 Spieltermine
 Alle Termine: Senftöpfchen Theater, Große Neugasse 2-4, 50667 Köln
-Samstag 19.12.2026 15:00 Uhr
+Dienstag 29.12.2026 15:00 Uhr
 [Senftöpfchen Theater](https://www.qultor.de/kulturschaffende/senftoepfchen-theater)
 Große Neugasse 2-4 | 50667 Köln
-[Ticketlink](https://senftoepfchen-theater.reservix.de/tickets-die-koeln-show-jeder-mensch-kann-koelner-werden-in-nur-60-minuten-in-koeln-senftoepfchen-theater-am-19-12-2026/e2462321)
-Dienstag 29.12.2026 15:00 Uhr
 [Ticketlink](https://senftoepfchen-theater.reservix.de/tickets-die-koeln-show-jeder-mensch-kann-koelner-werden-in-nur-60-minuten-in-koeln-senftoepfchen-theater-am-29-12-2026/e2462322)
 Mittwoch 30.12.2026 15:00 Uhr
 [Ticketlink](https://senftoepfchen-theater.reservix.de/tickets-die-koeln-show-jeder-mensch-kann-koelner-werden-in-nur-60-minuten-in-koeln-senftoepfchen-theater-am-30-12-2026/e2462323)
@@ -58,6 +56,5 @@ Schaltfläche: Audiodeskription
 Schaltfläche: Assistenzhund
 Schaltfläche: Hoher visuell erlebbarer Anteil
 Schaltfläche: Hoher auditiv erlebbarer Anteil
-Termin (strukturiert): 2026-12-19T15:00:00+01:00 | Jeder Mensch kann Kölner werden - in nur 60 Minuten | Senftöpfchen Theater | Große Neugasse 2-4, 50667 Köln | EventScheduled
 Termin (strukturiert): 2026-12-29T15:00:00+01:00 | Jeder Mensch kann Kölner werden - in nur 60 Minuten | Senftöpfchen Theater | Große Neugasse 2-4, 50667 Köln | EventScheduled
 Termin (strukturiert): 2026-12-30T15:00:00+01:00 | Jeder Mensch kann Kölner werden - in nur 60 Minuten | Senftöpfchen Theater | Große Neugasse 2-4, 50667 Köln | EventScheduled

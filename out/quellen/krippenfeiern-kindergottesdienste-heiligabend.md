@@ -110,9 +110,13 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[„Können wir einander einfach frohe Weihnachten wünschen?“ – Weihnachtspredigt aus der Reformationskirche von Stadtsuperintendent Bernhard Seiger](https://www.kirche-koeln.de/koennen-wir-einander-einfach-frohe-weihnachten-wuenschen-weihnachtspredigt-aus-der-reformationskirche-von-stadtsuperintendent-bernhard-seiger/)
+25. Dezember 2026
+Können wir einander in Zeiten von Krieg, gesellschaftlicher Spaltung und persönlicher Verunsicherung einfach „Frohe Weihnachten“ wünschen? Stadtsuperintendent Bernhard Seiger ist in seiner Weihnachtspredigt in der Reformationskirche in Köln-Bayenthal an Heiligabend …
+[weiterlesen](https://www.kirche-koeln.de/koennen-wir-einander-einfach-frohe-weihnachten-wuenschen-weihnachtspredigt-aus-der-reformationskirche-von-stadtsuperintendent-bernhard-seiger/)
 [Ein Segen vom Segensbüro: Wir wünschen frohe Weihnachten!](https://www.kirche-koeln.de/wir-wuenschen-frohe-und-gesegnete-weihnachten/)
 24. Dezember 2026
-„Denn siehe, ich will ein Neues schaffen, jetzt wächst es auf, erkennt ihr’s denn nicht?“ – Jesaja 43,19 Ein Jahr voller Begegnungen, bewegender Geschichten und gemeinsamer Erfahrungen liegt hinter uns. Wir …
+„Denn siehe, ich will ein Neues schaffen, jetzt wächst es auf, erkennt ihr’s denn nicht?“ – Jesaja 43,19 Ein Jahr …
 [weiterlesen](https://www.kirche-koeln.de/wir-wuenschen-frohe-und-gesegnete-weihnachten/)
 [Unsere Wochentipps: Kirchengemeinden laden zu Weihnachtsgottesdiensten ein](https://www.kirche-koeln.de/unsere-wochentipps-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein/)
 23. Dezember 2026
@@ -133,10 +137,6 @@ Jedes Jahr im Dezember begegnet sie uns wieder: in Krippenspielen, auf Weihnacht
 [Heiligabend im Zirkuszelt: Weihnachtsgottesdienste in der Manege](https://www.kirche-koeln.de/heiligabend-im-zirkuszelt-weihnachtsgottesdienste-in-der-manege/)
 Weihnachten in der Manege statt in der Kirche: In Pulheim und Widdersdorf feiert die Evangelische Heilig-Geist-Gemeinde in diesem Jahr Heiligabend …
 [weiterlesen](https://www.kirche-koeln.de/heiligabend-im-zirkuszelt-weihnachtsgottesdienste-in-der-manege/)
-[Frohes Fest! Kirchengemeinden laden zu Weihnachtsgottesdiensten ein](https://www.kirche-koeln.de/frohes-fest-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein-6/)
-19. Dezember 2026
-Ob voller Vorfreude, mit einem schweren Herzen oder auf der Suche nach einem Moment der Ruhe: Weihnachten ist für alle …
-[weiterlesen](https://www.kirche-koeln.de/frohes-fest-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein-6/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und
