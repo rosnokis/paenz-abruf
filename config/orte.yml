@@ -6,22 +6,10 @@ orte:
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
-- place: Kölner Philharmonie, Bischofsgartenstraße 1, Altstadt
-  veedel: Altstadt
-  versuche: 0
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
-  versuche: 2
+  versuche: 3
   grund: kein passender Treffer nahe Bonn
-- place: Stöckchen, Escher Straße 160, Bilderstöckchen
-  veedel: Bilderstöckchen
-  versuche: 0
-- place: Turnhalle Kretzerstraße, Nippes
-  veedel: Nippes
-  versuche: 0
-- place: Turnhalle Osterather Straße, Nippes
-  veedel: Nippes
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -562,6 +550,12 @@ orte:
   lon: 6.96082
   quelle: osm
   stand: '2026-12-07'
+- place: Kölner Philharmonie, Bischofsgartenstraße 1, Altstadt
+  veedel: Altstadt
+  lat: 50.94062
+  lon: 6.96082
+  quelle: osm
+  stand: '2026-12-24'
 - place: Kölner Seilbahn, Station Zoo (Riehl) oder Station Rheinpark
   veedel: Riehl
   lat: 50.95358
@@ -951,6 +945,12 @@ orte:
   lon: 6.92092
   quelle: osm
   stand: '2026-12-07'
+- place: Stöckchen, Escher Straße 160, Bilderstöckchen
+  veedel: Bilderstöckchen
+  lat: 50.96433
+  lon: 6.9346
+  quelle: osm
+  stand: '2026-12-24'
 - place: Talstraße 4, Leverkusen
   veedel: Leverkusen
   lat: 51.07007
@@ -1011,6 +1011,18 @@ orte:
   lon: 6.96422
   quelle: osm
   stand: '2026-12-07'
+- place: Turnhalle Kretzerstraße, Nippes
+  veedel: Nippes
+  lat: 50.96778
+  lon: 6.96349
+  quelle: osm
+  stand: '2026-12-24'
+- place: Turnhalle Osterather Straße, Nippes
+  veedel: Nippes
+  lat: 50.96016
+  lon: 6.93627
+  quelle: osm
+  stand: '2026-12-24'
 - place: Verein KluG, Liebigstr. 257, Nippes
   veedel: Nippes
   lat: 50.95855
