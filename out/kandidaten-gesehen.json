@@ -12,6 +12,12 @@
   ],
   "zuerst": "2026-12-18"
  },
+ "aggua.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-24"
+ },
  "airbnb.de": {
   "quellen": [
    "verliebtinkoeln-wochenendtipps"
@@ -69,6 +75,19 @@
   ],
   "zuerst": "2026-12-20"
  },
+ "buergerhausstollwerck.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-24"
+ },
+ "bundeskunsthalle.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn",
+   "kaenguru-kalender-fuer-minis-babys-kleinkinder"
+  ],
+  "zuerst": "2026-12-24"
+ },
  "burgsatzvey.de": {
   "quellen": [
    "mit-vergnuegen-koeln-familien-events",
@@ -76,6 +95,12 @@
    "kaenguru-familienmagazin-koeln-bonn"
   ],
   "zuerst": "2026-12-19"
+ },
+ "casselly-wintercircus.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-24"
  },
  "cassiopeia-buehne.de": {
   "quellen": [
@@ -91,6 +116,25 @@
    "mit-vergnuegen-koeln-familien-events"
   ],
   "zuerst": "2026-12-15"
+ },
+ "circus-charlesmonroe.de": {
+  "quellen": [
+   "familienhopper-koeln",
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-24"
+ },
+ "cirque-bouffon.com": {
+  "quellen": [
+   "familienhopper-koeln"
+  ],
+  "zuerst": "2026-12-24"
+ },
+ "cocomico-theater.de": {
+  "quellen": [
+   "kaenguru-musik-kalender-kinderkonzerte-musiktheate"
+  ],
+  "zuerst": "2026-12-24"
  },
  "curiouskids.de": {
   "quellen": [
@@ -130,6 +174,18 @@
    "kaenguru-kalender-fuer-minis-babys-kleinkinder"
   ],
   "zuerst": "2026-12-20"
+ },
+ "evangelisch-ehrenfeld.de": {
+  "quellen": [
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-24"
+ },
+ "evangelisch-in-lindenthal.de": {
+  "quellen": [
+   "kaenguru-musik-kalender-kinderkonzerte-musiktheate"
+  ],
+  "zuerst": "2026-12-24"
  },
  "familienseminar.info": {
   "quellen": [
@@ -296,6 +352,12 @@
    "qultor-kinder"
   ],
   "zuerst": "2026-12-10"
+ },
+ "maerchenwald-altenberg.ticket.io": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-24"
  },
  "makk.de": {
   "quellen": [

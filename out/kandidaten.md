@@ -1,17 +1,17 @@
-STAND: 2026-12-23T00:48
+STAND: 2026-12-24T00:44
 # Veranstalter-Kandidaten (noch keine Quelle)
 
 Domains, die auf Übersichtsseiten in Zeilen mit Kleinkind-Stichwort verlinkt sind und noch nicht in config/quellen.yml stehen. Jede Domain erscheint nur einmal (danach in kandidaten-gesehen.json). Nur Hinweise: vor Aufnahme prüfen.
 
-- **funtastico-musical.de** (4× bei kaenguru-musik-kalender-kinderkonzerte-musiktheate): [www.funtastico-musical.de](http://www.funtastico-musical.de) – Detailseite https://www.kaenguru-online.de/kalender/musik/arielle-unter-wasser-ist-was-los/2027-02-28: Musik
-- **kinoheld.de** (3× bei familienhopper-koeln): [online](https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellung/92681000023MHWBOTF?target=self&mode=widget&change=0&rb=1) – Detailseite https://familienhopper.de/events/auf-der-suche-nach-der-weihnachtswerkstatt-koeln-2026-12-20: Symbolbild
-- **litlev.wordpress.com** (3× bei lust-auf-leverkusen-familie-kinder): [Förderverein Literatur in Leverkusen e.V.](https://litlev.wordpress.com/) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/lara-hoert-zu/2026-12-15-16-00/: © Stadtbibliothek Leverkusen
-- **morsbroich.de** (3× bei lust-auf-leverkusen-familie-kinder): [www.morsbroich.de](https://www.morsbroich.de) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/museumsfloehe/2026-12-09-09-30/: © Museum Morsbroich
-- **odeon-koeln.de** (3× bei kaenguru-familienmagazin-koeln-bonn): [www.odeon-koeln.de](http://www.odeon-koeln.de) – Detailseite https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-3/2026-11-25: Kino
-- **rotary-rhein-wupper.de** (3× bei lust-auf-leverkusen-familie-kinder): [Rotary Clubs Rhein-Wupper](https://rotary-rhein-wupper.de/) – Detailseite https://lust-auf-leverkusen.de/veranstaltung/lara-hoert-zu/2026-12-15-16-00/: © Stadtbibliothek Leverkusen
-- **seniorenportal.stadt-hennef.de** (3× bei kaenguru-familienmagazin-koeln-bonn): [seniorenportal.stadt-hennef.de](http://seniorenportal.stadt-hennef.de) – Detailseite https://www.kaenguru-online.de/kalender/fuer-minis/baby-massage/2026-11-23: Für Minis
-- **treffpunkt-rodenkirchen.koeln** (3× bei verliebtinkoeln-wochenendtipps): [Weitere Infos](https://treffpunkt-rodenkirchen.koeln/event/rodenkirchener-winterzauber-auf-dem-maternusplatz?utm_source=chatgpt.com) – Detailseite https://verliebtinkoeln.com/weihnachtsmaerkte-koeln-veedel-2026/: Anzeige
-- **airbnb.de** (2× bei verliebtinkoeln-wochenendtipps): [Airbnb](https://www.airbnb.de/rooms/5997179?utm_source=chatgpt.com) – Detailseite https://verliebtinkoeln.com/7-aussergewoehnliche-orte-um-in-koeln-und-umgebung-zu-uebernachten/: Anzeige
-- **aok.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.aok.de/pk/rh](http://www.aok.de/pk/rh) – Detailseite https://www.kaenguru-online.de/kalender/fuer-minis/ich-werde-vater-bloss-kein-stress-4/2026-12-05: Für Minis
+- **circus-charlesmonroe.de** (3× bei familienhopper-koeln, kaenguru-familienmagazin-koeln-bonn): [Quelle öffnen ↗](https://circus-charlesmonroe.de/programm) – Detailseite https://familienhopper.de/events/weihnachtscircus-charles-monroe-im-glanz-der-weihnachtszeit-in-ehrenfeld-koeln-2026-12-19: Symbolbild
+- **bundeskunsthalle.de** (2× bei kaenguru-familienmagazin-koeln-bonn, kaenguru-kalender-fuer-minis-babys-kleinkinder): [www.bundeskunsthalle.de](http://www.bundeskunsthalle.de) – Detailseite https://www.kaenguru-online.de/kalender/fuer-minis/kunstzwerge/2026-12-13: Für Minis
+- **casselly-wintercircus.de** (3× bei kaenguru-familienmagazin-koeln-bonn): [www.casselly-wintercircus.de](http://www.casselly-wintercircus.de) – Detailseite https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-21: Dies und Das
+- **maerchenwald-altenberg.ticket.io** (3× bei kaenguru-familienmagazin-koeln-bonn): [online](https://maerchenwald-altenberg.ticket.io/) – Detailseite https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-23: Dies und Das
+- **aggua.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.aggua.de/](http://www.aggua.de/) – Detailseite https://www.kaenguru-online.de/kalender/sport/familiensauna-tag/2026-11-28: Sport
+- **buergerhausstollwerck.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.buergerhausstollwerck.de](http://www.buergerhausstollwerck.de) – Detailseite https://www.kaenguru-online.de/kalender/feste-und-maerkte/der-super-weihnachts-markt-1/2026-12-05: Feste und Märkte
+- **cirque-bouffon.com** (2× bei familienhopper-koeln): [Quelle öffnen ↗](https://www.cirque-bouffon.com/) – Detailseite https://familienhopper.de/events/harmonia-weihnachtsshow-des-cirque-bouffon-in-st-michael-koeln-2026-12-20: Symbolbild
+- **cocomico-theater.de** (2× bei kaenguru-musik-kalender-kinderkonzerte-musiktheate): [online](https://www.cocomico-theater.de/tickets/) – Detailseite https://www.kaenguru-online.de/kalender/musik/conni-das-musical-4/2026-12-13: Musik
+- **evangelisch-ehrenfeld.de** (2× bei verliebtinkoeln-wochenendtipps): [Evangelisch Ehrenfeld](https://www.evangelisch-ehrenfeld.de/jubilaeum-friedenskirche/?utm_source=chatgpt.com) – Detailseite https://verliebtinkoeln.com/weihnachtskonzerte-koeln/: Anzeige
+- **evangelisch-in-lindenthal.de** (2× bei kaenguru-musik-kalender-kinderkonzerte-musiktheate): [www.evangelisch-in-lindenthal.de](http://www.evangelisch-in-lindenthal.de) – Detailseite https://www.kaenguru-online.de/kalender/musik/kinder-singen-hier-jetzt-1/2027-01-23: Musik
 
-… 222 weitere warten bis zur nächsten Nacht.
+… 211 weitere warten bis zur nächsten Nacht.

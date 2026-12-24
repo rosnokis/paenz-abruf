@@ -1,5 +1,5 @@
 URL: https://diezirkusfabrik.com/veranstaltungen-in-der-zirkusfabrik/
-ABGERUFEN: 2026-12-23T00:48
+ABGERUFEN: 2026-12-24T00:44
 VON: tickets.yml
 
 Veranstaltungen in der Zirkusfabrik

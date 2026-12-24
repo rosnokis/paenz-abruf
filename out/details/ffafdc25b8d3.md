@@ -1,5 +1,5 @@
 URL: https://www.mvp.de/nordrhein-westfalen/veranstaltungen/schneekoenigin-das-musical-theater-am-tanzbrunnen-koeln-deutz/
-ABGERUFEN: 2026-12-15T21:25
+ABGERUFEN: 2026-12-24T00:44
 VON: mvp-de-kinder-events-koeln
 
 [Urlaub & Freizeit in Deutschland Urlaub & Freizeit](https://www.mvp.de/)
@@ -75,9 +75,10 @@ Schaltfläche: Angebote
 Schaltfläche: Weitere Kategorien (25)
 Schaltfläche: Veranstaltungen
 Schaltfläche: Weitere Kategorien (12)
+Schaltfläche: Touren
 Schaltfläche: Reiseziel ändern
 Schaltfläche: In Kalender eintragen
 Schaltfläche: suchen
 Schaltfläche: Jetzt Newsletter abonnieren
-Termin (strukturiert): 2027-03-21T11:00:00+01:00 | Schneekönigin - das Musical | Theater am Tanzbrunnen | Rheinparkweg 1, 50679 KÖLN (DEUTZ) | 30.0 EUR | EventScheduled
-Termin (strukturiert): 2027-03-21T15:00:00+01:00 | Schneekönigin - das Musical | Theater am Tanzbrunnen | Rheinparkweg 1, 50679 KÖLN (DEUTZ) | 30.0 EUR | EventScheduled
+Termin (strukturiert): 2027-03-21T11:00:00+01:00 | Schneekönigin - das Musical | Theater am Tanzbrunnen | Rheinparkweg 1, 50679 KÖLN (DEUTZ) | 30.0 EUR InStock | EventScheduled
+Termin (strukturiert): 2027-03-21T15:00:00+01:00 | Schneekönigin - das Musical | Theater am Tanzbrunnen | Rheinparkweg 1, 50679 KÖLN (DEUTZ) | 30.0 EUR InStock | EventScheduled

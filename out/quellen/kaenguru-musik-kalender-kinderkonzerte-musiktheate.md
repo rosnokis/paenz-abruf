@@ -6,14 +6,12 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Hänsel und Gretel"](https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-23)
+[„Hänsel und Gretel"](https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-25)
 ★ Opernklassiker für Familien ab 6 Jahren
-23.12.2026
+25.12.2026
 18:00 Uhr
 Oper Bonn
 Bonn
-[„Hänsel und Gretel"](https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-25)
-25.12.2026
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-26)
 ★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
 26.12.2026

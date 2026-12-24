@@ -2,8 +2,8 @@
 
 ## Quelle: https://www.toni-singt.de/events/
 Dezember 2026
-Mi.
-23
+Do.
+24
 ★ [AUSVERKAUFT: „Toni singt“ Baby Beat in Pulheim für Babys von 10-18 Monate](https://www.toni-singt.de/event/toni-singt-baby-beat-in-pulheim-fuer-babys-von-10-18-monate/)
 4. Dezember 2026 um 9:30 - 5. März 2027 um 10:15
 Caritas Jugendzentrum Pogo
@@ -39,7 +39,6 @@ Meistersingerstraße 50, Essen-Stadtbezirk VII
 12. Januar 2027 um 15:45 - 13. April 2027 um 16:30
 ★ [Tickets kaufen](https://www.toni-singt.de/event/toni-singt-baby-beat-in-essen-23/)
 3 Tickets verfügbar
-Do.
 21
 [Vokalpädagogische Grundlagen I „Toni singt“ in Löhne](https://www.toni-singt.de/event/interne-vokalpaedagogische-grundlagen-i-toni-singt-in-loehne/)
 21. Januar 2027 um 10:00 - 18. März 2027 um 15:00

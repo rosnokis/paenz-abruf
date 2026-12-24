@@ -2,10 +2,10 @@
 
 ## Quelle: https://eventguide.ai/de/koeln/mit-kindern
 ★ Events mit Kindern in Köln
-★ 232 Veranstaltungen für Familien
+★ 225 Veranstaltungen für Familien
 ★ Was kannst du in Köln mit Kindern unternehmen? Hier findest du aktuelle Veranstaltungen mit Familienbezug. Prüfe auf der Eventseite Altersempfehlung, Zeiten und Eintritt, bevor ihr loszieht.
-[Die Weihnachtsgeschichte - erzählt vom Engel und vom Esel, Mi., 23. Dezember – Do., 24. Dezember](https://eventguide.ai/de/event/die-weihnachtsgeschichte-erza-hlt-vom-engel-und-vom-esel-2026-12-23)
-Mi., 23. Dezember – Do., 24. Dezember
+[Die Weihnachtsgeschichte - erzählt vom Engel und vom Esel, Do., 24. Dezember · 11:00 Uhr](https://eventguide.ai/de/event/die-weihnachtsgeschichte-erza-hlt-vom-engel-und-vom-esel-2026-12-24)
+Do., 24. Dezember · 11:00 Uhr
 Die Weihnachtsgeschichte - erzählt vom Engel und vom Esel
 Volksbühne am Rudolfplatz
 ★ [Ein Weihnachtsmärchen, Do., 24. Dezember – So., 27. Dezember](https://eventguide.ai/de/event/ein-weihnachtsma-rchen-2026-12-24)
@@ -18,8 +18,8 @@ Fr., 25. Dezember · 14:00 Uhr
 11. Kölner Weihnachtscircus
 Palastzelt Schanzenviertel
 ab 24,90 €
-[China Lights, Mi., 23. Dezember – Mo., 18. Januar 2027](https://eventguide.ai/de/event/china-lights-2026-12-23)
-Mi., 23. Dezember – Mo., 18. Januar 2027
+[China Lights, Fr., 25. Dezember – Mo., 18. Januar 2027](https://eventguide.ai/de/event/china-lights-2026-12-25)
+Fr., 25. Dezember – Mo., 18. Januar 2027
 China Lights
 Kölner Zoo
 ★ [Heinzels Wintermärchen, Sa., 26. Dezember · 11:00 Uhr](https://eventguide.ai/de/event/heinzels-winterma-rchen-2026-12-26)
@@ -50,10 +50,6 @@ Kölner Stadtgebiet
 Mo., 17. Mai 2027 · ganztägig
 DFB-Pokalfinale der Frauen
 RheinEnergieSTADION
-[Weihnachtsmarkt am Kölner Dom, Mi., 23. Dezember · 11:00 Uhr](https://eventguide.ai/de/event/weihnachtsmarkt-am-ko-lner-dom-2026-12-23)
-Mi., 23. Dezember · 11:00 Uhr
-Weihnachtsmarkt am Kölner Dom
-Roncalliplatz
 ★ [Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme kostenlos) Jahresausklang:, So., 27. Dezember · 11:00 Uhr](https://eventguide.ai/de/event/familienfu-hrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilna-a1106b8fbad15891)
 ★ Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme kostenlos) Jahresausklang:
 Museum Ludwig
@@ -61,6 +57,10 @@ Museum Ludwig
 Do., 31. Dezember · 14:30 Uhr
 ★ Spukgeschichten an Silvester - Familienführung -1,5 Std. Stadtführung
 Römertorbogen
+[Silvester-Krimilichtertour 2026/2027: Der Fluch des Untoten, Do., 31. Dezember · 16:15 Uhr](https://eventguide.ai/de/event/silvester-krimilichtertour-2026-2027-der-fluch-des-untoten-2026-12-31-9376fbc7d6f7ca80)
+Do., 31. Dezember · 16:15 Uhr
+Silvester-Krimilichtertour 2026/2027: Der Fluch des Untoten
+Köln Rodenkirchen Maternusplatz / Mitte des Platzes
 [Drei Haselnüsse für Aschenbrödel – Das Musical, Sa., 23. Januar 2027 · 15:00 Uhr](https://eventguide.ai/de/event/drei-haselnu-sse-fu-r-aschenbro-del-das-musical-2027-01-23-1ff2c1a5dea200ca)
 Sa., 23. Januar 2027 · 15:00 Uhr
 Drei Haselnüsse für Aschenbrödel – Das Musical
@@ -73,10 +73,6 @@ Sartory
 Sa., 03. Juli 2027 · 19:00 Uhr
 15 Jahre Miljö Das große Tanzbrunnen Open Air
 Open Air Am Tanzbrunnen Köln
-[Silvester-Krimilichtertour 2026/2027: Der Fluch des Untoten, Do., 31. Dezember · 16:15 Uhr](https://eventguide.ai/de/event/silvester-krimilichtertour-2026-2027-der-fluch-des-untoten-2026-12-31-9376fbc7d6f7ca80)
-Do., 31. Dezember · 16:15 Uhr
-Silvester-Krimilichtertour 2026/2027: Der Fluch des Untoten
-Köln Rodenkirchen Maternusplatz / Mitte des Platzes
 [Gebrannte Mandeln für Grisou, Do., 07. Januar 2027 · 16:00 Uhr](https://eventguide.ai/de/event/gebrannte-mandeln-fu-r-grisou-2027-01-07-5404b3c64207b6ae)
 Do., 07. Januar 2027 · 16:00 Uhr
 Gebrannte Mandeln für Grisou
@@ -85,6 +81,10 @@ Museum Schnütgen
 So., 10. Januar 2027 · 11:00 Uhr
 Engel&Esel-Produktionen
 Senftöpfchen
+[14. Pfannekuchensitzung - Krickel Krakel Kreideback - Rita + der kleine SCHOSCH, Sa., 23. Januar 2027 – So., 24. Januar 2027](https://eventguide.ai/de/event/14-pfannekuchensitzung-krickel-krakel-kreideback-rita-der-kleine-schosch-2027-01-23)
+Sa., 23. Januar 2027 – So., 24. Januar 2027
+14. Pfannekuchensitzung - Krickel Krakel Kreideback - Rita + der kleine SCHOSCH
+Bürgerzentrum Nippes
 ★ [14. Pfannekuchensitzung – die Karnevalsshow für alle ab 4 Jahren, Sa., 30. Januar 2027 – So., 31. Januar 2027](https://eventguide.ai/de/event/14-pfannekuchensitzung-die-karnevalsshow-fu-r-alle-ab-4-jahren-2027-01-30)
 Sa., 30. Januar 2027 – So., 31. Januar 2027
 ★ 14. Pfannekuchensitzung – die Karnevalsshow für alle ab 4 Jahren
@@ -96,11 +96,10 @@ Pfannekuchensitzung
 So., 02. Mai 2027 · 11:00 Uhr
 Hötzenhof Zaubershow - Helmut Appenzeller
 Volksbühne Am Rudolfplatz
-[14. Pfannekuchensitzung - Krickel Krakel Kreideback - Rita + der kleine SCHOSCH, Sa., 23. Januar 2027 – So., 24. Januar 2027](https://eventguide.ai/de/event/14-pfannekuchensitzung-krickel-krakel-kreideback-rita-der-kleine-schosch-2027-01-23)
-Sa., 23. Januar 2027 – So., 24. Januar 2027
-14. Pfannekuchensitzung - Krickel Krakel Kreideback - Rita + der kleine SCHOSCH
-Bürgerzentrum Nippes
+★ [Kindertheater – Fridolino Al(l)aaf, Mi., 20. Januar 2027 · 10:30 Uhr](https://eventguide.ai/de/event/kindertheater-fridolino-al-l-aaf-2027-01-20-5e2aa82dca31baa8)
+Mi., 20. Januar 2027 · 10:30 Uhr
+★ Kindertheater – Fridolino Al(l)aaf
+Bürgerzentrum Nippes – Scheune
 [14. Pfannekuchensitzung – Krickel Krakel Kreidebacke, Sa., 23. Januar 2027 – So., 24. Januar 2027](https://eventguide.ai/de/event/14-pfannekuchensitzung-krickel-krakel-kreidebacke-2027-01-23-451f122bdf55221a)
 14. Pfannekuchensitzung – Krickel Krakel Kreidebacke
-Bürgerzentrum Nippes – Scheune
 ★ [Mehr laden](https://eventguide.ai/de/koeln/mit-kindern?page=2)

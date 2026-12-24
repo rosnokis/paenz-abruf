@@ -110,9 +110,13 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Ein Segen vom Segensbüro: Wir wünschen frohe Weihnachten!](https://www.kirche-koeln.de/wir-wuenschen-frohe-und-gesegnete-weihnachten/)
+24. Dezember 2026
+„Denn siehe, ich will ein Neues schaffen, jetzt wächst es auf, erkennt ihr’s denn nicht?“ – Jesaja 43,19 Ein Jahr voller Begegnungen, bewegender Geschichten und gemeinsamer Erfahrungen liegt hinter uns. Wir …
+[weiterlesen](https://www.kirche-koeln.de/wir-wuenschen-frohe-und-gesegnete-weihnachten/)
 [Unsere Wochentipps: Kirchengemeinden laden zu Weihnachtsgottesdiensten ein](https://www.kirche-koeln.de/unsere-wochentipps-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein/)
 23. Dezember 2026
-★ Natürlich haben wir heute besondere Wochentipps: Die evangelischen Kirchengemeinden in Köln und Region laden dazu ein, gemeinsam Weihnachten zu feiern. Von stimmungsvollen Christmetten über Familiengottesdienste mit Krippenspiel bis hin zu …
+Natürlich haben wir heute besondere Wochentipps: Die evangelischen Kirchengemeinden in Köln und Region laden dazu ein, gemeinsam Weihnachten zu feiern. …
 [weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein/)
 [Wenn Weihnachten wehtut: Ein offenes Ohr für Sorgen und Ängste](https://www.kirche-koeln.de/evangelische-telefonseelsorge-koeln-ist-rund-um-die-uhr-da-auch-an-weihnachten-2/)
 22. Dezember 2026
@@ -133,9 +137,6 @@ Weihnachten in der Manege statt in der Kirche: In Pulheim und Widdersdorf feiert
 19. Dezember 2026
 Ob voller Vorfreude, mit einem schweren Herzen oder auf der Suche nach einem Moment der Ruhe: Weihnachten ist für alle …
 [weiterlesen](https://www.kirche-koeln.de/frohes-fest-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein-6/)
-[Israel im Jahr 2027: MAK-Veranstaltung lädt am 25. Januar ein](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
-Israel erlebt wieder einmal und in mehrerlei Hinsicht immer noch sehr dynamische Zeiten. Mehr als drei Jahre sind seit dem …
-[weiterlesen](https://www.kirche-koeln.de/israel-im-jahr-2027-mak-veranstaltung-laedt-am-25-januar-ein/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

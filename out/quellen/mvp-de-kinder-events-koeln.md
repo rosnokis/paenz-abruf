@@ -49,41 +49,20 @@ bis 50 €
 ab 200 €
 ★ Kinder-Events in Köln
 Link kopiert!
-1 - 40 von 71
+1 - 40 von 70
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Kartenausschnitt geändert.
-[Engel&Esel-Produktionen - Weihnachtskonzert](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/)
-★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
-Senftöpfchen-Theater, Köln
-Montag, 21. Dezember 2026 und Dienstag, 22. Dezember 2026 - Senftöpfchen-Theater - Köln - Engel&Esel-Produktionen - Weihnachtskonzert
-22.12.2026
-(heute)
-ab
-18,70 €
-[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-weihnachtskonzert-senftoepfchen-theater/)
 [Die Weihnachtsgeschichte erzählt vom Engel und vom Esel](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
 ★ Kinderfreundliches Event
 Volksbühne am Rudolfplatz, KÖLN
-Sonntag, 20. Dezember 2026 bis Donnerstag, 24. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
+Mittwoch, 23. Dezember 2026 und Donnerstag, 24. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
 23.12. bis 24.12.26
-(morgen)
+(heute)
+ab
 12 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
-Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-23&checkout=2026-12-27&q=koeln&label=ms4)
-freie Objekte in Köln bei casamundo.de
-Reisedaten:
-23.12. bis 27.12.26
-ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-23&checkout=2026-12-27&q=koeln&label=ms4)
-Hier ist noch ein Plätzchen frei
-So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
-aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
-Anzeigen zu einer Pause.
-[Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
-Anzeigen finanzieren dieses Portal.
 ★ [Familienprogramm - Tobis kleines Weihnachtswunder - Figurentheater Seifenblasen](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienprogramm-tobis-kleines-weihnachtswunder-figurentheater-pulheim/)
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event
 Theater im Walzwerk, Pulheim
@@ -92,9 +71,22 @@ Theater im Walzwerk, Pulheim
 14,75 €
 ★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienprogramm-tobis-kleines-weihnachtswunder-figurentheater-pulheim/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2618894)
+Anzeige
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-24&checkout=2026-12-28&q=koeln&label=ms4)
+freie Objekte in Köln bei casamundo.de
+Reisedaten:
+24.12. bis 28.12.26
+ändern
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-24&checkout=2026-12-28&q=koeln&label=ms4)
+Hier ist noch ein Plätzchen frei
+So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
+aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
+Anzeigen zu einer Pause.
+[Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
+Anzeigen finanzieren dieses Portal.
 ★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 ★ Kinderoper, KÖLN
-★ bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
+★ Samstag, 26. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
 26.12.26 - 02.01.27
 26,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
@@ -104,10 +96,6 @@ Mittwoch, 30. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Linus Faber -
 31,75 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21811448/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 [Aladin - das Musical - Leverkusen](https://www.mvp.de/leverkusen/veranstaltungen/aladin-das-musical-forum-grosser-saal-leverkusen/)
 Forum Großer Saal, Leverkusen
 Dienstag, 5. Januar 2027 - Forum Großer Saal - Leverkusen - Aladin - das Musical - Theater Liberi
@@ -115,6 +103,10 @@ Dienstag, 5. Januar 2027 - Forum Großer Saal - Leverkusen - Aladin - das Musica
 29 €
 [zur Veranstaltung](https://www.mvp.de/leverkusen/veranstaltungen/aladin-das-musical-forum-grosser-saal-leverkusen/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2547947)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Lachende PÄNZarena 2027](https://www.mvp.de/koeln/veranstaltungen/lachende-paenzarena-2027-lanxess-arena-koeln/)
 ★ Kinderfreundliches Event, Sonstiges Event
 LANXESS arena, KÖLN
@@ -123,8 +115,11 @@ LANXESS arena, KÖLN
 25,90 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/lachende-paenzarena-2027-lanxess-arena-koeln/)
 ★ [Engel&Esel-Produktionen - Fridolino Al(l)aaf - Für Menschen ab 4 Jahren](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-al-l-aaf-fridolino-entdeckt-den/)
+★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
+Senftöpfchen-Theater, Köln
 ★ Sonntag, 10. Januar 2027 bis Samstag, 30. Januar 2027 - Senftöpfchen-Theater - Köln - Engel&Esel-Produktionen - Fridolino Al(l)aaf - Für Menschen ab 4 Jahren
 10.01. bis 30.01.27
+18,70 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-al-l-aaf-fridolino-entdeckt-den/)
 ★ [Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks - Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienspecial-youtuber-matthias-berger-uncut-keine-kameratricks-pulheim/)
 ★ Sonntag, 10. Januar 2027 - Theater im Walzwerk - Pulheim - Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks - Familienspecial YouTuber Matthias...
@@ -307,6 +302,12 @@ Aula der Rheinischen Musikschule, KÖLN
 ★ Freitag, 19. März 2027 und Freitag, 19. März 2027 - Bürgerzentrum Nippes- Altenberger Hof - KÖLN - PhilharmonieVeedel Baby - Blüten, Gräser & Sonnenstäubchen - für...
 19.03.2027
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/philharmonieveedel-baby-blueten-graeser-sonnenstaeubchen-fuer-kinder-bis-2-j-19/)
+[Schneekönigin - das Musical - KÖLN (DEUTZ)](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/schneekoenigin-das-musical-theater-am-tanzbrunnen-koeln-deutz/)
+Theater am Tanzbrunnen, KÖLN (DEUTZ)
+Sonntag, 21. März 2027 und Sonntag, 21. März 2027 - Theater am Tanzbrunnen - KÖLN (DEUTZ) - Schneekönigin - das Musical - Schneekönigin - das Musical | Theater Liberi
+21.03.2027
+30 €
+[zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/schneekoenigin-das-musical-theater-am-tanzbrunnen-koeln-deutz/)
 Karte schließen
 vorherige Seite
 Beim Verschieben der Karte automatisch suchen

@@ -8,23 +8,16 @@
 Alle Termine
 Monat wählen — oder alle Termine auf einen Blick
 Keine passenden Termine gefunden. Bitte einen anderen Suchbegriff versuchen.
-Dezember 2026
-Mi.
-Dez.
-23
-11:00
-★ [Familien Weihnachtsspecial – Tobis kleines Weihnachtswunder](https://www.eventbrite.de/e/1100-familien-weihnachtsspecial-tobis-kleines-weihnachtswunder-tickets-2002282891027)
-Eine kleine Geschichte zur Weihnachtszeit! Neu im Programm des Seifenblasen-Figurentheaters.Der kleine Hund Tobi ist…
-Letzte Karten
-★ [Tickets](https://www.eventbrite.de/e/1100-familien-weihnachtsspecial-tobis-kleines-weihnachtswunder-tickets-2002282891027)
 Januar 2027
 So.
 Jan.
 17
+11:00
 [Ein Koffer voll Dornröschen](https://www.eventbrite.de/e/ein-koffer-voll-dornroschen-tickets-2003790796212)
 ★ Ein alter Koffer öffnet sich – und mit ihm eine kleine Welt aus Märchen und Theater. Gespielt vom Seifenblasen…
 [Tickets](https://www.eventbrite.de/e/ein-koffer-voll-dornroschen-tickets-2003790796212)
 März 2027
+Mi.
 März
 03
 10:30

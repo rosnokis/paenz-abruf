@@ -1,0 +1,189 @@
+[
+ {
+  "name": "Liebig goes Stöckchen // Umzugsphase",
+  "startDate": "2026-10-31T00:00:59+01:00",
+  "endDate": "2026-12-31T23:59:01+01:00",
+  "location": {
+   "name": "Liebig goes Stöckchen // Umzugsphase",
+   "address": "Liebig goes Stöckchen // Umzugsphase"
+  },
+  "kinder": true,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "WINTERPAUSE",
+  "startDate": "2026-12-23T00:00:59+01:00",
+  "endDate": "2027-01-05T23:59:01+01:00",
+  "location": {
+   "name": "WINTERPAUSE",
+   "address": "WINTERPAUSE"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Offene Fahrradwerkstatt",
+  "startDate": "2026-12-26T12:00:00+01:00",
+  "endDate": "2026-12-26T17:00:00+01:00",
+  "location": {
+   "name": "Offene Fahrradwerkstatt",
+   "address": "Offene Fahrradwerkstatt"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Weihnachtsferien - Stöckchen geschlossen",
+  "startDate": "2026-12-28T00:00:59+01:00",
+  "endDate": "2027-01-03T23:59:01+01:00",
+  "location": {
+   "name": "Weihnachtsferien - Stöckchen geschlossen",
+   "address": "Weihnachtsferien - Stöckchen geschlossen"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Offene Fahrradwerkstatt",
+  "startDate": "2027-01-02T12:00:00+01:00",
+  "endDate": "2027-01-02T17:00:00+01:00",
+  "location": {
+   "name": "Offene Fahrradwerkstatt",
+   "address": "Offene Fahrradwerkstatt"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Pop-Up-Café im Stöckchen",
+  "startDate": "2027-01-07T14:00:00+01:00",
+  "endDate": "2027-01-07T17:00:00+01:00",
+  "location": {
+   "name": "Escher Straße 160",
+   "address": "Escher Straße 160"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Offene Fahrradwerkstatt",
+  "startDate": "2027-01-09T12:00:00+01:00",
+  "endDate": "2027-01-09T17:00:00+01:00",
+  "location": {
+   "name": "Offene Fahrradwerkstatt",
+   "address": "Offene Fahrradwerkstatt"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "KLuG e.V. intern im Quartiersbüro",
+  "startDate": "2027-01-13T18:00:00+01:00",
+  "endDate": "2027-01-13T20:00:00+01:00",
+  "location": {
+   "name": "KLuG e.V. intern im Quartiersbüro",
+   "address": "KLuG e.V. intern im Quartiersbüro"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "KLuG eV bei LOSS MER SINGE - zum Kornbrenner, Nippes",
+  "startDate": "2027-01-13T19:30:00+01:00",
+  "endDate": "2027-01-13T21:30:00+01:00",
+  "location": {
+   "name": "KLuG eV bei LOSS MER SINGE - zum Kornbrenner, Nippes",
+   "address": "KLuG eV bei LOSS MER SINGE - zum Kornbrenner, Nippes"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Pop-Up-Café im Stöckchen",
+  "startDate": "2027-01-14T14:00:00+01:00",
+  "endDate": "2027-01-14T17:00:00+01:00",
+  "location": {
+   "name": "Escher Straße 160",
+   "address": "Escher Straße 160"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Naturtag für Kinder und Familien: Nachtwanderung \"Glühwürmchen\"",
+  "startDate": "2027-01-14T15:30:00+01:00",
+  "endDate": "2027-01-14T18:00:00+01:00",
+  "location": {
+   "name": "Naturtag für Kinder und Familien: Nachtwanderung \"Glühwürmchen\"",
+   "address": "Naturtag für Kinder und Familien: Nachtwanderung \"Glühwürmchen\""
+  },
+  "kinder": true,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Mitmachtag Liebig - Aufräumen und Umziehen!",
+  "startDate": "2027-01-15T14:00:00+01:00",
+  "endDate": "2027-01-15T20:00:00+01:00",
+  "location": {
+   "name": "Mitmachtag Liebig - Aufräumen und Umziehen!",
+   "address": "Mitmachtag Liebig - Aufräumen und Umziehen!"
+  },
+  "kinder": true,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Offene Fahrradwerkstatt",
+  "startDate": "2027-01-16T12:00:00+01:00",
+  "endDate": "2027-01-16T17:00:00+01:00",
+  "location": {
+   "name": "Offene Fahrradwerkstatt",
+   "address": "Offene Fahrradwerkstatt"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Pop-Up-Café im Stöckchen",
+  "startDate": "2027-01-21T14:00:00+01:00",
+  "endDate": "2027-01-21T17:00:00+01:00",
+  "location": {
+   "name": "Escher Straße 160",
+   "address": "Escher Straße 160"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Mitmachtag Stöckchen",
+  "startDate": "2027-01-22T14:00:00+01:00",
+  "endDate": "2027-01-22T20:00:00+01:00",
+  "location": {
+   "name": "Mitmachtag Stöckchen",
+   "address": "Mitmachtag Stöckchen"
+  },
+  "kinder": true,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Mitmachtag Stöckchen",
+  "startDate": "2027-01-23T10:00:00+01:00",
+  "endDate": "2027-01-23T20:00:00+01:00",
+  "location": {
+   "name": "Mitmachtag Stöckchen",
+   "address": "Mitmachtag Stöckchen"
+  },
+  "kinder": true,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Offene Fahrradwerkstatt",
+  "startDate": "2027-01-23T12:00:00+01:00",
+  "endDate": "2027-01-23T17:00:00+01:00",
+  "location": {
+   "name": "Offene Fahrradwerkstatt",
+   "address": "Offene Fahrradwerkstatt"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ }
+]

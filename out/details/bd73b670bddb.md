@@ -1,10 +1,22 @@
 URL: https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/
-ABGERUFEN: 2026-12-07T02:11
+ABGERUFEN: 2026-12-24T00:44
 VON: verliebtinkoeln-wochenendtipps
 
 Kölsche Sprache
+[Frohe Weihnachten auf Kölsch: Die schönsten Weihnachtsgrüße, Wörter und Sprüche](https://verliebtinkoeln.com/22-koelsche-weihnachtswoerter-die-so-schoen-sind-dass-sie-jeder-kennen-sollte/)
+Wie wünscht man sich in Köln frohe Weihnachten oder einen guten Rutsch auf Kölsch? Für das Weihnachtsfest und den Jahreswechsel gibt es in der kölschen Sprache zahlreiche besondere Wörter, Redewendungen und Sprüche. Manche von ihnen werden heute nur noch selten verwendet –…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 23.12.2026 • 4 Min. Lesedauer
+[9 kölsche Sprüche über die Liebe, mit denen man Herzen erobert](https://verliebtinkoeln.com/flirt-sprueche-op-koelsch/)
+Wie sagt man eigentlich einem Menschen op Kölsch, dass man ihn liebt? Und welche kölschen Sprüche eignen sich, wenn man jemandem ein besonders schönes Kompliment…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 09.12.2026 • 3 Min. Lesedauer
+[Kölsche Wörter für Berufe – was Blöh, Pützer und Mürer bedeuten](https://verliebtinkoeln.com/19-namen-fuer-berufe-die-es-so-nur-in-koeln-gibt/)
+Der Huusmeister ist der Hausmeister, der Blöh ist der Polizist. Und im Brauhaus bringt der Köbes das Bier an den Tisch, das der Zappes am…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 09.12.2026 • 2 Min. Lesedauer
+[Bönnsch und Kölsch: So unterscheidet sich der Bonner Dialekt vom Kölner](https://verliebtinkoeln.com/spricht-man-in-bonn-noch-koelsch-eine-erklaerung/)
+Spricht man in Bonn eigentlich noch Kölsch? Auch wenn Kölner viele Wörter wiedererkennen dürften, hat Bonn eine eigene traditionelle Mundart: Bönnsch. Beide Dialekte sind eng…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 09.12.2026 • 4 Min. Lesedauer
 [17 kölsche Sätze, die mit „Isch hann“ beginnen](https://verliebtinkoeln.com/11-koelsche-saetze-die-mit-isch-han-beginnen/)
-Unsere kölsche Sprache zeichnet es ja aus, dass wir so manche Eigenart haben, die uns vom Rest der Welt unterscheidet. Unter anderem haben wir Satzanfänge, die gerne mal mit „Isch hann“ … beginnen. Klar, gibt es sinngemäß im Hochdeutschen auch – aber…
+Unsere kölsche Sprache zeichnet es ja aus, dass wir so manche Eigenart haben, die uns vom Rest der Welt unterscheidet. Unter anderem haben wir Satzanfänge,…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 05.12.2026 • 2 Min. Lesedauer
 [„Brod der en Ääz!“ – Verstehst du diese 7 kölschen Redensarten? Mach den Test!](https://verliebtinkoeln.com/koelsche-redensarten-quiz/)
 Wenn dir jemand auf Kölsch rät, dir eine Erbse zu braten, geht es selten ums Abendessen. Und wer wissen soll, was die Butter kostet, muss…
@@ -30,18 +42,6 @@ Anzeige – Es gibt Abende, die gehören für viele Kölner zur Vorweihnachtszei
 [Kölsche Sprache: Woher der Begriff Öllich für Zwiebel kommt](https://verliebtinkoeln.com/zwiebel-koelsch-oellich/)
 Jeder Kölsche kennt es: Eine Zwiebel heißt in Köln nicht Zwiebel, sondern Öllich. Was man nicht alles mit Öllich verfeinern kann: Natürlich das Mettbrötchen, aber…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 21.10.2026 • 2 Min. Lesedauer
-[Kölsche Sprache: Was bedeutet das Wort Plümo?](https://verliebtinkoeln.com/koelsche-sprache-was-bedeutet-das-wort-pluemo/)
-Irgendwie hat es jeder schonmal gehört – aber ohne Vorwissen ist es schwierig, das kölsche Wort Plümo ins Hochdeutsche zu übersetzen. Es hat aber wie…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 21.10.2026 • 2 Min. Lesedauer
-[23 Sätze, die Kölner sagen, wenn sie sich entschuldigen](https://verliebtinkoeln.com/was-sagen-koelner-wenn-sie-sich-entschuldigen/)
-Kölsche Sprache, schöne Sprache. Das Besondere an der kölschen Sprache ist ja, dass es für fast alles eigene Ausdrücke gibt. Das gilt auch, wenn man…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 20.10.2026 • 2 Min. Lesedauer
-[Welche Note schaffst du in diesem Test zur kölschen Sprache?](https://verliebtinkoeln.com/vokabeltest-koelschen-sprache/)
-Hefte raus! Vokalbeltest! Hier kannst du testen, wie gut du wirklich in der kölschen Sprache bist und ob du die Bedeutung von typischen kölschen Wörtern…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 19.10.2026 • 2 Min. Lesedauer
-[Pullem, Bröhl, Schäbbisch Gläbbisch: So sprechen die Menschen rund um Köln ihre Ortsnamen aus](https://verliebtinkoeln.com/ortsnamen-koeln-umland-dialekt-aussprache/)
-Wer in Pulheim wohnt, sagt nicht unbedingt Pulheim. Für viele Einheimische heißt die Stadt einfach Pullem. Aus Brühl wird Bröhl, aus Troisdorf wird Troosdorf und…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 17.10.2026 • 4 Min. Lesedauer
 Schaltfläche: Alle akzeptieren
 Schaltfläche: Nur funktionale
 Schaltfläche: Optionen verwalten

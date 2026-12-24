@@ -1,99 +1,27 @@
 URL: https://familienhopper.de/koeln/kostenlos/
-ABGERUFEN: 2026-12-15T21:25
+ABGERUFEN: 2026-12-24T00:44
 VON: familienhopper-koeln
 
 ★ [← Alle Familien-Events](https://familienhopper.de/index.html)
 Dezember
+23 DEZ
+Spielen/Entdecken
+★ [Bücherbabys – die literarische Krabbelgruppe](https://familienhopper.de/events/buecherbabys-die-literarische-krabbelgruppe-koeln-2026-12-23)
+Mi, 23. Dez. | 10:15 Uhr Köln · Interim Zentralbibliothek
+Kostenlos Indoor
 Mehrere
 Termine
 Museum/Ausstellung
 ★ [Hafen-Weihnachtsmarkt am Schokoladenmuseum](https://familienhopper.de/events/hafen-weihnachtsmarkt-am-schokoladenmuseum-koeln-2026-11-13)
-Di, 15. Dez. | 11 Uhr · weitere Termine Köln · Rheinauhafen am Schokoladenmuseum
+Mi, 23. Dez. | 11 Uhr · weitere Termine Köln · Rheinauhafen am Schokoladenmuseum
 Kostenlos Outdoor
 ★ Markt/Flohmarkt
 ★ [Weihnachtsmarkt am Kölner Dom](https://familienhopper.de/events/weihnachtsmarkt-am-koelner-dom-koeln-2026-11-16)
-Di, 15. Dez. | 11 Uhr Ruhetag: Sonntag, 22. November 2026 · weitere Termine Köln
+Mi, 23. Dez. | 11 Uhr Ruhetag: Sonntag, 22. November 2026 · weitere Termine Köln
 ★ [Lindenthaler Adventstreff](https://familienhopper.de/events/lindenthaler-adventstreff-koeln-2026-11-19)
-Di, 15. Dez. | 12 Uhr Ruhetag: Sonntag, 22. November 2026 · weitere Termine Köln
-★ [Weihnachtsmarkt Advent am Geisselmarkt](https://familienhopper.de/events/weihnachtsmarkt-advent-am-geisselmarkt-koeln-2026-11-29)
-Di, 15. Dez. | 16 Uhr · weitere Termine Köln · Geisselmarkt, Köln-Ehrenfeld
-15 DEZ
-Spielen/Entdecken
-★ [Spieletester*innen](https://familienhopper.de/events/spieletester-innen-koeln-2026-12-15)
-Di, 15. Dez. | 15 Uhr · 3 weitere bis 22.12. Köln · Stadtteilbibliothek Kalk
-Kostenlos Ohne Anmeldung
+Mi, 23. Dez. | 12 Uhr Ruhetag: Sonntag, 22. November 2026 · weitere Termine Köln
 ★ [Winterzauber am Stadtwald](https://familienhopper.de/events/winterzauber-am-stadtwald-koeln-2026-11-16)
-Di, 15. Dez. | 15 Uhr Ruhetag: Sonntag, 22. November 2026 · weitere Termine Köln · Hültzstraße / Ecke Aachener Straße
-Workshop
-★ [Bilderbuchkino und Bastelspaß](https://familienhopper.de/events/bilderbuchkino-und-bastelspass-koeln-2026-12-15)
-Di, 15. Dez. | 16 Uhr Köln · Stadtteilbibliothek Chorweiler
-★ 4–6 Jahre Anmeldung
-★ [Spielend neue Welten entdecken](https://familienhopper.de/events/spielend-neue-welten-entdecken-koeln-2026-12-15)
-Di, 15. Dez. | 16 Uhr Köln · Stadtteilbibliothek Nippes
-★ ab 7 Jahren Kostenlos
-★ Puppentheater
-★ [Vorlesen mit dem Kamishibai – Erzähltheater](https://familienhopper.de/events/vorlesen-mit-dem-kamishibai-erzaehltheater-koeln-2026-12-15)
-Di, 15. Dez. | 16 Uhr · 1 weitere bis 19.01. Köln · Stadtteilbibliothek Rodenkirchen
-16 DEZ
-★ [LeseWelten](https://familienhopper.de/events/lesewelten-koeln-2026-12-16)
-Mi, 16. Dez. | 15:30 Uhr · 2 weitere bis 03.02. Köln · Stadtteilbibliothek Haus Balchem
-★ ab 4 Jahren Anmeldung
-★ [Let's Quiz! – Weihnachtsedition](https://familienhopper.de/events/let-s-quiz-weihnachtsedition-koeln-2026-12-16)
-Mi, 16. Dez. | 16 Uhr Köln · Stadtteilbibliothek Chorweiler
-★ ab 7 Jahren Anmeldung
-★ [MINT-Vorlesen und Experimentieren](https://familienhopper.de/events/mint-vorlesen-und-experimentieren-koeln-2026-12-16)
-Mi, 16. Dez. | 16 Uhr · 1 weitere bis 15.01. Köln · Stadtteilbibliothek Rodenkirchen
-★ 6–8 Jahre Anmeldung
-★ [Vorlesezeit für Vorschulkinder](https://familienhopper.de/events/vorlesezeit-fuer-vorschulkinder-koeln-2026-12-16)
-Mi, 16. Dez. | 16:30 Uhr Köln · Stadtteilbibliothek Sülz
-★ ab 5 Jahren Kostenlos
-17 DEZ
-★ [Winterliche Druckwerkstatt](https://familienhopper.de/events/winterliche-druckwerkstatt-koeln-2026-12-17)
-Do, 17. Dez. | 16 Uhr Köln · Stadtteilbibliothek Bocklemünd/Mengenich
-8–14 Jahre Anmeldung
-★ [Bilderbuchkino](https://familienhopper.de/events/bilderbuchkino-koeln-2026-12-17)
-Do, 17. Dez. | 16:30 Uhr Köln · Stadtteilbibliothek Porz
-★ ab 3 Jahren Kostenlos
-18 DEZ
-★ [Bücherbabys – die literarische Krabbelgruppe](https://familienhopper.de/events/buecherbabys-die-literarische-krabbelgruppe-koeln-2026-12-18)
-Fr, 18. Dez. | 10 Uhr Köln · Stadtteilbibliothek Kalk
-★ ab 6 Monaten Anmeldung
-★ [LeseWelten](https://familienhopper.de/events/lesewelten-koeln-2026-12-18)
-Fr, 18. Dez. | 16 Uhr · 8 weitere bis 26.02. Köln · Stadtteilbibliothek Nippes
-★ [Schere, Stift, Papier](https://familienhopper.de/events/schere-stift-papier-koeln-2026-12-18)
-Fr, 18. Dez. | 16 Uhr Köln · Stadtteilbibliothek Chorweiler
-6–10 Jahre Anmeldung
-★ [Vorlesezeit auf Türkisch](https://familienhopper.de/events/vorlesezeit-auf-tuerkisch-koeln-2026-12-18)
-Fr, 18. Dez. | 16 Uhr · 1 weitere bis 15.01. Köln · Stadtteilbibliothek Mülheim
-★ [MINT-Vorlesen](https://familienhopper.de/events/mint-vorlesen-koeln-2026-12-18)
-Fr, 18. Dez. | 16:30 Uhr · 1 weitere bis 05.02. Köln · Stadtteilbibliothek Sülz
-★ 4–8 Jahre Kostenlos
-19 DEZ
-★ [Neue Tricks für NAO](https://familienhopper.de/events/neue-tricks-fuer-nao-koeln-2026-12-19)
-Sa, 19. Dez. | 10:30 Uhr Köln · Interim Zentralbibliothek
-★ ab 11 Jahren Anmeldung
-★ [Vorlesezeit](https://familienhopper.de/events/vorlesezeit-koeln-2026-12-19)
-Sa, 19. Dez. | 11 Uhr · 9 weitere bis 27.02. Köln · Stadtteilbibliothek Chorweiler
-Musik/Konzert
-★ [Weihnachtliches Kinder-Konzert zum Miterleben und Mitsingen des Sinfonischen BlasOrchesters Köln](https://familienhopper.de/events/weihnachtliches-kinder-konzert-zum-miterleben-und-mitsingen-des-sinfonischen-blasorchesters-koeln-koeln-2026-12-19)
-Sa, 19. Dez. | 11 Uhr Köln · Sankt Karl Borromäus
-Kostenlos
-★ [LeseWelten](https://familienhopper.de/events/lesewelten-koeln-2026-12-19)
-Sa, 19. Dez. | 11:30 Uhr · 9 weitere bis 27.02. Köln · Interim Zentralbibliothek
-★ [Mitsingkonzert im Advent in der Philippus-Gemeinde Raderthal](https://familienhopper.de/events/mitsingkonzert-im-advent-in-der-philippus-gemeinde-raderthal-koeln-2026-12-19)
-Sa, 19. Dez. | 19:30 Uhr Köln · Evangelische Philippus-Gemeinde Köln-Raderthal
-★ für die ganze Familie Kostenlos
-20 DEZ
-★ [MINT-Workshop am Sonntag](https://familienhopper.de/events/mint-workshop-am-sonntag-koeln-2026-12-20)
-So, 20. Dez. | 14 Uhr · 2 weitere bis 24.01. Köln · Interim Zentralbibliothek
-10–18 Jahre Anmeldung
-★ [Fang den Bösen!](https://familienhopper.de/events/fang-den-boesen-koeln-2026-12-20)
-So, 20. Dez. | 15 Uhr Köln · Interim Zentralbibliothek
-★ ab 6 Jahren Kostenlos
-23 DEZ
-★ [Bücherbabys – die literarische Krabbelgruppe](https://familienhopper.de/events/buecherbabys-die-literarische-krabbelgruppe-koeln-2026-12-23)
-Mi, 23. Dez. | 10:15 Uhr Köln · Interim Zentralbibliothek
-Kostenlos Indoor
+Mi, 23. Dez. | 15 Uhr Ruhetag: Sonntag, 22. November 2026 · weitere Termine Köln · Hültzstraße / Ecke Aachener Straße
 27 DEZ
 Führung
 ★ [Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme)](https://familienhopper.de/events/familienfuehrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilnahme-kostenlos-koeln-2026-12-27)
@@ -103,7 +31,80 @@ Theater
 ★ [Weihnachten war gestern](https://familienhopper.de/events/weihnachten-war-gestern-koeln-2026-12-27)
 So, 27. Dez. | 15 Uhr Köln · Interim Zentralbibliothek
 5–10 Jahre Kostenlos
-★ [Alle 58 Termine als Liste](https://familienhopper.de/koeln/kostenlos/alle/)
+Januar 2027
+2 JAN
+★ [Vorlesezeit](https://familienhopper.de/events/vorlesezeit-koeln-2027-01-02)
+Sa, 2. Jan. 2027 | 11 Uhr · 8 weitere bis 27.02. Köln · Stadtteilbibliothek Chorweiler
+★ ab 3 Jahren Kostenlos
+★ [LeseWelten](https://familienhopper.de/events/lesewelten-koeln-2027-01-02)
+Sa, 2. Jan. 2027 | 11:30 Uhr · 8 weitere bis 27.02. Köln · Interim Zentralbibliothek
+5 JAN
+★ [Bücherbabys – die literarische Krabbelgruppe](https://familienhopper.de/events/buecherbabys-die-literarische-krabbelgruppe-koeln-2027-01-05)
+Di, 5. Jan. 2027 | 9:30 Uhr · 3 weitere bis 16.02. Köln · Stadtteilbibliothek Haus Balchem
+bis 2 Jahre Anmeldung
+Workshop
+★ [Facharbeitsferienfitness](https://familienhopper.de/events/facharbeitsferienfitness-koeln-2027-01-05)
+Di, 5. Jan. 2027 | 11 Uhr Köln · Interim Zentralbibliothek
+Anmeldung Kostenlos
+★ [Wir spielen Schach](https://familienhopper.de/events/wir-spielen-schach-koeln-2027-01-05)
+Di, 5. Jan. 2027 | 16 Uhr Köln · Stadtteilbibliothek Mülheim
+★ ab 8 Jahren Anmeldung
+6 JAN
+★ [Vorlesezeit mit Bilderbüchern](https://familienhopper.de/events/vorlesezeit-mit-bilderbuechern-koeln-2027-01-06)
+Mi, 6. Jan. 2027 | 16:30 Uhr · 1 weitere bis 03.02. Köln · Stadtteilbibliothek Sülz
+7 JAN
+★ [Bücherbabys – die literarische Krabbelgruppe](https://familienhopper.de/events/buecherbabys-die-literarische-krabbelgruppe-koeln-2027-01-07)
+Do, 7. Jan. 2027 | 10:15 Uhr Köln · Interim Zentralbibliothek
+bis 2 Jahre Kostenlos
+★ [Storytime at the Library](https://familienhopper.de/events/storytime-at-the-library-koeln-2027-01-07)
+Do, 7. Jan. 2027 | 15:30 Uhr Köln · Stadtteilbibliothek Sülz
+★ Puppentheater
+★ [Vorlesen mit dem Kamishibai – Erzähltheater](https://familienhopper.de/events/vorlesen-mit-dem-kamishibai-erzaehltheater-koeln-2027-01-07)
+Do, 7. Jan. 2027 | 16:30 Uhr Köln · Stadtteilbibliothek Ehrenfeld
+★ 3–6 Jahre Kostenlos
+8 JAN
+★ [LeseWelten](https://familienhopper.de/events/lesewelten-koeln-2027-01-08)
+Fr, 8. Jan. 2027 | 16 Uhr · 7 weitere bis 26.02. Köln · Stadtteilbibliothek Nippes
+★ [MINT-Vorlesen](https://familienhopper.de/events/mint-vorlesen-koeln-2027-01-08)
+Fr, 8. Jan. 2027 | 16 Uhr Köln · Stadtteilbibliothek Haus Balchem
+★ 4–8 Jahre Anmeldung
+★ [Vorlesezeit](https://familienhopper.de/events/vorlesezeit-koeln-2027-01-08)
+Fr, 8. Jan. 2027 | 16 Uhr · 1 weitere bis 22.01. Köln · Stadtteilbibliothek Mülheim
+9 JAN
+★ [Offener Spieletreff](https://familienhopper.de/events/offener-spieletreff-koeln-2027-01-09)
+Sa, 9. Jan. 2027 | 11 Uhr Köln · Stadtteilbibliothek Porz
+★ ab 14 Jahren Kostenlos
+10 JAN
+★ [Familienführungen voller Staunen (Familien mit Kindern ab 8 Jahren, Teilnahme)](https://familienhopper.de/events/familienfuehrungen-voller-staunen-familien-mit-kindern-ab-8-jahren-teilnahme-kostenlos-koeln-2027-01-10)
+So, 10. Jan. 2027 | 11 Uhr · 8 weitere bis 22.08. Köln · Museum Ludwig
+★ [MINT-Workshop am Sonntag](https://familienhopper.de/events/mint-workshop-am-sonntag-koeln-2027-01-10)
+So, 10. Jan. 2027 | 14 Uhr · 3 weitere bis 28.02. Köln · Interim Zentralbibliothek
+10–18 Jahre Anmeldung
+14 JAN
+★ [Bücherbande-Treff](https://familienhopper.de/events/buecherbande-treff-koeln-2027-01-14)
+Do, 14. Jan. 2027 | 16 Uhr Köln · Interim Zentralbibliothek
+8–12 Jahre Anmeldung
+★ [LEVEL UP!](https://familienhopper.de/events/level-up-koeln-2027-01-14)
+Do, 14. Jan. 2027 | 16 Uhr Köln · Stadtteilbibliothek Chorweiler
+★ [Bilderbuchkreativzeit](https://familienhopper.de/events/bilderbuchkreativzeit-koeln-2027-01-14)
+Do, 14. Jan. 2027 | 16:30 Uhr Köln · Stadtteilbibliothek Nippes
+★ ab 4 Jahren Anmeldung
+15 JAN
+★ [MINT-Vorlesen und Experimentieren](https://familienhopper.de/events/mint-vorlesen-und-experimentieren-koeln-2027-01-15)
+Fr, 15. Jan. 2027 | 16 Uhr Köln · Stadtteilbibliothek Rodenkirchen
+★ 6–8 Jahre Anmeldung
+★ [Vorlesezeit auf Türkisch](https://familienhopper.de/events/vorlesezeit-auf-tuerkisch-koeln-2027-01-15)
+Fr, 15. Jan. 2027 | 16 Uhr Köln · Stadtteilbibliothek Mülheim
+19 JAN
+★ [SchachXperten](https://familienhopper.de/events/schachxperten-koeln-2027-01-19)
+Di, 19. Jan. 2027 | 16 Uhr · 1 weitere bis 02.02. Köln · Stadtteilbibliothek Chorweiler
+★ [Vorlesen mit dem Kamishibai – Erzähltheater](https://familienhopper.de/events/vorlesen-mit-dem-kamishibai-erzaehltheater-koeln-2027-01-19)
+Di, 19. Jan. 2027 | 16 Uhr Köln · Stadtteilbibliothek Rodenkirchen
+★ 4–6 Jahre Anmeldung
+20 JAN
+★ [LeseWelten](https://familienhopper.de/events/lesewelten-koeln-2027-01-20)
+Mi, 20. Jan. 2027 | 15:30 Uhr · 1 weitere bis 03.02. Köln · Stadtteilbibliothek Haus Balchem
+★ [Alle 47 Termine als Liste](https://familienhopper.de/koeln/kostenlos/alle/)
 Kurz erklärt
 Wann kommt ein Kölner Termin auf die Kostenlos-Seite?
 Wenn freier Eintritt belegt ist. Öffentlich, draußen oder städtisch zu sein reicht nicht.

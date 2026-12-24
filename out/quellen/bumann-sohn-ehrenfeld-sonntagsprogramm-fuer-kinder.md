@@ -113,6 +113,94 @@ DJs: Rubimental & Meskla
 MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Jan 1 to Jan 2](https://www.bumannundsohn.de/programm/2027/01/01/dayone)
+[PARTY // DAY ONE](https://www.bumannundsohn.de/programm/2027/01/01/dayone)
+8:00 PM
+20:00
+Sat, Jan 2, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20DAY%20ONE&dates=20270101T190000Z/20270102T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/01/01/dayone?format=ical)
+FREITAG / 01.01.2027 / 20:00 - 05:00
+[View Event →](https://www.bumannundsohn.de/programm/2027/01/01/dayone)
+[Jan 2 to Jan 3](https://www.bumannundsohn.de/programm/2027/01/02/boogienights)
+[PARTY // BOOGIE NIGHTS](https://www.bumannundsohn.de/programm/2027/01/02/boogienights)
+Sun, Jan 3, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BOOGIE%20NIGHTS&dates=20270102T210000Z/20270103T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/01/02/boogienights?format=ical)
+SAMSTAG / 02.01.27 / 22:00 - 05:00
+Boogie Nights
+MUSIC: HOUSE
+[View Event →](https://www.bumannundsohn.de/programm/2027/01/02/boogienights)
+[Jan 7 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2027/01/07/gluehweinbingo)
+[Glühwein BINGO](https://www.bumannundsohn.de/programm/2027/01/07/gluehweinbingo)
+Thursday, January 7, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20270107T173000Z/20270107T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/01/07/gluehweinbingo?format=ical)
+DONNERSTAG / 07.01.27 / 18:30 - 22:00
+[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-12)
+[View Event →](https://www.bumannundsohn.de/programm/2027/01/07/gluehweinbingo)
+[Jan 8 to Jan 9](https://www.bumannundsohn.de/programm/2027/01/08/toohot)
+[PARTY // TOO HOT](https://www.bumannundsohn.de/programm/2027/01/08/toohot)
+Fri, Jan 8, 2027
+Sat, Jan 9, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20TOO%20HOT&dates=20270108T210000Z/20270109T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/01/08/toohot?format=ical)
+FREITAG / 08.01.27 / 22:00 - 05:00
+[View Event →](https://www.bumannundsohn.de/programm/2027/01/08/toohot)
+[Jan 9 to Jan 10](https://www.bumannundsohn.de/programm/2027/01/09/housegemacht)
+[PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2027/01/09/housegemacht)
+Sun, Jan 10, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HOUSEGEMACHT&dates=20270109T210000Z/20270110T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/01/09/housegemacht?format=ical)
+SAMSTAG / 09.01.27 / 22:00 - 05:00
+HOUSEGEMACHT
+DJ: ESZTER x STEFFEN DAMM
+[View Event →](https://www.bumannundsohn.de/programm/2027/01/09/housegemacht)
+[Jan 14 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2027/01/14/gluehweinbingo)
+[Glühwein BINGO](https://www.bumannundsohn.de/programm/2027/01/14/gluehweinbingo)
+Thursday, January 14, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20270114T173000Z/20270114T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/01/14/gluehweinbingo?format=ical)
+DONNERSTAG / 14.01.27 / 18:30 - 22:00
+[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-13)
+[View Event →](https://www.bumannundsohn.de/programm/2027/01/14/gluehweinbingo)
+[Jan 15 to Jan 16](https://www.bumannundsohn.de/programm/2027/01/15/sayless)
+[PARTY // SAY LESS](https://www.bumannundsohn.de/programm/2027/01/15/sayless)
+Fri, Jan 15, 2027
+Sat, Jan 16, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20SAY%20LESS&dates=20270115T210000Z/20270116T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/01/15/sayless?format=ical)
+FREITAG / 15.01.27 / 22:00 - 05:00
+DJ: DJ Densen x Miky
+MUSIC: HIPHOP x AFROBEATS x DANCEHALL
+[View Event →](https://www.bumannundsohn.de/programm/2027/01/15/sayless)
+[Jan 16 to Jan 17](https://www.bumannundsohn.de/programm/2026/01/16/touch)
+[PARTY w/ TOUCH](https://www.bumannundsohn.de/programm/2026/01/16/touch)
+Sun, Jan 17, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20w%2F%20TOUCH&dates=20270116T210000Z/20270117T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/01/16/touch?format=ical)
+SAMSTAG / 16.01.27 / 22:00 - 05:00
+DJs: TOUCH
+MUSIC: HOUSE x DISCO
+[View Event →](https://www.bumannundsohn.de/programm/2026/01/16/touch)
+[Jan 21 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2027/01/21/gluehweinbingo)
+[Glühwein BINGO](https://www.bumannundsohn.de/programm/2027/01/21/gluehweinbingo)
+Thursday, January 21, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20270121T173000Z/20270121T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/01/21/gluehweinbingo?format=ical)
+DONNERSTAG / 21.01.27 / 18:30 - 22:00
+[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-14)
+[View Event →](https://www.bumannundsohn.de/programm/2027/01/21/gluehweinbingo)
+[Jan 22 to Jan 23](https://www.bumannundsohn.de/programm/2026/01/22/hitsdontlie)
+[PARTY // HITS DON'T LIE](https://www.bumannundsohn.de/programm/2026/01/22/hitsdontlie)
+Fri, Jan 22, 2027
+Sat, Jan 23, 2027
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HITS%20DON%27T%20LIE&dates=20270122T210000Z/20270123T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/01/22/hitsdontlie?format=ical)
+FREITAG / 22.01.27 / 22:00 - 05:00
+DJs: Quartett der Liebe
+Music: Hits x Hits x Hits
+[View Event →](https://www.bumannundsohn.de/programm/2026/01/22/hitsdontlie)
 [Feb 4 to Feb 5](https://www.bumannundsohn.de/programm/2027/02/04/karnevaldonnerstag2027)
 [KARNEVAL](https://www.bumannundsohn.de/programm?category=KARNEVAL), [Party](https://www.bumannundsohn.de/programm?category=Party)
 [Karneval - Donnerstag - 2027](https://www.bumannundsohn.de/programm/2027/02/04/karnevaldonnerstag2027)
@@ -222,7 +310,6 @@ Sun, Dec 20, 2026
 [ICS](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward?format=ical)
 SAMSTAG / 19.12.26 / 22:00 - 05:00
 BEST FOOT FORWARD
-MUSIC: HOUSE
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/19/bestfootforward)
 [Dec 19 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/19/mainz-koeln)
 [Sport](https://www.bumannundsohn.de/programm?category=Sport)
@@ -256,8 +343,6 @@ Fri, Dec 18, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20SAY%20LESS&dates=20261218T210000Z/20261219T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/18/sayless?format=ical)
 FREITAG / 18.12.26 / 22:00 - 05:00
-DJ: DJ Densen x Miky
-MUSIC: HIPHOP x AFROBEATS x DANCEHALL
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/18/sayless)
 [Dec 17 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/17/gluhweinbingo)
@@ -303,7 +388,6 @@ Sun, Dec 13, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HOUSEGEMACHT&dates=20261212T210000Z/20261213T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht?format=ical)
 SAMSTAG / 12.12.26 / 22:00 - 05:00
-HOUSEGEMACHT
 DJ: LEON HAGEN
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/12/housegemacht)
 [Dec 12 6:00 PM 18:00](https://www.bumannundsohn.de/programm/2026/12/12/felizbumidad)
@@ -339,8 +423,6 @@ Fri, Dec 11, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HITS%20DON%27T%20LIE&dates=20261211T210000Z/20261212T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie?format=ical)
 FREITAG / 11.12.26 / 22:00 - 05:00
-DJs: Quartett der Liebe
-Music: Hits x Hits x Hits
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/11/hitsdontlie)
 [Dec 10 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/10/gluhweinbingo)
@@ -397,7 +479,6 @@ Sun, Dec 6, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BOOGIE%20NIGHTS&dates=20261205T210000Z/20261206T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights?format=ical)
 SAMSTAG / 05.12.26 / 22:00 - 05:00
-Boogie Nights
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
 [Dec 5 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
 [Augsburg - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
@@ -456,9 +537,7 @@ Power Point Dating by Rausgegangen
 [Dec 1 5:00 PM 17:00](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
 [Kiel - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln)
 5:00 PM
-8:00 PM
 17:00
-20:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Kiel%20-%201.%20FC%20K%C3%B6ln&dates=20261201T160000Z/20261201T190000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/1/dfbpokalachtelfinalekielkoeln?format=ical)
 DIENSTAG / 01.12.26 / 17:00 - 20:00
