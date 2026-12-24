@@ -58,19 +58,15 @@
   },
   "https://eventfrog.de/de/p/fasnacht-fasching-karneval/party/kinderkarneval-koeln-vogelsang-2027-koeln-7524866664887762556.html": {
    "art": "ticketliste",
-   "fehler": "gesperrt (HTTP 403)",
-   "geprueft": "2026-12-23T00:48",
+   "geprueft": "2026-12-24T01:53",
    "s": "teilweise",
-   "txt": "Da wir immer schnell ausverkauft sind, sichert euch eure Tickets am So.10.01.2027 ab 20:11 Uhr solange der Vorrat reicht. Die Karten sind nur online und max. 5  / Tickets: Tickets kaufen für Kinderkar",
-   "versucht": "2026-12-24T00:44"
+   "txt": "Da wir immer schnell ausverkauft sind, sichert euch eure Tickets am So.10.01.2027 ab 20:11 Uhr solange der Vorrat reicht. Die Karten sind nur online und max. 5  / Tickets: Tickets kaufen für Kinderkar"
   },
   "https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html": {
    "art": "ticketliste",
-   "fehler": "gesperrt (HTTP 403)",
-   "geprueft": "2026-12-23T00:48",
+   "geprueft": "2026-12-24T01:53",
    "s": "verfuegbar",
-   "txt": "📞 JETZT KARTEN RESERVIEREN:",
-   "versucht": "2026-12-24T00:44"
+   "txt": "📞 JETZT KARTEN RESERVIEREN:"
   },
   "https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html": {
    "art": "detailseite",
@@ -141,12 +137,9 @@
   },
   "https://eventfrog.de/de/p/kinderveranstaltungen/kurs/workshop-offener-kreativraum-fuer-kinder-ab-1-jahr-koeln-7517244742163237767.html": {
    "art": "ticketliste",
-   "fehler": "gesperrt (HTTP 403)",
-   "geprueft": "2026-12-23T00:48",
-   "s": "verfuegbar",
-   "txt": "Termin (strukturiert): 2026-12-23T00:00:00+01:00 | Familien-Schatzsuche Leipzig: Rätsel-Tour durch die Altstadt | Altstadt Leipzig | Kurt-Masur-Platz 1, 04109 L",
-   "ueber": "https://eventfrog.de/de/p/gruppen/familien-schatzsuche-leipzig-raetsel-tour-durch-die-altstadt-7503192992561263366.html",
-   "versucht": "2026-12-24T00:44"
+   "geprueft": "2026-12-24T01:53",
+   "s": "ausverkauft",
+   "txt": "[Ausverkauft Dez 24 \"Weihnachten mit Tiger und Bär\" Donnerstag, 24. Dezember, 11:00 Chapeau Claque Werkstatttheater, Bamberg (DE)](https://eventfrog.de/de/p/kin"
   },
   "https://eventfrog.de/de/p/kinderveranstaltungen/puppentheater/warten-auf-das-christkind-kindertheater-zauberfloeckchen-koeln-7512530605977946251.html": {
    "art": "detailseite",
@@ -1548,7 +1541,7 @@
   },
   "https://www.westticket.de/artist/cirque-bouffon/": {
    "fehler": "robots.txt nicht erreichbar (Timeout)",
-   "versucht": "2026-12-24T00:44"
+   "versucht": "2026-12-24T01:53"
   },
   "https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=10": {
    "art": "detailseite",
@@ -1593,5 +1586,5 @@
    "txt": "Drinnen und draußen · Schloss Türnich 1, Kerpen. Samstag 14 bis 21 Uhr, Sonntag 12 bis 20 Uhr. Zwei Erwachsene mit zwei Kindern unter 18 zahlen 18 Euro, ohne An"
   }
  },
- "stand": "2026-12-24T00:44"
+ "stand": "2026-12-24T01:53"
 }

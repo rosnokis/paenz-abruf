@@ -1,10 +1,10 @@
 {
  "stand": "2026-12-24T00:44",
- "versuche": 0,
+ "versuche": 1,
  "wetter_fehler": null,
  "extra": {
-  "details": 85,
-  "details_fehler": 14,
+  "details": 92,
+  "details_fehler": 18,
   "tickets": 263,
   "tickets_abgelaufen": [
    "https://www.horizont-theater.de/produktionen/maryhappy.html",
@@ -15,7 +15,10 @@
    "https://theaterimwalzwerk.de/familienprogramm/"
   ],
   "kandidaten": 10,
-  "kandidaten_wartend": 211
+  "kandidaten_wartend": 211,
+  "nachgeholt": [
+   "01:53 Uhr: 8 von 11 Quellen (programmheft-katholische-familienzentren-koeln-mit, erlebnisbauernhof-gertrudenhof-huerth, disdance-project-tanztheater-fuer-familien-alte-wu, muelheimer-freiheit-termine, wildpark-duennwald, koelner-karneval-kinderkarneval, koelner-seilbahn, vaeter-in-koeln-e-v)"
+  ]
  },
  "results": [
   {
@@ -562,26 +565,28 @@
   {
    "id": "programmheft-katholische-familienzentren-koeln-mit",
    "url": "https://www.katholisch-in-koeln.de/export/sites/katholisch-in-koeln/.galleries/Familienzentren-Dokumente/Webversion-KIKM-Familienzentren-2-2026.pdf",
-   "abgerufen_um": "2026-12-24T00:45",
-   "letzter_erfolg": "2026-12-23T00:49",
+   "abgerufen_um": "2026-12-24T01:53",
+   "letzter_erfolg": "2026-12-24T01:53",
    "sha256": "b4413dba0192fe2333422c53d305729e6ed236d879440423919685cc782bd9f7",
    "geaendert": false,
-   "fehler": "https://www.katholisch-in-koeln.de/export/sites/katholisch-in-koeln/.galleries/Familienzentren-Dokumente/Webversion-KIKM-Familienzentren-2-2026.pdf: Netzwerkfehler: ChunkedEncodingError",
+   "fehler": null,
    "urls": [
     {
      "url": "https://www.katholisch-in-koeln.de/export/sites/katholisch-in-koeln/.galleries/Familienzentren-Dokumente/Webversion-KIKM-Familienzentren-2-2026.pdf",
      "http_status": 200,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "Netzwerkfehler: ChunkedEncodingError"
+     "bytes": 3184649,
+     "zeilen": 1520,
+     "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-24",
-   "fehler_tage": 1
+   "bytes": 3184649,
+   "status": "ok",
+   "zeilen": 1520,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [],
+   "neue_termine": []
   },
   {
    "id": "koelner-philharmonie-philharmonieveedel-baby-paenz",
@@ -862,26 +867,33 @@
   {
    "id": "erlebnisbauernhof-gertrudenhof-huerth",
    "url": "http://www.erlebnisbauernhof-gertrudenhof.de",
-   "abgerufen_um": "2026-12-24T00:46",
-   "letzter_erfolg": "2026-12-23T00:50",
-   "sha256": "cf94e68aec78de061d95e176dbfb45c5208c26d04e02d9c024ac1df2556042cd",
-   "geaendert": false,
-   "fehler": "http://www.erlebnisbauernhof-gertrudenhof.de: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "abgerufen_um": "2026-12-24T01:54",
+   "letzter_erfolg": "2026-12-24T01:54",
+   "sha256": "0209848d370b9f1d03cf6e0b7bcef4ef8424f6f6f7c38e32cb00f6f791b6d7be",
+   "geaendert": true,
+   "fehler": null,
    "urls": [
     {
      "url": "http://www.erlebnisbauernhof-gertrudenhof.de",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
+     "http_status": 200,
+     "bytes": 430353,
+     "zeilen": 143,
      "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "hinweise": [
+      "Hauptbereich fast leer, ganze Seite verwendet"
+     ]
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-24",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 430353,
+   "status": "ok",
+   "zeilen": 143,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [
+    "Mittwoch, 23.12.2026"
+   ],
+   "neue_termine": []
   },
   {
    "id": "familienhopper-koeln",
@@ -1811,26 +1823,28 @@
   {
    "id": "disdance-project-tanztheater-fuer-familien-alte-wu",
    "url": "https://disdanceproject.de/",
-   "abgerufen_um": "2026-12-24T00:47",
-   "letzter_erfolg": "2026-12-23T00:51",
+   "abgerufen_um": "2026-12-24T01:54",
+   "letzter_erfolg": "2026-12-24T01:54",
    "sha256": "3db917150b93e665de838d99ce122d6d0534f04faa4f7808ef9276ceb5435071",
    "geaendert": false,
-   "fehler": "https://disdanceproject.de/: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://disdanceproject.de/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 125887,
+     "zeilen": 163,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-24",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 125887,
+   "status": "ok",
+   "zeilen": 163,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [],
+   "neue_termine": []
   },
   {
    "id": "buergerhaus-kalk-programm-fuer-kinder",
@@ -2041,26 +2055,42 @@
   {
    "id": "muelheimer-freiheit-termine",
    "url": "https://koeln-muelheim.de/termine.php",
-   "abgerufen_um": "2026-12-24T00:48",
-   "letzter_erfolg": "2026-12-23T00:51",
-   "sha256": "d11a5ef15b0b69f502418b2e728370ea5c2fee0331b8650f7057dd6b8b6dcad4",
-   "geaendert": false,
-   "fehler": "https://koeln-muelheim.de/termine.php: robots.txt nicht erreichbar (Timeout)",
+   "abgerufen_um": "2026-12-24T01:54",
+   "letzter_erfolg": "2026-12-24T01:54",
+   "sha256": "6f4a09182caf3354dd84b67231450f0f7b1c5d10157a4a56609533d0052aa033",
+   "geaendert": true,
+   "fehler": null,
    "urls": [
     {
      "url": "https://koeln-muelheim.de/termine.php",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 95369,
+     "zeilen": 101,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-24",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 95369,
+   "status": "ok",
+   "zeilen": 101,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [
+    "Turmbläser auf dem Rathausturm, Stadt Bergisch Gladbach (© Grafik OSM)",
+    "Turmbläser laden zum Mitsingen ein",
+    "Bergisch Gladbach - Am Donnerstag, den 24. Dezember 2026, stehen wieder die Mitglieder der Big Band Bergisch Gladbach um 17:00 Uhr auf dem Rathausturm und erfreuen das Publikum mit bekannten Weihnachtsmelodien.",
+    "Am besten klingt das Konzert, wenn die Menschen auf dem Konrad-Adenauer-Platz wie ein großer Chor mitsingen. Die „Rommerscheider ChoryFeen“ haben die Texte der diesjährigen Playlist der Big Band wieder zur Verfügung gestellt.",
+    "Die kann auf den [Internet-Seiten](https://www.bergischgladbach.de/weihnachten.aspx) der Stadt Bergisch Gladbach heruntergeladen werden. Auch dieses Jahr singen wieder viele ChoryFeen mit und freuen sich über ihre Unterstützung. Das ist ein schöner Anfang für ein frohes Weihnachtsfest! (PR)",
+    "Café Mittendrin, Berliner Straße 944, 51069 Köln-Dünnwald (© rb/MF)",
+    "Weihnachten allein in Köln?",
+    "Dünnwald - Weihnachten allein? Das [Café Mittendrin](https://www.cafe-mittendrin.de/) in [Dünnwald](https://www.openstreetmap.org/) lädt an Heiligabend, Donnerstag, den 24. Dezember 2026, zu Kaffee und Plätzchen ein. Auch die Malteser haben die Telefonzeiten ihres [Plaudernetzes](https://plaudernetz.malteser.de/) über die Feiertage verlängert.",
+    "Dort melden sich Menschen in unterschiedlichen Befindlichkeiten, sagt Thomas Borgböhmer von den Maltesern. Über die Aktion „Keiner bleibt allein“ können Kölner außerdem Menschen in ähnlichen Lebenssituationen finden.",
+    "Nicht jeder empfindet Alleinsein als Bereicherung. Vor allem, wenn der Zustand anhält und an emotionalen Tagen, wie Weihnachten, zur Belastung wird. Ein große Stadt wie Köln hält etliche [Angebote](https://www.startpage.com/do/dsearch?q=weihnachten+allein+in+K%C3%B6ln&cat=web&language=deutsch) bereit, man muss nur zugreifen.. (rb/MF)",
+    "Kalk - Am Sonntag, den 27. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.",
+    "Lichtspiele Kalk: Barrio Triste",
+    "Kalk - Am Montag, den 28. Dezember 2026 zeigen die Lichtspiele Kalk um 22:00 Uhr den Film [Barrio Triste](https://www.filmstarts.de/kritiken/1000027882.html) in der spanischen Originalsprachfassung mit deutschen Untertiteln."
+   ],
+   "neue_termine": []
   },
   {
    "id": "weisshaus-kino-kidskino",
@@ -2520,26 +2550,28 @@
   {
    "id": "wildpark-duennwald",
    "url": "http://www.wildpark-duennwald.de/",
-   "abgerufen_um": "2026-12-24T00:51",
-   "letzter_erfolg": "2026-12-23T00:52",
+   "abgerufen_um": "2026-12-24T01:54",
+   "letzter_erfolg": "2026-12-24T01:54",
    "sha256": "697ad5684ed3c14e1ca81c5e341c88aa872717c6c9df167d4d88763fc7e7d538",
    "geaendert": false,
-   "fehler": "http://www.wildpark-duennwald.de/: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "http://www.wildpark-duennwald.de/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 29183,
+     "zeilen": 58,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-24",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 29183,
+   "status": "ok",
+   "zeilen": 58,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [],
+   "neue_termine": []
   },
   {
    "id": "glessener-muehlenhof",
@@ -2668,26 +2700,31 @@
   {
    "id": "koelner-karneval-kinderkarneval",
    "url": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/",
-   "abgerufen_um": "2026-12-24T00:52",
-   "letzter_erfolg": "2026-12-23T00:53",
-   "sha256": "5f5c64b04f2fdb85f6f2271072882d24cbbd047f9d351430ae5a46466439e064",
-   "geaendert": false,
-   "fehler": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "abgerufen_um": "2026-12-24T01:54",
+   "letzter_erfolg": "2026-12-24T01:54",
+   "sha256": "4b1ce7f1bbd03c12cf09a0e377218fb34cfa98217686bf7695b97e3c9a981329",
+   "geaendert": true,
+   "fehler": null,
    "urls": [
     {
      "url": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "http_status": 200,
+     "bytes": 342725,
+     "zeilen": 188,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-24",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 342725,
+   "status": "ok",
+   "zeilen": 188,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [
+    "[Peter Schwegmann](https://www.koelner-karneval.org/author/peter-schwegmann/) • 7. Okt. 2026, 22:27 • aktualisiert am 11. Okt. 2026 • 230 Aufrufe • 0 Kommentare",
+    "230 Aufrufe"
+   ],
+   "neue_termine": []
   },
   {
    "id": "koeln-deutz-de-events",
@@ -2958,26 +2995,28 @@
   {
    "id": "koelner-seilbahn",
    "url": "https://www.koelner-seilbahn.de/fahrten.html",
-   "abgerufen_um": "2026-12-24T00:54",
-   "letzter_erfolg": "2026-12-23T00:54",
+   "abgerufen_um": "2026-12-24T01:55",
+   "letzter_erfolg": "2026-12-24T01:55",
    "sha256": "d11dd59130f6683d318f6f4423167df677fac64138e68d30b816ec36b18e76cc",
    "geaendert": false,
-   "fehler": "https://www.koelner-seilbahn.de/fahrten.html: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://www.koelner-seilbahn.de/fahrten.html",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 42613,
+     "zeilen": 129,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-24",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 42613,
+   "status": "ok",
+   "zeilen": 129,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [],
+   "neue_termine": []
   },
   {
    "id": "porzer-rheinkirchen-katholische-gemeinden-porz",
@@ -3526,26 +3565,28 @@
   {
    "id": "vaeter-in-koeln-e-v",
    "url": "https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/",
-   "abgerufen_um": "2026-12-24T00:56",
-   "letzter_erfolg": "2026-12-23T00:55",
+   "abgerufen_um": "2026-12-24T01:55",
+   "letzter_erfolg": "2026-12-24T01:55",
    "sha256": "8ed106652402c25c0ddc485a5adedb7f2c23b9fb9bc97c9b981e809689f8985c",
    "geaendert": false,
-   "fehler": "https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 198410,
+     "zeilen": 75,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-24",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 198410,
+   "status": "ok",
+   "zeilen": 75,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [],
+   "neue_termine": []
   },
   {
    "id": "zirkusyogakids-koeln",

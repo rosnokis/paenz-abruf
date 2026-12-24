@@ -733,18 +733,16 @@
   "zeilen": 45
  },
  "https://eventfrog.de/de/p/fasnacht-fasching-karneval/party/kinderkarneval-koeln-vogelsang-2027-koeln-7524866664887762556.html": {
-  "abgerufen": "2026-12-24T00:44",
+  "abgerufen": "2026-12-24T01:53",
   "datei": "out/details/45419b3d759f.md",
-  "fehler": "gesperrt (HTTP 403)",
   "von": "tickets.yml",
   "zeilen": 40
  },
  "https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html": {
-  "abgerufen": "2026-12-24T00:44",
+  "abgerufen": "2026-12-24T01:53",
   "datei": "out/details/27509426e0cd.md",
-  "fehler": "gesperrt (HTTP 403)",
   "von": "tickets.yml",
-  "zeilen": 91
+  "zeilen": 87
  },
  "https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html": {
   "abgerufen": "2026-12-23T00:48",
@@ -904,11 +902,10 @@
   "zeilen": 42
  },
  "https://eventfrog.de/de/p/kinderveranstaltungen/kurs/workshop-offener-kreativraum-fuer-kinder-ab-1-jahr-koeln-7517244742163237767.html": {
-  "abgerufen": "2026-12-24T00:44",
+  "abgerufen": "2026-12-24T01:53",
   "datei": "out/details/76b7ab8ebb92.md",
-  "fehler": "gesperrt (HTTP 403)",
   "von": "tickets.yml",
-  "zeilen": 352
+  "zeilen": 351
  },
  "https://eventfrog.de/de/p/kinderveranstaltungen/puppentheater/der-gestiefelte-kater-kommt-zu-tante-astrid-koeln-7531304990637294232.html": {
   "abgerufen": "2026-12-12T18:00",
@@ -3379,6 +3376,12 @@
   "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
   "zeilen": 65
  },
+ "https://plaudernetz.malteser.de/": {
+  "abgerufen": "2026-12-24T01:53",
+  "datei": "out/details/a331f6532902.md",
+  "von": "muelheimer-freiheit-termine",
+  "zeilen": 61
+ },
  "https://qultor.de/veranstaltungshinweis": {
   "abgerufen": "2026-12-20T23:19",
   "datei": "out/details/4e6471cd522c.md",
@@ -4463,6 +4466,12 @@
   "von": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
   "zeilen": 79
  },
+ "https://www.bergischgladbach.de/weihnachten.aspx": {
+  "abgerufen": "2026-12-24T01:53",
+  "datei": "out/details/9123c24bf699.md",
+  "von": "muelheimer-freiheit-termine",
+  "zeilen": 15
+ },
  "https://www.bildhauerei-koeln.de/ferienprogramm?ref=wirsindlosgezogen.de": {
   "abgerufen": "2026-12-05T06:52",
   "datei": "out/details/b53cd3418fff.md",
@@ -4662,6 +4671,12 @@
   "von": "muelheimer-freiheit-termine",
   "zeilen": 83
  },
+ "https://www.cafe-mittendrin.de/": {
+  "abgerufen": "2026-12-24T01:53",
+  "datei": "out/details/2984f33891aa.md",
+  "von": "muelheimer-freiheit-termine",
+  "zeilen": 74
+ },
  "https://www.cafe-rheinspaziert.de/": {
   "abgerufen": "2026-12-04T08:29",
   "fehler": "gesperrt (HTTP 403)",
@@ -4835,7 +4850,7 @@
   "von": "muelheimer-freiheit-termine"
  },
  "https://www.filmstarts.de/kritiken/1000027882.html": {
-  "abgerufen": "2026-12-10T19:01",
+  "abgerufen": "2026-12-24T01:53",
   "fehler": "gesperrt (HTTP 403)",
   "von": "muelheimer-freiheit-termine"
  },
@@ -4865,7 +4880,7 @@
   "von": "muelheimer-freiheit-termine"
  },
  "https://www.filmstarts.de/kritiken/324508.html": {
-  "abgerufen": "2026-12-20T23:19",
+  "abgerufen": "2026-12-24T01:53",
   "fehler": "gesperrt (HTTP 403)",
   "von": "muelheimer-freiheit-termine"
  },
@@ -9036,7 +9051,7 @@
   "zeilen": 16
  },
  "https://www.koelner-karneval.org/author/peter-schwegmann/": {
-  "abgerufen": "2026-12-17T23:46",
+  "abgerufen": "2026-12-24T01:53",
   "datei": "out/details/6d0ec18ddbc0.md",
   "von": "koelner-karneval-kinderkarneval",
   "zeilen": 26
@@ -10971,6 +10986,11 @@
   "von": "muelheimer-freiheit-termine",
   "zeilen": 21
  },
+ "https://www.startpage.com/do/dsearch?q=weihnachten+allein+in+K%C3%B6ln&cat=web&language=deutsch": {
+  "abgerufen": "2026-12-24T01:53",
+  "fehler": "robots.txt verbietet den Abruf",
+  "von": "muelheimer-freiheit-termine"
+ },
  "https://www.tausendsechs.de/": {
   "abgerufen": "2026-12-05T02:46",
   "datei": "out/details/5313dea8c9a8.md",
@@ -11545,7 +11565,7 @@
   "von": "weisshaus-kino-kidskino"
  },
  "https://www.westticket.de/artist/cirque-bouffon/": {
-  "abgerufen": "2026-12-24T00:44",
+  "abgerufen": "2026-12-24T01:53",
   "fehler": "robots.txt nicht erreichbar (Timeout)",
   "von": "tickets.yml"
  },
