@@ -1,11 +1,12 @@
 STAND: 2026-12-25T00:27
 # Pänz-Quellen – Abruf 25.12.2026 00:27
 
-Quellen: 107 | ok: 93 | geändert: 28 | Fehler: 10 | blockiert: 1 | übersprungen: 3
+Quellen: 107 | ok: 100 | geändert: 31 | Fehler: 3 | blockiert: 1 | übersprungen: 3
 Wetter: ok (out/wetter.json)
 Legende: ★ = Kleinkind-Stichwort gefunden (nur Markierung, nichts gefiltert). Volltext je Quelle: out/quellen/<id>.md, Termine: out/quellen/<id>.events.json
-Detailseiten: 62 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 262 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
+Detailseiten: 66 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 263 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
 Abgelaufene Ticketseiten (nicht mehr geprüft, bitte aus config/tickets.yml entfernen): https://eventfrog.de/de/p/kinderveranstaltungen/kurs/workshop-offener-kreativraum-fuer-kinder-ab-1-jahr-koeln-7517244742163237767.html, https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/
+Ausgefallene Quellen erneut versucht: 01:50 Uhr: 7 von 10 Quellen (erlebnisbauernhof-gertrudenhof-huerth, disdance-project-tanztheater-fuer-familien-alte-wu, muelheimer-freiheit-termine, wildpark-duennwald, koelner-karneval-kinderkarneval, koelner-seilbahn, vaeter-in-koeln-e-v)
 
 ## Geändert (nur neue Zeilen/Termine gegenüber dem letzten erfolgreichen Abruf)
 Nur Zeilen entfallen oder umsortiert, nichts Neues: verein-klug-nippes, stadtbibliothek-koeln-nippes-chorweiler, kkt-koelner-kuenstler-innen-theater, bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder, familienbildung-leverkusen
@@ -22,6 +23,11 @@ Neue Zeilen (2, davon 1 ★):
 ### Krewelshof (Lohmar/Eifel) (`krewelshof-lohmar-eifel`)
 Neue Zeilen (1, davon 0 ★):
   [🎄✨ Frohe Weihnachten vom gesamten Krewelshof-Team!](https://www.instagram.com/p/DhUuVoaNr7o/)
+
+### Erlebnisbauernhof Gertrudenhof (Hürth) (`erlebnisbauernhof-gertrudenhof-huerth`)
+Neue Zeilen (2, davon 0 ★):
+  Donnerstag, 24.12.2026
+  8.00 – 14.00 Uhr
 
 ### Familienhopper Köln (`familienhopper-koeln`)
 Neue Zeilen (19, davon 11 ★):
@@ -93,21 +99,7 @@ Neue Zeilen (46, davon 13 ★):
   26.12.2026
   11:00 - 18:00 Uhr
   Arithmeum Bonn
-  [„Pinocchio"](https://www.kaenguru-online.de/kalender/theater/pinocchio-1/2026-12-26)
-  11:30 Uhr
-  11:30 - 13:00 Uhr
-  Deutsches Fußballmuseum Dortmund
-  Dortmund
-  [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-26)
-  [„Der Regenbogenfisch“](https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-2/2026-12-26)
-  Der Regenbogenfisch ist mit seinen schillernden Schuppen der schönste Fisch im ganzen Ozean
-  12:10 Uhr
-  Cinenova
-  [Die magische Prüfung](https://www.kaenguru-online.de/kalender/dies-und-das/die-magische-prufung/2026-12-26)
-  Interaktives Escape Theater mit Zauberei und kniffligen Rätseln
-  12:45 - 14:15 Uhr
-  Agentur für Zeitreisen, Quantenmagie und Abenteuer
-  13:00 - 19:00 Uhr
+  … +15 weitere (davon 0 ★), siehe out/quellen/kaenguru-familienmagazin-koeln-bonn.md
 
 ### mvp.de – Kinder-Events Köln (`mvp-de-kinder-events-koeln`)
 Neue Zeilen (9, davon 3 ★):
@@ -169,6 +161,23 @@ Neue Zeilen (2, davon 0 ★):
   [Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Meschenich 8](https://www.rodenkirchen.de/kalender/meschenich) [Raderberg 3](https://www.rodenkirchen.de/kalender/raderberg) [Rodenkirchen 35](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 22](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 31](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 9](https://www.rodenkirchen.de/kalender/zollstock)
   [Markt 27](https://www.rodenkirchen.de/kalender/markt) [Kultur 6](https://www.rodenkirchen.de/kalender/kultur) [Musik 6](https://www.rodenkirchen.de/kalender/musik) [Senioren 18](https://www.rodenkirchen.de/kalender/senioren) [Sport 8](https://www.rodenkirchen.de/kalender/sport) [Karneval 28](https://www.rodenkirchen.de/kalender/karneval) [Workshop 1](https://www.rodenkirchen.de/kalender/workshop) [Sonstiges 16](https://www.rodenkirchen.de/kalender/sonstiges)
 
+### Mülheimer Freiheit – Termine (`muelheimer-freiheit-termine`)
+Neue Zeilen (14, davon 2 ★):
+  ★ Die Zauberflöte für die ganze Familie
+  ★ Deutz - Am Dienstag, den 29. Dezember 2026, wird um 15:00 Uhr im Theater am Tanzbrunnen "Die Zauberflöte" in einer kindgerechten Fassung für die ganze Familie aufgeführt.
+  Die Zauberflöte im Theater am Tanzbrunnen Rheinparkweg 1 50679 Köln
+  [Aktuelle Termine](https://koelncongress.de/eventkalender/)
+  [Tanzbrunnen / Wikipedia](http://de.wikipedia.org/wiki/Tanzbrunnen)
+  Der Tanzbrunnen ist eine Veranstaltungs- Stätte nördlich der alten Kölner Messehallen am Rheinufer in Deutz. Das als Kultur- und Freizeitpark genutzte Areal erstreckt sich über ca. 30.000 Quadratmeter. [(Wikipedia)](http://de.wikipedia.org/wiki/Tanzbrunnen)
+  Jedes Jahr wartet der Tanzbrunnen mit einem gut gemischten Programm auf. Einzelheiten finden Sie links unter "Aktuelle Termine" auf der Veranstalter-Homepage. Die Adresse lautet: Rheinparkweg 1, 50679 Köln. (rb/MF)
+  Palladium Köln, Schanzenstraße 40, 51063 Köln-Mülheim (© rb/MF)
+  [Palladium](http://www.palladium-koeln.de/)
+  Völkerball im Palladium
+  Mülheim - Am Dienstag, den 29. Dezember 2026 um 20:00 Uhr, ist Völkerball zu Gast im Palladium. Einlass ist um 18:30 Uhr. Das Gebäude wurde 1899 als Maschinenbauhalle gebaut und dient seit 1998 als Veranstaltungsort, hauptsächlich für Konzerte.
+  Betrieben wird das Palladium von der Köln Event Veranstaltungs- Gesellschaft mbH, die auch das E-Werk betreibt. Das Palladium hat Platz für bis zu 4.000 Besucher. (Wikipedia)
+  Das Palladium ist mit dem KVB-Bus 150 gut zu erreichen, der zwischen Corintostraße und Bahnhof Mülheim pendelt. Mit der Bahn geht es bis zu Keupstraße und dann einige Meter zu Fuß. Wer mit dem Auto kommt, sollte auf der Carlswerkstraße einen Parkplatz finden. (rb/MF)
+  Kalk - Am Dienstag, den 29. Dezember 2026 zeigen die Lichtspiele Kalk um 16:00 Uhr und um 19:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
+
 ### Weisshaus Kino – KidsKino (`weisshaus-kino-kidskino`)
 Neue Zeilen (7, davon 0 ★):
   [15:00](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F55781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B), [20:00](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F15781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true …
@@ -195,6 +204,11 @@ Neue Zeilen (6, davon 1 ★):
 ### Alte Feuerwache (Agnesviertel) (`alte-feuerwache-koeln`)
 Neue Zeilen (1, davon 0 ★):
   24
+
+### Kölner Karneval – Kinderkarneval (`koelner-karneval-kinderkarneval`)
+Neue Zeilen (2, davon 0 ★):
+  [Peter Schwegmann](https://www.koelner-karneval.org/author/peter-schwegmann/) • 7. Okt. 2026, 22:27 • aktualisiert am 11. Okt. 2026 • 233 Aufrufe • 0 Kommentare
+  233 Aufrufe
 
 ### Porzer Rheinkirchen (Katholische Gemeinden Porz) (`porzer-rheinkirchen-katholische-gemeinden-porz`)
 Neue Zeilen (1, davon 0 ★):
@@ -242,22 +256,15 @@ Erstabruf: 60 Zeilen, 0 Termine (kein Vergleich möglich).
 Erstabruf: 61 Zeilen, 0 Termine (kein Vergleich möglich).
 
 ## Unverändert
-freizeitkalender-bezirk-nippes-woechentliches-pdf, buergerzentrum-nippes-altenberger-hof, programmheft-katholische-familienzentren-koeln-mit, guerzenich-orchester-angebote-fuer-familien, horizont-theater, ehrenfeldstudios, stadthalle-koeln-muelheim, tante-astrid-e-v-ehrenfeld, gut-leidenhausen, koeln-de-tageskalender-kinderflohmaerkte, kindaling-koeln, mit-vergnuegen-koeln-familien-events, haenneschen-puppenspiele-der-stadt-koeln, museen-koeln-veranstaltungskalender, stadt-koeln-veranstaltungskalender, kaenguru-maerkte-kalender-kinderflohmaerkte-basare, kinderbasar-online-de-koeln-20-km, kinderflohmarkt-com-koeln, barber-s-puppentheater-fuer-kinder-tourneetheater, lust-auf-leverkusen-familie-kinder, theater-im-walzwerk-pulheim-familienprogramm, buergerportal-bergisch-gladbach-kinder-familie, kath-familienzentrum-nippes-bilderstoeckchen-progr, kath-familienzentrum-mauenheim-niehl-weidenpesch, weihnachtsmarkt-stadtgarten-kinderprogramm, buergerhaus-kalk-programm-fuer-kinder, familienhopper-st-martin-koeln, kaenguru-musik-kalender-kinderkonzerte-musiktheate, foerderverein-kirchenmusik-in-porz-angebote-fuer-k, metropol-theater-koeln, zirkusfabrik-dellbrueck, comedia-theater, casamax-theater, kinderoper-koeln, cinenova-kinderkino, koelner-dommusik, kunstfreunde-koeln-familie, koelner-zoo-veranstaltungen, schokoladenmuseum, querwaldein, glessener-muehlenhof, bueze-ehrenfeld, buergerzentrum-chorweiler, lutherkirche-nippes, koeln-deutz-de-events, theater-wolkenstein, museum-ludwig-familienprogramm, barnes-crossing-kunstzentrum-wachsfabrik-rodenkirc, maerchenwald-altenberg-odenthal-winterzauber, bauspielplatz-merheim, buergerzentrum-engelshof-porz-westhoven, katholische-familienbildung-koeln, theater-im-puppenpavillon-bergisch-gladbach-bensbe, kammerpuppenspiele-koeln-klettenberg, haus-der-familie-e-v-rondorf, kunstmuseum-bonn-kalender-mit-mal-atelier, kammeroper-koeln-spieltermine-huerth, kaethe-kollwitz-museum-koeln-kalender, babykonzert-bonn, naturgut-ophoven-leverkusen, domforum-familienzeit, rochus-musikschule-bickendorf, freie-waldorfschule-koeln-aktuelles, literaturhaus-koeln-junges-literaturhaus, theater-marabu-bonn
+freizeitkalender-bezirk-nippes-woechentliches-pdf, buergerzentrum-nippes-altenberger-hof, programmheft-katholische-familienzentren-koeln-mit, guerzenich-orchester-angebote-fuer-familien, horizont-theater, ehrenfeldstudios, stadthalle-koeln-muelheim, tante-astrid-e-v-ehrenfeld, gut-leidenhausen, koeln-de-tageskalender-kinderflohmaerkte, kindaling-koeln, mit-vergnuegen-koeln-familien-events, haenneschen-puppenspiele-der-stadt-koeln, museen-koeln-veranstaltungskalender, stadt-koeln-veranstaltungskalender, kaenguru-maerkte-kalender-kinderflohmaerkte-basare, kinderbasar-online-de-koeln-20-km, kinderflohmarkt-com-koeln, barber-s-puppentheater-fuer-kinder-tourneetheater, lust-auf-leverkusen-familie-kinder, theater-im-walzwerk-pulheim-familienprogramm, buergerportal-bergisch-gladbach-kinder-familie, kath-familienzentrum-nippes-bilderstoeckchen-progr, kath-familienzentrum-mauenheim-niehl-weidenpesch, weihnachtsmarkt-stadtgarten-kinderprogramm, disdance-project-tanztheater-fuer-familien-alte-wu, buergerhaus-kalk-programm-fuer-kinder, familienhopper-st-martin-koeln, kaenguru-musik-kalender-kinderkonzerte-musiktheate, foerderverein-kirchenmusik-in-porz-angebote-fuer-k, metropol-theater-koeln, zirkusfabrik-dellbrueck, comedia-theater, casamax-theater, kinderoper-koeln, cinenova-kinderkino, koelner-dommusik, kunstfreunde-koeln-familie, koelner-zoo-veranstaltungen, schokoladenmuseum, querwaldein, wildpark-duennwald, glessener-muehlenhof, bueze-ehrenfeld, buergerzentrum-chorweiler, lutherkirche-nippes, koeln-deutz-de-events, theater-wolkenstein, museum-ludwig-familienprogramm, barnes-crossing-kunstzentrum-wachsfabrik-rodenkirc, maerchenwald-altenberg-odenthal-winterzauber, koelner-seilbahn, bauspielplatz-merheim, buergerzentrum-engelshof-porz-westhoven, katholische-familienbildung-koeln, theater-im-puppenpavillon-bergisch-gladbach-bensbe, kammerpuppenspiele-koeln-klettenberg, haus-der-familie-e-v-rondorf, kunstmuseum-bonn-kalender-mit-mal-atelier, kammeroper-koeln-spieltermine-huerth, kaethe-kollwitz-museum-koeln-kalender, babykonzert-bonn, naturgut-ophoven-leverkusen, domforum-familienzeit, rochus-musikschule-bickendorf, freie-waldorfschule-koeln-aktuelles, literaturhaus-koeln-junges-literaturhaus, vaeter-in-koeln-e-v, theater-marabu-bonn
 
 ## Fehler, Sperren, Hinweise
-- `erlebnisbauernhof-gertrudenhof-huerth`: fehler (seit 2026-12-25) – http://www.erlebnisbauernhof-gertrudenhof.de: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)
 - `rausgegangen-koeln`: skip – robots.txt verbietet den Abruf; wird montags erneut geprüft
 - `tus-koeln-nippes-1919-eltern-kind-turnen`: skip – Seite sperrt automatische Abrufe (HTTP 403); wird montags erneut geprüft
-- `disdance-project-tanztheater-fuer-familien-alte-wu`: fehler (seit 2026-12-25) – https://disdanceproject.de/: robots.txt nicht erreichbar (Timeout)
-- `muelheimer-freiheit-termine`: fehler (seit 2026-12-25) – https://koeln-muelheim.de/termine.php: robots.txt nicht erreichbar (Timeout)
 - `eventfrog-koeln-kinder-familie`: blocked (seit 2026-12-24) – https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien.html: gesperrt (HTTP 403); https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/heute.html: gesperrt (HTTP 403); https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/morgen.html: gesperrt (HTTP 403); https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/wochenende.html: gesperrt (HTTP 403)
 - `odysseum-museum-mit-der-maus`: skip – Seite antwortet nicht auf automatische Abrufe; wird montags erneut geprüft
 - `finkens-garten`: fehler (seit 2026-12-18) – http://www.finkensgarten.org: robots.txt nicht erreichbar (HTTP 503)
-- `wildpark-duennwald`: fehler (seit 2026-12-25) – http://www.wildpark-duennwald.de/: robots.txt nicht erreichbar (Timeout)
-- `koelner-karneval-kinderkarneval`: fehler (seit 2026-12-25) – https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)
 - `max-ernst-museum-bruehl-familienworkshops`: fehler (seit 2026-12-24) – https://maxernstmuseum.lvr.de: robots.txt nicht erreichbar (Timeout)
-- `koelner-seilbahn`: fehler (seit 2026-12-25) – https://www.koelner-seilbahn.de/fahrten.html: robots.txt nicht erreichbar (Timeout)
-- `vaeter-in-koeln-e-v`: fehler (seit 2026-12-25) – https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/: robots.txt nicht erreichbar (Timeout)
 - `zirkusyogakids-koeln`: fehler (seit 2026-12-23) – https://zirkusyogakids.de/?page_id=109: robots.txt nicht erreichbar (gesperrt: interne Adresse nicht erlaubt (zirkusyogakids.de -> ::))
 
 ## Dauerfehler (mindestens 3 Tage in Folge ohne Erfolg)

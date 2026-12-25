@@ -8,35 +8,8 @@
 [Termine](https://koeln-muelheim.de/termine.php)
 Filter
 Suche
-Julaftonen (Der Heilige Abend), Aquarell von Carl Larsson (Wikipedia)
-[Feiertage](https://koeln-muelheim.de/termine.php?KatID=190)
-[Kleine Weihnachtsmusik?](https://www.youtube.com/watch?v=xMtuVP8Mj4o)
-Heiligabend 2026
-Mülheim - Am Donnerstag, den 24. Dezember 2026 ist Heiligabend, der Vorabend des Weihnachtsfestes. In Europa findet die familiäre Weihnachtsfeier mit Bescherung und Festessen meist am frühen Abend statt.
-★ In vielen Familien gehört auch der Besuch eines Gottesdienstes zum gewohnten Ritual. So sind die Gottesdienste am Heiligen Abend die am besten besuchten im ganzen Jahr. [(Wikipedia)](http://de.wikipedia.org/wiki/Heiliger_Abend)
-★ Kommentar: Wir wollen mehr Weihnachten: Ruhige, vergnügte Abende mit der Familie ohne Streit. Den Duft von Tannenbaum und Plätzchen. Die Freude an schönen Geschenken und leckerem Essen.. (rb/MF)
-Kommentar von Redaktion am 24.12.2020
-★ Dieses Jahr ist fast alles anders. Wir haben uns angesichts der Corona-Ansteckungsmuster entschieden, nicht in die Kirche zu gehen. Auch Feiern im größeren Kreis fallen aus. Das ist, ehrlich gesagt, ein kleiner Preis dafür, dass Familie und Verwandschaft nächstes Jahr hoffentlich noch vollzählig sind..
-Kommentar von Redaktion am 24.12.2021
-Update 2021: Erfreulicherweise sind wir noch vollzählig und geimpft und geboostert. Was für ein blödes Wort. Aber Auffrischungsimpfung ist auch nicht besser: "Ich hätte gerne eine Auffrischungsimpfung mit Colageschmack". Soweit kommt's noch.. Wir gehen inzwischen jedem Gespräch mit Impfgegnern aus dem Weg. Es ist mittlerweile ein Glaubenskrieg, bei dem sachliche Argumente nicht mehr zählen. Aber was soll's, wir sind alle nur sterblich. Der eine früher, der andere später..
-Kommentar von Redaktion am 24.12.2022
-Die Coronaeinschränkungen sind erst einmal vorbei. Wir feiern Weihnachten endlich wieder, wie früher. Das fällt uns aber mit dem Kanonendonner im Hintergrund nicht leicht. Der wird nicht leiser, wenn wir noch schnell eine Spende an das Blau-Gelbe Kreuz anweisen. Aber das schlechte Gewissen lässt nach, wenn auch nur ein wenig..
-Kommentar von Redaktion am 24.12.2024
-Gestern in den Nachrichten: Eine Gemeinde hat sich was Neues einfallen lassen und feiert am 23.12. in den Heiligen Abend "hinein." Das ist originell, denn der "Heilige Abend" ist selber ja schon ein Reinfeiern in das Weihnachtsfest am nächsten Tag..
-Kommentar von Redaktion am 22.03.2025
-Streng genommen, ist der Heilige Abend laut Bundesurlaubsgesetz kein Feiertag. Aber viele Betriebe handhaben das großzügiger. Hat da jemand "Gott sei Dank!" gesagt? Also, "Chef sei Dank" trifft es wohl eher..
-Turmbläser auf dem Rathausturm, Stadt Bergisch Gladbach (© Grafik OSM)
-[Lageplan / OSM](https://www.openstreetmap.org/)
-Turmbläser laden zum Mitsingen ein
-Bergisch Gladbach - Am Donnerstag, den 24. Dezember 2026, stehen wieder die Mitglieder der Big Band Bergisch Gladbach um 17:00 Uhr auf dem Rathausturm und erfreuen das Publikum mit bekannten Weihnachtsmelodien.
-Am besten klingt das Konzert, wenn die Menschen auf dem Konrad-Adenauer-Platz wie ein großer Chor mitsingen. Die „Rommerscheider ChoryFeen“ haben die Texte der diesjährigen Playlist der Big Band wieder zur Verfügung gestellt.
-Die kann auf den [Internet-Seiten](https://www.bergischgladbach.de/weihnachten.aspx) der Stadt Bergisch Gladbach heruntergeladen werden. Auch dieses Jahr singen wieder viele ChoryFeen mit und freuen sich über ihre Unterstützung. Das ist ein schöner Anfang für ein frohes Weihnachtsfest! (PR)
-Café Mittendrin, Berliner Straße 944, 51069 Köln-Dünnwald (© rb/MF)
-Weihnachten allein in Köln?
-Dünnwald - Weihnachten allein? Das [Café Mittendrin](https://www.cafe-mittendrin.de/) in [Dünnwald](https://www.openstreetmap.org/) lädt an Heiligabend, Donnerstag, den 24. Dezember 2026, zu Kaffee und Plätzchen ein. Auch die Malteser haben die Telefonzeiten ihres [Plaudernetzes](https://plaudernetz.malteser.de/) über die Feiertage verlängert.
-Dort melden sich Menschen in unterschiedlichen Befindlichkeiten, sagt Thomas Borgböhmer von den Maltesern. Über die Aktion „Keiner bleibt allein“ können Kölner außerdem Menschen in ähnlichen Lebenssituationen finden.
-Nicht jeder empfindet Alleinsein als Bereicherung. Vor allem, wenn der Zustand anhält und an emotionalen Tagen, wie Weihnachten, zur Belastung wird. Ein große Stadt wie Köln hält etliche [Angebote](https://www.startpage.com/do/dsearch?q=weihnachten+allein+in+K%C3%B6ln&cat=web&language=deutsch) bereit, man muss nur zugreifen.. (rb/MF)
 Geburt Jesu Christi, Fra Bartolomeo, gemeinfrei, Wikipedia
+[Feiertage](https://koeln-muelheim.de/termine.php?KatID=190)
 [Islam / Wikipedia](http://de.wikipedia.org/wiki/Islam)
 [Judentum / Wikipedia](http://de.wikipedia.org/wiki/Judentum)
 [Sumer / Wikipedia](http://de.wikipedia.org/wiki/Sumer)
@@ -52,6 +25,7 @@ Hallo Jesses, ich stoße mich an deiner Vermutung, der Glaube diene dazu, Lügen
 Planeten - Expedition ins Sonnensystem LWL-Planetarium Münster
 [Aktuelle Termine](https://galileum.ticketfritz.de/Event/Kalender/0/6268?Typ=Stichwort&Wert=%C3%B6ffentlich)
 [Galileum Solingen](http://galileum-solingen.de/)
+[Lageplan / OSM](https://www.openstreetmap.org/)
 [Wikipedia](https://de.wikipedia.org/wiki/Galileum_Solingen)
 Planeten - Expedition ins Sonnensystem
 Solingen - Am Samstag, den 26. Dezember 2026 lädt das Galileum um 18:30 Uhr zu der Planetariumsshow ["Planeten - Expedition ins Sonnensystem"](https://galileum.ticketfritz.de/Event/Kalender/3586/11795?typ=Vorlage) ein. Erleben Sie diese Orte so, wie die Raumfahrer der Zukunft sie sehen werden.
@@ -94,6 +68,20 @@ Das Bergische Museum für Bergbau, Handwerk und Gewerbe widmet sich dem frühere
 Dabei liegt der Schwerpunkt auf dem 19. und frühen 20. Jhdt. In Handwerker- Vorführungen wird geschmiedet, gebacken und gesponnen. Es gibt Schul- Unterricht wie zu Kaisers Zeiten und Führungen durch die Bergbauabteilung. (rb/MF)
 Lichtspiele Kalk: Barrio Triste
 Kalk - Am Montag, den 28. Dezember 2026 zeigen die Lichtspiele Kalk um 22:00 Uhr den Film [Barrio Triste](https://www.filmstarts.de/kritiken/1000027882.html) in der spanischen Originalsprachfassung mit deutschen Untertiteln.
+Die Zauberflöte im Theater am Tanzbrunnen Rheinparkweg 1 50679 Köln
+[Aktuelle Termine](https://koelncongress.de/eventkalender/)
+[Tanzbrunnen / Wikipedia](http://de.wikipedia.org/wiki/Tanzbrunnen)
+★ Die Zauberflöte für die ganze Familie
+★ Deutz - Am Dienstag, den 29. Dezember 2026, wird um 15:00 Uhr im Theater am Tanzbrunnen "Die Zauberflöte" in einer kindgerechten Fassung für die ganze Familie aufgeführt.
+Der Tanzbrunnen ist eine Veranstaltungs- Stätte nördlich der alten Kölner Messehallen am Rheinufer in Deutz. Das als Kultur- und Freizeitpark genutzte Areal erstreckt sich über ca. 30.000 Quadratmeter. [(Wikipedia)](http://de.wikipedia.org/wiki/Tanzbrunnen)
+Jedes Jahr wartet der Tanzbrunnen mit einem gut gemischten Programm auf. Einzelheiten finden Sie links unter "Aktuelle Termine" auf der Veranstalter-Homepage. Die Adresse lautet: Rheinparkweg 1, 50679 Köln. (rb/MF)
+Palladium Köln, Schanzenstraße 40, 51063 Köln-Mülheim (© rb/MF)
+[Palladium](http://www.palladium-koeln.de/)
+Völkerball im Palladium
+Mülheim - Am Dienstag, den 29. Dezember 2026 um 20:00 Uhr, ist Völkerball zu Gast im Palladium. Einlass ist um 18:30 Uhr. Das Gebäude wurde 1899 als Maschinenbauhalle gebaut und dient seit 1998 als Veranstaltungsort, hauptsächlich für Konzerte.
+Betrieben wird das Palladium von der Köln Event Veranstaltungs- Gesellschaft mbH, die auch das E-Werk betreibt. Das Palladium hat Platz für bis zu 4.000 Besucher. (Wikipedia)
+Das Palladium ist mit dem KVB-Bus 150 gut zu erreichen, der zwischen Corintostraße und Bahnhof Mülheim pendelt. Mit der Bahn geht es bis zu Keupstraße und dann einige Meter zu Fuß. Wer mit dem Auto kommt, sollte auf der Carlswerkstraße einen Parkplatz finden. (rb/MF)
+Kalk - Am Dienstag, den 29. Dezember 2026 zeigen die Lichtspiele Kalk um 16:00 Uhr und um 19:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
 Lade weitere Termine...
 Bitte alle Felder ausfüllen
 Name

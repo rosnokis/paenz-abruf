@@ -1,17 +1,20 @@
 {
  "stand": "2026-12-25T00:27",
- "versuche": 0,
+ "versuche": 1,
  "wetter_fehler": null,
  "extra": {
-  "details": 62,
-  "details_fehler": 11,
-  "tickets": 262,
+  "details": 66,
+  "details_fehler": 12,
+  "tickets": 263,
   "tickets_abgelaufen": [
    "https://eventfrog.de/de/p/kinderveranstaltungen/kurs/workshop-offener-kreativraum-fuer-kinder-ab-1-jahr-koeln-7517244742163237767.html",
    "https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/"
   ],
   "kandidaten": 10,
-  "kandidaten_wartend": 201
+  "kandidaten_wartend": 201,
+  "nachgeholt": [
+   "01:50 Uhr: 7 von 10 Quellen (erlebnisbauernhof-gertrudenhof-huerth, disdance-project-tanztheater-fuer-familien-alte-wu, muelheimer-freiheit-termine, wildpark-duennwald, koelner-karneval-kinderkarneval, koelner-seilbahn, vaeter-in-koeln-e-v)"
+  ]
  },
  "results": [
   {
@@ -438,26 +441,34 @@
   {
    "id": "erlebnisbauernhof-gertrudenhof-huerth",
    "url": "http://www.erlebnisbauernhof-gertrudenhof.de",
-   "abgerufen_um": "2026-12-25T00:29",
-   "letzter_erfolg": "2026-12-24T01:54",
-   "sha256": "0209848d370b9f1d03cf6e0b7bcef4ef8424f6f6f7c38e32cb00f6f791b6d7be",
-   "geaendert": false,
-   "fehler": "http://www.erlebnisbauernhof-gertrudenhof.de: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "abgerufen_um": "2026-12-25T01:50",
+   "letzter_erfolg": "2026-12-25T01:50",
+   "sha256": "d8208203a3755d779fcccab9d77553f217aeb018ccd1343768b549afbd25367e",
+   "geaendert": true,
+   "fehler": null,
    "urls": [
     {
      "url": "http://www.erlebnisbauernhof-gertrudenhof.de",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
+     "http_status": 200,
+     "bytes": 430355,
+     "zeilen": 143,
      "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "hinweise": [
+      "Hauptbereich fast leer, ganze Seite verwendet"
+     ]
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 430355,
+   "status": "ok",
+   "zeilen": 143,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [
+    "Donnerstag, 24.12.2026",
+    "8.00 – 14.00 Uhr"
+   ],
+   "neue_termine": []
   },
   {
    "id": "familienhopper-koeln",
@@ -1275,26 +1286,28 @@
   {
    "id": "disdance-project-tanztheater-fuer-familien-alte-wu",
    "url": "https://disdanceproject.de/",
-   "abgerufen_um": "2026-12-25T00:30",
-   "letzter_erfolg": "2026-12-24T01:54",
+   "abgerufen_um": "2026-12-25T01:50",
+   "letzter_erfolg": "2026-12-25T01:50",
    "sha256": "3db917150b93e665de838d99ce122d6d0534f04faa4f7808ef9276ceb5435071",
    "geaendert": false,
-   "fehler": "https://disdanceproject.de/: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://disdanceproject.de/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 125889,
+     "zeilen": 163,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 125889,
+   "status": "ok",
+   "zeilen": 163,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [],
+   "neue_termine": []
   },
   {
    "id": "buergerhaus-kalk-programm-fuer-kinder",
@@ -1523,26 +1536,43 @@
   {
    "id": "muelheimer-freiheit-termine",
    "url": "https://koeln-muelheim.de/termine.php",
-   "abgerufen_um": "2026-12-25T00:32",
-   "letzter_erfolg": "2026-12-24T01:54",
-   "sha256": "6f4a09182caf3354dd84b67231450f0f7b1c5d10157a4a56609533d0052aa033",
-   "geaendert": false,
-   "fehler": "https://koeln-muelheim.de/termine.php: robots.txt nicht erreichbar (Timeout)",
+   "abgerufen_um": "2026-12-25T01:50",
+   "letzter_erfolg": "2026-12-25T01:50",
+   "sha256": "9e142618443413b844e8fc9393dbce0231ba7a2041b91be6530fc784040f3015",
+   "geaendert": true,
+   "fehler": null,
    "urls": [
     {
      "url": "https://koeln-muelheim.de/termine.php",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 92538,
+     "zeilen": 89,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 92538,
+   "status": "ok",
+   "zeilen": 89,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [
+    "Die Zauberflöte im Theater am Tanzbrunnen Rheinparkweg 1 50679 Köln",
+    "[Aktuelle Termine](https://koelncongress.de/eventkalender/)",
+    "[Tanzbrunnen / Wikipedia](http://de.wikipedia.org/wiki/Tanzbrunnen)",
+    "★ Die Zauberflöte für die ganze Familie",
+    "★ Deutz - Am Dienstag, den 29. Dezember 2026, wird um 15:00 Uhr im Theater am Tanzbrunnen \"Die Zauberflöte\" in einer kindgerechten Fassung für die ganze Familie aufgeführt.",
+    "Der Tanzbrunnen ist eine Veranstaltungs- Stätte nördlich der alten Kölner Messehallen am Rheinufer in Deutz. Das als Kultur- und Freizeitpark genutzte Areal erstreckt sich über ca. 30.000 Quadratmeter. [(Wikipedia)](http://de.wikipedia.org/wiki/Tanzbrunnen)",
+    "Jedes Jahr wartet der Tanzbrunnen mit einem gut gemischten Programm auf. Einzelheiten finden Sie links unter \"Aktuelle Termine\" auf der Veranstalter-Homepage. Die Adresse lautet: Rheinparkweg 1, 50679 Köln. (rb/MF)",
+    "Palladium Köln, Schanzenstraße 40, 51063 Köln-Mülheim (© rb/MF)",
+    "[Palladium](http://www.palladium-koeln.de/)",
+    "Völkerball im Palladium",
+    "Mülheim - Am Dienstag, den 29. Dezember 2026 um 20:00 Uhr, ist Völkerball zu Gast im Palladium. Einlass ist um 18:30 Uhr. Das Gebäude wurde 1899 als Maschinenbauhalle gebaut und dient seit 1998 als Veranstaltungsort, hauptsächlich für Konzerte.",
+    "Betrieben wird das Palladium von der Köln Event Veranstaltungs- Gesellschaft mbH, die auch das E-Werk betreibt. Das Palladium hat Platz für bis zu 4.000 Besucher. (Wikipedia)",
+    "Das Palladium ist mit dem KVB-Bus 150 gut zu erreichen, der zwischen Corintostraße und Bahnhof Mülheim pendelt. Mit der Bahn geht es bis zu Keupstraße und dann einige Meter zu Fuß. Wer mit dem Auto kommt, sollte auf der Carlswerkstraße einen Parkplatz finden. (rb/MF)",
+    "Kalk - Am Dienstag, den 29. Dezember 2026 zeigen die Lichtspiele Kalk um 16:00 Uhr und um 19:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln."
+   ],
+   "neue_termine": []
   },
   {
    "id": "weisshaus-kino-kidskino",
@@ -1996,26 +2026,28 @@
   {
    "id": "wildpark-duennwald",
    "url": "http://www.wildpark-duennwald.de/",
-   "abgerufen_um": "2026-12-25T00:34",
-   "letzter_erfolg": "2026-12-24T01:54",
+   "abgerufen_um": "2026-12-25T01:50",
+   "letzter_erfolg": "2026-12-25T01:50",
    "sha256": "697ad5684ed3c14e1ca81c5e341c88aa872717c6c9df167d4d88763fc7e7d538",
    "geaendert": false,
-   "fehler": "http://www.wildpark-duennwald.de/: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "http://www.wildpark-duennwald.de/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 29183,
+     "zeilen": 58,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 29183,
+   "status": "ok",
+   "zeilen": 58,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [],
+   "neue_termine": []
   },
   {
    "id": "glessener-muehlenhof",
@@ -2144,26 +2176,31 @@
   {
    "id": "koelner-karneval-kinderkarneval",
    "url": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/",
-   "abgerufen_um": "2026-12-25T00:36",
-   "letzter_erfolg": "2026-12-24T01:54",
-   "sha256": "4b1ce7f1bbd03c12cf09a0e377218fb34cfa98217686bf7695b97e3c9a981329",
-   "geaendert": false,
-   "fehler": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "abgerufen_um": "2026-12-25T01:50",
+   "letzter_erfolg": "2026-12-25T01:50",
+   "sha256": "8f0e0cdfe6e642536c9ee61ef3941f71c3f21200b04bdde294d73ba34af30a44",
+   "geaendert": true,
+   "fehler": null,
    "urls": [
     {
      "url": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "http_status": 200,
+     "bytes": 342725,
+     "zeilen": 188,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 342725,
+   "status": "ok",
+   "zeilen": 188,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [
+    "[Peter Schwegmann](https://www.koelner-karneval.org/author/peter-schwegmann/) • 7. Okt. 2026, 22:27 • aktualisiert am 11. Okt. 2026 • 233 Aufrufe • 0 Kommentare",
+    "233 Aufrufe"
+   ],
+   "neue_termine": []
   },
   {
    "id": "koeln-deutz-de-events",
@@ -2341,26 +2378,28 @@
   {
    "id": "koelner-seilbahn",
    "url": "https://www.koelner-seilbahn.de/fahrten.html",
-   "abgerufen_um": "2026-12-25T00:37",
-   "letzter_erfolg": "2026-12-24T01:55",
+   "abgerufen_um": "2026-12-25T01:51",
+   "letzter_erfolg": "2026-12-25T01:51",
    "sha256": "d11dd59130f6683d318f6f4423167df677fac64138e68d30b816ec36b18e76cc",
    "geaendert": false,
-   "fehler": "https://www.koelner-seilbahn.de/fahrten.html: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://www.koelner-seilbahn.de/fahrten.html",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 42613,
+     "zeilen": 129,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 42613,
+   "status": "ok",
+   "zeilen": 129,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [],
+   "neue_termine": []
   },
   {
    "id": "porzer-rheinkirchen-katholische-gemeinden-porz",
@@ -2918,26 +2957,28 @@
   {
    "id": "vaeter-in-koeln-e-v",
    "url": "https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/",
-   "abgerufen_um": "2026-12-25T00:40",
-   "letzter_erfolg": "2026-12-24T01:55",
+   "abgerufen_um": "2026-12-25T01:51",
+   "letzter_erfolg": "2026-12-25T01:51",
    "sha256": "8ed106652402c25c0ddc485a5adedb7f2c23b9fb9bc97c9b981e809689f8985c",
    "geaendert": false,
-   "fehler": "https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 198408,
+     "zeilen": 75,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 198408,
+   "status": "ok",
+   "zeilen": 75,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [],
+   "neue_termine": []
   },
   {
    "id": "zirkusyogakids-koeln",

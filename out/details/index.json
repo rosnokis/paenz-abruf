@@ -105,10 +105,10 @@
   "von": "muelheimer-freiheit-termine"
  },
  "http://www.palladium-koeln.de/": {
-  "abgerufen": "2026-12-19T23:04",
+  "abgerufen": "2026-12-25T01:50",
   "datei": "out/details/dfba089b6a23.md",
   "von": "muelheimer-freiheit-termine",
-  "zeilen": 97
+  "zeilen": 103
  },
  "http://www.sensenhammer.de/": {
   "abgerufen": "2026-11-27T05:26",
@@ -710,18 +710,16 @@
   "zeilen": 45
  },
  "https://eventfrog.de/de/p/fasnacht-fasching-karneval/party/kinderkarneval-koeln-vogelsang-2027-koeln-7524866664887762556.html": {
-  "abgerufen": "2026-12-25T00:27",
+  "abgerufen": "2026-12-25T01:50",
   "datei": "out/details/45419b3d759f.md",
-  "fehler": "gesperrt (HTTP 403)",
   "von": "tickets.yml",
   "zeilen": 40
  },
  "https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html": {
-  "abgerufen": "2026-12-25T00:27",
+  "abgerufen": "2026-12-25T01:50",
   "datei": "out/details/27509426e0cd.md",
-  "fehler": "gesperrt (HTTP 403)",
   "von": "tickets.yml",
-  "zeilen": 87
+  "zeilen": 83
  },
  "https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html": {
   "abgerufen": "2026-12-23T00:48",
@@ -2626,10 +2624,10 @@
   "zeilen": 96
  },
  "https://koelncongress.de/eventkalender/": {
-  "abgerufen": "2026-12-08T04:39",
+  "abgerufen": "2026-12-25T01:50",
   "datei": "out/details/657f6c5bdfd8.md",
   "von": "muelheimer-freiheit-termine",
-  "zeilen": 79
+  "zeilen": 99
  },
  "https://koelnerzoo.de/aktuell/": {
   "abgerufen": "2026-12-08T04:39",
@@ -11514,7 +11512,7 @@
   "von": "weisshaus-kino-kidskino"
  },
  "https://www.westticket.de/artist/cirque-bouffon/": {
-  "abgerufen": "2026-12-25T00:27",
+  "abgerufen": "2026-12-25T01:50",
   "fehler": "robots.txt nicht erreichbar (Timeout)",
   "von": "tickets.yml"
  },

@@ -24,17 +24,17 @@ Garantierter Einlass mit Online-Ticket
 Bauernmarkt
 entdecken
 Heutige Öffnungszeiten
-Mittwoch, 23.12.2026
-10.00 – 21.00 Uhr
+Donnerstag, 24.12.2026
+10.00 – 14.00 Uhr
 Bauernmarktgelände
-9.30 – 18.30 Uhr
+8.00 – 14.00 Uhr
 Sonderöffnungszeiten 2026/27
 Unsere Öffnungszeiten zu Weihnachten & zum Jahreswechsel
 Mi, 23.12.
+10.00 – 21.00 Uhr
 Christmas Come Together
 Elsa & Anna zu Besuch: 14 – 17 Uhr
 Do, 24.12.
-10.00 – 14.00 Uhr
 Eintritt für alle kostenlos!
 Fr, 25.12.
 11.00 – 18.00 Uhr

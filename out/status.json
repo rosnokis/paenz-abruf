@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-25T00:27",
- "anfragen": 305,
+ "anfragen": 26,
  "wetter_fehler": null,
  "quellen": [
   {
@@ -393,26 +393,28 @@
   {
    "id": "erlebnisbauernhof-gertrudenhof-huerth",
    "url": "http://www.erlebnisbauernhof-gertrudenhof.de",
-   "abgerufen_um": "2026-12-25T00:29",
-   "letzter_erfolg": "2026-12-24T01:54",
-   "sha256": "0209848d370b9f1d03cf6e0b7bcef4ef8424f6f6f7c38e32cb00f6f791b6d7be",
-   "geaendert": false,
-   "fehler": "http://www.erlebnisbauernhof-gertrudenhof.de: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "abgerufen_um": "2026-12-25T01:50",
+   "letzter_erfolg": "2026-12-25T01:50",
+   "sha256": "d8208203a3755d779fcccab9d77553f217aeb018ccd1343768b549afbd25367e",
+   "geaendert": true,
+   "fehler": null,
    "urls": [
     {
      "url": "http://www.erlebnisbauernhof-gertrudenhof.de",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
+     "http_status": 200,
+     "bytes": 430355,
+     "zeilen": 143,
      "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "hinweise": [
+      "Hauptbereich fast leer, ganze Seite verwendet"
+     ]
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 430355,
+   "status": "ok",
+   "zeilen": 143,
+   "termine": 0
   },
   {
    "id": "familienhopper-koeln",
@@ -967,26 +969,25 @@
   {
    "id": "disdance-project-tanztheater-fuer-familien-alte-wu",
    "url": "https://disdanceproject.de/",
-   "abgerufen_um": "2026-12-25T00:30",
-   "letzter_erfolg": "2026-12-24T01:54",
+   "abgerufen_um": "2026-12-25T01:50",
+   "letzter_erfolg": "2026-12-25T01:50",
    "sha256": "3db917150b93e665de838d99ce122d6d0534f04faa4f7808ef9276ceb5435071",
    "geaendert": false,
-   "fehler": "https://disdanceproject.de/: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://disdanceproject.de/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 125889,
+     "zeilen": 163,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 125889,
+   "status": "ok",
+   "zeilen": 163,
+   "termine": 0
   },
   {
    "id": "buergerhaus-kalk-programm-fuer-kinder",
@@ -1183,26 +1184,25 @@
   {
    "id": "muelheimer-freiheit-termine",
    "url": "https://koeln-muelheim.de/termine.php",
-   "abgerufen_um": "2026-12-25T00:32",
-   "letzter_erfolg": "2026-12-24T01:54",
-   "sha256": "6f4a09182caf3354dd84b67231450f0f7b1c5d10157a4a56609533d0052aa033",
-   "geaendert": false,
-   "fehler": "https://koeln-muelheim.de/termine.php: robots.txt nicht erreichbar (Timeout)",
+   "abgerufen_um": "2026-12-25T01:50",
+   "letzter_erfolg": "2026-12-25T01:50",
+   "sha256": "9e142618443413b844e8fc9393dbce0231ba7a2041b91be6530fc784040f3015",
+   "geaendert": true,
+   "fehler": null,
    "urls": [
     {
      "url": "https://koeln-muelheim.de/termine.php",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 92538,
+     "zeilen": 89,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 92538,
+   "status": "ok",
+   "zeilen": 89,
+   "termine": 0
   },
   {
    "id": "weisshaus-kino-kidskino",
@@ -1619,26 +1619,25 @@
   {
    "id": "wildpark-duennwald",
    "url": "http://www.wildpark-duennwald.de/",
-   "abgerufen_um": "2026-12-25T00:34",
-   "letzter_erfolg": "2026-12-24T01:54",
+   "abgerufen_um": "2026-12-25T01:50",
+   "letzter_erfolg": "2026-12-25T01:50",
    "sha256": "697ad5684ed3c14e1ca81c5e341c88aa872717c6c9df167d4d88763fc7e7d538",
    "geaendert": false,
-   "fehler": "http://www.wildpark-duennwald.de/: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "http://www.wildpark-duennwald.de/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 29183,
+     "zeilen": 58,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 29183,
+   "status": "ok",
+   "zeilen": 58,
+   "termine": 0
   },
   {
    "id": "glessener-muehlenhof",
@@ -1758,26 +1757,25 @@
   {
    "id": "koelner-karneval-kinderkarneval",
    "url": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/",
-   "abgerufen_um": "2026-12-25T00:36",
-   "letzter_erfolg": "2026-12-24T01:54",
-   "sha256": "4b1ce7f1bbd03c12cf09a0e377218fb34cfa98217686bf7695b97e3c9a981329",
-   "geaendert": false,
-   "fehler": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "abgerufen_um": "2026-12-25T01:50",
+   "letzter_erfolg": "2026-12-25T01:50",
+   "sha256": "8f0e0cdfe6e642536c9ee61ef3941f71c3f21200b04bdde294d73ba34af30a44",
+   "geaendert": true,
+   "fehler": null,
    "urls": [
     {
      "url": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "http_status": 200,
+     "bytes": 342725,
+     "zeilen": 188,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 342725,
+   "status": "ok",
+   "zeilen": 188,
+   "termine": 0
   },
   {
    "id": "koeln-deutz-de-events",
@@ -1947,26 +1945,25 @@
   {
    "id": "koelner-seilbahn",
    "url": "https://www.koelner-seilbahn.de/fahrten.html",
-   "abgerufen_um": "2026-12-25T00:37",
-   "letzter_erfolg": "2026-12-24T01:55",
+   "abgerufen_um": "2026-12-25T01:51",
+   "letzter_erfolg": "2026-12-25T01:51",
    "sha256": "d11dd59130f6683d318f6f4423167df677fac64138e68d30b816ec36b18e76cc",
    "geaendert": false,
-   "fehler": "https://www.koelner-seilbahn.de/fahrten.html: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://www.koelner-seilbahn.de/fahrten.html",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 42613,
+     "zeilen": 129,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 42613,
+   "status": "ok",
+   "zeilen": 129,
+   "termine": 0
   },
   {
    "id": "porzer-rheinkirchen-katholische-gemeinden-porz",
@@ -2448,26 +2445,25 @@
   {
    "id": "vaeter-in-koeln-e-v",
    "url": "https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/",
-   "abgerufen_um": "2026-12-25T00:40",
-   "letzter_erfolg": "2026-12-24T01:55",
+   "abgerufen_um": "2026-12-25T01:51",
+   "letzter_erfolg": "2026-12-25T01:51",
    "sha256": "8ed106652402c25c0ddc485a5adedb7f2c23b9fb9bc97c9b981e809689f8985c",
    "geaendert": false,
-   "fehler": "https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/: robots.txt nicht erreichbar (Timeout)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 198408,
+     "zeilen": 75,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-25",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 198408,
+   "status": "ok",
+   "zeilen": 75,
+   "termine": 0
   },
   {
    "id": "zirkusyogakids-koeln",
