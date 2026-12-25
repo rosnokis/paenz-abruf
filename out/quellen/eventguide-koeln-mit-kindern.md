@@ -2,17 +2,8 @@
 
 ## Quelle: https://eventguide.ai/de/koeln/mit-kindern
 ★ Events mit Kindern in Köln
-★ 220 Veranstaltungen für Familien
+★ 217 Veranstaltungen für Familien
 ★ Was kannst du in Köln mit Kindern unternehmen? Hier findest du aktuelle Veranstaltungen mit Familienbezug. Prüfe auf der Eventseite Altersempfehlung, Zeiten und Eintritt, bevor ihr loszieht.
-[11. Kölner Weihnachtscircus, Fr., 25. Dezember · 14:00 Uhr](https://eventguide.ai/de/event/11-koelner-weihnachtscircus-45)
-Fr., 25. Dezember · 14:00 Uhr
-11. Kölner Weihnachtscircus
-Palastzelt Schanzenviertel
-ab 24,90 €
-[China Lights, Fr., 25. Dezember – Mo., 18. Januar 2027](https://eventguide.ai/de/event/china-lights-2026-12-25)
-Fr., 25. Dezember – Mo., 18. Januar 2027
-China Lights
-Kölner Zoo
 ★ [Heinzels Wintermärchen, Sa., 26. Dezember · 11:00 Uhr](https://eventguide.ai/de/event/heinzels-winterma-rchen-2026-12-26)
 Sa., 26. Dezember · 11:00 Uhr
 ★ Heinzels Wintermärchen
@@ -28,11 +19,6 @@ So., 27. Dezember · 11:00 Uhr
 Ein Pferd kommt selten allein
 Museum für Ostasiatische Kunst
 ab 7,50 €
-[Weihnachts-Brunch im Eltzhof, Fr., 25. Dezember – Sa., 26. Dezember](https://eventguide.ai/de/event/weihnachts-brunch-im-eltzhof-2026-12-25)
-Fr., 25. Dezember – Sa., 26. Dezember
-Weihnachts-Brunch im Eltzhof
-Eltzhof Kulturgut
-ab 55 €
 [lit.COLOGNE, Fr., 26. Februar 2027 – So., 14. März 2027](https://eventguide.ai/de/event/lit-cologne-2027-02-25)
 Fr., 26. Februar 2027 – So., 14. März 2027
 lit.COLOGNE
@@ -102,4 +88,16 @@ Josef-Barten-Halle (Schützenheim Dünnwald)
 So., 24. Januar 2027 · 15:00 Uhr
 ★ Kinderkostümsitzung
 Apostelgymnasium
+★ [Kinderkostümfest, Fr., 29. Januar 2027 · 15:30 Uhr](https://eventguide.ai/de/event/kinderkostu-mfest-2027-01-29)
+Fr., 29. Januar 2027 · 15:30 Uhr
+★ Kinderkostümfest
+Gymnasium Thusneldastraße
+[POLARWELTEN – Die Immersive Ausstellung | Flex-/Geschenkticket Februar, Di., 02. Februar 2027 · 10:00 Uhr](https://eventguide.ai/de/event/polarwelten-koeln-flex-geschenkticket-februar)
+Di., 02. Februar 2027 · 10:00 Uhr
+POLARWELTEN – Die Immersive Ausstellung | Flex-/Geschenkticket Februar
+Oskar-Jäger-Str. 99
+ab 32 €
+★ [Kinderkarneval Köln-Vogelsang 2027, So., 24. Januar 2027 · 15:00 Uhr](https://eventguide.ai/de/event/kinderkarneval-ko-ln-vogelsang-2027-2027-01-24-3a800e0ca7e92df6)
+★ Kinderkarneval Köln-Vogelsang 2027
+Pfarrsaal St.Konrad Köln-Vogelsang
 ★ [Mehr laden](https://eventguide.ai/de/koeln/mit-kindern?page=2)

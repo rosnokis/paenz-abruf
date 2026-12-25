@@ -1,17 +1,17 @@
-STAND: 2026-12-25T00:27
+STAND: 2026-12-26T00:25
 # Veranstalter-Kandidaten (noch keine Quelle)
 
 Domains, die auf Übersichtsseiten in Zeilen mit Kleinkind-Stichwort verlinkt sind und noch nicht in config/quellen.yml stehen. Jede Domain erscheint nur einmal (danach in kandidaten-gesehen.json). Nur Hinweise: vor Aufnahme prüfen.
 
-- **museumparkorientalis.de** (3× bei kaenguru-familienmagazin-koeln-bonn): [www.museumparkorientalis.de](http://www.museumparkorientalis.de) – Detailseite https://www.kaenguru-online.de/kalender/museum/lichterfest-2026-1/2026-12-24: Museum
-- **fidelejonge.jeckticket.de** (2× bei eventguide-koeln-mit-kindern): [Infos auf fidelejonge.jeckticket.de](https://fidelejonge.jeckticket.de/) – Detailseite https://eventguide.ai/de/event/kinder-kostu-m-fest-2027-01-24: Zurück
-- **friedenkoeln.de** (2× bei qultor-kinder): [Deutsche Friedensgesellschaft – Vereinigte KriegsdienstgegnerInnen e. V. (DFG-VK) Gruppe Köln – „Der Krieg ist ein Verbrechen an der Menschheit. Ich bin daher entschlossen, keine Art von Krieg zu unterstützen und an der Beseitigung aller Kriegsursachen mitzuarbeiten.“](https://www.friedenkoeln.de/) – Detailseite https://friedensbildungswerk.de/bildungsprogramm/kriegsdienstverweigerung-fuer-paedagoginnen/: Kriegsdienstverweigerung – Information und Perspektiven für Pädagog*innen
-- **froebel-gruppe.de** (2× bei kindaling-koeln): [Jetzt buchen*](https://www.froebel-gruppe.de/termine/termine-single/artikel/bewegung-im-familienalltag-einfach-und-wirksam) – Detailseite https://www.kindaling.de/online-events/bewegung-im-familienalltag-einfach-und-wirksam/online: Warum Bewegung Kinder stärkt und wie sie im Familienalltag leichter gelingt: mit Hintergrundwi
-- **fussballmuseum.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.fussballmuseum.de](http://www.fussballmuseum.de) – Detailseite https://www.kaenguru-online.de/kalender/museum/familienfuehrung-5/2026-12-26: Museum
-- **heinz-welt.de** (2× bei verliebtinkoeln-wochenendtipps): [Offizielle Standortübersicht des Heinz Wegs](https://www.heinz-welt.de/der-heinzweg.html?utm_source=chatgpt.com) – Detailseite https://verliebtinkoeln.com/heinzelmaennchen/: Anzeige
-- **hennef.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [auf der Seite der Stadt Hennef](https://www.hennef.de/index.php?id=452) – Detailseite https://www.kaenguru-online.de/kalender/fuer-minis/fruehstueckstreff-fuer-schwangere-und-frisch-gebackene-eltern-1/2026-12-11: Für Minis
-- **jazzhausschule.de** (2× bei kaenguru-musik-kalender-kinderkonzerte-musiktheate): [www.jazzhausschule.de](http://www.jazzhausschule.de) – Detailseite https://www.kaenguru-online.de/kalender/musik/winterfestival-2026/2026-12-13: Musik
-- **kabarett-a-z.de** (2× bei qultor-kinder): [Ticketlink](https://kabarett-a-z.de/start/karten/) – Detailseite https://www.qultor.de/veranstaltungen/genuss-speiseweise: GENUSS! Speiseweise
-- **koelnbaeder.de** (2× bei mit-vergnuegen-koeln-familien-events): [Mehr Info](https://www.koelnbaeder.de/eis/lentpark/attraktionen/) – Detailseite https://koeln.mitvergnuegen.com/2026/eisstockschiessen-eislaufen/: [Christin Otto](https://koeln.mitvergnuegen.com/author/christinotto/)
+- **galileum-solingen.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.galileum-solingen.de](http://www.galileum-solingen.de) – Detailseite https://www.kaenguru-online.de/kalender/natur-und-umwelt/die-planetenjaeger-auf-der-suche-nach-einer-neuen-erde/2026-12-26: Natur und Umwelt
+- **koelner-krippenweg.de** (2× bei verliebtinkoeln-wochenendtipps): [Kölner Krippenweg](https://www.koelner-krippenweg.de/) – Detailseite https://verliebtinkoeln.com/koelner-adventstraditionen/: Anzeige
+- **koelnerkarneval.de** (2× bei eventguide-koeln-mit-kindern): [Infos auf koelnerkarneval.de](https://koelnerkarneval.de/session/veranstaltungen/veranstaltung/kinderkostuemsitzung-1) – Detailseite https://eventguide.ai/de/event/kinderkostu-msitzung-2027-01-24: Zurück
+- **kreismuseumzons.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.kreismuseumzons.de](http://www.kreismuseumzons.de) – Detailseite https://www.kaenguru-online.de/kalender/feste-und-maerkte/adventsmarkt-1/2026-12-12: Feste und Märkte
+- **lutherkirche.ticket.io** (2× bei qultor-kinder): [Ticketlink](https://lutherkirche.ticket.io/) – Detailseite https://www.qultor.de/veranstaltungen/lindy-hop-heaven-swing-the-church-8: LINDY HOP HEAVEN – SWING THE CHURCH
+- **nationalpark-eifel.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.nationalpark-eifel.de](http://www.nationalpark-eifel.de) – Detailseite https://www.kaenguru-online.de/kalender/natur-und-umwelt/familientag-hoefen-im-nationalpark-eifel/2026-12-06: Natur und Umwelt
+- **nrw.dfg-vk.de** (2× bei qultor-kinder): [DFG-VK NRW](https://nrw.dfg-vk.de/) – Detailseite https://friedensbildungswerk.de/bildungsprogramm/kriegsdienstverweigerung-fuer-paedagoginnen/: Kriegsdienstverweigerung – Information und Perspektiven für Pädagog*innen
+- **paidviewpoint.com** (2× bei kindaling-koeln): [PaidViewpoint](https://paidviewpoint.com/landing/?r=opinioncash+Kindaling1A) – Detailseite https://www.kindaling.de/magazin/paidviewpoint: PaidViewpoint: Wenn Marken Eltern wirklich zuhören
+- **sankt-remigius.de** (2× bei lust-auf-leverkusen-familie-kinder): [www.sankt-remigius.de](http://www.sankt-remigius.de) – Detailseite https://lust-auf-leverkusen.de/veranstaltungsort/st-remigius/: [Route planen](https://www.google.com/maps/search/?api=1&query=51.068152,7.0039364)
+- **schael-sick.de** (2× bei eventguide-koeln-mit-kindern): [Infos auf schael-sick.de](https://www.schael-sick.de/termine) – Detailseite https://eventguide.ai/de/event/kinderkostu-mfest-2027-01-29: Zurück
 
-… 201 weitere warten bis zur nächsten Nacht.
+… 191 weitere warten bis zur nächsten Nacht.

@@ -1,19 +1,19 @@
 [
  {
-  "name": "China Light-Festival 2026",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/china-light-festival-2026/2026-12-25",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
   "name": "Circus Charles Monroe im Glanz der Weihnachtszeit",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/circus-charles-monroe-im-glanz-der-weihnachtszeit/2026-12-25",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/circus-charles-monroe-im-glanz-der-weihnachtszeit/2026-12-26",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Die Planetenjäger – Auf der Suche nach einer neuen Erde",
+  "location": {
+   "name": "Solingen"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/die-planetenjaeger-auf-der-suche-nach-einer-neuen-erde/2026-12-26",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -23,6 +23,15 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/dies-und-das/die-magische-prufung/2026-12-26",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Erlebnisausstellung „Wildnis(t)räume\"",
+  "location": {
+   "name": "Schleiden"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/erlebnisausstellung-wildnistraeume/2026-12-26",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -40,16 +49,7 @@
   "location": {
    "name": "Hürth"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-25",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Lichterfest 2026",
-  "location": {
-   "name": "Heilig Landstichting"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/museum/lichterfest-2026-1/2026-12-25",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-26",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -67,17 +67,17 @@
   "location": {
    "name": "Odenthal"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-25",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-26",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Märchenwald-Winterzauber",
+  "name": "Rechnen einst und heute",
   "location": {
-   "name": "Odenthal"
+   "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-26",
-  "kinder": true,
+  "url": "https://www.kaenguru-online.de/kalender/museum/rechnen-einst-und-heute/2026-12-26",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -108,12 +108,30 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Emil und die Detektive“",
+  "name": "„Der Regenbogenfisch“",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/kino/emil-und-die-detektive/2026-12-25",
+  "url": "https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch/2026-12-26",
   "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Der Zauberer von Oz“",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/theater/der-zauberer-von-oz-3/2026-12-26",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Ein Weihnachtsmärchen\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/theater/ein-weihnachtsmaerchen/2026-12-26",
+  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -121,16 +139,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/harmonia-die-weihnachtsshow-des-cirque-bouffon/2026-12-25",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Hänsel und Gretel\"",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/musik/haensel-und-gretel-7/2026-12-25",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/harmonia-die-weihnachtsshow-des-cirque-bouffon/2026-12-26",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -148,16 +157,7 @@
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/on-air/2026-12-25",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Pinocchio\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/pinocchio-1/2026-12-25",
+  "url": "https://www.kaenguru-online.de/kalender/theater/on-air/2026-12-26",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -171,11 +171,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Titanic\"",
+  "name": "„Pippi Langstrumpf\"",
   "location": {
-   "name": "Köln"
+   "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-teenager/titanic/2026-12-25",
+  "url": "https://www.kaenguru-online.de/kalender/theater/pippi-langstrumpf-2/2026-12-26",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  }

@@ -4,16 +4,18 @@
 Previous
 Next
 Aktuelle Termine
-24. Dez. 2026
-Do.., 00:00 Uhr | [Weihnachten 2026 im Überblick](https://www.lutherkirche-nippes.de/termin/weihnachten-im-ueberblick-26/)
+25. Dez. 2026
+Fr.., 11:00 Uhr | [Gottesdienst zum 1. Weihnachtstag](https://www.lutherkirche-nippes.de/termin/01weihnachtstag2026/)
 Lutherkirche Nippes
-Fest | Gottesdienst | Gottesdienst Gemeinsam
-Do.., 11:00 Uhr | [Heiligabend – Weihnachten für Alle](https://www.lutherkirche-nippes.de/termin/heiligabend2026-brunch/)
-Altenberger Hof
-Begegnung | Fest | Hilfe | Kooperation
-★ Do.., 14:30 Uhr | [Heiligabend – Weihnachten für Kinder](https://www.lutherkirche-nippes.de/termin/heiligabend2026-gg-kinder/)
-★ Fest | Gottesdienst | Gottesdienst Gemeinsam | Online | Zeit für Kinder
-Do.., 16:00 Uhr | [Heiligabend – Weihnachten mit den Konfis](https://www.lutherkirche-nippes.de/termin/heiligabend2026-gg-konfis/)
+Fest | Gottesdienst
+26. Dez. 2026
+Sa.., 11:00 Uhr | [Gottesdienst am 2. Weihnachtstag](https://www.lutherkirche-nippes.de/termin/02weihnachtstag2026/)
+Fest | Gottesdienst | Kultur | Lutherkirche | Online
+31. Dez. 2026
+Do.., 00:00 Uhr | [Angebote zu Silvester & im neuen Jahr](https://www.lutherkirche-nippes.de/termin/neujahr-2027/)
+Begegnung | Dialog | Fest | Gottesdienst
+Do.., 18:00 Uhr | [Silvestergottesdienst](https://www.lutherkirche-nippes.de/termin/silvester2026/)
+Gottesdienst
 [Alle Termine](https://www.lutherkirche-nippes.de/termine/)
 [Gottes­dienste](https://www.lutherkirche-nippes.de/lutherkirche/gottesdienste/)
 Podcasts unserer Gemeinde

@@ -49,45 +49,40 @@ bis 50 €
 ab 200 €
 ★ Kinder-Events in Köln
 Link kopiert!
-1 - 40 von 69
+1 - 40 von 68
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Kartenausschnitt geändert.
-[Die Weihnachtsgeschichte erzählt vom Engel und vom Esel](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
-★ Kinderfreundliches Event
-Volksbühne am Rudolfplatz, KÖLN
-Mittwoch, 23. Dezember 2026 und Donnerstag, 24. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Die Weihnachtsgeschichte erzählt vom Engel und vom Esel
-24.12.2026
-(heute)
-ab
-12 €
-[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/)
 ★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
+★ Kinderfreundliches Event
 ★ Kinderoper, KÖLN
 ★ Samstag, 26. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
 26.12.26 - 02.01.27
+(morgen)
+ab
 26,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
+[Linus Faber - Eine magische Elfenmission - KÖLN](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
+Volksbühne am Rudolfplatz, KÖLN
+Mittwoch, 30. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Linus Faber - Eine magische Elfenmission
+30.12.2026
+31,75 €
+[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
+[Tickets kaufen](https://www.eventim.de/noapp/event/21811448/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-25&checkout=2026-12-29&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-26&checkout=2026-12-30&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
 Reisedaten:
-25.12. bis 29.12.26
+26.12. bis 30.12.26
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-25&checkout=2026-12-29&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-26&checkout=2026-12-30&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
 Anzeigen zu einer Pause.
 [Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
 Anzeigen finanzieren dieses Portal.
-[Linus Faber - Eine magische Elfenmission - KÖLN](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
-Mittwoch, 30. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Linus Faber - Eine magische Elfenmission
-30.12.2026
-31,75 €
-[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
-[Tickets kaufen](https://www.eventim.de/noapp/event/21811448/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 [Aladin - das Musical - Leverkusen](https://www.mvp.de/leverkusen/veranstaltungen/aladin-das-musical-forum-grosser-saal-leverkusen/)
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event
 Forum Großer Saal, Leverkusen
@@ -103,10 +98,6 @@ LANXESS arena, KÖLN
 09.01. bis 16.01.27
 25,90 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/lachende-paenzarena-2027-lanxess-arena-koeln/)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Engel&Esel-Produktionen - Fridolino Al(l)aaf - Für Menschen ab 4 Jahren](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-al-l-aaf-fridolino-entdeckt-den/)
 ★ Kinderfreundliches Event, Theater, Musical, Bühne & Comedy
 Senftöpfchen-Theater, Köln
@@ -114,6 +105,10 @@ Senftöpfchen-Theater, Köln
 10.01. bis 30.01.27
 18,70 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-al-l-aaf-fridolino-entdeckt-den/)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks - Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienspecial-youtuber-matthias-berger-uncut-keine-kameratricks-pulheim/)
 Theater im Walzwerk, Pulheim
 ★ Sonntag, 10. Januar 2027 - Theater im Walzwerk - Pulheim - Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks - Familienspecial YouTuber Matthias...
@@ -307,6 +302,11 @@ Sonntag, 21. März 2027 und Sonntag, 21. März 2027 - Theater am Tanzbrunnen - K
 ★ Samstag, 3. April 2027 bis Freitag, 30. April 2027 - Kinderoper - KÖLN - Das Grandhotel der Gefühle - Das Grandhotel der Gefühle - Bühnen der Stadt Köln
 03.04. bis 30.04.27
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/das-grandhotel-der-gefuehle-kinderoper-koeln/)
+★ [Familienkonzert »Die rätselhaften 7 und andere Hotelgeheimnisse«](https://www.mvp.de/koeln/veranstaltungen/familienkonzert-die-raetselhaften-7-und-andere-hotelgeheimnisse/)
+★ Sonntag, 4. April 2027 - Kölner Philharmonie - Familienkonzert »Die rätselhaften 7 und andere Hotelgeheimnisse« - Familienkonzerte - Kölner Philharmonie
+04.04.2027
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/familienkonzert-die-raetselhaften-7-und-andere-hotelgeheimnisse/)
+[Tickets kaufen](https://www.eventim.de/noapp/event/21474605/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 Karte schließen
 vorherige Seite
 Beim Verschieben der Karte automatisch suchen

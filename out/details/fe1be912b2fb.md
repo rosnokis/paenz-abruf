@@ -1,5 +1,5 @@
 URL: https://lossmersinge.ticket.io/
-ABGERUFEN: 2026-12-25T00:27
+ABGERUFEN: 2026-12-26T00:25
 VON: tickets.yml
 
 Veranstaltung

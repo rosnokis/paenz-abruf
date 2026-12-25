@@ -1,5 +1,5 @@
 URL: https://www.qultor.de/veranstaltungen/die-schoene-und-das-biest
-ABGERUFEN: 2026-12-25T00:27
+ABGERUFEN: 2026-12-26T00:25
 VON: tickets.yml
 
 Die Schöne und das Biest

@@ -106,7 +106,6 @@ Weihnachtsferien - Stöckchen geschlossen
 29
 30
 31
-25. Dezember 2026
 26. Dezember 2026
 27. Dezember 2026
 28. Dezember 2026

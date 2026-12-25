@@ -2,8 +2,8 @@
 
 ## Quelle: https://www.toni-singt.de/events/
 Dezember 2026
-Fr.
-25
+Sa.
+26
 ★ [AUSVERKAUFT: „Toni singt“ Baby Beat in Pulheim für Babys von 10-18 Monate](https://www.toni-singt.de/event/toni-singt-baby-beat-in-pulheim-fuer-babys-von-10-18-monate/)
 4. Dezember 2026 um 9:30 - 5. März 2027 um 10:15
 Caritas Jugendzentrum Pogo
@@ -11,6 +11,7 @@ Zur Offenen Tür 10, Pulheim
 ★ Die kindliche Lust mit der Stimme zu spielen und zu experimentieren kann schon bei wenigen Wochen alten Babys beobachtet werden. Mit ihren stimmlichen Ausdrucksmöglichkeiten können Neugeborene bereits zu Beginn ihres Lebens ihre Bedürfnisse und Befindlichkeiten äußern. Babys lieben es, mit ihren Eltern über das Spielen mit der Stimme zu kommunizieren. Über den Klang der Stimme […]
 70,00€
 Januar 2027
+Fr.
 ★ [AUSVERKAUFT: „Toni singt“ Baby Beat in Pulheim für Babys von 4-11 Monate](https://www.toni-singt.de/event/toni-singt-baby-beat-in-pulheim-fuer-babys-von-4-11-monate-2/)
 8. Januar 2027 um 10:30 - 12. März 2027 um 11:15
 Ausverkauft
@@ -48,7 +49,6 @@ Kirchstraße 16, Löhne, NRW, Deutschland
 [Tickets kaufen](https://www.toni-singt.de/event/interne-vokalpaedagogische-grundlagen-i-toni-singt-in-loehne/)
 45,00€
 12 Tickets verfügbar
-Sa.
 30
 [Vokalpädagogische Grundlagen I „Toni singt“ in Wuppertal](https://www.toni-singt.de/event/vokalpaedagogische-grundlagen-i-toni-singt-in-wuppertal-2/)
 30. Januar 2027 um 10:00 - 27. Februar 2027 um 15:00

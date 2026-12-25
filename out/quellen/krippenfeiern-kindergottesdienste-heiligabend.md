@@ -110,9 +110,13 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Gemeinsam Weihnachten feiern: Diakonie Köln und Region lädt wohnungslose Menschen zum Weihnachtsbrunch ein](https://www.kirche-koeln.de/gemeinsam-weihnachten-feiern-diakonie-laedt-wohnungslose-menschen-zum-traditionellen-weihnachtsbrunch-ein/)
+26. Dezember 2026
+Festliche Stimmung, ein gut gedeckter Tisch und Zeit für Begegnungen: Auch in diesem Jahr hat die Diakonie Köln und Region Menschen ohne eigene Wohnung zu ihrem traditionellen Weihnachtsbrunch ins Diakoniehaus …
+[weiterlesen](https://www.kirche-koeln.de/gemeinsam-weihnachten-feiern-diakonie-laedt-wohnungslose-menschen-zum-traditionellen-weihnachtsbrunch-ein/)
 [„Können wir einander einfach frohe Weihnachten wünschen?“ – Weihnachtspredigt aus der Reformationskirche von Stadtsuperintendent Bernhard Seiger](https://www.kirche-koeln.de/koennen-wir-einander-einfach-frohe-weihnachten-wuenschen-weihnachtspredigt-aus-der-reformationskirche-von-stadtsuperintendent-bernhard-seiger/)
 25. Dezember 2026
-Können wir einander in Zeiten von Krieg, gesellschaftlicher Spaltung und persönlicher Verunsicherung einfach „Frohe Weihnachten“ wünschen? Stadtsuperintendent Bernhard Seiger ist in seiner Weihnachtspredigt in der Reformationskirche in Köln-Bayenthal an Heiligabend …
+Können wir einander in Zeiten von Krieg, gesellschaftlicher Spaltung und persönlicher Verunsicherung einfach „Frohe Weihnachten“ wünschen? Stadtsuperintendent Bernhard Seiger ist …
 [weiterlesen](https://www.kirche-koeln.de/koennen-wir-einander-einfach-frohe-weihnachten-wuenschen-weihnachtspredigt-aus-der-reformationskirche-von-stadtsuperintendent-bernhard-seiger/)
 [Ein Segen vom Segensbüro: Wir wünschen frohe Weihnachten!](https://www.kirche-koeln.de/wir-wuenschen-frohe-und-gesegnete-weihnachten/)
 24. Dezember 2026
@@ -134,9 +138,6 @@ Während andere Weihnachtsgeschenke aussuchen, suchen manche Menschen einen Blum
 20. Dezember 2026
 Jedes Jahr im Dezember begegnet sie uns wieder: in Krippenspielen, auf Weihnachtskarten, in Kirchen und Schaufenstern. Die Weihnachtsgeschichte gehört zu …
 [weiterlesen](https://www.kirche-koeln.de/old-school-oder-ganz-schoen-modern-die-weihnachtsgeschichte-im-fakten-check/)
-[Heiligabend im Zirkuszelt: Weihnachtsgottesdienste in der Manege](https://www.kirche-koeln.de/heiligabend-im-zirkuszelt-weihnachtsgottesdienste-in-der-manege/)
-Weihnachten in der Manege statt in der Kirche: In Pulheim und Widdersdorf feiert die Evangelische Heilig-Geist-Gemeinde in diesem Jahr Heiligabend …
-[weiterlesen](https://www.kirche-koeln.de/heiligabend-im-zirkuszelt-weihnachtsgottesdienste-in-der-manege/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

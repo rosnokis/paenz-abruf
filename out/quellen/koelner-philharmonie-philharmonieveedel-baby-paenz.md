@@ -64,26 +64,21 @@ Bürgerzentrum Engelshof e. V.
 ★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9568)
 27.06.2027
 ★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9569)
-Bitte warte einen Moment...
 
 ## Quelle: https://www.koelner-philharmonie.de/en/events?tags=26
 Concerts
-Thu
-24.12.2026
-Heiligabend
+Sun
+27.12.2026
 15:00
 [Christmas](https://www.koelner-philharmonie.de/en/events?tags=52)
 [Family](https://www.koelner-philharmonie.de/en/events?tags=26)
-[#festive](https://www.koelner-philharmonie.de/en/events?tags=55)
-[Wir warten aufs Christkind](https://www.koelner-philharmonie.de/en/events/wir-warten-aufs-christkind/9402)
-Sun
-27.12.2026
 [Three Wishes for Cinderella](https://www.koelner-philharmonie.de/en/events/three-wishes-for-cinderella/9190)
 The original film with live orchestra
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=7793&language=en)
 19:00
 [Three Wishes for Cinderella](https://www.koelner-philharmonie.de/en/events/three-wishes-for-cinderella/9189)
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=7794&language=en)
+Thu
 11.02.2027
 10:30
 [2-6 years](https://www.koelner-philharmonie.de/en/events?tags=45)
@@ -114,3 +109,4 @@ Mon
 Bürgerzentrum Ehrenfeld (BüzE)
 ★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9542)
 [Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8146&language=en)
+★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9543)

@@ -22,8 +22,6 @@ Filter:
 [Pfarrnachrichten Pfarrnachrichten vom 19.12.2026 – 03.01.2027](https://www.porzer-rheinkirchen.de/pfarrnachrichten-vom-19-12-2026-03-01-2027/)
 [Infos Atempause zwischen den Jahren](https://www.porzer-rheinkirchen.de/atempause-zwischen-den-jahren/)
 [Infos Auf einen Blick: Weihnachtsgottesdienste](https://www.porzer-rheinkirchen.de/auf-einen-blick-weihnachtsgottesdienste/)
-[Infos Ökumenischer Gottesdienst an Heiligabend](https://www.porzer-rheinkirchen.de/friede-auf-erden-den-menschen/)
-★ [Infos Geschichten-Adventskalender für Kinder](https://www.porzer-rheinkirchen.de/geschichten-adventskalender-fuer-kinder/)
 [Events Musik an der Krippe](https://www.porzer-rheinkirchen.de/musik-an-der-krippe/)
 Feiern
 der Porzer Rheinkirchen
