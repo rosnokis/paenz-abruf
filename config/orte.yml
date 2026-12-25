@@ -2,10 +2,25 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
+- place: Apostelgymnasium (Aula), Biggestraße 2, Lindenthal
+  veedel: Lindenthal
+  versuche: 0
+- place: Arithmeum, Lennéstr. 2, Bonn
+  veedel: Bonn
+  versuche: 0
+- place: Ev. Melanchthonkirche, Bornheimer Straße 1a, Zollstock
+  veedel: Zollstock
+  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
+- place: Josef-Barten-Halle, Dünnwalder Mauspfad 437, Dünnwald
+  veedel: Dünnwald
+  versuche: 0
+- place: Lentpark, Lentstraße 30, Neustadt-Nord
+  veedel: Neustadt-Nord
+  versuche: 0
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
   versuche: 3

@@ -676,3 +676,9 @@ quellen:
   url: https://www.bundeskunsthalle.de/familie
   note: Kreativwerkstätten und Kunstzwerge für Kleinkinder, freier Ausstellungseintritt bis 18 Jahre.
   seit: '2026-12-24'
+- id: koelnbaeder-lentpark-eislaufen
+  name: KölnBäder – Lentpark (Eislaufen)
+  group: Köln-Nord & Veedel
+  url: https://www.koelnbaeder.de/eis/lentpark/attraktionen/
+  note: FamilienEisParty samstags 16 bis 18 Uhr in der Eissaison.
+  seit: '2026-12-25'

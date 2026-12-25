@@ -5,10 +5,6 @@
 seiten:
 - url: https://www.horizont-theater.de/produktionen/kuhswantje.html
   note: Die Kuh Swantje (Krabbeltheater), mehrere Termine
-- url: https://eventfrog.de/de/p/kinderveranstaltungen/kurs/workshop-offener-kreativraum-fuer-kinder-ab-1-jahr-koeln-7517244742163237767.html
-  note: Offener Kreativraum ab 1 Jahr, Do 17 Uhr ab 19.11.2026
-  bis: '2026-12-24'
-  seit: '2026-11-13'
 - url: https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623
   note: Der König verschenkt was (Kinderoper), 19.11.2026 bis 02.01.2027
   bis: '2027-01-02'
@@ -29,10 +25,6 @@ seiten:
   note: Ein Weihnachtsmärchen (KKT), 2.12. bis 27.12.
   bis: '2026-12-27'
   seit: '2026-11-27'
-- url: https://www.mvp.de/koeln/veranstaltungen/die-weihnachtsgeschichte-erzaehlt-vom-engel-und-vom-esel-koeln/
-  note: Die Weihnachtsgeschichte erzählt vom Engel und vom Esel, 13.12. bis 24.12.
-  bis: '2026-12-24'
-  seit: '2026-11-28'
 - url: https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen
   note: Ein Weihnachtsmärchen KKT, bis 27.12.2026
   bis: '2026-12-27'
@@ -105,3 +97,11 @@ seiten:
   note: Fastelovendsball för Pänz (Stadthalle Köln), 2027-01-09
   bis: '2027-01-09'
   seit: '2026-12-24'
+- url: https://fidelejonge.jeckticket.de/
+  note: Kinderkostümfest Fidele Jonge Dünnwald, 2027-01-24
+  bis: '2027-01-24'
+  seit: '2026-12-25'
+- url: https://shop.tomundcemmi.de/collections/alaaf-that-kids
+  note: Alaaf that Kids Familien-Karnevalsparty, 2027-01-24
+  bis: '2027-01-24'
+  seit: '2026-12-25'
