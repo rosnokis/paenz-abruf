@@ -1,22 +1,26 @@
 {
-"stand": "2026-12-24",
+"stand": "2026-12-25",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
-"Kölner Philharmonie, Bischofsgartenstraße 1, Altstadt": [
-50.94062,
-6.96082
+"Apostelgymnasium (Aula), Biggestraße 2, Lindenthal": [
+50.93249,
+6.91603
 ],
-"Stöckchen, Escher Straße 160, Bilderstöckchen": [
-50.96433,
-6.9346
+"Arithmeum, Lennéstr. 2, Bonn": [
+50.73054,
+7.10494
 ],
-"Turnhalle Kretzerstraße, Nippes": [
-50.96778,
-6.96349
+"Ev. Melanchthonkirche, Bornheimer Straße 1a, Zollstock": [
+50.9078,
+6.94276
 ],
-"Turnhalle Osterather Straße, Nippes": [
-50.96016,
-6.93627
+"Josef-Barten-Halle, Dünnwalder Mauspfad 437, Dünnwald": [
+50.99395,
+7.04776
+],
+"Lentpark, Lentstraße 30, Neustadt-Nord": [
+50.95863,
+6.9644
 ],
 "Adenauerallee 37, Bonn": [
 50.73195,
@@ -378,6 +382,10 @@
 50.94062,
 6.96082
 ],
+"Kölner Philharmonie, Bischofsgartenstraße 1, Altstadt": [
+50.94062,
+6.96082
+],
 "Kölner Seilbahn, Station Zoo (Riehl) oder Station Rheinpark": [
 50.95358,
 6.97705
@@ -638,6 +646,10 @@
 50.95287,
 6.92092
 ],
+"Stöckchen, Escher Straße 160, Bilderstöckchen": [
+50.96433,
+6.9346
+],
 "Talstraße 4, Leverkusen": [
 51.07007,
 7.01361
@@ -677,6 +689,14 @@
 "Turnhalle GGS Nesselrodestraße 15, Niehl": [
 50.97767,
 6.96422
+],
+"Turnhalle Kretzerstraße, Nippes": [
+50.96778,
+6.96349
+],
+"Turnhalle Osterather Straße, Nippes": [
+50.96016,
+6.93627
 ],
 "Verein KluG, Liebigstr. 257, Nippes": [
 50.95855,

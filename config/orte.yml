@@ -2,25 +2,10 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Apostelgymnasium (Aula), Biggestraße 2, Lindenthal
-  veedel: Lindenthal
-  versuche: 0
-- place: Arithmeum, Lennéstr. 2, Bonn
-  veedel: Bonn
-  versuche: 0
-- place: Ev. Melanchthonkirche, Bornheimer Straße 1a, Zollstock
-  veedel: Zollstock
-  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
-- place: Josef-Barten-Halle, Dünnwalder Mauspfad 437, Dünnwald
-  veedel: Dünnwald
-  versuche: 0
-- place: Lentpark, Lentstraße 30, Neustadt-Nord
-  veedel: Neustadt-Nord
-  versuche: 0
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
   versuche: 3
@@ -61,6 +46,18 @@ orte:
   lon: 6.96414
   quelle: osm
   stand: '2026-12-07'
+- place: Apostelgymnasium (Aula), Biggestraße 2, Lindenthal
+  veedel: Lindenthal
+  lat: 50.93249
+  lon: 6.91603
+  quelle: osm
+  stand: '2026-12-25'
+- place: Arithmeum, Lennéstr. 2, Bonn
+  veedel: Bonn
+  lat: 50.73054
+  lon: 7.10494
+  quelle: osm
+  stand: '2026-12-25'
 - place: Bayer Erholungshaus, Nobelstraße 37, Leverkusen
   veedel: Leverkusen
   lat: 51.03428
@@ -259,6 +256,12 @@ orte:
   lon: 6.87911
   quelle: osm
   stand: '2026-12-07'
+- place: Ev. Melanchthonkirche, Bornheimer Straße 1a, Zollstock
+  veedel: Zollstock
+  lat: 50.9078
+  lon: 6.94276
+  quelle: osm
+  stand: '2026-12-25'
 - place: Ev. Philippus-Gemeinde Raderthal, Albert-Schweitzer-Str. 3, Raderthal
   veedel: Raderthal
   lat: 50.90344
@@ -427,6 +430,12 @@ orte:
   lon: 6.95639
   quelle: osm
   stand: '2026-12-07'
+- place: Josef-Barten-Halle, Dünnwalder Mauspfad 437, Dünnwald
+  veedel: Dünnwald
+  lat: 50.99395
+  lon: 7.04776
+  quelle: osm
+  stand: '2026-12-25'
 - place: Kammermusiksaal, Unter Krahnenbäumen 87, Altstadt
   veedel: Altstadt
   lat: 50.94781
@@ -589,6 +598,12 @@ orte:
   lon: 6.98288
   quelle: osm
   stand: '2026-12-07'
+- place: Lentpark, Lentstraße 30, Neustadt-Nord
+  veedel: Neustadt-Nord
+  lat: 50.95863
+  lon: 6.9644
+  quelle: osm
+  stand: '2026-12-25'
 - place: Liebig-Gelände, Liebigstraße / Ecke Pettenkoferstraße, Ehrenfeld
   veedel: Ehrenfeld
   lat: 50.95355
