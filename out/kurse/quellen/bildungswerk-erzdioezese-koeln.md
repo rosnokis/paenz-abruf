@@ -7,28 +7,9 @@ Fehler: Änderung in der HTML Struktur (Head)
 Kursangebote / [Bildungsbereiche](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [BW](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&katid=606&katvaterid=0&katname=BW) / [Familie / Leben mit Kindern](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=1&katid=464&katvaterid=606&katname=Familie+Leben+mit+Kindern) / Eltern-Kind-Kurse
 ★ Eltern-Kind-Kurse
-1 bis 20 von 20
+1 bis 19 von 19
 Vorherige Seite
 Nächste Seite
-★ Eltern-Kind-Kurse
-07.09.2026
-★ KIDIX Eltern-Kind-Kurs I
-Mo. 07.09.2026 - Mo. 21.12.2026
-14x | 9.30 - 11.00 Uhr | 28 Unterrichtsstunden
-Referent/in
-Hildegard Deisting
-Ort
-★ KÖB St. Nikolaus (Köln-Sülz), Jugendheim,
-★ Nikolausplatz,
-50937 Köln
-Gebühr
-84,00 €
-Kursnummer
-2611620082
-Anmeldung
-★ Bei Interesse wenden Sie sich bitte an das Pfarrbüro der Kath. Kirchengemeinde St. Nikolaus und St. Bruno
-[zur Detailseite](https://programm.bildungswerk-ev.de/bw-koeln/kurs/2611620082)
-keine Online-Anmeldung
 ★ Eltern-Kind-Kurse
 08.01.2027
 ★ Eltern-Kind-Kurs (Fr. 10:00)
@@ -381,7 +362,7 @@ Anmeldung
 ★ Bei Interesse wenden Sie sich bitte an das Pfarrbüro St. Nikolaus und Karl Borromäus.
 [zur Detailseite](https://programm.bildungswerk-ev.de/bw-koeln/kurs/2711620018)
 keine Online-Anmeldung
-1 bis 20 von 20
+1 bis 19 von 19
 Vorherige Seite
 Nächste Seite
 [Neue Suche starten](https://programm.bildungswerk-ev.de/bw-koeln/webbasys/index.php?kathaupt=6&suchformular=true)

@@ -411,7 +411,7 @@ Mo. 11.01.2027,
 18.40 Uhr
 fbs umsEck Saal
 271F1041
-★ [Elternstart NRW (Kinder geboren 07-08/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Elternstart-NRW-Kinder-geboren-07-0826/271F20211)
+★ [Elternstart NRW (Kinder geboren 08-09/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Elternstart-NRW-Kinder-geboren-08-0926/271F20211)
 Di. 12.01.2027,
 9.30 Uhr
 fbs umsEck Studio eins
@@ -456,11 +456,6 @@ Do. 14.01.2027,
 9.30 Uhr
 fbs umsEck Studio eins
 271F20401
-★ [Babyzeit (Kinder geboren 07- 08/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-07--0826/271F20411)
-Do. 14.01.2027,
-9.30 Uhr
-fbs umsEck Studio drei
-271F20411
 ★ [Babyzeit (Kinder geboren 06-Mitte 07/26)](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Babyzeit-Kinder-geboren-06-Mitte-0726/271F20405)
 Do. 14.01.2027,
 11.15 Uhr
@@ -496,6 +491,11 @@ Fr. 15.01.2027,
 11.15 Uhr
 fbs umsEck Spielzimmer
 271F20521
+★ [Geburt verstehen](https://www.fbs-koeln.org/kurse/schwanger-baby/kurs/Geburt-verstehen/271F101)
+Sa. 16.01.2027,
+10.00 Uhr
+fbs umsEck Studio eins
+271F101
 
 ## Quelle: https://www.fbs-koeln.org/kurse/eltern-kinder-familien/musik-tanz-und-turnkurse
 ★ [Eltern Kinder Familien](https://www.fbs-koeln.org/kurse/eltern-kinder-familien/kategorie/Eltern+Kinder+Familien/457) Musik-, Tanz- und Turnkurse

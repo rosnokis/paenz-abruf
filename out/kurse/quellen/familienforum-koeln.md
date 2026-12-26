@@ -4,10 +4,10 @@
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Eltern-Kind-Kurse
 ★ Eltern-Kind-Kurse
-1 bis 20 von 22
+1 bis 20 von 23
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2741620068&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2741620068&browse=forward)
+★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2741620066&browse=forward)
+★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2741620066&browse=forward)
 ★ Eltern-Kind-Kurse
 ★ Babys erstes (& zweites) Jahr
 Kurse in Anlehnung an E.Pikler (Vormerkliste Südstadt)
@@ -101,7 +101,8 @@ Gebühr
 198,00 €
 Kursnummer
 2743621001
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743621001)
+Anmeldung
+Dieser Kurs ist leider schon ausgebucht. Bitte trage dich in unsere Vormerkliste ein - dann schauen wir nach einem passenden Kurs.
 ★ Eltern-Kind-Kurse
 12.01.2027
 ★ Babys erstes Jahr
@@ -276,6 +277,23 @@ Kursnummer
 2743624083
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743624083)
 ★ Eltern-Kind-Kurse
+16.02.2027
+★ Babys zweites Jahr
+★ für Kinder geboren 07-12/25
+Di. 16.02.2027 - Di. 04.05.2027
+10x | 16.30 - 18.00 Uhr | 20 Unterrichtsstunden
+Referent/in
+Rosana La Vergata
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+207,00 €
+Kursnummer
+2743621007
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743621007)
+★ Eltern-Kind-Kurse
 17.02.2027
 Große Töne - Kleine Schritte
 ★ Musik, Entwicklung und Austausch für Eltern mit Kindern von 9 bis 18 Monate
@@ -322,32 +340,17 @@ Gebühr
 Kursnummer
 2741620066
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2741620066)
-★ Eltern-Kind-Kurse
-12.06.2027
-★ Eltern-Kind Massage - Nähe spüren, Vertrauen stärken, für Eltern mit Kindern von 5-9 Jahren
-Sa. 12.06.2027, 15.45 - 17.15 Uhr
-Referent/in
-Julia Brinkmann
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-17,00 €
-Kursnummer
-2741620068
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2741620068)
-1 bis 20 von 22
+1 bis 20 von 23
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2741620068&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2741620068&browse=forward)
+★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2741620066&browse=forward)
+★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2741620066&browse=forward)
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
 
 ## Quelle: https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Babys 1. Jahr
 ★ Babys 1. Jahr
-1 bis 18 von 18
+1 bis 19 von 19
 Vorherige Seite
 Nächste Seite
 ★ Babys 1. Jahr
@@ -444,7 +447,8 @@ Gebühr
 198,00 €
 Kursnummer
 2743621001
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2743621001)
+Anmeldung
+Dieser Kurs ist leider schon ausgebucht. Bitte trage dich in unsere Vormerkliste ein - dann schauen wir nach einem passenden Kurs.
 ★ Babys 1. Jahr
 12.01.2027
 ★ Babys erstes Jahr
@@ -617,6 +621,23 @@ Kursnummer
 2742620020
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2742620020)
 ★ Babys 1. Jahr
+16.02.2027
+★ Babys zweites Jahr
+★ für Kinder geboren 07-12/25
+Di. 16.02.2027 - Di. 04.05.2027
+10x | 16.30 - 18.00 Uhr | 20 Unterrichtsstunden
+Referent/in
+Rosana La Vergata
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+207,00 €
+Kursnummer
+2743621007
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2743621007)
+★ Babys 1. Jahr
 17.02.2027
 Große Töne - Kleine Schritte
 ★ Musik, Entwicklung und Austausch für Eltern mit Kindern von 9 bis 18 Monate
@@ -650,7 +671,7 @@ Gebühr
 Kursnummer
 2742620022
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2742620022)
-1 bis 18 von 18
+1 bis 19 von 19
 Vorherige Seite
 Nächste Seite
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
@@ -659,7 +680,7 @@ Nächste Seite
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Kleinkinder 2-3 Jahre
 ★ Kleinkinder 2-3 Jahre
-1 bis 12 von 12
+1 bis 13 von 13
 Vorherige Seite
 Nächste Seite
 ★ Kleinkinder 2-3 Jahre
@@ -850,6 +871,23 @@ Kursnummer
 2742620023
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2742620023)
 ★ Kleinkinder 2-3 Jahre
+16.02.2027
+★ Babys zweites Jahr
+★ für Kinder geboren 07-12/25
+Di. 16.02.2027 - Di. 04.05.2027
+10x | 16.30 - 18.00 Uhr | 20 Unterrichtsstunden
+Referent/in
+Rosana La Vergata
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+207,00 €
+Kursnummer
+2743621007
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2743621007)
+★ Kleinkinder 2-3 Jahre
 17.02.2027
 Große Töne - Kleine Schritte
 ★ Musik, Entwicklung und Austausch für Eltern mit Kindern von 9 bis 18 Monate
@@ -866,7 +904,7 @@ Gebühr
 Kursnummer
 2743621006
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2743621006)
-1 bis 12 von 12
+1 bis 13 von 13
 Vorherige Seite
 Nächste Seite
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
@@ -1220,11 +1258,11 @@ Vorherige Seite
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Spiel und Bewegung
 Spiel und Bewegung
-1 bis 20 von 53
+1 bis 20 von 51
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624068&browse=forward)
-★ [3](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624074&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624068&browse=forward)
+★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2741620020&browse=forward)
+★ [3](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624090&browse=forward)
+★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2741620020&browse=forward)
 Spiel und Bewegung
 11.01.2027
 ★ Spielen und Bewegen für Eltern mit ihren Kindern von 2 bis 3 Jahren
@@ -1291,22 +1329,6 @@ Gebühr
 Kursnummer
 2742620103
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2742620103)
-Spiel und Bewegung
-11.01.2027
-★ Spielen und Bewegen für Eltern mit ihren Kindern von 3 bis 4 Jahren
-Mo. 11.01.2027 - Mo. 05.07.2027
-22 Termine | 17.10 - 17.55 Uhr | 25 Unterrichtsstunden
-Referent/in
-Karl-Heinz Glabsch
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-125,00 €
-Kursnummer
-2741620016
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2741620016)
 Spiel und Bewegung
 12.01.2027
 Bewegungsbaustelle für die Kleinsten
@@ -1510,22 +1532,6 @@ Kursnummer
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2742620124)
 Spiel und Bewegung
 13.01.2027
-★ Spielen und Bewegen für Eltern mit ihren Kindern von 2 bis 3 Jahren
-Mi. 13.01.2027 - Mi. 07.07.2027
-24 Termine | 16.05 - 16.50 Uhr | 24 Unterrichtsstunden
-Referent/in
-Giuseppe Scipione
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-120,00 €
-Kursnummer
-2741620024
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2741620024)
-Spiel und Bewegung
-13.01.2027
 ★ Bewegungszeit - eine Stunde für dich und dein Kind!
 ★ Eltern-Kind-Bewegungskurs für Kinder im Alter von 4-6 Jahren
 Mi. 13.01.2027 - Mi. 07.07.2027
@@ -1558,18 +1564,52 @@ Gebühr
 Kursnummer
 2743624068
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2743624068)
-1 bis 20 von 53
+Spiel und Bewegung
+14.01.2027
+Spielen und Bewegen
+★ für Eltern mit 1,5- bis 4-jährigen Kindern
+Do. 14.01.2027 - Do. 08.07.2027
+21 Termine | 10.00 - 10.45 Uhr | 24 Unterrichtsstunden
+Referent/in
+Karl-Heinz Glabsch
+Ort
+★ FamilienForum Köln Agnesviertel,
+Weißenburgstr. 14,
+50670 Köln
+Gebühr
+120,00 €
+Kursnummer
+2741620018
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2741620018)
+Spiel und Bewegung
+14.01.2027
+Spielen und Bewegen
+★ für Eltern mit 1,5- bis 4-jährigen Kindern
+Do. 14.01.2027 - Do. 08.07.2027
+21 Termine | 10.50 - 11.35 Uhr | 24 Unterrichtsstunden
+Referent/in
+Karl-Heinz Glabsch
+Ort
+★ FamilienForum Köln Agnesviertel,
+Weißenburgstr. 14,
+50670 Köln
+Gebühr
+120,00 €
+Kursnummer
+2741620020
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knradd=2741620020)
+1 bis 20 von 51
 Vorherige Seite
-★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624068&browse=forward)
-★ [3](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624074&browse=forward)
-★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624068&browse=forward)
+★ [2](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2741620020&browse=forward)
+★ [3](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2743624090&browse=forward)
+★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=468&knr=2741620020&browse=forward)
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
 
 ## Quelle: https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Spiel und Musik
 Spiel und Musik
-1 bis 18 von 18
+1 bis 16 von 16
 Vorherige Seite
 Nächste Seite
 Spiel und Musik
@@ -1687,22 +1727,6 @@ Kursnummer
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2743624060)
 Spiel und Musik
 14.01.2027
-Musikmäuse (8-18 Monate)
-Do. 14.01.2027 - Do. 08.07.2027
-21 Termine | 9.25 - 10.10 Uhr | 21 Unterrichtsstunden
-Referent/in
-Verena Schüller-Standt
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-136,50 €
-Kursnummer
-2741620076
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2741620076)
-Spiel und Musik
-14.01.2027
 Musikmäuse (9-18 Monate)
 Do. 14.01.2027 - Do. 08.07.2027
 21 Termine | 10.15 - 11.00 Uhr | 21 Unterrichtsstunden
@@ -1717,22 +1741,6 @@ Gebühr
 Kursnummer
 2741620008
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2741620008)
-Spiel und Musik
-14.01.2027
-Musikmäuse (9-18 Monate)
-Do. 14.01.2027 - Do. 08.07.2027
-21 Termine | 11.10 - 11.55 Uhr | 21 Unterrichtsstunden
-Referent/in
-Verena Schüller-Standt
-Ort
-★ FamilienForum Köln Agnesviertel,
-Weißenburgstr. 14,
-50670 Köln
-Gebühr
-136,50 €
-Kursnummer
-2741620010
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2741620010)
 Spiel und Musik
 14.01.2027
 Musik und Rhythmik
@@ -1869,7 +1877,7 @@ Gebühr
 Kursnummer
 2743624082
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2743624082)
-1 bis 18 von 18
+1 bis 16 von 16
 Vorherige Seite
 Nächste Seite
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)

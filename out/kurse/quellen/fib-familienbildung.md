@@ -91,7 +91,7 @@ Kursstart: 12.01.2027
 Di. 12:15 – 13:45 Uhr
 Cordelia Remmert
 PK-07-K
-Wenige Plätze frei
+Ausgebucht
 ★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Okt./Nov.'26 Babys
 90,00 €
 [Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19875)
