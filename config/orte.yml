@@ -2,10 +2,16 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
+- place: Eltzhof, Sankt-Sebastianus-Straße 10, Wahn
+  veedel: Wahn
+  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
+- place: Jakob-Engels-Halle, Porz-Langel
+  veedel: Porz
+  versuche: 0
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
   versuche: 3
