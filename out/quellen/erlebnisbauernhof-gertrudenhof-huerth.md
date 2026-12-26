@@ -24,10 +24,10 @@ Garantierter Einlass mit Online-Ticket
 Bauernmarkt
 entdecken
 Heutige Öffnungszeiten
-Freitag, 25.12.2026
+Samstag, 26.12.2026
 11.00 – 18.00 Uhr
 Bauernmarktgelände
-Hofladen geschlossen, Café 11.00 – 16.00 Uhr geöffnet
+11.00 – 16.00 Uhr
 Sonderöffnungszeiten 2026/27
 Unsere Öffnungszeiten zu Weihnachten & zum Jahreswechsel
 Mi, 23.12.
@@ -49,7 +49,6 @@ Kostenlos zugänglich
 08.00 – 14.00 Uhr
 Hofladen geschlossen
 Hofladen-Café geöffnet:
-11.00 – 16.00 Uhr
 09.30 – 18.00 Uhr
 An allen anderen Tagen gelten die regulären Öffnungszeiten.
 [Alle Öffnungszeiten ansehen](https://erlebnisbauernhof-gertrudenhof.de/oeffnungszeiten/)

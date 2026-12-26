@@ -1,5 +1,5 @@
 URL: https://volksbuehne-rudolfplatz.de/programm/linus-faber-elfenmission-2026-12-30/
-ABGERUFEN: 2026-12-26T00:25
+ABGERUFEN: 2026-12-26T23:46
 VON: tickets.yml
 
 ★ Kinder

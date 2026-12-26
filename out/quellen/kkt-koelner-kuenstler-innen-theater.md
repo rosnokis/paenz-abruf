@@ -25,9 +25,8 @@ Unsere nächsten Aufführungen
 ★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen)
 Mr. Scrooge und eine Weihnachtsnacht voller Geister
 Nächste Termine
-Samstag, 26. Dezember 2026
-15:00 Uhr
 Sonntag, 27. Dezember 2026
+15:00 Uhr
 [Der kleine Eisbär](https://www.k-k-t.de/stuecke/der-kleine-eisbaer)
 Ein kleiner Eisbär trifft auf eine Bärin, die Eis verkauft
 Donnerstag, 31. Dezember 2026

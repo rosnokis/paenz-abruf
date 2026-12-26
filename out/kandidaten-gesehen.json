@@ -248,6 +248,12 @@
   ],
   "zuerst": "2026-12-26"
  },
+ "gloria.koeln": {
+  "quellen": [
+   "eventguide-koeln-mit-kindern"
+  ],
+  "zuerst": "2026-12-26"
+ },
  "gymnichermuehle.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn"
@@ -383,11 +389,24 @@
   ],
   "zuerst": "2026-12-17"
  },
+ "koelntourismus.de": {
+  "quellen": [
+   "eventguide-koeln-mit-kindern"
+  ],
+  "zuerst": "2026-12-26"
+ },
  "koelsch-akademie.de": {
   "quellen": [
    "verliebtinkoeln-wochenendtipps"
   ],
   "zuerst": "2026-12-20"
+ },
+ "kolumba.de": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events",
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-26"
  },
  "kommern.lvr.de": {
   "quellen": [
@@ -489,6 +508,13 @@
   ],
   "zuerst": "2026-12-15"
  },
+ "museum-fuer-ostasiatische-kunst.de": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events",
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-26"
+ },
  "museum-morsbroich.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn",
@@ -560,11 +586,24 @@
   ],
   "zuerst": "2026-12-19"
  },
+ "polar-welten.de": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events",
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-26"
+ },
  "q-park.de": {
   "quellen": [
    "lust-auf-leverkusen-familie-kinder"
   ],
   "zuerst": "2026-12-19"
+ },
+ "regiocolonia.de": {
+  "quellen": [
+   "eventguide-koeln-mit-kindern"
+  ],
+  "zuerst": "2026-12-26"
  },
  "rex-koeln.de": {
   "quellen": [
@@ -618,6 +657,12 @@
   ],
   "zuerst": "2026-12-26"
  },
+ "schauspiel.koeln": {
+  "quellen": [
+   "familienhopper-koeln"
+  ],
+  "zuerst": "2026-12-26"
+ },
  "schloss-benrath.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn",
@@ -637,6 +682,12 @@
   ],
   "zuerst": "2026-12-20"
  },
+ "schlossburg.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-26"
+ },
  "seniorenportal.stadt-hennef.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn"
@@ -650,11 +701,23 @@
   ],
   "zuerst": "2026-12-17"
  },
+ "siebengebirgsmuseum.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-26"
+ },
  "snh.nrw": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn"
   ],
   "zuerst": "2026-12-20"
+ },
+ "spurensuche-ns.de": {
+  "quellen": [
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2026-12-26"
  },
  "stadtbibliothek-leverkusen.de": {
   "quellen": [

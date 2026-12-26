@@ -1,5 +1,5 @@
 URL: https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen
-ABGERUFEN: 2026-12-26T00:25
+ABGERUFEN: 2026-12-26T23:46
 VON: tickets.yml
 
 ★ Ein Weihnachtsmärchen
@@ -17,9 +17,8 @@ Es spielt: Georg zum Kley
 Dauer: 65 Minuten
 Galerie
 Termine
-Samstag, 26. Dezember 2026
-15:00 Uhr
 Sonntag, 27. Dezember 2026
+15:00 Uhr
 Pressestimmen
 04.12.2017
 ★ Ein Weihnachtsmärchen im Kölner Künstler Theater

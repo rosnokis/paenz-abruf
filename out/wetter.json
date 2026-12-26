@@ -6,72 +6,72 @@
   "2026-12-26": {
    "w": "Bewölkt",
    "i": "wolke",
-   "max": 11,
-   "min": 7,
-   "mm": 0.1
+   "max": 8,
+   "min": 8,
+   "mm": 0.0
   },
   "2026-12-27": {
-   "w": "Überwiegend sonnig",
+   "w": "Teilweise bewölkt",
    "i": "teils",
-   "max": 10,
+   "max": 9,
    "min": 4,
-   "mm": 0.3
+   "mm": 0.1
   },
   "2026-12-28": {
    "w": "Leichter Regen",
    "i": "regen",
    "max": 10,
    "min": 7,
-   "mm": 2.1
+   "mm": 3.3
   },
   "2026-12-29": {
-   "w": "Leichter Regen",
-   "i": "regen",
-   "max": 9,
-   "min": 7,
-   "mm": 0.7
+   "w": "Teilweise bewölkt",
+   "i": "teils",
+   "max": 8,
+   "min": 5,
+   "mm": 0.2
   },
   "2026-12-30": {
-   "w": "Regen",
+   "w": "Leichter Regen",
    "i": "regen",
-   "max": 9,
-   "min": 5,
-   "mm": 3.6
+   "max": 10,
+   "min": 8,
+   "mm": 5.6
   },
   "2026-12-31": {
-   "w": "Regen",
+   "w": "Leichter Regen",
    "i": "regen",
-   "max": 5,
-   "min": 2,
-   "mm": 4.9
+   "max": 6,
+   "min": 5,
+   "mm": 1.0
   },
   "2027-01-01": {
    "w": "Leichter Regen",
    "i": "regen",
-   "max": 4,
-   "min": 3,
-   "mm": 3.8
+   "max": 6,
+   "min": 2,
+   "mm": 2.0
   },
   "2027-01-02": {
-   "w": "Leichter Regen",
+   "w": "Regen",
    "i": "regen",
    "max": 5,
-   "min": 2,
-   "mm": 5.5
+   "min": 1,
+   "mm": 8.9
   },
   "2027-01-03": {
    "w": "Leichte Regenschauer",
    "i": "regen",
-   "max": 7,
-   "min": 6,
-   "mm": 5.7
+   "max": 9,
+   "min": 4,
+   "mm": 3.2
   },
   "2027-01-04": {
-   "w": "Teilweise bewölkt",
-   "i": "teils",
+   "w": "Leichter Regen",
+   "i": "regen",
    "max": 7,
-   "min": 5,
-   "mm": 0.4
+   "min": 3,
+   "mm": 1.5
   }
  }
 }
