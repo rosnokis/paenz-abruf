@@ -5,6 +5,7 @@ Quellen: 108 | ok: 102 | geändert: 23 | Fehler: 3 | blockiert: 0 | übersprunge
 Wetter: ok (out/wetter.json)
 Legende: ★ = Kleinkind-Stichwort gefunden (nur Markierung, nichts gefiltert). Volltext je Quelle: out/quellen/<id>.md, Termine: out/quellen/<id>.events.json
 Detailseiten: 86 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 261 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
+Ausgefallene Quellen erneut versucht: 01:37 Uhr: 0 von 3 Quellen
 
 ## Geändert (nur neue Zeilen/Termine gegenüber dem letzten erfolgreichen Abruf)
 Nur Zeilen entfallen oder umsortiert, nichts Neues: verein-klug-nippes, stadtbibliothek-koeln-nippes-chorweiler, koelner-philharmonie-philharmonieveedel-baby-paenz, kaenguru-musik-kalender-kinderkonzerte-musiktheate, porzer-rheinkirchen-katholische-gemeinden-porz
