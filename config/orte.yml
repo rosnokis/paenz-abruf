@@ -2,16 +2,14 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Eltzhof, Sankt-Sebastianus-Straße 10, Wahn
-  veedel: Wahn
-  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
 - place: Jakob-Engels-Halle, Porz-Langel
   veedel: Porz
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Porz
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
   versuche: 3
@@ -244,6 +242,12 @@ orte:
   lon: 6.9191
   quelle: osm
   stand: '2026-12-07'
+- place: Eltzhof, Sankt-Sebastianus-Straße 10, Wahn
+  veedel: Wahn
+  lat: 50.85644
+  lon: 7.08403
+  quelle: osm
+  stand: '2026-12-26'
 - place: Erlebnisbauernhof Gertrudenhof (Strohtenne), Lortzingstr. 160, Hürth-Hermülheim
   veedel: Hürth
   lat: 50.88805

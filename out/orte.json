@@ -1,26 +1,10 @@
 {
-"stand": "2026-12-25",
+"stand": "2026-12-26",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
-"Apostelgymnasium (Aula), Biggestraße 2, Lindenthal": [
-50.93249,
-6.91603
-],
-"Arithmeum, Lennéstr. 2, Bonn": [
-50.73054,
-7.10494
-],
-"Ev. Melanchthonkirche, Bornheimer Straße 1a, Zollstock": [
-50.9078,
-6.94276
-],
-"Josef-Barten-Halle, Dünnwalder Mauspfad 437, Dünnwald": [
-50.99395,
-7.04776
-],
-"Lentpark, Lentstraße 30, Neustadt-Nord": [
-50.95863,
-6.9644
+"Eltzhof, Sankt-Sebastianus-Straße 10, Wahn": [
+50.85644,
+7.08403
 ],
 "Adenauerallee 37, Bonn": [
 50.73195,
@@ -45,6 +29,14 @@
 "Anne-Frank-Schule, Adlerstraße 13, Rodenkirchen": [
 50.87659,
 6.96414
+],
+"Apostelgymnasium (Aula), Biggestraße 2, Lindenthal": [
+50.93249,
+6.91603
+],
+"Arithmeum, Lennéstr. 2, Bonn": [
+50.73054,
+7.10494
 ],
 "Bayer Erholungshaus, Nobelstraße 37, Leverkusen": [
 51.03428,
@@ -178,6 +170,10 @@
 50.88805,
 6.87911
 ],
+"Ev. Melanchthonkirche, Bornheimer Straße 1a, Zollstock": [
+50.9078,
+6.94276
+],
 "Ev. Philippus-Gemeinde Raderthal, Albert-Schweitzer-Str. 3, Raderthal": [
 50.90344,
 6.95103
@@ -290,6 +286,10 @@
 50.93701,
 6.95639
 ],
+"Josef-Barten-Halle, Dünnwalder Mauspfad 437, Dünnwald": [
+50.99395,
+7.04776
+],
 "Kammermusiksaal, Unter Krahnenbäumen 87, Altstadt": [
 50.94781,
 6.96107
@@ -397,6 +397,10 @@
 "LANXESS arena, Deutz": [
 50.9385,
 6.98288
+],
+"Lentpark, Lentstraße 30, Neustadt-Nord": [
+50.95863,
+6.9644
 ],
 "Liebig-Gelände, Liebigstraße / Ecke Pettenkoferstraße, Ehrenfeld": [
 50.95355,
