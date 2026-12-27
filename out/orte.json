@@ -1,10 +1,10 @@
 {
-"stand": "2026-12-26",
+"stand": "2026-12-27",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
-"Eltzhof, Sankt-Sebastianus-Straße 10, Wahn": [
-50.85644,
-7.08403
+"LouMi Kids, Niehler Straße 104, Nippes": [
+50.9648,
+6.95899
 ],
 "Adenauerallee 37, Bonn": [
 50.73195,
@@ -157,6 +157,10 @@
 "Elisabeth-von-Mumm-Platz, Sülz": [
 50.91496,
 6.9191
+],
+"Eltzhof, Sankt-Sebastianus-Straße 10, Wahn": [
+50.85644,
+7.08403
 ],
 "Erlebnisbauernhof Gertrudenhof (Strohtenne), Lortzingstr. 160, Hürth-Hermülheim": [
 50.88805,

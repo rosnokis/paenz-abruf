@@ -8,11 +8,8 @@ orte:
   grund: kein passender Treffer nahe Ehrenfeld
 - place: Jakob-Engels-Halle, Porz-Langel
   veedel: Porz
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Porz
-- place: LouMi Kids, Niehler Straße 104, Nippes
-  veedel: Nippes
-  versuche: 0
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
   versuche: 3
@@ -641,6 +638,12 @@ orte:
   lon: 7.00871
   quelle: osm
   stand: '2026-12-07'
+- place: LouMi Kids, Niehler Straße 104, Nippes
+  veedel: Nippes
+  lat: 50.9648
+  lon: 6.95899
+  quelle: osm
+  stand: '2026-12-27'
 - place: Mainzer Straße 30–34, Neustadt-Süd
   veedel: Neustadt-Süd
   lat: 50.91972
