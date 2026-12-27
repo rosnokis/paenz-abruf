@@ -37,12 +37,6 @@
    "s": "unklar",
    "txt": ""
   },
-  "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/was-fuer-ein-chaos/?ref=wirsindlosgezogen.de": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T06:52",
-   "s": "ausverkauft",
-   "txt": "Ausverkauft"
-  },
   "https://diezirkusfabrik.com/veranstaltungen-in-der-zirkusfabrik/": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
@@ -357,12 +351,6 @@
    "s": "verfuegbar",
    "txt": "Termin (strukturiert): 2026-12-27T11:30+01:00 | Zirkus Paletti | Horizont Theater | Thürmchenswall 25, 50668 Köln | 10 EUR InStock | EventScheduled"
   },
-  "https://familienhopper.de/koeln/kindertheater/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T06:52",
-   "s": "ausverkauft",
-   "txt": "Ausgebucht"
-  },
   "https://familienhopper.de/koeln/wochenende/": {
    "art": "detailseite",
    "geprueft": "2026-12-15T21:25",
@@ -513,12 +501,6 @@
    "s": "ausverkauft",
    "txt": "Unsere neue Fortbildungsreihe „Die Glücksformel – Glück und BNE gemeinsam denken“ war in diesem Jahr schnell ausgebucht. Deshalb gilt für alle Veranstaltungen: "
   },
-  "https://naturgut-ophoven.de/naturgut-entdecken/mutreiferei/?utm_source=losgezogen&utm_medium=newsletter&utm_campaign=sponsor-mutreiferei-winterguide": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T06:52",
-   "s": "verfuegbar",
-   "txt": "Tickets erhältlich an der Museumskasse"
-  },
   "https://qultor.de/veranstaltungshinweis": {
    "art": "detailseite",
    "geprueft": "2026-12-20T23:19",
@@ -637,12 +619,6 @@
    "s": "verfuegbar",
    "txt": "TICKETS:"
   },
-  "https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-2026-12-05/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
-   "s": "verfuegbar",
-   "txt": "TICKETS:"
-  },
   "https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-2026-12-10/": {
    "art": "detailseite",
    "geprueft": "2026-12-09T04:40",
@@ -688,12 +664,6 @@
   "https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-2026-12-27/": {
    "art": "detailseite",
    "geprueft": "2026-12-25T00:27",
-   "s": "verfuegbar",
-   "txt": "TICKETS:"
-  },
-  "https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-nachmittagsveranstaltung-2026-12-05/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
    "s": "verfuegbar",
    "txt": "TICKETS:"
   },
@@ -752,12 +722,6 @@
    "s": "verfuegbar",
    "txt": "TICKETS:"
   },
-  "https://www.bergischerloewe.de/programmdetails.aspx?vid=b98a3f77-bf9d-44ce-86c7-d74de8a2e80c&datum=12.12.2026": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
-   "s": "verfuegbar",
-   "txt": "[Tickets bestellen!](https://www.bergischerloewe.de/bestellformular.aspx?vid=b98a3f77-bf9d-44ce-86c7-d74de8a2e80c&datum=12.12.2026)"
-  },
   "https://www.blackfoot.de/termine/winterland/": {
    "fehler": "gesperrt (HTTP 403)",
    "versucht": "2026-12-20T23:19"
@@ -771,12 +735,6 @@
   "https://www.eventbrite.de/e/die-unendliche-geschichte-live-horspiel-tickets-2005995617893": {
    "art": "detailseite",
    "geprueft": "2026-12-08T04:39",
-   "s": "verfuegbar",
-   "txt": "Schaltfläche: Tickets kaufen"
-  },
-  "https://www.eventbrite.de/e/zauberlehrstunde-auf-hogwarts-tickets-2005995618896": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
    "s": "verfuegbar",
    "txt": "Schaltfläche: Tickets kaufen"
   },
@@ -1067,23 +1025,11 @@
    "s": "ausverkauft",
    "txt": "Ausverkauft"
   },
-  "https://www.metropol-theater-koeln.de/spielplan/das-schneemädchen/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
-   "s": "verfuegbar",
-   "txt": "[Tickets kaufen](https://www.qultor.de/veranstaltungen/das-schneemaedchen)"
-  },
   "https://www.monheim-entdecken.de/ls/aktuelles/kalender/?ref=wirsindlosgezogen.de": {
    "art": "detailseite",
    "geprueft": "2026-12-10T19:01",
    "s": "verfuegbar",
    "txt": "Zu den Tickets: [www.eventim-light.com/de/a/69198f9599dbb333026be98b/e/6accd87084ed3c6a8a6524db](https://www.eventim-light.com/de/a/69198f9599dbb333026be98b/e/6"
-  },
-  "https://www.mvp.de/bergisch-gladbach/veranstaltungen/aladin-das-musical-buergerhaus-bergischer-loewe-bergisch-gladbach/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
-   "s": "verfuegbar",
-   "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/21274286/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
   },
   "https://www.mvp.de/bergisch-gladbach/veranstaltungen/pinocchio-buergerhaus-bergischer-loewe-bergisch-gladbach/": {
    "art": "detailseite",
@@ -1096,12 +1042,6 @@
    "geprueft": "2026-12-25T00:27",
    "s": "verfuegbar",
    "txt": "[Zum Ticketshop](https://www.eventim.de/noapp/event/21716803/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
-  },
-  "https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-fridolino-in-koeln-eine-musikalische-entdeckungsreise/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
-   "s": "verfuegbar",
-   "txt": "[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2638061)"
   },
   "https://www.mvp.de/koeln/veranstaltungen/familienkonzert-die-raetselhaften-7-und-andere-hotelgeheimnisse/": {
    "art": "detailseite",
@@ -1338,12 +1278,6 @@
    "s": "verfuegbar",
    "txt": "[Ticketlink](https://www.eventbrite.de/e/in-der-mitte-ein-theaterstuck-an-der-bar-im-backes-tickets-1999788033842?aff=oddtdtcreator)"
   },
-  "https://www.qultor.de/veranstaltungen/inneres-fluestern": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
-   "s": "verfuegbar",
-   "txt": "[Ticketlink](https://lutherkirche.ticket.io/)"
-  },
   "https://www.qultor.de/veranstaltungen/jeder-mensch-kann-koelner-werden-in-nur-60-minuten": {
    "art": "detailseite",
    "geprueft": "2026-12-25T00:27",
@@ -1446,12 +1380,6 @@
    "s": "ausverkauft",
    "txt": "[Ausverkauft 12. Dezember 2026 um 18:00 Uhr GREENCARD feat. Eva Buchmann und Giacomo Di Benedetto Christmas Jazz GREENCARD präsentiert Christmas Jazz - Weihnach"
   },
-  "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-539": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
-   "s": "verfuegbar",
-   "txt": "[Zur Anmeldung](https://stadt-koeln.easy2book.de/?s=b%C3%BCcherbabys)"
-  },
   "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever": {
    "art": "detailseite",
    "geprueft": "2026-12-14T18:41",
@@ -1500,12 +1428,6 @@
    "s": "verfuegbar",
    "txt": "[Zur Anmeldung](https://stadt-koeln.easy2book.de/?s=facharbeit)"
   },
-  "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-554": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
-   "s": "verfuegbar",
-   "txt": "[Zur Anmeldung](https://stadt-koeln.easy2book.de/?s=LeseWelten)"
-  },
   "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-workshop-am-sonntag-183": {
    "art": "detailseite",
    "geprueft": "2026-12-14T18:41",
@@ -1517,18 +1439,6 @@
    "geprueft": "2026-12-14T18:41",
    "s": "verfuegbar",
    "txt": "[Zur Anmeldung](https://stadt-koeln.easy2book.de/?filter_category=14)"
-  },
-  "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/schachxperten-35": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
-   "s": "verfuegbar",
-   "txt": "[Zur Anmeldung](https://stadt-koeln.easy2book.de/schachxperten-event-5939)"
-  },
-  "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/wir-spielen-schach-9": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
-   "s": "verfuegbar",
-   "txt": "[Zur Anmeldung](https://stadt-koeln.easy2book.de/?s=schach)"
   },
   "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/workshop-digitales-zeichnen-43": {
    "art": "detailseite",
@@ -1547,12 +1457,6 @@
    "geprueft": "2026-12-21T22:05",
    "s": "verfuegbar",
    "txt": "[Zur Anmeldung](https://stadt-koeln.easy2book.de/?s=TagTool)"
-  },
-  "https://www.theater-klapperkasten.de/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-05T02:46",
-   "s": "ausverkauft",
-   "txt": "Alle Vorstellungen sind bereits ausverkauft."
   },
   "https://www.weisshaus-kino.de/detail/116114/La%20Ragazza%20Del%20Futuro%20%28OmU%29": {
    "art": "detailseite",
@@ -1598,7 +1502,7 @@
   },
   "https://www.westticket.de/artist/cirque-bouffon/": {
    "fehler": "robots.txt nicht erreichbar (Timeout)",
-   "versucht": "2026-12-26T23:46"
+   "versucht": "2026-12-27T01:07"
   },
   "https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=10": {
    "art": "detailseite",
@@ -1619,5 +1523,5 @@
    "txt": "Drinnen und draußen · Schloss Türnich 1, Kerpen. Samstag 14 bis 21 Uhr, Sonntag 12 bis 20 Uhr. Zwei Erwachsene mit zwei Kindern unter 18 zahlen 18 Euro, ohne An"
   }
  },
- "stand": "2026-12-26T23:46"
+ "stand": "2026-12-27T01:07"
 }

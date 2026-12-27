@@ -4,7 +4,8 @@ STAND: 2026-12-26T23:46
 Quellen: 108 | ok: 102 | geändert: 13 | Fehler: 3 | blockiert: 0 | übersprungen: 3
 Wetter: ok (out/wetter.json)
 Legende: ★ = Kleinkind-Stichwort gefunden (nur Markierung, nichts gefiltert). Volltext je Quelle: out/quellen/<id>.md, Termine: out/quellen/<id>.events.json
-Detailseiten: 60 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 268 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
+Detailseiten: 60 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 252 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
+Ausgefallene Quellen erneut versucht: 01:07 Uhr: 0 von 3 Quellen
 
 ## Geändert (nur neue Zeilen/Termine gegenüber dem letzten erfolgreichen Abruf)
 Nur Zeilen entfallen oder umsortiert, nichts Neues: kkt-koelner-kuenstler-innen-theater, familienhopper-st-martin-koeln
