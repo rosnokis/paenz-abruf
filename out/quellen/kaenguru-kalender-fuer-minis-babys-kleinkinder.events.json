@@ -18,12 +18,12 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
-  "name": "„BlubberBlasen SeifenZauber\"",
+  "name": "Mit Baby ins Museum",
   "location": {
-   "name": "Köln"
+   "name": "Bergisch Gladbach"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2026-12-26",
-  "kinder": false,
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/mit-baby-ins-museum-2/2027-01-12",
+  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
@@ -99,20 +99,20 @@
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },
  {
+  "name": "„Die kleine Eidechse\"",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-kleine-eidechse/2027-01-15",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+ },
+ {
   "name": "„Kalophonios Clown\"",
   "location": {
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/fuer-minis/kalophonios-clown/2027-01-10",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
- },
- {
-  "name": "„Moby Dünn\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-26",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
  },

@@ -74,10 +74,8 @@ Sun
 [Family](https://www.koelner-philharmonie.de/en/events?tags=26)
 [Three Wishes for Cinderella](https://www.koelner-philharmonie.de/en/events/three-wishes-for-cinderella/9190)
 The original film with live orchestra
-[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=7793&language=en)
 19:00
 [Three Wishes for Cinderella](https://www.koelner-philharmonie.de/en/events/three-wishes-for-cinderella/9189)
-[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=7794&language=en)
 Thu
 11.02.2027
 10:30

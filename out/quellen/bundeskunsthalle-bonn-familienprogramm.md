@@ -12,16 +12,16 @@ Je nach Ausstellung und Thema bieten wir für Jugendliche Workshops an. Sei es e
 ★ Für Familien, die zusammen gern auch kreativ-praktisch arbeiten, bieten sich unsere Familienworkshops an. Hier wird gemalt, gewerkelt und erfunden was das Zeug hält. Der Fantasie sind (fast) keine Grenzen gesetzt.
 ★ Aktuell für Kinder, Jugendliche & Familien
 [Mehr im Kalender](https://www.bundeskunsthalle.de/veranstaltungen)
-[Kunstfrühstück So., 27. Dezember, 10 – 12 Uhr](https://www.bundeskunsthalle.de/veranstaltungen/detail/10274)
-Gemeinsam mit unserem Restaurant Gustav laden wir Sie regelmäßig sonntags zu einem genussvollen Frühstück mit Ausstellungsbesuch ein!
-[Zur Veranstaltung](https://www.bundeskunsthalle.de/veranstaltungen/detail/10274)
 [Kunstfrühstück So., 3. Januar, 10 – 12 Uhr](https://www.bundeskunsthalle.de/veranstaltungen/detail/30f8c442-c15f-4792-bc0a-e750021e5e33)
+Gemeinsam mit unserem Restaurant Gustav laden wir Sie regelmäßig sonntags zu einem genussvollen Frühstück mit Ausstellungsbesuch ein!
 [Zur Veranstaltung](https://www.bundeskunsthalle.de/veranstaltungen/detail/30f8c442-c15f-4792-bc0a-e750021e5e33)
 Ausgebucht
 [Kreativwerkstatt: Farbenfrohe Flieger – Schmetterlinge So., 3. Januar, 11 – 12 Uhr](https://www.bundeskunsthalle.de/veranstaltungen/detail/schmetterlinge-03)
 Stempel-Workshop: Schmetterlinge stempeln
 Vanguardistas. 100 Jahre Lateinamerikanische Künstlerinnen
 [Zur Veranstaltung](https://www.bundeskunsthalle.de/veranstaltungen/detail/schmetterlinge-03)
+[Kunstfrühstück So., 10. Januar, 10 – 12 Uhr](https://www.bundeskunsthalle.de/veranstaltungen/detail/27d6b094-3b6d-4790-b77c-de91a5ac2820)
+[Zur Veranstaltung](https://www.bundeskunsthalle.de/veranstaltungen/detail/27d6b094-3b6d-4790-b77c-de91a5ac2820)
 Young Arts
 [Young Arts](https://www.youtube.com/watch?v=xTgDh8wye0U)
 Bei Young Arts dreht sich alles um die Kleinen!

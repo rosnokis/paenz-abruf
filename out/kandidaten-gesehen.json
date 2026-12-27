@@ -535,6 +535,12 @@
   ],
   "zuerst": "2026-12-26"
  },
+ "neanderthal.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-27"
+ },
  "nikolausdorf.com": {
   "quellen": [
    "verliebtinkoeln-wochenendtipps",
@@ -694,6 +700,12 @@
   ],
   "zuerst": "2026-12-23"
  },
+ "shop.sportmuseum.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-27"
+ },
  "shop.von-der-heydt-museum.de": {
   "quellen": [
    "kaenguru-kalender-fuer-minis-babys-kleinkinder",
@@ -712,6 +724,12 @@
    "kaenguru-familienmagazin-koeln-bonn"
   ],
   "zuerst": "2026-12-20"
+ },
+ "sportmuseum.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-27"
  },
  "spurensuche-ns.de": {
   "quellen": [
@@ -733,6 +751,12 @@
   ],
   "zuerst": "2026-12-17"
  },
+ "stadtrevue.de": {
+  "quellen": [
+   "eventguide-koeln-mit-kindern"
+  ],
+  "zuerst": "2026-12-27"
+ },
  "stiftung-schloss-dyck.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn"
@@ -752,6 +776,12 @@
   ],
   "zuerst": "2026-12-17"
  },
+ "theater-im-hof.de": {
+  "quellen": [
+   "familienhopper-koeln"
+  ],
+  "zuerst": "2026-12-27"
+ },
  "theater-im-puppenpavillon.de": {
   "quellen": [
    "buergerportal-bergisch-gladbach-kinder-familie"
@@ -763,6 +793,12 @@
    "kaenguru-familienmagazin-koeln-bonn"
   ],
   "zuerst": "2026-12-21"
+ },
+ "theater-tiefrot.de": {
+  "quellen": [
+   "qultor-kinder"
+  ],
+  "zuerst": "2026-12-27"
  },
  "theaterimbauturm.de": {
   "quellen": [
@@ -801,6 +837,13 @@
   ],
   "zuerst": "2026-12-01"
  },
+ "villa-zanders.de": {
+  "quellen": [
+   "kaenguru-kalender-fuer-minis-babys-kleinkinder",
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-27"
+ },
  "voodmarkt.de": {
   "quellen": [
    "verliebtinkoeln-wochenendtipps",
@@ -808,10 +851,28 @@
   ],
   "zuerst": "2026-12-18"
  },
+ "wehr51.com": {
+  "quellen": [
+   "qultor-kinder"
+  ],
+  "zuerst": "2026-12-27"
+ },
+ "weltweiser.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2026-12-27"
+ },
  "woki.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn"
   ],
   "zuerst": "2026-12-18"
+ },
+ "xn--weihnachtsmarkt-kln-west-1oc.de": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events"
+  ],
+  "zuerst": "2026-12-27"
  }
 }

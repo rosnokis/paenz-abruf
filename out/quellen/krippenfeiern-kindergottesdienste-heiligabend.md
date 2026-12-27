@@ -110,9 +110,16 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Wenn das alte Jahr schmerzt und das neue Angst macht: Evangelische TelefonSeelsorge Köln ist da](https://www.kirche-koeln.de/silvester-und-neujahr-nicht-allein-evangelische-telefonseelsorge-koeln-bietet-rund-um-die-uhr-unterstuetzung-duplicate-66261/)
+27. Dezember 2026
+Während viele dankbar auf das vergangene Jahr zurückblicken und voller Hoffnung ins neue starten, blicken manche auf ein Jahr voller Schmerz und Verlust zurück. Oder in eine Zukunft, die ihnen …
+[weiterlesen](https://www.kirche-koeln.de/silvester-und-neujahr-nicht-allein-evangelische-telefonseelsorge-koeln-bietet-rund-um-die-uhr-unterstuetzung-duplicate-66261/)
+[Neues probieren, gut essen, Gemeinschaft erleben: Die FBS Köln kocht sich ins erste Quartal](https://www.kirche-koeln.de/neues-probieren-gut-essen-gemeinschaft-erleben-die-fbs-koeln-kocht-sich-ins-erste-quartal/)
+Nach Weihnachten sind die Festtagsbraten, Plätzchen und schweren Soßen meist aufgegessen, und die Küche darf wieder leichter werden. Genau dafür …
+[weiterlesen](https://www.kirche-koeln.de/neues-probieren-gut-essen-gemeinschaft-erleben-die-fbs-koeln-kocht-sich-ins-erste-quartal/)
 [Gemeinsam Weihnachten feiern: Diakonie Köln und Region lädt wohnungslose Menschen zum Weihnachtsbrunch ein](https://www.kirche-koeln.de/gemeinsam-weihnachten-feiern-diakonie-laedt-wohnungslose-menschen-zum-traditionellen-weihnachtsbrunch-ein/)
 26. Dezember 2026
-Festliche Stimmung, ein gut gedeckter Tisch und Zeit für Begegnungen: Auch in diesem Jahr hat die Diakonie Köln und Region Menschen ohne eigene Wohnung zu ihrem traditionellen Weihnachtsbrunch ins Diakoniehaus …
+Festliche Stimmung, ein gut gedeckter Tisch und Zeit für Begegnungen: Auch in diesem Jahr hat die Diakonie Köln und Region …
 [weiterlesen](https://www.kirche-koeln.de/gemeinsam-weihnachten-feiern-diakonie-laedt-wohnungslose-menschen-zum-traditionellen-weihnachtsbrunch-ein/)
 [„Können wir einander einfach frohe Weihnachten wünschen?“ – Weihnachtspredigt aus der Reformationskirche von Stadtsuperintendent Bernhard Seiger](https://www.kirche-koeln.de/koennen-wir-einander-einfach-frohe-weihnachten-wuenschen-weihnachtspredigt-aus-der-reformationskirche-von-stadtsuperintendent-bernhard-seiger/)
 25. Dezember 2026
@@ -130,14 +137,6 @@ Natürlich haben wir heute besondere Wochentipps: Die evangelischen Kirchengemei
 22. Dezember 2026
 Während andere Weihnachtsgeschenke aussuchen, suchen manche Menschen einen Blumenstrauß für ein Grab aus. Während sich viele auf gemeinsame Stunden mit …
 [weiterlesen](https://www.kirche-koeln.de/evangelische-telefonseelsorge-koeln-ist-rund-um-die-uhr-da-auch-an-weihnachten-2/)
-[Finanzwissen: Neuer Kurs der FBS Köln zu modernen Geldanlagen](https://www.kirche-koeln.de/finanzwissen-fuer-frauen-neuer-kurs-der-fbs-koeln-zu-modernen-geldanlagen/)
-21. Dezember 2026
-★ Die FBS Köln, die Familienbildungsstätte Köln, erweitert ihr Angebot im Fachbereich Frauenleben um die neuen Module „Finanzwissen für Frauen“. Im …
-[weiterlesen](https://www.kirche-koeln.de/finanzwissen-fuer-frauen-neuer-kurs-der-fbs-koeln-zu-modernen-geldanlagen/)
-[Old school oder ganz schön modern? Die Weihnachtsgeschichte im Fakten-Check](https://www.kirche-koeln.de/old-school-oder-ganz-schoen-modern-die-weihnachtsgeschichte-im-fakten-check/)
-20. Dezember 2026
-Jedes Jahr im Dezember begegnet sie uns wieder: in Krippenspielen, auf Weihnachtskarten, in Kirchen und Schaufenstern. Die Weihnachtsgeschichte gehört zu …
-[weiterlesen](https://www.kirche-koeln.de/old-school-oder-ganz-schoen-modern-die-weihnachtsgeschichte-im-fakten-check/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

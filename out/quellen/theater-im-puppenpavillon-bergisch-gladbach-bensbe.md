@@ -1,7 +1,7 @@
 # Theater im Puppenpavillon (Bergisch Gladbach-Bensberg) (theater-im-puppenpavillon-bergisch-gladbach-bensbe)
 
 ## Quelle: https://www.theater-im-puppenpavillon.de/spielplan/
-Spielplan 2026/2027
+Spielplan 2027
 Vorab einige wichtige Hinweise für Ihren Theaterbesuch
 Kartenreservierungen sind erforderlich und erst nach Bestätigung gültig. Bitte reservieren Sie nach Möglichkeit frühzeitig und nicht erst am Tag der Veranstaltung:
 Telefon: 0172 / 245 67 69 oder per E-Mail unter [E-Mail]
@@ -14,12 +14,6 @@ Barrierefreiheit: Bitte beachten Sie dazu unbedingt unsere entsprechenden Hinwei
 Bitte beachten Sie auch unsere Hinweise unter dem Menuepunkt "Spielregeln & AGBs".
 ★ Zusatzvorstellungen für Kindergartengruppen und Schulklassen sind nach Absprache jederzeit möglich: [E-Mail]
 ★ Soweit nicht anders angegeben finden die Vorstellungen im Puppenpavillon statt. Abweichende Veranstaltungsorte, Eintrittspreise und VVK-Stellen sind in den jeweiligen Programmbeschreibungen genannt.
-★ JONAS UND DIE WEIHNACHTSUHR (für Kinder ab 3 Jahre)
-Heiligabend,
-24.12., um 11 Uhr
-AUSVERKAUFT!
-JONAS UND DIE WEIHNACHTSUHR
-★ Eine poetische Inszenierung mit Tischfiguren nach der alten Nikolauslegende "Der unschuldige Diener". Darin geht es um den kleinen Jonas, der bei einem reichen Herrn als Diener arbeitet. Damit ist Jonas sehr glücklich, denn der Reiche ist ein guter und freundlicher Mann: Die Arbeit ist nicht zu schwer, und Jonas darf sogar seinen kleinen Hund mit im Haus wohnen lassen. Doch eines Tages geschieht etwas Sonderbares: Die wertvolle Uhr, die der reiche Herr eben erst von einem Händler gekauft hat, ist plötzlich spurlos verschwunden. Ein Dieb? Ein Einbrecher? Außer Jonas war doch niemand im Haus! Al …
 ★ DER RÄUBER HOTZENPLOTZ (für Kinder ab 3 Jahre)
 Sa., 09.01.27, um 15 Uhr
 Sa., 16.01.27., um 15 Uhr

@@ -8,44 +8,15 @@
 [Termine](https://koeln-muelheim.de/termine.php)
 Filter
 Suche
-Geburt Jesu Christi, Fra Bartolomeo, gemeinfrei, Wikipedia
-[Feiertage](https://koeln-muelheim.de/termine.php?KatID=190)
-[Islam / Wikipedia](http://de.wikipedia.org/wiki/Islam)
-[Judentum / Wikipedia](http://de.wikipedia.org/wiki/Judentum)
-[Sumer / Wikipedia](http://de.wikipedia.org/wiki/Sumer)
-[Weihnachten / Wikipedia](http://de.wikipedia.org/wiki/Weihnachten)
-Weihnachtsfest 2026 (§)
-★ Mülheim - Am Freitag, den 25. und Samstag, den 26. Dezember 2026 ist Weihnachten, ein Hauptfest des Kirchenjahres. Martin Luther förderte den Brauch des Beschenkens als Alternative zur Geschenksitte am Nikolaustag.
-★ So wollte er das Interesse der Kinder von Nikolaus weg auf Christus lenken. Es gibt pastorale Kritik am heutigen Weihnachtsfest: Es sei durch religionsfremde Motive verunreinigt, kommerzialisiert und profanisiert. Ein schlechtes Beispiel sei der Coca-Cola-Weihnachtsmann.
-Sind die Weihnachtsmärkte dann das gute Beispiel? Und was heißt religionsfremd? Juden, Christen und Muslime haben alle fröhlich vom Vorgänger abgeschrieben, etwas Neues dazu gerührt und fertig war eine neue Geschäftsidee. Frohe Weihnachten! (rb/MF)
-Kommentar von Jesses am 24.12.2021
-Unsere Religionen sind Erzählungen, die der Orientierung und Organisation dienen. Man darf sie nicht wörtlich nehmen, sondern soll dem verborgenen Sinn hinter den Worten folgen. Allerdings könnte man mit der Logik auch aus Harry-Potter-Romanen ein ganz neues Testament machen. Warum versucht es denn niemand mit einfachem Klartext? Aber wo bleibt dann der Raum für Auslegungen, Verdrehungen und Lügen? Nein, das wäre dann doch zu langweilig..
-Kommentar von Korrektor am 24.12.2022
-Hallo Jesses, ich stoße mich an deiner Vermutung, der Glaube diene dazu, Lügen zu verbreiten. Allerdings dient er offensichtlich auch nicht der Wahrheitsfindung. Anders lassen sich die verschiedenen Richtungen nicht erklären, die, jeder für sich, behaupten, einzig im Besitz der "Wahrheit" zu sein: Katholiken, Protestanten, Orthodoxe, Juden, Schiiten, Sunniten.. ich könnte jetzt noch eine Weile weiter aufzählen. Insofern hast du leider recht: Wenn Dutzende von Leuten gleichzeitig von sich behaupten, als einzige im Besitz der Wahrheit zu sein, hat mit Sicherheit keiner recht..
-Planeten - Expedition ins Sonnensystem LWL-Planetarium Münster
-[Aktuelle Termine](https://galileum.ticketfritz.de/Event/Kalender/0/6268?Typ=Stichwort&Wert=%C3%B6ffentlich)
-[Galileum Solingen](http://galileum-solingen.de/)
-[Lageplan / OSM](https://www.openstreetmap.org/)
-[Wikipedia](https://de.wikipedia.org/wiki/Galileum_Solingen)
-Planeten - Expedition ins Sonnensystem
-Solingen - Am Samstag, den 26. Dezember 2026 lädt das Galileum um 18:30 Uhr zu der Planetariumsshow ["Planeten - Expedition ins Sonnensystem"](https://galileum.ticketfritz.de/Event/Kalender/3586/11795?typ=Vorlage) ein. Erleben Sie diese Orte so, wie die Raumfahrer der Zukunft sie sehen werden.
-Im Juli 2019 wurde das Planetarium für's Publikum geöffnet. Viele Jahre sammelte der Verein Walter-Horn-Gesellschaft Geld. Entstanden ist ein hochmodernes Planetarium, das in Europa einzigartig sein dürfte.
-Der Leiter der Solinger Sternwarte, Frank Lungenstraß, war begeistert: "Noch nie wurde in einen freistehenden Kugelgas-Behälter ein Planetarium eingebaut.“ Durch zwei nur 4 m große Öffnungen wurde das Bau-Material in die Kugel bugsiert. (WDR)
-Boogie Woogie meets Rock n Roll im Topos
-[Aktuelle Termine](http://www.jazz-lev.de/)
-[Jazz Leverkusen e.V.](http://www.jazz-lev.de/)
-Boogie Woogie meets Rock n Roll
-Leverkusen - Am Samstag, den 26. Dezember 2026 heißt es ab 20:00 Uhr im Topos [Boogie Woogie meets Rock n Roll](https://www.jazz-lev.de/26.12.-26-christian-christel.html). Einlass ist ab 19:30 Uhr. Der Eintritt kostet 20,00 Euro.
-Im Topos in Leverkusen sind unter der Woche kleine, aber feine Konzerte. Ein Highlight ist die Freiluftveranstaltung Streetlife, die jedes Jahr im August stattfindet.
-Das Topos (griechisch für Ort, Stelle) ist das Vereinslokal des Vereins Jazz Lev e.V. zur Förderung der Jazzmusik, Hauptstraße 124, Leverkusen-Wiesdorf, Tel 0214/41555 (ab 19:00 Uhr). (Topos)
+Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
 Schallplatten-Börse in der Stadthalle Köln, Jan-Wellem-Straße 2, 51065 Köln-Mülheim (Bild Schallplattenbörse)
+[Lageplan / OSM](https://www.openstreetmap.org/)
 [Schallplatten-Börsen](https://www.schallplatten-boersen.de/)
 [Stadthalle Köln](https://www.stadthalle-koeln.de/)
 Schallplattenbörse in der Stadthalle Köln
 Mülheim - Am Sonntag, den 27. Dezember 2026 von 11:00 - 16:00 Uhr, findet in der Stadthalle wieder die Schallplatten- & CD-Börse Köln statt. Auch im Börsenangebot sind Musik -DVDs, Kassetten, Poster, Books, Sammlerzubehör und Fan-Souvenirs.
 ★ Über 50 Aussteller bieten an diesem Tag ein riesiges Angebot an Tonträgern jeder Art und Stilrichtung seit den 50er Jahren bis zu den aktuellsten Neuerscheinungen. Der Eintritt kostet 5,- Euro, Kinder bis 12 Jahre frei.
 Ab den 90er Jahren begann der Siegeszug der CD's, die die Platten verdrängten. Heute hat sich der Wind wieder gedreht und CD's wiederum sind auf dem Rückzug. Nun sind etwa zwei Drittel des Börsenangebotes aus Vinyl. (PR)
-Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
 [Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
 [Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
 Lichtspiele Kalk - Dune: Part Three
@@ -53,19 +24,13 @@ Kalk - Am Sonntag, den 27. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uh
 Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
 Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
 Die Rettung der Sternenfee Mira © Scimmedia
+[Aktuelle Termine](https://galileum.ticketfritz.de/Event/Kalender/0/6268?Typ=Stichwort&Wert=%C3%B6ffentlich)
+[Galileum Solingen](http://galileum-solingen.de/)
+[Wikipedia](https://de.wikipedia.org/wiki/Galileum_Solingen)
 Polaris und das Geheimnis der Polarnacht
 ★ Solingen - Am Sonntag, den 27. Dezember 2026 seht ihr im Galileum um 16:30 Uhr [Polaris und das Geheimnis der Polarnacht](https://galileum-solingen.de/shows/polaris-und-das-geheimnis-der-polarnacht/), eine liebevolle und unterhaltsame Entdeckungsreise für die ganze Familie!
 Im Juli 2019 wurde das Planetarium das erste Mal geöffnet. Viele Jahre sammelte der Verein Walter-Horn-Gesellschaft Geld. Jetzt ist das Planetarium fertig. Entstanden ist ein hochmodernes Planetarium, das in Europa einzigartig ist.
 Der Leiter der Solinger Sternwarte, Frank Lungenstraß, ist begeistert: "Noch nie wurde in einen freistehenden Kugelgas-Behälter ein Planetarium eingebaut.“ Durch zwei nur 4 m große Öffnungen wurde das Bau-Material in die Kugel bugsiert. (WDR)
-Bergisches Museum, Burggraben 9–21, 51429 Bergisch-Gladbach (Pingsjong, Wikipedia)
-[Aktuelle Termine](https://www.bergisches-museum.de/veranstaltungen.aspx)
-[Bergisches Museum](http://www.bergisches-museum.de/)
-[Lageplan / OSM](http://www.openstreetmap.org/)
-[Wikipedia](https://de.wikipedia.org/wiki/Bergisches_Museum_f%C3%BCr_Bergbau%2C_Handwerk_und_Gewerbe)
-Öffentliche Führung im Bergischen Museum - Neues Programm
-Bensberg - Am Sonntag, den 27. Dezember 2026 laden fachkundige Museumkenner des Bergischen Museums von 14:00 Uhr bis 15:00 Uhr wieder zu einem unterhaltsamen und informativen Spaziergang ein.
-Das Bergische Museum für Bergbau, Handwerk und Gewerbe widmet sich dem früheren Erzbergbau im Bensberger Erzrevier und dem handwerklich-ländlichen Leben der Bevölkerung.
-Dabei liegt der Schwerpunkt auf dem 19. und frühen 20. Jhdt. In Handwerker- Vorführungen wird geschmiedet, gebacken und gesponnen. Es gibt Schul- Unterricht wie zu Kaisers Zeiten und Führungen durch die Bergbauabteilung. (rb/MF)
 Lichtspiele Kalk: Barrio Triste
 Kalk - Am Montag, den 28. Dezember 2026 zeigen die Lichtspiele Kalk um 22:00 Uhr den Film [Barrio Triste](https://www.filmstarts.de/kritiken/1000027882.html) in der spanischen Originalsprachfassung mit deutschen Untertiteln.
 Die Zauberflöte im Theater am Tanzbrunnen Rheinparkweg 1 50679 Köln
@@ -82,6 +47,33 @@ Mülheim - Am Dienstag, den 29. Dezember 2026 um 20:00 Uhr, ist Völkerball zu G
 Betrieben wird das Palladium von der Köln Event Veranstaltungs- Gesellschaft mbH, die auch das E-Werk betreibt. Das Palladium hat Platz für bis zu 4.000 Besucher. (Wikipedia)
 Das Palladium ist mit dem KVB-Bus 150 gut zu erreichen, der zwischen Corintostraße und Bahnhof Mülheim pendelt. Mit der Bahn geht es bis zu Keupstraße und dann einige Meter zu Fuß. Wer mit dem Auto kommt, sollte auf der Carlswerkstraße einen Parkplatz finden. (rb/MF)
 Kalk - Am Dienstag, den 29. Dezember 2026 zeigen die Lichtspiele Kalk um 16:00 Uhr und um 19:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
+Kalk - Am Mittwoch, den 30. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
+Silvesterlauf im Dünnwalder Busch (Grafik OSM)
+[Anmeldeformular Silvesterlauf](http://silvesterlauf.lt-dtv.de/silvesterlauf/all/)
+[Dünnwalder Turnverein 1905 e.V.](https://www.duennwalder-tv.de/)
+Dünnwalder Silvesterlauf 2026
+Dünnwald - Am Donnerstag, den 31. Dezember 2026, startet um 10:00 Uhr der jährliche Silvesterlauf durch den Dünnwalder Busch. Wer das neue Jahr sportlich beschließen möchte, ist herzlich willkommen.
+Dieser Lauf ist für Einsteiger, Walker, Fortgeschrittene und Profis gedacht. Jeder bestimmt sein eigenes Tempo. Ob eine Stunde in Ruhe oder so viele Kilometer wie möglich, ist jedem selbst überlassen.
+Die Veranstaltung findet bei jedem Wetter statt, sofern die Sicherheit der Teilnehmer nicht gefährdet wird. Die Ausgabe der Startunterlagen startet am Veranstaltungstag um 09:00 Uhr. Treffpunkt: Am Jungholz 1, 51069 Köln. (DTV)
+Silvester in Berlin (Bild Marcel Berkmann, CC BY-SA 2.0, Wikipedia)
+[Silvester-Nachrichten - auch 2015](https://koeln-muelheim.de/nachrichten.php?ID=21134&date=2022-12-27&KatID=186&)
+[Feiertage](https://koeln-muelheim.de/termine.php?KatID=190)
+[Silvester - Termine](https://koeln-muelheim.de/termine.php?KatID=186)
+[Silvester / Wikipedia](http://de.wikipedia.org/wiki/Silvester)
+Silvester 2026
+Mülheim - Am Donnerstag, den 31. Dezember 2026 feiern wir unter lautem Getöse das Ende des alten und den Beginn des neuen Jahres. Die Feste haben alte germanische Wurzeln. Die Römer feierten das Jahresendfest erstmals im Januar 153 v. Christus.
+Da verschoben sie den Jahresbeginn vom 1. März auf den 1. Januar. Die Bezeichnung "Silvester" geht auf das Jahr 1582 zurück. Die Gregorianische Kalenderreform verlegte den letzten Tag des Jahres vom 24. auf den 31.12., den Todestag des Papstes Silvester I. (Wikipedia)
+Kommentar: Was denken Sie beim Jahreswechsel? a) Es war schlimm, aber endlich ist es vorbei b) neues Spiel, neues Glück oder c) her mit dem guten Leben! Wie auch immer, uns allen ein frohes neues Ja! (rb/MF)
+Kommentar von Nostradummus am 28.12.2022
+Eigentlich ist der Jahreswechsel eine gute Gelegenheit, sich zu entspannen, Luft zu holen und neuen Mut zu schöpfen. Das fällt aber nicht leicht: Ein Ungemach folgt auf das nächste: Grexit, Brexit, Trump, Ukraine, Inflation, und China und Taiwan stehen schon in den Startlöchern. Ein Schlag folgt auf den nächsten, Erholung Fehlanzeige. In den Pausen bekommen wir die Klimakrise um die Ohren geschlagen. Als Folge sinkt überall die Widerstandskraft und das Land kann sich vor Krankmeldungen nicht mehr retten..
+Kommentar von Redaktion am 22.03.2025
+Streng genommen, ist Silvester laut Bundesurlaubsgesetz kein Feiertag. Aber viele Betriebe handhaben das großzügiger. Hat da jemand "Gott sei Dank" gesagt? Also, "Chef sei Dank" trifft es wohl eher..
+Silvesterlauf, Bild TUS Köln
+[TUS Köln 1874 rrh e.V.](https://www.tuskoeln.de/veranstaltungen786e20e8)
+GAG-Silvesterlauf 2026
+Höhenberg - Am letzten Tag im Jahr noch mal die Laufschuhe schnüren? Das nächste Mal wird am Donnerstag, den 31. Dezember 2026 ab 11.00 Uhr der GAG-Silvesterlauf in der Merheimer Heide ausgetragen.
+Der Silvesterlauf zählt zu den ältesten Volksläufen in der Region Köln. Start und Ziel ist das TuS-Stadion im Sportpark Höhenberg. Die Strecke ist ebenerdig und amtlich vermessen. Gelaufen wird die 10 km-Strecke durch die Merheimer Heide.
+Auskünfte erhalten Sie beim TUS Köln rrh., Olpener Str. 278, 51103 Köln, [E-Mail] und auf der Homepage. Sie können sich ab sofort für den diesjährigen Silvesterlauf anmelden. Anmeldeschluss ist der 27.12.25. (TUS Köln)
 Lade weitere Termine...
 Bitte alle Felder ausfüllen
 Name

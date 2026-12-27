@@ -22,17 +22,6 @@
   "quelle": "https://klugev.de/kalender/"
  },
  {
-  "name": "Offene Fahrradwerkstatt",
-  "startDate": "2026-12-26T12:00:00+01:00",
-  "endDate": "2026-12-26T17:00:00+01:00",
-  "location": {
-   "name": "Offene Fahrradwerkstatt",
-   "address": "Offene Fahrradwerkstatt"
-  },
-  "kinder": false,
-  "quelle": "https://klugev.de/kalender/"
- },
- {
   "name": "Weihnachtsferien - Stöckchen geschlossen",
   "startDate": "2026-12-28T00:00:59+01:00",
   "endDate": "2027-01-03T23:59:01+01:00",

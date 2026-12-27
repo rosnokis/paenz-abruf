@@ -57,14 +57,12 @@ Führung
 Intendant:innen-Führung
 Kunstvermittler:innen-Führung
 Kurator:innen-Führung
-Dezember 2026
 Januar 2027
 Februar 2027
 März 2027
 April 2027
 Mai 2027
 [Zurücksetzen](https://www.kunstmuseum-bonn.de/de/besuch/kalender/)
-[So. 27.12.2026, 11:00 Uhr Neue Wege der Kunst Führung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/neue-wege-der-kunst/)
 [Sa. 02.01.2027, 15:00 Uhr Kraftfelder Ehrenamtliche Arbeitskreisführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kraftfelder-20/)
 [So. 03.01.2027, 11:00 Uhr Museumssonntag Freier Eintritt](https://www.kunstmuseum-bonn.de/de/besuch/kalender/museumssonntag-33/)
 [So. 03.01.2027, 11:15 Uhr Atelier am Sonntag Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/atelier-am-sonntag-161/)
@@ -91,8 +89,8 @@ Mai 2027
 [So. 24.01.2027, 15:00 Uhr FREIRÄUME Gespräch](https://www.kunstmuseum-bonn.de/de/besuch/kalender/freiraeume-3/)
 [So. 24.01.2027, 15:30 Uhr Bonner Meisterkonzerte Konzert](https://www.kunstmuseum-bonn.de/de/besuch/kalender/bonner-meisterkonzerte-16/)
 [Do. 28.01.2027, 17:30 Uhr HEIMSPIEL Online-Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/heimspiel-43/)
-[Sa. 30.01.2027, 15:00 Uhr Kraftfelder Ehrenamtliche Arbeitskreisführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kraftfelder-22/)
 [Sa. 30.01.2027, 15:00 Uhr AKT-ZEICHNEN IM KUNSTMUSEUM Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/akt-zeichnen-im-kunstmuseum-25/)
+[Sa. 30.01.2027, 15:00 Uhr Kraftfelder Ehrenamtliche Arbeitskreisführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kraftfelder-22/)
 [So. 31.01.2027, 11:00 Uhr Kraftfelder Führung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kraftfelder-23/)
 [So. 31.01.2027, 11:15 Uhr Atelier am Sonntag Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/atelier-am-sonntag-165/)
 [Mi. 03.02.2027, 17:00 Uhr LESARTEN](https://www.kunstmuseum-bonn.de/de/besuch/kalender/lesarten-3/)
@@ -101,13 +99,13 @@ Mai 2027
 [So. 07.02.2027, 11:00 Uhr Kraftfelder Kurator:innenführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kraftfelder-25/)
 [So. 07.02.2027, 11:00 Uhr Museumssonntag Freier Eintritt](https://www.kunstmuseum-bonn.de/de/besuch/kalender/museumssonntag-34/)
 [So. 07.02.2027, 13:00 Uhr GESPRÄCHSANGEBOT IM FOYER Freier Eintritt, Gespräch](https://www.kunstmuseum-bonn.de/de/besuch/kalender/eintrittsfreie-sonntage-mit-gespraechsangeboten-im-foyer-2/)
-[Mi. 10.02.2027, 17:30 Uhr TRAUER UND KUNST Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/trauer-und-kunst-47/)
 [Mi. 10.02.2027, 17:30 Uhr AFTER WORK WEDNESDAY Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/after-work-wednesday-17/)
+[Mi. 10.02.2027, 17:30 Uhr TRAUER UND KUNST Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/trauer-und-kunst-47/)
 [Do. 11.02.2027, 15:00 Uhr PFLEGENDE!MALEN Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/pflegendemalen-49/)
 [Fr. 12.02.2027, 11:30 Uhr KUNST-ZEIT Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/kunst-zeit-49/)
 [Sa. 13.02.2027, 14:30 Uhr CAFÉ FARBE Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/cafe-farbe-48/)
-[Sa. 13.02.2027, 15:00 Uhr Jacques Tilly Ehrenamtliche Arbeitskreisführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/jacques-tilly/)
 [Sa. 13.02.2027, 15:00 Uhr MAL-ATELIER Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/mal-atelier-48/)
+[Sa. 13.02.2027, 15:00 Uhr Jacques Tilly Ehrenamtliche Arbeitskreisführung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/jacques-tilly/)
 [So. 14.02.2027, 11:00 Uhr Jacques Tilly Intendantinnen-Führung](https://www.kunstmuseum-bonn.de/de/besuch/kalender/jacques-tilly-2/)
 [So. 14.02.2027, 11:15 Uhr Atelier am Sonntag Workshop](https://www.kunstmuseum-bonn.de/de/besuch/kalender/atelier-am-sonntag-166/)
 [Mi. 17.02.2027, 17:00 Uhr Herlinde Koelbl Vortrag](https://www.kunstmuseum-bonn.de/de/besuch/kalender/herlinde-koelbl/)

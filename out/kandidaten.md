@@ -1,17 +1,17 @@
-STAND: 2026-12-26T23:46
+STAND: 2026-12-27T23:51
 # Veranstalter-Kandidaten (noch keine Quelle)
 
 Domains, die auf Übersichtsseiten in Zeilen mit Kleinkind-Stichwort verlinkt sind und noch nicht in config/quellen.yml stehen. Jede Domain erscheint nur einmal (danach in kandidaten-gesehen.json). Nur Hinweise: vor Aufnahme prüfen.
 
-- **kolumba.de** (2× bei mit-vergnuegen-koeln-familien-events, verliebtinkoeln-wochenendtipps): [Mehr Info](https://kolumba.de/) – Detailseite https://koeln.mitvergnuegen.com/2026/ausstellungen/: [Christin Otto](https://koeln.mitvergnuegen.com/author/christinotto/)
-- **museum-fuer-ostasiatische-kunst.de** (2× bei mit-vergnuegen-koeln-familien-events, verliebtinkoeln-wochenendtipps): [Mehr Info](https://museum-fuer-ostasiatische-kunst.de/Zum-Mondjahr-des-Pferdes) – Detailseite https://koeln.mitvergnuegen.com/2026/ausstellungen/: [Christin Otto](https://koeln.mitvergnuegen.com/author/christinotto/)
-- **polar-welten.de** (2× bei mit-vergnuegen-koeln-familien-events, verliebtinkoeln-wochenendtipps): [Mehr Info](https://polar-welten.de/koeln/) – Detailseite https://koeln.mitvergnuegen.com/2026/ausstellungen/: [Christin Otto](https://koeln.mitvergnuegen.com/author/christinotto/)
-- **koelntourismus.de** (4× bei eventguide-koeln-mit-kindern): [Original bei koelntourismus.de](https://www.koelntourismus.de/erlebnisse-lifestyle/veranstaltungen/detail/china-lights) – Detailseite https://eventguide.ai/de/event/china-lights-2026-12-26: Familie & Kinder
-- **gloria.koeln** (3× bei eventguide-koeln-mit-kindern): [Original bei gloria.koeln](https://gloria.koeln/programm/kostuemtausch-a1851) – Detailseite https://eventguide.ai/de/event/gloria-kostu-mtausch-in-kooperation-mit-zero-waste-ko-ln-und-kg-gru-ne-rheinfunken-2027-01: Familie & Kinder
-- **regiocolonia.de** (3× bei eventguide-koeln-mit-kindern): [Original bei regiocolonia.de](https://www.regiocolonia.de/fuehrung/familienfuehrung-spukgeschichten-an-silvester-31-12-2026/) – Detailseite https://eventguide.ai/de/event/spukgeschichten-an-silvester-familienfu-hrung-1-5-std-stadtfu-hrung-2026-12-31: Wissen & Business
-- **schauspiel.koeln** (2× bei familienhopper-koeln): [Quelle öffnen ↗](https://www.schauspiel.koeln/produktion/pinocchio) – Detailseite https://familienhopper.de/events/pinocchio-3-dezember-2026-koeln-2026-12-03: Symbolbild
-- **schlossburg.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.schlossburg.de](http://www.schlossburg.de) – Detailseite https://www.kaenguru-online.de/kalender/feste-und-maerkte/adventsbasar-6/2026-11-27: Feste und Märkte
-- **siebengebirgsmuseum.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.siebengebirgsmuseum.de](http://www.siebengebirgsmuseum.de) – Detailseite https://www.kaenguru-online.de/kalender/museum/steinofenbrot/2026-11-27: Museum
-- **spurensuche-ns.de** (2× bei verliebtinkoeln-wochenendtipps): [www.spurensuche-ns.de](https://www.spurensuche-ns.de/?utm_source=chatgpt.com) – Detailseite https://verliebtinkoeln.com/ns-familienrecherche-spurensuche-koeln/: Anzeige
+- **villa-zanders.de** (2× bei kaenguru-kalender-fuer-minis-babys-kleinkinder, kaenguru-familienmagazin-koeln-bonn): [www.villa-zanders.de](http://www.villa-zanders.de) – Detailseite https://www.kaenguru-online.de/kalender/fuer-minis/mit-baby-ins-museum-2/2027-01-12: Für Minis
+- **neanderthal.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.neanderthal.de](http://www.neanderthal.de) – Detailseite https://www.kaenguru-online.de/kalender/museum/doggy-day/2026-12-04: Museum
+- **shop.sportmuseum.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [online](https://shop.sportmuseum.de/de/guided-tours) – Detailseite https://www.kaenguru-online.de/kalender/museum/olympia-hautnah/2026-12-23: Museum
+- **sportmuseum.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [sportmuseum.de](http://sportmuseum.de) – Detailseite https://www.kaenguru-online.de/kalender/museum/olympia-hautnah/2026-12-23: Museum
+- **stadtrevue.de** (2× bei eventguide-koeln-mit-kindern): [Infos auf stadtrevue.de](https://www.stadtrevue.de/kalender/event/der-kleine-eisbaer) – Detailseite https://eventguide.ai/de/event/der-kleine-eisba-r-2026-12-31-62b070e3ade2ad7a: Bühne & Kultur
+- **theater-im-hof.de** (2× bei familienhopper-koeln): [Quelle öffnen ↗](https://theater-im-hof.de/programm.html) – Detailseite https://familienhopper.de/events/zaubershow-magic-moments-kids-mit-jesse-albert-im-theater-im-hof-koeln-2026-12-19: Symbolbild
+- **theater-tiefrot.de** (2× bei qultor-kinder): [www.theater-tiefrot.de](http://www.theater-tiefrot.de) – Detailseite https://www.qultor.de/veranstaltungen/bezahlt-wird-nicht-komoedie-von: "BEZAHLT WIRD NICHT!" Komödie von
+- **wehr51.com** (2× bei qultor-kinder): [WEHR51](https://wehr51.com/home.html) – Detailseite https://www.qultor.de/veranstaltungen/pyrofems: Nominiert für den Kurt-Hackenberg-Preis 2026
+- **weltweiser.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [kostenlosen JuBi-ZeitTickets](https://weltweiser.de/zeitticket-jubi-koeln/) – Detailseite https://www.kaenguru-online.de/kalender/fuer-teenager/jubi-die-jugendbildungsmesse-2/2026-11-28: Für Teenager
+- **xn--weihnachtsmarkt-kln-west-1oc.de** (2× bei mit-vergnuegen-koeln-familien-events): [Mehr Info](https://www.xn--weihnachtsmarkt-kln-west-1oc.de/) – Detailseite https://koeln.mitvergnuegen.com/2026/eisstockschiessen-eislaufen/: [Christin Otto](https://koeln.mitvergnuegen.com/author/christinotto/)
 
-… 185 weitere warten bis zur nächsten Nacht.
+… 170 weitere warten bis zur nächsten Nacht.

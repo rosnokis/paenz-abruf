@@ -3,25 +3,22 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
+[Wie heißt die Mehrzahl dieser 7 kölschen Wörter? Mach den Test!](https://verliebtinkoeln.com/koelsche-mehrzahl-grammatik-quiz/)
+★ Viele kölsche Wörter kennen wir noch aus unserer Kindheit. Doch selbst wenn wir wissen, was ein Begriff auf Hochdeutsch bedeutet, ist es manchmal gar nicht so einfach, die richtige Mehrzahl op Kölsch zu bilden. In unserem neuen kölschen Grammatik-Quiz haben wir sieben…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 27.12.2026 • 2 Min. Lesedauer
+[Dat kölsche Sudoku am Montag](https://verliebtinkoeln.com/dat-koelsche-sudoku-am-montag/)
+27.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+[Kölsche Sudoku am Sonntag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-sonntag-hier-kostenlos-am-handy-oder-computer-spielen/)
 [1800 Plätze, eigener Park: So soll Kölns neues Musical-Theater aussehen](https://verliebtinkoeln.com/theater-am-rhein-neues-musical-theater-koeln-deutz/)
-Fast genau 100 Jahre nach der internationalen Presseausstellung „Pressa“ von 1928 soll am Deutzer Rheinufer ein neues Kapitel Kölner Stadtgeschichte beginnen. Auf dem Gelände der ehemaligen Messehallen am Staatenhaus entsteht das „Theater am Rhein“. Es soll 2029 eröffnen und langfristig den Musical…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 26.12.2026 • 2 Min. Lesedauer
+26.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
 [Musical Dome in Köln: Wann kommen die Abrissbagger wirklich?](https://verliebtinkoeln.com/musical-dome-in-koeln-wann-kommen-die-abrissbagger/)
 26.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
 [Polarwelten in Köln: Diese Ausstellung führt die Besucher in die Antarktis](https://verliebtinkoeln.com/polarwelten-ausstellung-koeln/)
 26.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/)
 [8 Kunstausstellungen in Köln, die man zwischen den Jahren besuchen kann](https://verliebtinkoeln.com/kunstausstellungen-koeln/)
-26.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-[Was bedeutet das kölsche Wort Lappührche?](https://verliebtinkoeln.com/koelsche-wort-lappuehrche/)
-25.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-[Von Köln nach Ostende: Das ist der Fahrplan für den Sommer 2027](https://verliebtinkoeln.com/von-koeln-direkt-ans-meer-ice-ostende/)
-25.12.2026 • [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-[Mord in einer Kölner Bäckerei: Darum gehts im neuen Kölner Tatort](https://verliebtinkoeln.com/koeln-tatort-die-guten-leute/)
-25.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-Wie lange bleibt der Musical Dome in Köln noch stehen? Nach aktuellem Stand läuft der Mietvertrag für das blaue Zelt am Hauptbahnhof bis Ende Februar…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 26.12.2026 • 3 Min. Lesedauer
-Riesige Gletscher, leuchtende Polarlichter und Begegnungen mit Eisbären, Pinguinen und Walen: In Köln-Ehrenfeld ist noch bis zum 11. April 2027 die immersive Ausstellung „Polarwelten“ zu…
-[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 26.12.2026 • 3 Min. Lesedauer
+Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn auf Trab,…
+Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder direkt auf…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 27.12.2026 • 3, 3 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
 [21 Dinge, die jeder Kölner einmal im Leben gemacht haben sollte](https://verliebtinkoeln.com/21-dinge-die-jeder-koelner-einmal-im-leben-gemacht-haben-sollte/)
 Es gibt ja diese Dinge, die man gerne einmal im Leben gemacht haben möchte. So eine Art kleine To Do-Liste fürs Leben in…
@@ -50,20 +47,21 @@ Der Huusmeister ist der Hausmeister, der Blöh ist der Polizist. Und im Brauhaus
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/) • 09.12.2026 • 2 Min. Lesedauer
 [Ausflugstipps Köln](https://stage.verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/)
 Fast genau 100 Jahre nach der internationalen Presseausstellung „Pressa“ von 1928 soll am Deutzer Rheinufer ein neues Kapitel Kölner Stadtgeschichte beginnen. Auf dem…
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 26.12.2026 • 2 Min. Lesedauer
 Riesige Gletscher, leuchtende Polarlichter und Begegnungen mit Eisbären, Pinguinen und Walen: In Köln-Ehrenfeld ist noch bis zum 11. April 2027 die immersive Ausstellung…
+[Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 26.12.2026 • 3 Min. Lesedauer
 Historische Fotografien vom alten Köln, eine Reise in die Polarregionen oder außergewöhnliche Aufnahmen des Kölner Doms: In den Kölner Museen und Ausstellungshäusern gibt…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 26.12.2026 • 4 Min. Lesedauer
+[Von Köln nach Ostende: Das ist der Fahrplan für den Sommer 2027](https://verliebtinkoeln.com/von-koeln-direkt-ans-meer-ice-ostende/)
 Morgens am Kölner Hauptbahnhof in den ICE steigen und am frühen Nachmittag bereits an der Nordsee spazieren gehen: Das ist auch im Sommer…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 25.12.2026 • 2 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+★ Viele kölsche Wörter kennen wir noch aus unserer Kindheit. Doch selbst wenn wir wissen, was ein Begriff auf Hochdeutsch bedeutet, ist es manchmal…
+Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn…
+Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
+[Was bedeutet das kölsche Wort Lappührche?](https://verliebtinkoeln.com/koelsche-wort-lappuehrche/)
 Kölsche Sprache, schönste Sprache. Es gibt in Köln eine Reihe von Begriffen, die man eigentlich gar nicht übersetzen möchte, weil der kölsche Begriff…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 25.12.2026 • 2 Min. Lesedauer
-[Kölsche Sudoku am Freitag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/sudoku-koeln/)
-Willkommen beim kölschen Sudoku am Freitag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 25.12.2026 • 3 Min. Lesedauer
-[Weißt du, was die 7 kölschen Wörter mit B bedeuten? Mach den Test!](https://verliebtinkoeln.com/koelsche-woerter-mit-b-quiz/)
-Welche kölschen Wörter mit dem Anfangsbuchstaben B fallen euch ein? Das haben wir euch auf unserer Facebook-Seite von Verliebt in Köln gefragt. Mehr…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 23.12.2026 • 2 Min. Lesedauer
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/)
 [1. FC Köln nach Leizpig-Gala: Wie weit ist der FC unter René Wagner?](https://verliebtinkoeln.com/1-fc-koeln-leipzig-entwicklung-rene-wagner/)
 Fünf Tore gegen Elversberg, vier gegen Leipzig. Dazwischen schied der 1. FC Köln im DFB-Pokal bei Holstein Kiel aus und verlor in Augsburg.…

@@ -24,8 +24,8 @@ Garantierter Einlass mit Online-Ticket
 Bauernmarkt
 entdecken
 Heutige Öffnungszeiten
-Samstag, 26.12.2026
-11.00 – 18.00 Uhr
+Sonntag, 27.12.2026
+10.00 – 19.00 Uhr
 Bauernmarktgelände
 11.00 – 16.00 Uhr
 Sonderöffnungszeiten 2026/27
@@ -38,9 +38,9 @@ Do, 24.12.
 10.00 – 14.00 Uhr
 Eintritt für alle kostenlos!
 Fr, 25.12.
+11.00 – 18.00 Uhr
 Sa, 26.12.
 Do, 31.12.
-10.00 – 19.00 Uhr
 Silvester
 Fr, 01.01.
 Neujahr
@@ -76,8 +76,6 @@ Nichts verpassen
 Unsere nächsten Events auf dem Erlebnis-Gelände
 Weihnachtspark 2026
 🎄 vom 19.11.26 bis 03.01.27 Weihnachtszauber erleben
-Micky & Minnie Maus live im Weihnachtspark
-🗓️ am 28. & 29. Dezember 2026
 Walking Act: Peppa Wutz live
 🗓️ am 31.12.26 & 1.01.27, 13–17 Uhr
 Gertrudenhof Karnevalspark 2027

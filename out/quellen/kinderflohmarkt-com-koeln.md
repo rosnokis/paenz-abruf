@@ -3,7 +3,7 @@
 ## Quelle: https://kinderflohmarkt.com/de/koeln/
 ★ [Kinderflohmärkte Köln](https://kinderflohmarkt.com/de/koeln/) [Nordrhein-Westfalen / NRW, DE](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/)
 ★ Termine für Flohmärkte und Basare in Köln, um gebrauchte Kindersachen zu verkaufen & zu finden
-★ 13 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln
+★ 14 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln
 ★ 🙋🏻‍♀️ Der Kauf von Baby- und Kinder-Ausstattung sowie -bekleidung ist erfahrungsgemäß nicht billig 💸 und
 die lieben Kleinen wachsen schnell heraus, so dass oft schöne und gut erhaltene Teile einfach
 nicht mehr benötigt werden.
@@ -149,6 +149,19 @@ Einzeltisch 7,50 € / Doppeltisch 12,50 € + eine Kuchenspende
 Infos & Anmeldung:
 Wir freuen uns auf Euch!
 ★ [Details](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/bonn/gemeindehaus-auferstehungskirche-bonn-venusberg-53127-bonn-599/)
+27. Februar 2027
+★ Vorsortierte Kinderbörse Wickrathberg
+Gemeindehaus (Hinter der Kirche)
+41189 Wickrathberg
+Datum 27.02.2027 Zeit
+13 - 16 Uhr
+★ vorsortierter Basar
+Am Pastorat,
+★ vorsortierte Börse, von klein bis Groß. Auch viel in großen Größen vorhanden, nicht nur Kita..
+weitere Informationen vorsortierte Börse, von klein bis Groß. Auch viel in großen Größen vorhanden, nicht nur Kitagrößen.
+Zubehör und Spielzeug auch sehr vielfältig.
+Kontakt Anmeldung ab 27.12.2026 ausschließlich per Mail [E-Mail] unter Angabe der Größen und Großteile. Es ist ein vorsortierter Markt, d.h. Es gibt keine eigenen Tische.
+★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/moenchengladbach/gemeindehaus-hinter-der-kirche-41189-wickrathberg-3898/)
 ★ Kinderflohmärkte & Kinderbasare im März 2027
 6. März 2027
 ★ Kinderflohmarkt und Schulranzenbasar
@@ -176,7 +189,6 @@ Von Klein für Klein - der gut sortierte Trödelmarkt
 Apostelkirche
 42549 Velbert
 10:30 - 13 Uhr
-★ vorsortierter Basar
 Wichernstraße 1,
 ★ Vorsortierter Kindertrödelmarkt mit Kleidung, Spielzeug und Schwangerschaftszubehör. Einlass für Schwange..
 ★ weitere Informationen Vorsortierter Kindertrödelmarkt mit Kleidung, Spielzeug und Schwangerschaftszubehör. Einlass für Schwangere + eine Begleitperson bereits ab 10:00h.

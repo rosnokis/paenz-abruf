@@ -21,7 +21,6 @@ Filter:
 [Infos Eine Woche Taizé – Gemeinschaft erleben, Glauben teilen](https://www.porzer-rheinkirchen.de/eine-woche-taize-gemeinschaft-erleben-und-glauben-teilen/)
 [Pfarrnachrichten Pfarrnachrichten vom 19.12.2026 – 03.01.2027](https://www.porzer-rheinkirchen.de/pfarrnachrichten-vom-19-12-2026-03-01-2027/)
 [Infos Atempause zwischen den Jahren](https://www.porzer-rheinkirchen.de/atempause-zwischen-den-jahren/)
-[Infos Auf einen Blick: Weihnachtsgottesdienste](https://www.porzer-rheinkirchen.de/auf-einen-blick-weihnachtsgottesdienste/)
 [Events Musik an der Krippe](https://www.porzer-rheinkirchen.de/musik-an-der-krippe/)
 Feiern
 der Porzer Rheinkirchen

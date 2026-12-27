@@ -4,17 +4,16 @@
 Previous
 Next
 Aktuelle Termine
-26. Dez. 2026
-Sa.., 11:00 Uhr | [Gottesdienst am 2. Weihnachtstag](https://www.lutherkirche-nippes.de/termin/02weihnachtstag2026/)
-Lutherkirche Nippes
-Fest | Gottesdienst | Kultur | Lutherkirche | Online
 31. Dez. 2026
 Do.., 00:00 Uhr | [Angebote zu Silvester & im neuen Jahr](https://www.lutherkirche-nippes.de/termin/neujahr-2027/)
+Lutherkirche Nippes
 Begegnung | Dialog | Fest | Gottesdienst
 Do.., 18:00 Uhr | [Silvestergottesdienst](https://www.lutherkirche-nippes.de/termin/silvester2026/)
 Gottesdienst
 3. Jan. 2027
 So.., 11:00 Uhr | [Erster Gottesdienst im neuen Jahr](https://www.lutherkirche-nippes.de/termin/gottesdienst-neujahr-2027/)
+10. Jan. 2027
+So.., 11:00 Uhr | [Gottesdienst](https://www.lutherkirche-nippes.de/termin/gottesdienst-270110/)
 [Alle Termine](https://www.lutherkirche-nippes.de/termine/)
 [Gottes­dienste](https://www.lutherkirche-nippes.de/lutherkirche/gottesdienste/)
 Podcasts unserer Gemeinde

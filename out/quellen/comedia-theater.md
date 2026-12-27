@@ -47,15 +47,10 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-27.12.
-So 14:00 Uhr
-[Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
-★ von Sergej Gößner, für alle ab 5 Jahren
-Comedia Theater (Roter Saal)
-[Hinweis](https://qultor.de/veranstaltungshinweis)
 29.12.
 Di 19:00 Uhr
 [Annette Frier: FUN FACTS witzig, wichtig, richtig »](https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-annette-frier/)
+Comedia Theater (Roter Saal)
 [Tickets](https://rausgegangen.de/events/annette-frier-fun-facts-witzig-wichtig-richtig-0/)
 31.12.
 Do 19:00 Uhr
@@ -94,6 +89,8 @@ Di 10:00 Uhr
 20.1.
 Mi 10:00 Uhr
 Mi 11:00 Uhr
+[Der Zauber von Oz »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/)
+★ von Sergej Gößner, für alle ab 5 Jahren
 Mi 20:00 Uhr
 [Titanic »](https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/titanic/)
 Eine Komödie über schöne Menschen, die große Gefühle spielen
@@ -107,5 +104,10 @@ Do 11:00 Uhr
 22.1.
 Fr 09:00 Uhr
 Fr 11:00 Uhr
+23.1.
+Sa 16:00 Uhr
+[FIGARINOS FAHRRADLADEN »](https://comedia-koeln.de/programm/unsere-gaeste/figarinos-fahrradladen-figarino-live-2026-2027/)
+FIGARINA LIVE 2026/2027
+[Tickets](https://www.eventim.de/event/figarinos-fahrradladen-figarino-live-2026-2027-comedia-theater-21900614/?srsltid=AfmBOoouZII4OID_LVNSVyNjv-K9LJurSOMhEuoFfac_N2QBs-QrTopN)
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)
