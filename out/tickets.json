@@ -37,13 +37,6 @@
    "s": "verfuegbar",
    "txt": "Tickets: [Silvester mit \"Titanic\"](https://rausgegangen.de/events/silvester-in-der-comedia-mit-titanic-0/) oder [Silvester mit WASIHRWOLLT.](https://rausgegange"
   },
-  "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/": {
-   "art": "ticketliste",
-   "folge": "auch dort unklar",
-   "geprueft": "2026-12-27T23:51",
-   "s": "unklar",
-   "txt": ""
-  },
   "https://diezirkusfabrik.com/veranstaltungen-in-der-zirkusfabrik/": {
    "art": "ticketliste",
    "folge": "kein Shop-Link auf der Seite",
@@ -436,12 +429,6 @@
    "s": "verfuegbar",
    "txt": "Karten gibt es gestaffelt nach Sitzblöcken von 33 bis 39 Euro plus Gebühren - max. sechs Karten pro Bestellung. Bitte beachtet, dass möglichst nur Karten pärche"
   },
-  "https://lust-auf-leverkusen.de/forum-leverkusen/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-06T01:57",
-   "s": "ausverkauft",
-   "txt": "Sold Out"
-  },
   "https://lust-auf-leverkusen.de/veranstaltung/3-internationales-orgelforum/": {
    "art": "detailseite",
    "geprueft": "2026-12-17T01:55",
@@ -465,12 +452,6 @@
    "geprueft": "2026-12-19T23:04",
    "s": "verfuegbar",
    "txt": "[Jetzt Tickets sichern Tickets](https://www.eventim.de/event/jimmy-kelly-the-streetorchestra-celebrate-a-kelly-christmas-forum-leverkusen-20287611)"
-  },
-  "https://lust-auf-leverkusen.de/veranstaltung/klassiksonntag/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-06T01:57",
-   "s": "verfuegbar",
-   "txt": "[Jetzt Tickets sichern Tickets](https://leverkusen-kultur.reservix.de/p/reservix/group/554194)"
   },
   "https://lust-auf-leverkusen.de/veranstaltung/mit-allen-sinnen-auf-wintertour/": {
    "art": "detailseite",
@@ -770,12 +751,6 @@
    "fehler": "gesperrt (HTTP 403)",
    "versucht": "2026-12-20T23:19"
   },
-  "https://www.bumannundsohn.de/programm?category=Konzert": {
-   "art": "detailseite",
-   "geprueft": "2026-12-06T01:57",
-   "s": "ausverkauft",
-   "txt": "[concert: urlaub in polen (sold out)](https://www.bumannundsohn.de/programm/2026/9/7/urlaub-in-polen)"
-  },
   "https://www.eventbrite.de/e/die-unendliche-geschichte-live-horspiel-tickets-2005995617893": {
    "art": "detailseite",
    "geprueft": "2026-12-08T04:39",
@@ -864,12 +839,6 @@
    "s": "unklar",
    "txt": ""
   },
-  "https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen": {
-   "art": "ticketliste",
-   "geprueft": "2026-12-27T23:51",
-   "s": "unklar",
-   "txt": ""
-  },
   "https://www.kindaling.de/indoorspielplaetze/freies-spiel-mitmachtheater-kreative-workshops/koeln-nippes": {
    "art": "detailseite",
    "geprueft": "2026-12-26T00:25",
@@ -881,12 +850,6 @@
    "geprueft": "2026-12-13T06:55",
    "s": "verfuegbar",
    "txt": "[Jetzt buchen*](https://eventfrog.de/de/p/kinderveranstaltungen/konzert/koelsche-toen-foer-paenz-lupo-in-der-zirkusfabrik-koeln-7511733614435939131.html)"
-  },
-  "https://www.kindaling.de/kinderkonzerte/weihnachts-babykonzert/bonn": {
-   "art": "detailseite",
-   "geprueft": "2026-12-06T01:57",
-   "s": "teilweise",
-   "txt": "Jetzt schnell eine der Karten sichern, wir sind immer schnell ausverkauft! / Jetzt schnell eine der Karten sichern, wir sind immer schnell ausverkauft!"
   },
   "https://www.kindaling.de/kindertheater-shows/das-elmar-abenteuer/bonn-beuel": {
    "art": "detailseite",
@@ -1088,12 +1051,6 @@
    "s": "verfuegbar",
    "txt": "Zu den Tickets: [www.eventim-light.com/de/a/69198f9599dbb333026be98b/e/6accd87084ed3c6a8a6524db](https://www.eventim-light.com/de/a/69198f9599dbb333026be98b/e/6"
   },
-  "https://www.mvp.de/bergisch-gladbach/veranstaltungen/pinocchio-buergerhaus-bergischer-loewe-bergisch-gladbach/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-06T01:57",
-   "s": "verfuegbar",
-   "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/21594129/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
-  },
   "https://www.mvp.de/koeln/veranstaltungen/das-grandhotel-der-gefuehle-kinderoper-koeln/": {
    "art": "detailseite",
    "geprueft": "2026-12-25T00:27",
@@ -1117,12 +1074,6 @@
    "geprueft": "2026-12-17T23:46",
    "s": "verfuegbar",
    "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/22539083/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
-  },
-  "https://www.mvp.de/koeln/veranstaltungen/heldinnen-koelner-philharmonie/": {
-   "art": "detailseite",
-   "geprueft": "2026-12-06T01:57",
-   "s": "verfuegbar",
-   "txt": "[Tickets kaufen](https://www.eventim.de/noapp/event/21660573/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)"
   },
   "https://www.mvp.de/koeln/veranstaltungen/ostermaerchen-haennesche-un-dat-zauberbuennche-koeln/": {
    "art": "detailseite",
@@ -1305,13 +1256,6 @@
    "s": "verfuegbar",
    "txt": "ab 11,50 € / Tickets"
   },
-  "https://www.qultor.de/veranstaltungen/ein-weihnachtsmaerchen": {
-   "art": "ticketliste",
-   "folge": "kein Shop-Link auf der Seite",
-   "geprueft": "2026-12-27T23:51",
-   "s": "unklar",
-   "txt": ""
-  },
   "https://www.qultor.de/veranstaltungen/erinnerung-eines-maedchens": {
    "art": "detailseite",
    "geprueft": "2026-12-17T23:46",
@@ -1335,12 +1279,6 @@
    "geprueft": "2026-12-27T23:51",
    "s": "verfuegbar",
    "txt": "[Ticketlink](https://kabarett-a-z.de/start/karten/)"
-  },
-  "https://www.qultor.de/veranstaltungen/hallo-hallo-tschuess": {
-   "art": "detailseite",
-   "geprueft": "2026-12-06T01:57",
-   "s": "verfuegbar",
-   "txt": "[Ticketlink](https://barnescrossing.de/veranstaltung/hallo-hallo-tschuess-wolkenstein/)"
   },
   "https://www.qultor.de/veranstaltungen/hexe-heldin-herrenwitz": {
    "art": "detailseite",
@@ -1450,12 +1388,6 @@
    "s": "verfuegbar",
    "txt": "[Ticketlink](https://rausgegangen.de/events/vielleicht-hab-ich-das-nie-so-gesagt-19/)"
   },
-  "https://www.qultor.de/veranstaltungen/winternachtstraum": {
-   "art": "detailseite",
-   "geprueft": "2026-12-06T01:57",
-   "s": "verfuegbar",
-   "txt": "[Ticketlink](https://k-k-t.de/tickets-preise)"
-  },
   "https://www.schloss-tuernich.de/weihnachtsmarkt/?ref=wirsindlosgezogen.de": {
    "art": "detailseite",
    "geprueft": "2026-12-10T19:01",
@@ -1564,12 +1496,6 @@
    "s": "verfuegbar",
    "txt": "Schaltfläche: Jetzt buchen"
   },
-  "https://www.weisshaus-kino.de/event/128320": {
-   "art": "ticketliste",
-   "geprueft": "2026-12-27T23:51",
-   "s": "verfuegbar",
-   "txt": "Schaltfläche: Jetzt buchen"
-  },
   "https://www.weisshaus-kino.de/event/128962": {
    "art": "detailseite",
    "geprueft": "2026-12-13T06:55",
@@ -1596,7 +1522,7 @@
   },
   "https://www.westticket.de/artist/cirque-bouffon/": {
    "fehler": "robots.txt nicht erreichbar (Timeout)",
-   "versucht": "2026-12-27T23:51"
+   "versucht": "2026-12-28T01:18"
   },
   "https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=10": {
    "art": "detailseite",
@@ -1617,5 +1543,5 @@
    "txt": "Drinnen und draußen · Schloss Türnich 1, Kerpen. Samstag 14 bis 21 Uhr, Sonntag 12 bis 20 Uhr. Zwei Erwachsene mit zwei Kindern unter 18 zahlen 18 Euro, ohne An"
   }
  },
- "stand": "2026-12-27T23:51"
+ "stand": "2026-12-28T01:18"
 }

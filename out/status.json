@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-27T23:51",
- "anfragen": 350,
+ "anfragen": 8,
  "wetter_fehler": null,
  "quellen": [
   {
@@ -36,34 +36,32 @@
   {
    "id": "buergerzentrum-nippes-altenberger-hof",
    "url": "https://www.buergerzentrum-nippes.de",
-   "abgerufen_um": "2026-12-27T23:51",
-   "letzter_erfolg": "2026-12-26T23:46",
+   "abgerufen_um": "2026-12-28T01:18",
+   "letzter_erfolg": "2026-12-28T01:18",
    "sha256": "d54a7d2c4cc2054d5b4e5e750e5e2fdc8c8f87ac015e29e89ad0fdb73bf31711",
    "geaendert": false,
-   "fehler": "https://www.buergerzentrum-nippes.de: robots.txt nicht erreichbar (Netzwerkfehler: SSLError); https://www.buergerzentrum-nippes.de/aktivitaeten/fuer-kinder/: robots.txt nicht erreichbar (Netzwerkfehler: SSLError)",
+   "fehler": null,
    "urls": [
     {
      "url": "https://www.buergerzentrum-nippes.de",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: SSLError)"
+     "http_status": 200,
+     "bytes": 388261,
+     "zeilen": 73,
+     "termine": 5
     },
     {
      "url": "https://www.buergerzentrum-nippes.de/aktivitaeten/fuer-kinder/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: SSLError)"
+     "http_status": 200,
+     "bytes": 264657,
+     "zeilen": 105,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-27",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 652918,
+   "status": "ok",
+   "zeilen": 178,
+   "termine": 5
   },
   {
    "id": "verein-klug-nippes",
