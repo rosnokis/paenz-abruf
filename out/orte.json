@@ -1,10 +1,22 @@
 {
-"stand": "2026-12-27",
+"stand": "2026-12-28",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
-"LouMi Kids, Niehler Straße 104, Nippes": [
-50.9648,
-6.95899
+"Erlebnisbauernhof Gertrudenhof (Bauernmarkt), Lortzingstr. 160, Hürth-Hermülheim": [
+50.88805,
+6.87911
+],
+"Erlebnisbauernhof Gertrudenhof (Karnevalspark), Lortzingstr. 160, Hürth-Hermülheim": [
+50.88805,
+6.87911
+],
+"Kunstmuseum Villa Zanders, Konrad-Adenauer-Platz 8, Bergisch Gladbach": [
+50.99089,
+7.13057
+],
+"Waltherstraße 49–51, Dellbrück": [
+50.98288,
+7.07519
 ],
 "Adenauerallee 37, Bonn": [
 50.73195,
@@ -421,6 +433,10 @@
 "LiZ am Markt, Fronhofstraße 42, Sürth": [
 50.86183,
 7.00871
+],
+"LouMi Kids, Niehler Straße 104, Nippes": [
+50.9648,
+6.95899
 ],
 "Mainzer Straße 30–34, Neustadt-Süd": [
 50.91972,
