@@ -2,6 +2,12 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
+- place: Erlebnisbauernhof Gertrudenhof (Bauernmarkt), Lortzingstr. 160, Hürth-Hermülheim
+  veedel: Hürth
+  versuche: 0
+- place: Erlebnisbauernhof Gertrudenhof (Karnevalspark), Lortzingstr. 160, Hürth-Hermülheim
+  veedel: Hürth
+  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
@@ -10,10 +16,19 @@ orte:
   veedel: Porz
   versuche: 2
   grund: kein passender Treffer nahe Porz
+- place: Kunstmuseum Villa Zanders, Konrad-Adenauer-Platz 8, Bergisch Gladbach
+  veedel: Bergisch Gladbach
+  versuche: 0
+- place: Pfarr- und Gemeindesaal Heidkamp, Bergisch Gladbach
+  veedel: Bergisch Gladbach
+  versuche: 0
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
   versuche: 3
   grund: kein passender Treffer nahe Bonn
+- place: Waltherstraße 49–51, Dellbrück
+  veedel: Dellbrück
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195

@@ -682,3 +682,21 @@ quellen:
   url: https://www.koelnbaeder.de/eis/lentpark/attraktionen/
   note: FamilienEisParty samstags 16 bis 18 Uhr in der Eissaison.
   seit: '2026-12-25'
+- id: kunstmuseum-villa-zanders-bergisch-gladbach
+  name: Kunstmuseum Villa Zanders (Bergisch Gladbach)
+  group: Übersichten
+  url: https://villa-zanders.de/bildung-und-vermittlung/kinder-jugendliche-und-familien/mit-baby-ins-museum/
+  note: Mit Baby ins Museum, Kunstlabor und Sonntags-Atelier.
+  seit: '2026-12-28'
+- id: theater-im-hof-koeln
+  name: Theater im Hof (Köln)
+  group: Musik & Bühne
+  url: https://theater-im-hof.de/programm.html
+  note: Gastspiele für Kinder, u. a. Märchenkompanie.
+  seit: '2026-12-28'
+- id: musikschule-zauberklang-dellbrueck
+  name: Musikschule Zauberklang (Dellbrück)
+  group: Musik & Bühne
+  url: https://zauberklang.de/kurse/
+  note: Eltern-Kind-Tanzen und Musikkurse für Kleinkinder.
+  seit: '2026-12-28'
