@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-29T03:22",
- "anfragen": 348,
+ "anfragen": 7,
  "wetter_fehler": null,
  "quellen": [
   {
@@ -142,17 +142,17 @@
   {
    "id": "koelner-philharmonie-philharmonieveedel-baby-paenz",
    "url": "https://www.koelner-philharmonie.de/en/d/fuer-familien/philharmonieveedel-panz/503",
-   "abgerufen_um": "2026-12-29T03:23",
-   "letzter_erfolg": "2026-12-29T03:23",
-   "sha256": "201c1197722642dbb9dd52f72414f4e8c1658a8374613e8dff2048389d9550f4",
+   "abgerufen_um": "2026-12-29T04:15",
+   "letzter_erfolg": "2026-12-29T04:15",
+   "sha256": "35c7d9dc0d6bf81542fca8ad1568564ddc5c71aca120527f6bbf66482a631a0c",
    "geaendert": true,
    "fehler": "https://www.koelner-philharmonie.de/en/events?tags=26: Browserfehler: TimeoutError",
    "urls": [
     {
      "url": "https://www.koelner-philharmonie.de/en/d/fuer-familien/philharmonieveedel-panz/503",
      "http_status": 200,
-     "bytes": 372741,
-     "zeilen": 3,
+     "bytes": 377794,
+     "zeilen": 4,
      "termine": 0
     },
     {
@@ -165,9 +165,9 @@
     }
    ],
    "http_status": 200,
-   "bytes": 372741,
+   "bytes": 377794,
    "status": "teilweise",
-   "zeilen": 45,
+   "zeilen": 46,
    "termine": 0
   },
   {

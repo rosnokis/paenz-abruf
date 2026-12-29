@@ -1067,7 +1067,7 @@
    "geprueft": "2026-12-27T23:51",
    "s": "teilweise",
    "txt": "Schaltfläche: Soldout / Termin (strukturiert): 2027-03-19T14:00:00+01:00 | PhilharmonieVeedel Baby | Bürgerzentrum Nippes – Altenberger Hof | Mauenheimer Str. 92, 50733 Köln | 4.00 EUR",
-   "versucht": "2026-12-29T03:22"
+   "versucht": "2026-12-29T04:15"
   },
   "https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9544": {
    "art": "ticketliste",
@@ -1590,7 +1590,7 @@
   },
   "https://www.westticket.de/artist/cirque-bouffon/": {
    "fehler": "robots.txt nicht erreichbar (Timeout)",
-   "versucht": "2026-12-29T03:22"
+   "versucht": "2026-12-29T04:15"
   },
   "https://www.wildpark-duennwald.de/?rest_route=/batch/v1&start=10": {
    "art": "detailseite",
@@ -1611,5 +1611,5 @@
    "txt": "Drinnen und draußen · Schloss Türnich 1, Kerpen. Samstag 14 bis 21 Uhr, Sonntag 12 bis 20 Uhr. Zwei Erwachsene mit zwei Kindern unter 18 zahlen 18 Euro, ohne An"
   }
  },
- "stand": "2026-12-29T03:22"
+ "stand": "2026-12-29T04:15"
 }

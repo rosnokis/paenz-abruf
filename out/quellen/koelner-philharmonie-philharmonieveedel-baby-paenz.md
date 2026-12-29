@@ -4,6 +4,7 @@
 ★ PhilharmonieVeedel Pänz
 Concerts for children aged 2 and above
 ★ Here you'll find music for families and nursery groups! Right in the neighbourhood, musical journeys of discovery invite you to join in, marvel and dream. There's something for every taste: exciting jazz grooves, wistful melodies from faraway lands and thrilling ensemble music from yesterday and today.
+Bitte warte einen Moment...
 
 ## Quelle: https://www.koelner-philharmonie.de/en/events?tags=26
 Concerts

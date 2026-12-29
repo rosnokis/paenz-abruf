@@ -5,14 +5,19 @@ Quellen: 111 | ok: 107 | geändert: 38 | Fehler: 2 | blockiert: 0 | übersprunge
 Wetter: ok (out/wetter.json)
 Legende: ★ = Kleinkind-Stichwort gefunden (nur Markierung, nichts gefiltert). Volltext je Quelle: out/quellen/<id>.md, Termine: out/quellen/<id>.events.json
 Detailseiten: 88 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 266 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
+Ausgefallene Quellen erneut versucht: 04:15 Uhr: 0 von 2 Quellen
 
 ## Geändert (nur neue Zeilen/Termine gegenüber dem letzten erfolgreichen Abruf)
-Nur Zeilen entfallen oder umsortiert, nichts Neues: freizeitkalender-bezirk-nippes-woechentliches-pdf, verein-klug-nippes, stadtbibliothek-koeln-nippes-chorweiler, koelner-philharmonie-philharmonieveedel-baby-paenz, cassiopeia-buehne-holweide, kaenguru-musik-kalender-kinderkonzerte-musiktheate, comedia-theater
+Nur Zeilen entfallen oder umsortiert, nichts Neues: freizeitkalender-bezirk-nippes-woechentliches-pdf, verein-klug-nippes, stadtbibliothek-koeln-nippes-chorweiler, cassiopeia-buehne-holweide, kaenguru-musik-kalender-kinderkonzerte-musiktheate, comedia-theater
 
 ### Bürgerzentrum Nippes – Altenberger Hof (`buergerzentrum-nippes-altenberger-hof`)
 Neue Termine (1):
 Neue Zeilen (6, davon 0 ★):
   … +7 weitere (davon 0 ★), siehe out/quellen/buergerzentrum-nippes-altenberger-hof.md
+
+### Kölner Philharmonie – PhilharmonieVeedel Baby & Pänz (`koelner-philharmonie-philharmonieveedel-baby-paenz`)
+Neue Zeilen (1, davon 0 ★):
+  Bitte warte einen Moment...
 
 ### Freies Werkstatt Theater (BabyBühne) (`freies-werkstatt-theater-babybuehne`)
 Neue Zeilen (2, davon 1 ★):
@@ -29,8 +34,7 @@ Neue Zeilen (1, davon 0 ★):
 
 ### Erlebnisbauernhof Gertrudenhof (Hürth) (`erlebnisbauernhof-gertrudenhof-huerth`)
 Neue Zeilen (4, davon 0 ★):
-  Montag, 28.12.2026
-  … +3 weitere (davon 0 ★), siehe out/quellen/erlebnisbauernhof-gertrudenhof-huerth.md
+  … +4 weitere (davon 0 ★), siehe out/quellen/erlebnisbauernhof-gertrudenhof-huerth.md
 
 ### Familienhopper Köln (`familienhopper-koeln`)
 Neue Zeilen (47, davon 47 ★):
@@ -108,8 +112,7 @@ Neue Zeilen (2, davon 2 ★):
 ### mvp.de – Kinder-Events Köln (`mvp-de-kinder-events-koeln`)
 Neue Zeilen (6, davon 1 ★):
   ★ Dienstag, 29. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
-  29.12.26 - 02.01.27
-  … +4 weitere (davon 0 ★), siehe out/quellen/mvp-de-kinder-events-koeln.md
+  … +5 weitere (davon 0 ★), siehe out/quellen/mvp-de-kinder-events-koeln.md
 
 ### verliebtinkoeln – Wochenendtipps (`verliebtinkoeln-wochenendtipps`)
 Neue Zeilen (12, davon 0 ★):
@@ -125,8 +128,7 @@ Neue Zeilen (11, davon 6 ★):
   ★ weitere Informationen Am 28. Februar 2027 findet in der Stadthalle Hilden ein großer Kinderflohmarkt statt. Auf 1.500 m² gibt es Kleidung, Spielzeug und vieles mehr. 11–16 Uhr, Eintritt 4 €, Kinder bis 14 Jahre frei.
   ★ Kontakt [mein-kinderflohmarkt.de/](https://mein-kinderflohmarkt.de/)
   ★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hilden/stadthalle-hilden-40721-hilden-10838/)
-  28. Februar 2027
-  … +4 weitere (davon 0 ★), siehe out/quellen/kinderflohmarkt-com-koeln.md
+  … +5 weitere (davon 0 ★), siehe out/quellen/kinderflohmarkt-com-koeln.md
 
 ### KÄNGURU – Kalender „Für Minis“ (Babys & Kleinkinder) (`kaenguru-kalender-fuer-minis-babys-kleinkinder`)
 Neue Termine (4):

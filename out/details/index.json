@@ -9046,7 +9046,7 @@
   "zeilen": 86
  },
  "https://www.koelner-philharmonie.de/en/events/philharmonieveedel-baby/9551": {
-  "abgerufen": "2026-12-29T03:22",
+  "abgerufen": "2026-12-29T04:15",
   "datei": "out/details/e3e4ef01a483.md",
   "fehler": "Timeout",
   "von": "tickets.yml",
@@ -11399,7 +11399,7 @@
   "von": "weisshaus-kino-kidskino"
  },
  "https://www.westticket.de/artist/cirque-bouffon/": {
-  "abgerufen": "2026-12-29T03:22",
+  "abgerufen": "2026-12-29T04:15",
   "fehler": "robots.txt nicht erreichbar (Timeout)",
   "von": "tickets.yml"
  },
