@@ -1,22 +1,14 @@
 {
-"stand": "2026-12-28",
+"stand": "2026-12-29",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
-"Erlebnisbauernhof Gertrudenhof (Bauernmarkt), Lortzingstr. 160, Hürth-Hermülheim": [
-50.88805,
-6.87911
+"Aqualand, Merianstraße 1, Chorweiler": [
+51.02674,
+6.90857
 ],
-"Erlebnisbauernhof Gertrudenhof (Karnevalspark), Lortzingstr. 160, Hürth-Hermülheim": [
-50.88805,
-6.87911
-],
-"Kunstmuseum Villa Zanders, Konrad-Adenauer-Platz 8, Bergisch Gladbach": [
-50.99089,
-7.13057
-],
-"Waltherstraße 49–51, Dellbrück": [
-50.98288,
-7.07519
+"Cineplex Filmpalast, Hohenzollernring 22, Innenstadt": [
+50.93792,
+6.93982
 ],
 "Adenauerallee 37, Bonn": [
 50.73195,
@@ -173,6 +165,14 @@
 "Eltzhof, Sankt-Sebastianus-Straße 10, Wahn": [
 50.85644,
 7.08403
+],
+"Erlebnisbauernhof Gertrudenhof (Bauernmarkt), Lortzingstr. 160, Hürth-Hermülheim": [
+50.88805,
+6.87911
+],
+"Erlebnisbauernhof Gertrudenhof (Karnevalspark), Lortzingstr. 160, Hürth-Hermülheim": [
+50.88805,
+6.87911
 ],
 "Erlebnisbauernhof Gertrudenhof (Strohtenne), Lortzingstr. 160, Hürth-Hermülheim": [
 50.88805,
@@ -393,6 +393,10 @@
 "Kunstmuseum Bonn, Helmut-Kohl-Allee 2, Bonn": [
 50.71523,
 7.1209
+],
+"Kunstmuseum Villa Zanders, Konrad-Adenauer-Platz 8, Bergisch Gladbach": [
+50.99089,
+7.13057
 ],
 "Kölner Philharmonie": [
 50.94062,
@@ -737,6 +741,10 @@
 "Waldbad Dünnwald, Peter-Baum-Weg 20, Dünnwald": [
 50.99553,
 7.05966
+],
+"Waltherstraße 49–51, Dellbrück": [
+50.98288,
+7.07519
 ],
 "Weisshaus Kino, Luxemburger Str. 253, Sülz": [
 50.91696,

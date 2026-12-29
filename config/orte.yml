@@ -2,12 +2,6 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Aqualand, Merianstraße 1, Chorweiler
-  veedel: Chorweiler
-  versuche: 0
-- place: Cineplex Filmpalast, Hohenzollernring 22, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
@@ -18,7 +12,7 @@ orte:
   grund: kein passender Treffer nahe Porz
 - place: Pfarr- und Gemeindesaal Heidkamp, Bergisch Gladbach
   veedel: Bergisch Gladbach
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Bergisch Gladbach
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
@@ -66,6 +60,12 @@ orte:
   lon: 6.91603
   quelle: osm
   stand: '2026-12-25'
+- place: Aqualand, Merianstraße 1, Chorweiler
+  veedel: Chorweiler
+  lat: 51.02674
+  lon: 6.90857
+  quelle: osm
+  stand: '2026-12-29'
 - place: Arithmeum, Lennéstr. 2, Bonn
   veedel: Bonn
   lat: 50.73054
@@ -192,6 +192,12 @@ orte:
   lon: 6.9113
   quelle: osm
   stand: '2026-12-07'
+- place: Cineplex Filmpalast, Hohenzollernring 22, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93792
+  lon: 6.93982
+  quelle: osm
+  stand: '2026-12-29'
 - place: City Center Porz, Josefstraße 12–14, Porz
   veedel: Porz
   lat: 50.8846
