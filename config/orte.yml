@@ -2,6 +2,12 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
+- place: Aqualand, Merianstraße 1, Chorweiler
+  veedel: Chorweiler
+  versuche: 0
+- place: Cineplex Filmpalast, Hohenzollernring 22, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3

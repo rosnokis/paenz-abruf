@@ -700,3 +700,15 @@ quellen:
   url: https://zauberklang.de/kurse/
   note: Eltern-Kind-Tanzen und Musikkurse für Kleinkinder.
   seit: '2026-12-28'
+- id: aqualand-chorweiler
+  name: Aqualand (Chorweiler)
+  group: Köln-Nord & Veedel
+  url: https://aqualand.de/aktionen-events/
+  note: Familientage und Babyschwimmkurse.
+  seit: '2026-12-29'
+- id: cineplex-filmpalast-koeln-kinderkino
+  name: Cineplex Filmpalast Köln - Kinderkino
+  group: Übersichten
+  url: https://www.cineplex.de/koeln
+  note: Kinderkino und Mitmach-Kino für Vorschulkinder.
+  seit: '2026-12-29'
