@@ -1,12 +1,5 @@
 [
  {
-  "name": "Weihnachten war gestern",
-  "endDate": "2026-12-27T16:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/weihnachten-war-gestern",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
   "name": "LeseWelten",
   "endDate": "2027-01-02T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-111",
@@ -22,28 +15,28 @@
  },
  {
   "name": "Ben und die Energie",
-  "endDate": "2027-01-03T16:00:00+01:00",
+  "endDate": "2027-01-03T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/ben-und-die-energie",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-05T00:00:00+01:00",
+  "endDate": "2027-01-05T10:30:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-1",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Facharbeitsferienfitness",
-  "endDate": "2027-01-05T00:00:00+01:00",
+  "endDate": "2027-01-05T13:30:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeitsferienfitness-10",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Wir spielen Schach",
-  "endDate": "2027-01-05T00:00:00+01:00",
+  "endDate": "2027-01-05T18:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/wir-spielen-schach-8",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -52,6 +45,13 @@
   "name": "Vorlesezeit mit Bilderbüchern",
   "endDate": "2027-01-06T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesezeit-mit-bilderbuechern-8",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Bücherbabys – die literarische Krabbelgruppe",
+  "endDate": "2027-01-07T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-534",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -73,13 +73,6 @@
   "name": "Vorlesen mit dem Kamishibai – Erzähltheater",
   "endDate": "2027-01-07T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesen-mit-dem-kamishibai-erzaehltheater-152",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-07T:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-534",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -141,21 +134,21 @@
  },
  {
   "name": "Ein Ritter namens Rost – Blech und Schwefel",
-  "endDate": "2027-01-10T16:00:00+01:00",
+  "endDate": "2027-01-10T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/ein-ritter-namens-rost-blech-und-schwefel",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "MINT-Workshop am Sonntag",
-  "endDate": "2027-01-10T17:00:00+01:00",
+  "endDate": "2027-01-10T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-workshop-am-sonntag-179",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-12T00:00:00+01:00",
+  "endDate": "2027-01-12T10:30:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-278",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -175,23 +168,16 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Bücherbabys – die literarische Krabbelgruppe",
+  "name": "LEVEL UP!",
   "endDate": "2027-01-14T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-537",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/level-15",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Facharbeit mit KI? Recherchier lieber clever",
-  "endDate": "2027-01-14T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever",
-  "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "LEVEL UP!",
-  "endDate": "2027-01-14T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/level-15",
+  "name": "Bücherbabys – die literarische Krabbelgruppe",
+  "endDate": "2027-01-14T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-537",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -203,9 +189,23 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
+  "name": "Facharbeit mit KI? Recherchier lieber clever",
+  "endDate": "2027-01-14T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever",
+  "kinder": false,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
   "name": "LeseWelten",
   "endDate": "2027-01-15T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/lesewelten-550",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "MINT-Vorlesen und Experimentieren",
+  "endDate": "2027-01-15T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-und-experimentieren-66",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -221,13 +221,6 @@
   "endDate": "2027-01-15T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/workshop-digitales-zeichnen-43",
   "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "MINT-Vorlesen und Experimentieren",
-  "endDate": "2027-01-15T:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-vorlesen-und-experimentieren-66",
-  "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
@@ -252,45 +245,45 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Olympia träumt von Olympia",
-  "endDate": "2027-01-17T16:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/olympia-traeumt-von-olympia",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
   "name": "MINT-Workshop am Sonntag",
-  "endDate": "2027-01-17T17:00:00+01:00",
+  "endDate": "2027-01-17T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-workshop-am-sonntag-180",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
+  "name": "Olympia träumt von Olympia",
+  "endDate": "2027-01-17T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/olympia-traeumt-von-olympia",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-19T00:00:00+01:00",
+  "endDate": "2027-01-19T10:30:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-279",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Facharbeit mit KI? Recherchier lieber clever",
-  "endDate": "2027-01-19T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever-5",
-  "kinder": false,
+  "name": "Vorlesen mit dem Kamishibai – Erzähltheater",
+  "endDate": "2027-01-19T17:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesen-mit-dem-kamishibai-erzaehltheater-154",
+  "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "SchachXperten",
-  "endDate": "2027-01-19T00:00:00+01:00",
+  "endDate": "2027-01-19T17:30:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/schachxperten-34",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Vorlesen mit dem Kamishibai – Erzähltheater",
-  "endDate": "2027-01-19T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/vorlesen-mit-dem-kamishibai-erzaehltheater-154",
-  "kinder": true,
+  "name": "Facharbeit mit KI? Recherchier lieber clever",
+  "endDate": "2027-01-19T18:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever-5",
+  "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
@@ -338,6 +331,13 @@
  {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
   "endDate": "2027-01-21T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-535",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Bücherbabys – die literarische Krabbelgruppe",
+  "endDate": "2027-01-21T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-282",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -347,13 +347,6 @@
   "endDate": "2027-01-21T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/kreativ-tag-46",
   "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
-  "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-21T:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-535",
-  "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
@@ -399,30 +392,30 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Wörterwunder! Sätzezunder!",
-  "endDate": "2027-01-24T16:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/woerterwunder-saetzezunder",
-  "kinder": true,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
   "name": "MINT-Workshop am Sonntag",
-  "endDate": "2027-01-24T17:00:00+01:00",
+  "endDate": "2027-01-24T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-workshop-am-sonntag-181",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Bilderbuchkino und Bastelspaß",
-  "endDate": "2027-01-26T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/bilderbuchkino-und-bastelspass-13",
+  "name": "Wörterwunder! Sätzezunder!",
+  "endDate": "2027-01-24T00:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/woerterwunder-saetzezunder",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-01-26T00:00:00+01:00",
+  "endDate": "2027-01-26T10:30:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-280",
+  "kinder": true,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
+  "name": "Bilderbuchkino und Bastelspaß",
+  "endDate": "2027-01-26T17:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/bilderbuchkino-und-bastelspass-13",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -448,16 +441,16 @@
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Facharbeit mit KI? Recherchier lieber clever",
+  "name": "Match nach Mittag",
   "endDate": "2027-01-28T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever-1",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/match-nach-mittag-36",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Match nach Mittag",
-  "endDate": "2027-01-28T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/match-nach-mittag-36",
+  "name": "Facharbeit mit KI? Recherchier lieber clever",
+  "endDate": "2027-01-28T:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever-1",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
@@ -491,42 +484,42 @@
  },
  {
   "name": "MINT-Workshop am Sonntag",
-  "endDate": "2027-01-31T17:00:00+01:00",
+  "endDate": "2027-01-31T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-workshop-am-sonntag-182",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Offener Puzzle-Treff",
-  "endDate": "2027-01-31T17:00:00+01:00",
+  "endDate": "2027-01-31T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/offener-puzzle-treff-6",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-02-02T00:00:00+01:00",
+  "endDate": "2027-02-02T10:30:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-539",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
-  "name": "Facharbeit mit KI? Recherchier lieber clever",
-  "endDate": "2027-02-02T00:00:00+01:00",
-  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever-2",
-  "kinder": false,
-  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
- },
- {
   "name": "SchachXperten",
-  "endDate": "2027-02-02T00:00:00+01:00",
+  "endDate": "2027-02-02T17:30:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/schachxperten-35",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
+  "name": "Facharbeit mit KI? Recherchier lieber clever",
+  "endDate": "2027-02-02T18:00:00+01:00",
+  "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever-2",
+  "kinder": false,
+  "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
+ },
+ {
   "name": "Wir spielen Schach",
-  "endDate": "2027-02-02T00:00:00+01:00",
+  "endDate": "2027-02-02T18:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/wir-spielen-schach-9",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -575,7 +568,7 @@
  },
  {
   "name": "Facharbeit mit KI? Recherchier lieber clever",
-  "endDate": "2027-02-11T00:00:00+01:00",
+  "endDate": "2027-02-11T:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever-3",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -610,21 +603,21 @@
  },
  {
   "name": "MINT-Workshop am Sonntag",
-  "endDate": "2027-02-14T17:00:00+01:00",
+  "endDate": "2027-02-14T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-workshop-am-sonntag-183",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-02-16T00:00:00+01:00",
+  "endDate": "2027-02-16T10:30:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-540",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Facharbeit mit KI? Recherchier lieber clever",
-  "endDate": "2027-02-16T00:00:00+01:00",
+  "endDate": "2027-02-16T18:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever-6",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -652,21 +645,21 @@
  },
  {
   "name": "MINT-Workshop am Sonntag",
-  "endDate": "2027-02-21T17:00:00+01:00",
+  "endDate": "2027-02-21T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-workshop-am-sonntag-184",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Bücherbabys – die literarische Krabbelgruppe",
-  "endDate": "2027-02-23T00:00:00+01:00",
+  "endDate": "2027-02-23T10:30:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/buecherbabys-die-literarische-krabbelgruppe-541",
   "kinder": true,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
  },
  {
   "name": "Facharbeit mit KI? Recherchier lieber clever",
-  "endDate": "2027-02-25T00:00:00+01:00",
+  "endDate": "2027-02-25T:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/facharbeit-mit-ki-recherchier-lieber-clever-4",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"
@@ -701,7 +694,7 @@
  },
  {
   "name": "MINT-Workshop am Sonntag",
-  "endDate": "2027-02-28T17:00:00+01:00",
+  "endDate": "2027-02-28T00:00:00+01:00",
   "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/mint-workshop-am-sonntag-185",
   "kinder": false,
   "quelle": "https://www.stadt-koeln.de/artikel/73374/index.html"

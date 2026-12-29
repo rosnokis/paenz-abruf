@@ -55,9 +55,17 @@ Veranstaltungsort: online
 [Hier zur Buchung](https://ophoven.recras.nl/onlineboeking?package=2085)
 ★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Die+Gl%C3%BCcksbande+-+Nachhaltigkeit+in+Kita+und+Grundschule+leicht+gemacht+%28Kursnr.+1F%29&dates=20270113T080000Z/20270113T110000Z&details=In+turbulenten+Zeiten+f%C3%A4llt+es+Kindern+nicht+immer+leicht%2C+mit+Zuversicht+in+die+Zukunft+zu+blicken.+Das+neue+Praxisbuch+%E2%80%9EDie+Gl%C3%BCcksBande%E2%80%9C+zeigt%2C+wie+Gl%C3%BCck+und+Nachhaltigkeit+Hand+in+Hand+gehen+und+erlebbar+gemacht+werden+k%C3%B6nnen.%0D%0A%0D%0AAuf+Grundlage+des+Handbuchs+vermitteln+wir+praxisnahe+Ideen+um+Kinder+im+Alter+ …
 [iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=19668)
-Samstag 16. Januar
-★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kostenfreier+Eintritt+f%C3%BCr+ein+Kind+in+die+MutReiferei+%285-12+J.%29&dates=20270116T100000Z/20270116T170000Z&details=Wie+f%C3%BChlt+sich+Mut+an%3F+Was+k%C3%B6nnen+wir+selbst+bewegen%3F+Und+was+passiert%2C+wenn+wir+unseren+Ideen+freien+Lauf+lassen%3F+Im+Kinder-+und+Jugendmuseum+MutReiferei+k%C3%B6nnen+Kinder+zwischen+f%C3%BCnf+und+zw%C3%B6lf+Jahren+ausprobieren%2C+spielen%2C+experimentieren%2C+basteln%2C+gestalten+und+eigene+Ideen+entwickeln.%0D%0A%0D%0ADank+der+F%C3%B6rderung+durch+die+%E2%80% …
-[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20628)
+Sonntag 17. Januar
+11:00 - 14:00
+Neujahrsempfang
+Ohne Anmeldung
+[Erwachsene](https://naturgut-ophoven.de/mec-category/erwachsene/)
+★ Gemeinsam ins neue Jahr starten! Wir laden alle Mitglieder des Fördervereins und ihre Familien herzlich zu unserem Traditionellen Neujahrsempfang ein: Auf ein neues Jahr voller Ideen für eine nachhaltige Zukunft!
+Treffpunkt: Stauffenbergstr. 17
+kostenfrei
+Keine Anmeldung erforderlich.
+★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Neujahrsempfang&dates=20270117T100000Z/20270117T130000Z&details=Gemeinsam+ins+neue+Jahr+starten%21+Wir+laden+alle+Mitglieder+des+F%C3%B6rdervereins+und+ihre+Familien+herzlich+zu+unserem+Traditionellen+Neujahrsempfang+ein%3A+Auf+ein+neues+Jahr+voller+Ideen+f%C3%BCr+eine+nachhaltige+Zukunft%21%0D%0A%0D%0ATreffpunkt%3A+Stauffenbergstr.+17%0D%0A%0D%0Akostenfrei%0D%0A%0D%0AKeine+Anmeldung+erforderlich.)
+[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20533)
 Keine Veranstaltung gefunden
 [weitere Veranstaltungen](https://naturgut-ophoven.de/kurse-buchen/veranstaltungsprogramm/)
 NaturGut entdecken

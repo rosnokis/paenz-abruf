@@ -24,10 +24,10 @@ Garantierter Einlass mit Online-Ticket
 Bauernmarkt
 entdecken
 Heutige Öffnungszeiten
-Sonntag, 27.12.2026
+Montag, 28.12.2026
 10.00 – 19.00 Uhr
 Bauernmarktgelände
-11.00 – 16.00 Uhr
+9.30 – 18.30 Uhr
 Sonderöffnungszeiten 2026/27
 Unsere Öffnungszeiten zu Weihnachten & zum Jahreswechsel
 Mi, 23.12.
@@ -49,6 +49,7 @@ Kostenlos zugänglich
 08.00 – 14.00 Uhr
 Hofladen geschlossen
 Hofladen-Café geöffnet:
+11.00 – 16.00 Uhr
 09.30 – 18.00 Uhr
 An allen anderen Tagen gelten die regulären Öffnungszeiten.
 [Alle Öffnungszeiten ansehen](https://erlebnisbauernhof-gertrudenhof.de/oeffnungszeiten/)
@@ -74,8 +75,8 @@ Bitte beachte: Insbesondere bei einem Besuch am Wochenende auf unserem Erlebnisg
 [Alle weiteren Info´s & Tickets gibt es hier auf unserer Buchungsseite!](https://shop.erlebnisbauernhof-gertrudenhof.de/de/tickets)
 Nichts verpassen
 Unsere nächsten Events auf dem Erlebnis-Gelände
-Weihnachtspark 2026
-🎄 vom 19.11.26 bis 03.01.27 Weihnachtszauber erleben
+Micky & Minnie Maus live im Weihnachtspark
+🗓️ am 29. Dezember 2026
 Walking Act: Peppa Wutz live
 🗓️ am 31.12.26 & 1.01.27, 13–17 Uhr
 Gertrudenhof Karnevalspark 2027

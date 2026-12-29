@@ -7,15 +7,12 @@ WAS IST LOS IN KÖLN?
 BELIEBTE KURSE & FERIENCAMPS
 [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/naturcamps/englisches-reitcamp-wiehl/wiehl)
 ★ [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/erste-hilfe-am-baby-kind/erste-hilfe-am-saeugling-und-kind-kurs/koeln-innenstadt)
-★ [Jetzt buchen mit Gutscheinoption](https://www.kindaling.de/kreativcamps/winterferienwerkstatt-fuer-familien-im-atelier/frechen)
 [Jetzt buchen](https://www.kindaling.de/schauspiel-theaterkurse/harry-potter-schauspielworkshop/koeln-lindenthal)
 [Jetzt buchen](https://www.kindaling.de/programmiercamps/code-camp-dein-eigenes-spiel-mit-python-alter-12-15-duesseldorf-lohhausen-flughafen/duesseldorf-lohhausen-flughafen)
 ★ [Jetzt buchen](https://www.kindaling.de/babyschwimmen-kinderschwimmen/kleinkindschwimmen-bad-muenstereifel-eifelbad/bad-muenstereifel)
 LASS DICH INSPIRIEREN
-★ [Plätzchen backen mit Kindern](https://www.kindaling.de/magazin/plaetzchen-backen-mit-kindern)
-★ [PaidViewpoint: Wenn Marken Eltern wirklich zuhören](https://www.kindaling.de/magazin/paidviewpoint)
-★ [Geschenkideen für Kinder von 3 bis 10 Jahren](https://www.kindaling.de/magazin/geschenkideen-fuer-kinder)
-★ [Weihnachtsbasteln mit Kindern](https://www.kindaling.de/magazin/weihnachtsbasteln-mit-kindern)
+★ [Die wichtigsten Änderungen für Familien in 2027](https://www.kindaling.de/magazin/welche-aenderungen-2027-fuer-familien-anstehen)
+★ [Silvester mit Kindern feiern](https://www.kindaling.de/magazin/silvester-mit-kindern)
 DURCHS MAGAZIN STÖBERN
 ★ [So lernen Kinder effektiv und mit Freude](https://www.kindaling.de/magazin/nachhilfe-fuer-kinder)
 [So macht ihr eure Kids stark fürs Leben](https://www.kindaling.de/magazin/stark-auch-ohne-muckis)

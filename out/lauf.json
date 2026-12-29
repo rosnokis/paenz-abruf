@@ -1,31 +1,23 @@
 {
- "stand": "2026-12-27T23:51",
- "versuche": 1,
+ "stand": "2026-12-29T03:22",
+ "versuche": 0,
  "wetter_fehler": null,
  "extra": {
-  "details": 92,
-  "details_fehler": 13,
-  "tickets": 255,
-  "tickets_abgelaufen": [
-   "https://www.qultor.de/veranstaltungen/ein-weihnachtsmaerchen",
-   "https://www.k-k-t.de/stuecke/ein-weihnachtsmaerchen",
-   "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/",
-   "https://www.weisshaus-kino.de/event/128320"
-  ],
+  "details": 88,
+  "details_fehler": 10,
+  "tickets": 266,
+  "tickets_abgelaufen": [],
   "kandidaten": 10,
-  "kandidaten_wartend": 170,
-  "nachgeholt": [
-   "01:18 Uhr: 1 von 4 Quellen (buergerzentrum-nippes-altenberger-hof)"
-  ]
+  "kandidaten_wartend": 144
  },
  "results": [
   {
    "id": "freizeitkalender-bezirk-nippes-woechentliches-pdf",
    "url": "https://bilderstoeckchen.sozialraumkoordination.koeln/aktuelles/freizeitkalender-praxis-jugendhilfe.html",
-   "abgerufen_um": "2026-12-27T23:51",
-   "letzter_erfolg": "2026-12-27T23:51",
-   "sha256": "c860fdde2cb107e916f01d317f8f208bacb83ffc4911bff6fe916c309e4d814e",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:22",
+   "letzter_erfolg": "2026-12-29T03:22",
+   "sha256": "2a796f4efed7a865973ffe175c2b5527776b9c829903532657aee84d3dce685a",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
@@ -34,69 +26,90 @@
      "bytes": 438063,
      "zeilen": 297,
      "termine": 0
-    },
-    {
-     "url": "https://bilderstoeckchen.sozialraumkoordination.koeln/files/content/bilderstoeckchen/downloads/2026/Freizeitkalender_30_November_2026.pdf",
-     "http_status": 200,
-     "bytes": 401164,
-     "zeilen": 279,
-     "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 839227,
+   "bytes": 438063,
    "status": "ok",
-   "zeilen": 576,
+   "zeilen": 297,
    "termine": 0,
-   "erstabruf": false
+   "erstabruf": false,
+   "neue_zeilen": [],
+   "neue_termine": []
   },
   {
    "id": "buergerzentrum-nippes-altenberger-hof",
    "url": "https://www.buergerzentrum-nippes.de",
-   "abgerufen_um": "2026-12-28T01:18",
-   "letzter_erfolg": "2026-12-28T01:18",
-   "sha256": "d54a7d2c4cc2054d5b4e5e750e5e2fdc8c8f87ac015e29e89ad0fdb73bf31711",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:22",
+   "letzter_erfolg": "2026-12-29T03:22",
+   "sha256": "86e52af17cb6d400fae8eac013e96aba8b8dc823242d744b5c560cb47bdaf32c",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.buergerzentrum-nippes.de",
      "http_status": 200,
-     "bytes": 388261,
+     "bytes": 388637,
      "zeilen": 73,
      "termine": 5
     },
     {
      "url": "https://www.buergerzentrum-nippes.de/aktivitaeten/fuer-kinder/",
      "http_status": 200,
-     "bytes": 264657,
+     "bytes": 264711,
      "zeilen": 105,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 652918,
+   "bytes": 653348,
    "status": "ok",
    "zeilen": 178,
    "termine": 5,
    "erstabruf": false,
-   "neue_zeilen": [],
-   "neue_termine": []
+   "neue_zeilen": [
+    "Do. 14",
+    "10:00 - 12:00",
+    "Herrenhaus",
+    "[„Offener Treff“ – Das SeniorenNetzwerk Nippes lädt ein](https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-881/?occurrence=2027-01-14&time=1799920800)",
+    "Sie möchten neue Kontakte in Ihrem Viertel knüpfen, Ihren Ruhestand aktiv gestalten, Informationen und Angebote für unsere Generation erhalten? Dann kommen Sie zum Kennenlernen zu unserem „Offenen Treff“. Eine Anmeldung ist notwendig. Mail: [E-Mail] oder Tel.: 0157 – 55718091 Neuinteressierte begrüßen wir ab 09:45 Uhr im Foyer für eine Vorabinformation.Beim „Offenen Treff“ frühstücken wir gemeinsam, […]...",
+    "[Details anzeigen](https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-881/?occurrence=2027-01-14&time=1799920800)"
+   ],
+   "neue_termine": [
+    {
+     "name": "„Offener Treff“ – Das SeniorenNetzwerk Nippes lädt ein",
+     "startDate": "2027-01-14",
+     "endDate": "2027-01-14",
+     "location": {
+      "name": "Herrenhaus"
+     },
+     "offers": [
+      {
+       "price": "Eintritt frei!",
+       "priceCurrency": "EUR"
+      }
+     ],
+     "url": "https://buergerzentrum-nippes.de/events/offener-treff-das-seniorennetzwerk-nippes-laedt-ein-603-691-893-170-586-607-474-544-107-548-330-197-233-519-881/?occurrence=2027-01-14&",
+     "eventStatus": "EventScheduled",
+     "kinder": false,
+     "quelle": "https://www.buergerzentrum-nippes.de"
+    }
+   ]
   },
   {
    "id": "verein-klug-nippes",
    "url": "https://klugev.de/kalender/",
-   "abgerufen_um": "2026-12-27T23:51",
-   "letzter_erfolg": "2026-12-27T23:51",
-   "sha256": "5a9ee5334334cfd18e251612a8ad1696fabc7a49fb766a332e82cdad8f31c79d",
+   "abgerufen_um": "2026-12-29T03:22",
+   "letzter_erfolg": "2026-12-29T03:22",
+   "sha256": "44db836b1826e9c80fc2b6886b27feeaac1a5c16febcdff9ca525e1595a49c1a",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://klugev.de/kalender/",
      "http_status": 200,
-     "bytes": 443799,
-     "zeilen": 155,
+     "bytes": 433219,
+     "zeilen": 153,
      "termine": 16
     },
     {
@@ -108,9 +121,9 @@
     }
    ],
    "http_status": 200,
-   "bytes": 656801,
+   "bytes": 646221,
    "status": "ok",
-   "zeilen": 221,
+   "zeilen": 219,
    "termine": 16,
    "erstabruf": false,
    "neue_zeilen": [],
@@ -119,9 +132,9 @@
   {
    "id": "stadtbibliothek-koeln-nippes-chorweiler",
    "url": "https://www.stbib-koeln.de",
-   "abgerufen_um": "2026-12-27T23:51",
-   "letzter_erfolg": "2026-12-27T23:51",
-   "sha256": "3dd1e673abc76a0c674e0fa6327a07721919390ab412f8b20f694371ad9dd54d",
+   "abgerufen_um": "2026-12-29T03:22",
+   "letzter_erfolg": "2026-12-29T03:22",
+   "sha256": "e5f4c9449955ba3529fb5602c158bbb5bb138b35e1d7c85d2bb231a27d27c778",
    "geaendert": true,
    "fehler": null,
    "urls": [
@@ -135,16 +148,16 @@
     {
      "url": "https://www.stadt-koeln.de/artikel/73374/index.html",
      "http_status": 200,
-     "bytes": 406694,
-     "zeilen": 167,
-     "termine": 102
+     "bytes": 405737,
+     "zeilen": 165,
+     "termine": 101
     }
    ],
    "http_status": 200,
-   "bytes": 484238,
+   "bytes": 483281,
    "status": "ok",
-   "zeilen": 220,
-   "termine": 102,
+   "zeilen": 218,
+   "termine": 101,
    "erstabruf": false,
    "neue_zeilen": [],
    "neue_termine": []
@@ -152,8 +165,8 @@
   {
    "id": "programmheft-katholische-familienzentren-koeln-mit",
    "url": "https://www.katholisch-in-koeln.de/export/sites/katholisch-in-koeln/.galleries/Familienzentren-Dokumente/Webversion-KIKM-Familienzentren-2-2026.pdf",
-   "abgerufen_um": "2026-12-27T23:52",
-   "letzter_erfolg": "2026-12-27T23:52",
+   "abgerufen_um": "2026-12-29T03:23",
+   "letzter_erfolg": "2026-12-29T03:23",
    "sha256": "b4413dba0192fe2333422c53d305729e6ed236d879440423919685cc782bd9f7",
    "geaendert": false,
    "fehler": null,
@@ -176,31 +189,32 @@
   {
    "id": "koelner-philharmonie-philharmonieveedel-baby-paenz",
    "url": "https://www.koelner-philharmonie.de/en/d/fuer-familien/philharmonieveedel-panz/503",
-   "abgerufen_um": "2026-12-27T23:52",
-   "letzter_erfolg": "2026-12-27T23:52",
-   "sha256": "bcd943ec18dc5cd33bda32a51fab2f70333fdbabe2ff483bca978dcf02963d15",
+   "abgerufen_um": "2026-12-29T03:23",
+   "letzter_erfolg": "2026-12-29T03:23",
+   "sha256": "201c1197722642dbb9dd52f72414f4e8c1658a8374613e8dff2048389d9550f4",
    "geaendert": true,
-   "fehler": null,
+   "fehler": "https://www.koelner-philharmonie.de/en/events?tags=26: Browserfehler: TimeoutError",
    "urls": [
     {
      "url": "https://www.koelner-philharmonie.de/en/d/fuer-familien/philharmonieveedel-panz/503",
      "http_status": 200,
-     "bytes": 513476,
-     "zeilen": 63,
+     "bytes": 372741,
+     "zeilen": 3,
      "termine": 0
     },
     {
      "url": "https://www.koelner-philharmonie.de/en/events?tags=26",
-     "http_status": 200,
-     "bytes": 443644,
-     "zeilen": 42,
-     "termine": 0
+     "http_status": null,
+     "bytes": 0,
+     "zeilen": 0,
+     "termine": 0,
+     "fehler": "Browserfehler: TimeoutError"
     }
    ],
    "http_status": 200,
-   "bytes": 957120,
-   "status": "ok",
-   "zeilen": 105,
+   "bytes": 372741,
+   "status": "teilweise",
+   "zeilen": 45,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [],
@@ -209,8 +223,8 @@
   {
    "id": "guerzenich-orchester-angebote-fuer-familien",
    "url": "https://www.guerzenich-orchester.de/de/programm",
-   "abgerufen_um": "2026-12-27T23:52",
-   "letzter_erfolg": "2026-12-27T23:52",
+   "abgerufen_um": "2026-12-29T03:23",
+   "letzter_erfolg": "2026-12-29T03:23",
    "sha256": "515665054e32d2b3b1ed8c2de122c68cbf9d512ef409fd6d4dd3e489c60d095e",
    "geaendert": false,
    "fehler": null,
@@ -233,10 +247,10 @@
   {
    "id": "kkt-koelner-kuenstler-innen-theater",
    "url": "https://www.k-k-t.de",
-   "abgerufen_um": "2026-12-27T23:52",
-   "letzter_erfolg": "2026-12-27T23:52",
+   "abgerufen_um": "2026-12-29T03:23",
+   "letzter_erfolg": "2026-12-29T03:23",
    "sha256": "3e6aeb04cc7dd2391199c2e7f6f23da9db3b2f2b9c8dd6d31200312557fe3852",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
@@ -252,21 +266,13 @@
    "status": "ok",
    "zeilen": 41,
    "termine": 0,
-   "erstabruf": false,
-   "neue_zeilen": [
-    "[Das kleine Zottel Mottel](https://www.k-k-t.de/stuecke/das-kleine-zottel-mottel)",
-    "Das kleine Zottel Mottel entdeckt die Welt",
-    "Samstag, 16. Januar 2027",
-    "Sonntag, 17. Januar 2027",
-    "Donnerstag, 21. Januar 2027"
-   ],
-   "neue_termine": []
+   "erstabruf": false
   },
   {
    "id": "horizont-theater",
    "url": "https://www.horizont-theater.de",
-   "abgerufen_um": "2026-12-27T23:52",
-   "letzter_erfolg": "2026-12-27T23:52",
+   "abgerufen_um": "2026-12-29T03:23",
+   "letzter_erfolg": "2026-12-29T03:23",
    "sha256": "26622238378a2cc9dc23f31cedb39b4616104c3f0b79ce0b6f8fe3abdb6e3e2e",
    "geaendert": false,
    "fehler": null,
@@ -289,8 +295,8 @@
   {
    "id": "ehrenfeldstudios",
    "url": "https://www.ehrenfeldstudios.de",
-   "abgerufen_um": "2026-12-27T23:52",
-   "letzter_erfolg": "2026-12-27T23:52",
+   "abgerufen_um": "2026-12-29T03:23",
+   "letzter_erfolg": "2026-12-29T03:23",
    "sha256": "e4b027034b87467bad5aa2b02bd14152d10ac60c8acb0f1c11882cd49e0da03d",
    "geaendert": false,
    "fehler": null,
@@ -313,9 +319,9 @@
   {
    "id": "freies-werkstatt-theater-babybuehne",
    "url": "https://www.fwt-koeln.de",
-   "abgerufen_um": "2026-12-27T23:52",
-   "letzter_erfolg": "2026-12-27T23:52",
-   "sha256": "f56efbf554fcb31a68e811456f0984c7f9fe5a68b8fd0202a200aa7d0ccb7943",
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
+   "sha256": "f3f53747ebd3815657b7117abdb00568ec411e8838fd7c290bfb5f091869386f",
    "geaendert": true,
    "fehler": null,
    "urls": [
@@ -334,16 +340,16 @@
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-26&tx_calendarize_calendar%5BstartDate%5D=2026-12-27&cHash=602f560435d74952560fa937b13f3b8b)",
-    "★ [Kinder](https://www.fwt-koeln.de/spielplan/kinder?tx_calendarize_calendar%5BendDate%5D=2027-01-26&tx_calendarize_calendar%5BstartDate%5D=2026-12-27&cHash=602f560435d74952560fa937b13f3b8b) [Koproduktion](https://www.fwt-koeln.de/spielplan/koproduktion?tx_calendarize_calendar%5BendDate%5D=2027-01-26&tx_calendarize_calendar%5BstartDate%5D=2026-12-27&cHash=602f560435d74952560fa937b13f3b8b)"
+    "[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-27&tx_calendarize_calendar%5BstartDate%5D=2026-12-28&cHash=97813ee6d923dacb7eb261ac6749fb0e)",
+    "★ [Kinder](https://www.fwt-koeln.de/spielplan/kinder?tx_calendarize_calendar%5BendDate%5D=2027-01-27&tx_calendarize_calendar%5BstartDate%5D=2026-12-28&cHash=97813ee6d923dacb7eb261ac6749fb0e) [Koproduktion](https://www.fwt-koeln.de/spielplan/koproduktion?tx_calendarize_calendar%5BendDate%5D=2027-01-27&tx_calendarize_calendar%5BstartDate%5D=2026-12-28&cHash=97813ee6d923dacb7eb261ac6749fb0e)"
    ],
    "neue_termine": []
   },
   {
    "id": "stadthalle-koeln-muelheim",
    "url": "https://stadthalle.koeln",
-   "abgerufen_um": "2026-12-27T23:52",
-   "letzter_erfolg": "2026-12-27T23:52",
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
    "sha256": "b8ba2ae609dea8e52ba53273e1ea23295134944b6a3c7163e6cf9553553d755d",
    "geaendert": false,
    "fehler": null,
@@ -351,13 +357,13 @@
     {
      "url": "https://stadthalle.koeln",
      "http_status": 200,
-     "bytes": 83308,
+     "bytes": 83389,
      "zeilen": 10,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 83308,
+   "bytes": 83389,
    "status": "ok",
    "zeilen": 10,
    "termine": 0,
@@ -366,8 +372,8 @@
   {
    "id": "tante-astrid-e-v-ehrenfeld",
    "url": "https://tante-astrid.de/eventkalender-kindertheater-puppenspiele/",
-   "abgerufen_um": "2026-12-27T23:52",
-   "letzter_erfolg": "2026-12-27T23:52",
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
    "sha256": "52a0c670031f94e5ea4c2bad7547b592da8e84e0872a678e24508da2a2a56158",
    "geaendert": false,
    "fehler": null,
@@ -375,20 +381,20 @@
     {
      "url": "https://tante-astrid.de/eventkalender-kindertheater-puppenspiele/",
      "http_status": 200,
-     "bytes": 640235,
+     "bytes": 392535,
      "zeilen": 14,
      "termine": 0
     },
     {
      "url": "https://tante-astrid.de/eventkalender/",
      "http_status": 200,
-     "bytes": 477749,
+     "bytes": 722650,
      "zeilen": 44,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 1117984,
+   "bytes": 1115185,
    "status": "ok",
    "zeilen": 58,
    "termine": 0,
@@ -397,65 +403,73 @@
   {
    "id": "gut-leidenhausen",
    "url": "https://www.gut-leidenhausen.de",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
-   "sha256": "b41cbf9c584789f45933a0d901e428a859ad30bc2411d9687a5476ec6c4f1029",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
+   "sha256": "31e033e2e616d6856d51a1da3ffcbb38acab80cbdb434f3dcbb7253bbf641c26",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.gut-leidenhausen.de",
      "http_status": 200,
-     "bytes": 159330,
+     "bytes": 159301,
      "zeilen": 11,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 159330,
+   "bytes": 159301,
    "status": "ok",
    "zeilen": 11,
    "termine": 0,
-   "erstabruf": false
+   "erstabruf": false,
+   "neue_zeilen": [
+    "[Termin: Sa., 23.01.2027, 11:00 - 13:00 Uhr Workshop: Seifensieden Achtung Suchtgefahr: wer einmal begonnen hat, Seifen selbst herzustellen, kommt oft nicht mehr davon los. Im Kurs lernen Anfänger:innen alles für einen... mehr](https://www.gut-leidenhausen.de/aktuelles/workshop-seifensieden-23/)"
+   ],
+   "neue_termine": []
   },
   {
    "id": "krewelshof-lohmar-eifel",
    "url": "https://krewelshof.de",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
-   "sha256": "34c312703668252d1fc023535ba9ade953bfa8a7662a59063448af520038c5da",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
+   "sha256": "be753e98fc3df100ba766467c98b5e106ba89ef6466b3ce91610a791004b9e92",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://krewelshof.de",
      "http_status": 200,
-     "bytes": 416065,
+     "bytes": 416583,
      "zeilen": 20,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 416065,
+   "bytes": 416583,
    "status": "ok",
    "zeilen": 20,
    "termine": 0,
-   "erstabruf": false
+   "erstabruf": false,
+   "neue_zeilen": [
+    "[Ein guter Start ins neue Jahr beginnt mit einem ri](https://www.instagram.com/reel/DhfBk09gxla/)"
+   ],
+   "neue_termine": []
   },
   {
    "id": "erlebnisbauernhof-gertrudenhof-huerth",
    "url": "http://www.erlebnisbauernhof-gertrudenhof.de",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
-   "sha256": "a6ad58fa7efbd448b5ff5cc468095791aacebd47153ed36cc6c0f979c29dd967",
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
+   "sha256": "b28a76dccd19c95ebf6425141ed38bb2ce300adb123d4a65aadb48bdb5e69229",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "http://www.erlebnisbauernhof-gertrudenhof.de",
      "http_status": 200,
-     "bytes": 429522,
-     "zeilen": 140,
+     "bytes": 429597,
+     "zeilen": 141,
      "termine": 0,
      "hinweise": [
       "Hauptbereich fast leer, ganze Seite verwendet"
@@ -463,165 +477,181 @@
     }
    ],
    "http_status": 200,
-   "bytes": 429522,
+   "bytes": 429597,
    "status": "ok",
-   "zeilen": 140,
+   "zeilen": 141,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "Sonntag, 27.12.2026"
+    "Montag, 28.12.2026",
+    "9.30 – 18.30 Uhr",
+    "Micky & Minnie Maus live im Weihnachtspark",
+    "🗓️ am 29. Dezember 2026"
    ],
    "neue_termine": []
   },
   {
    "id": "familienhopper-koeln",
    "url": "https://familienhopper.de/koeln/",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
-   "sha256": "10327b9becbc1beeb7f71c1bcf7f258e455585ae11f3e6592d5146e1b2b90f9c",
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
+   "sha256": "2a60d8605d62654f329bde8d4a73c8295dbf817496a3aa36f622ac66a9156521",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://familienhopper.de/koeln/",
      "http_status": 200,
-     "bytes": 1442627,
-     "zeilen": 394,
+     "bytes": 1490511,
+     "zeilen": 391,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 1442627,
+   "bytes": 1490511,
    "status": "ok",
-   "zeilen": 394,
+   "zeilen": 391,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "★ 247 Familien-Events",
-    "★ [Hafen-Weihnachtsmarkt am Schokoladenmuseum Museum/Ausstellung 27. Dez. 11:00–22:00 Uhr Rheinauhafen am Schokoladenmuseum · Köln](https://familienhopper.de/events/hafen-weihnachtsmarkt-am-schokoladenmuseum-koeln-2026-11-13)",
-    "★ [Blubberblasen SeifenZauber Theater 3. Jan. 11:30 Uhr Horizont Theater · Köln](https://familienhopper.de/events/blubberblasen-seifenzauber-koeln-2027-01-03)",
-    "★ [Weihnachtsmarkt an St. Aposteln Markt/Flohmarkt 27. Dez. 11:00–22:00 Uhr Kirchplatz St. Aposteln / Neumarkt 30 · Köln](https://familienhopper.de/events/weihnachtsmarkt-an-st-aposteln-koeln-2026-11-16)",
-    "★ [Der König verschenkt was Musik/Konzert 27. Dez. 11:30–12:30 Uhr Kinderoper Köln · Köln](https://familienhopper.de/events/der-koenig-verschenkt-was-koeln-2026-12-27)",
-    "★ [„Harmonia“ – Weihnachtsshow des Cirque Bouffon in St. Michael Show/Zirkus 27. Dez. 14:30 Uhr Kirche St. Michael · Köln](https://familienhopper.de/events/harmonia-weihnachtsshow-des-cirque-bouffon-in-st-michael-koeln-2026-12-27)",
-    "★ [Ein Weihnachtsmärchen (nach Charles Dickens) Puppentheater 27. Dez. 15:00 Uhr KKT. Kölner Künstler:innen Theater · Köln](https://familienhopper.de/events/ein-weihnachtsmaerchen-nach-charles-dickens-koeln-2026-12-27)",
-    "★ [Moby Dünn Theater 29. Dez. 10:00 Uhr Horizont Theater · Köln](https://familienhopper.de/events/moby-duenn-koeln-2026-12-29)",
-    "★ [Wintercircus Langenfeld Show/Zirkus 27. Dez. 17:00–19:30 Uhr Kaufland Langenfeld · Langenfeld · 18 km](https://familienhopper.de/events/wintercircus-langenfeld-langenfeld-2026-12-27)",
-    "★ [Pippi Langstrumpf (5+) Theater 27. Dez. 11:00–12:30 Uhr Junges Theater Bonn · Bonn · 25 km](https://familienhopper.de/events/pippi-langstrumpf-5-bonn-2026-12-27-10455)",
-    "★ [Heinzels Wintermärchen Markt/Flohmarkt 27. Dez. 11:00–22:00 Uhr Heumarkt / Alter Markt · Köln](https://familienhopper.de/events/heinzels-wintermaerchen-koeln-2026-11-23)",
-    "★ [Der Regenbogenfisch Kino 27. Dez. 12:00 Uhr Weisshaus Kino · Köln](https://familienhopper.de/events/der-regenbogenfisch-koeln-2026-12-27)",
-    "★ [Pippi Langstrumpf Theater 9. Jan. 15:00 Uhr Junges Theater Bonn · Bonn · 24 km](https://familienhopper.de/events/pippi-langstrumpf-bonn-2027-01-09)",
-    "★ [Asterix und das Königreich Nubien Kino 28. Dez. 14:30 Uhr Weisshaus Kino · Köln](https://familienhopper.de/events/asterix-und-das-koenigreich-nubien-koeln-2026-12-28)",
-    "★ [Nachts im Museum: Taschenlampenführungen im Museum Koenig Führung 2. Jan. 18:30–19:45 Uhr Museum Koenig Bonn (Leibniz-Institut zur Analyse des Biodiversitätswandels) · Bonn · 26 km](https://familienhopper.de/events/nachts-im-museum-taschenlampenfuehrungen-im-museum-koenig-bonn-2027-01-02)",
-    "★ [Gertrudenhof Grünkohlfest Fest 3. Jan. 12:00–17:00 Uhr Gertrudenhof · Köln](https://familienhopper.de/events/gertrudenhof-gruenkohlfest-koeln-2027-01-03)",
-    "★ [Puppentheater: Prinz Karneval Alaaf Puppentheater 30. Jan. 15:00–15:45 Uhr Gertrudenhof · Köln](https://familienhopper.de/events/puppentheater-prinz-karneval-alaaf-koeln-2027-01-30)",
-    "★ [Funky Marys live im Gertrudenhof Karnevalspark Fest 30. Jan. 13:45–14:15 Uhr Gertrudenhof · Köln](https://familienhopper.de/events/funky-marys-live-im-gertrudenhof-karnevalspark-koeln-2027-01-30)",
-    "★ [Feen & Einhörner-Wochenende mit Pummeleinhorn Ausflug 23. Jan. 13:00–17:00 Uhr Gertrudenhof · Köln](https://familienhopper.de/events/feen-einhoerner-wochenende-mit-pummeleinhorn-koeln-2027-01-23)",
-    "★ [Monheimer Sternenzauber mit Eislaufbahn Sport/Bewegung 27. Dez. 10:00–21:00 Uhr Monheim Mitte · Monheim am Rhein · 18 km](https://familienhopper.de/events/monheimer-sternenzauber-mit-eislaufbahn-monheim-am-rhein-2026-12-27)",
-    "★ [Kindersitzung der Grossen Bensberger KG mit Proklamation des Kinderdreigestirns Spielen/Entdecken 10. Jan. 14:00 Uhr Pfarr- und Gemeindesaal Heidkamp · Bergisch Gladbach · 14 km](https://familienhopper.de/events/kindersitzung-der-grossen-bensberger-kg-mit-proklamation-des-kinderdreigestirns-bergisch-gladbach-2027-01-10)",
-    "★ [Superhelden-Wochenende mit Spider-Man & Batman Fest 17. Jan. 11:00–17:00 Uhr Gertrudenhof · Köln](https://familienhopper.de/events/superhelden-wochenende-mit-spider-man-batman-koeln-2027-01-17)",
-    "★ [Die Planetenjäger – auf der Suche nach einer neuen Erde Spielen/Entdecken 9. Jan. 15:00 Uhr Galileum Solingen · Solingen · 25 km](https://familienhopper.de/events/die-planetenjaeger-auf-der-suche-nach-einer-neuen-erde-solingen-2027-01-09)",
-    "★ [Rheincafé im Sojus 7 Spielen/Entdecken 10. Jan. 14:30–17:30 Uhr Sojus 7 · Monheim am Rhein · 18 km](https://familienhopper.de/events/rheincafe-im-sojus-7-monheim-am-rhein-2027-01-10)",
-    "★ [Polaris und das Geheimnis der Polarnacht Workshop 10. Jan. 15:00 Uhr Galileum · Solingen · 25 km](https://familienhopper.de/events/polaris-und-das-geheimnis-der-polarnacht-solingen-2027-01-10)",
-    "★ [Workshop „Kunstzwerge“ für Kinder von 1 bis 2 Jahren in der Bundeskunsthalle Workshop 10. Jan. 10:30–11:30 Uhr Bundeskunsthalle · Bonn · 27 km](https://familienhopper.de/events/workshop-kunstzwerge-fuer-kinder-von-1-bis-2-jahren-in-der-bundeskunsthalle-bonn-2027-01-10)",
-    "★ [Clowns-Wochenende im Gertrudenhof Karnevalspark Fest 31. Jan. 10:00–19:00 Uhr Gertrudenhof · Köln](https://familienhopper.de/events/clowns-wochenende-im-gertrudenhof-karnevalspark-koeln-2027-01-31)",
-    "★ Was tun mit Kindern in Köln? Familienhopper zeigt Kindertheater, Workshops und Museen: täglich aktualisierte Familien-Events und Kinderveranstaltungen. Oft dabei für einen Ausflug mit Kindern: Horizont Theater, Gertrudenhof und Hänneschen Theater.",
-    "★ [Alle 247 Familien-Events in Köln als Liste](https://familienhopper.de/koeln/alle/)",
-    "★ [27. Dez. Drei Haselnüsse für Aschenbrödel Der Originalfilm mit Live-Orchester](https://familienhopper.de/events/drei-haselnuesse-fuer-aschenbroedel-der-originalfilm-mit-live-orchester-koeln-2026-12-27)",
-    "★ Auf unserer Seite „Kindertheater in Köln“ stehen aktuell 73 Vorstellungen, der nächste am 27.12.. Alle Angaben mit Link zur Originalquelle. [Kindertheater in Köln ansehen](https://familienhopper.de/koeln/kindertheater/)",
-    "★ Aktuell stehen 247 Familien-Events in Köln im Kalender, von Theater und Festen bis zu Workshops. Alle Termine verlinken auf die Originalquelle. [Ideen fürs Wochenende](https://familienhopper.de/koeln/wochenende/)"
+    "★ [Hafen-Weihnachtsmarkt am Schokoladenmuseum Museum/Ausstellung 28. Dez. 11:00–22:00 Uhr Rheinauhafen am Schokoladenmuseum · Köln](https://familienhopper.de/events/hafen-weihnachtsmarkt-am-schokoladenmuseum-koeln-2026-11-13)",
+    "★ [Der Zauber von Oz Musik/Konzert 20. Jan. 11:00 Uhr COMEDIA Theater (Roter Saal) · Köln](https://familienhopper.de/events/der-zauber-von-oz-koeln-2027-01-20)",
+    "★ [11. Kölner Weihnachtscircus Theater Läuft bis 3. Jan. 2027 Palastzelt Schanzenviertel · Köln](https://familienhopper.de/events/11-koelner-weihnachtscircus-koeln-2026-11-27)",
+    "★ [Drei Haselnüsse für Aschenbrödel Der Originalfilm mit Live-Orchester Musik/Konzert 27. Dez. 15:00 Uhr Kölner Philharmonie · Köln](https://familienhopper.de/events/drei-haselnuesse-fuer-aschenbroedel-der-originalfilm-mit-live-orchester-koeln-2027-12-27)",
+    "★ [China Lights im Kölner Zoo: Reise um die Welt Tiererlebnis Läuft bis 31. Jan. 2027 Kölner Zoo · Köln](https://familienhopper.de/events/china-lights-im-koelner-zoo-reise-um-die-welt-koeln-2026-12-11)",
+    "★ [Weihnachtsmarkt an St. Aposteln Markt/Flohmarkt 28. Dez. 11:00–22:00 Uhr Kirchplatz St. Aposteln / Neumarkt 30 · Köln](https://familienhopper.de/events/weihnachtsmarkt-an-st-aposteln-koeln-2026-11-16)",
+    "★ [Der König verschenkt was Musik/Konzert 29. Dez. 11:30–12:30 Uhr Kinderoper Köln · Köln](https://familienhopper.de/events/der-koenig-verschenkt-was-koeln-2026-12-29)",
+    "★ [Die Schöne und das Biest – Kinderstück im Metropol Theater Theater 28. Dez. 14:00 Uhr Metropol Theater · Köln](https://familienhopper.de/events/die-schoene-und-das-biest-kinderstueck-im-metropol-theater-koeln-2026-12-28)",
+    "★ [„Harmonia“ – Weihnachtsshow des Cirque Bouffon in St. Michael Musik/Konzert 2. Jan. 15:30 Uhr Kirche St. Michael · Köln](https://familienhopper.de/events/harmonia-weihnachtsshow-des-cirque-bouffon-in-st-michael-koeln-2027-01-02)",
+    "★ [Marthas Mondfahrt Theater 28. Dez. 14:00 Uhr Horizont Theater · Köln](https://familienhopper.de/events/marthas-mondfahrt-koeln-2026-12-28)",
+    "★ [Der Zauberlehrling Theater 29. Dez. 14:00–15:00 Uhr Horizont Theater · Köln](https://familienhopper.de/events/der-zauberlehrling-koeln-2026-12-29)",
+    "★ [Wintercircus Langenfeld Show/Zirkus 30. Dez. 17:00–19:30 Uhr Kaufland Langenfeld · Langenfeld · 18 km](https://familienhopper.de/events/wintercircus-langenfeld-langenfeld-2026-12-30)",
+    "★ [Zirkus Paletti Show/Zirkus 28. Dez. 11:30 Uhr Horizont Theater · Köln](https://familienhopper.de/events/zirkus-paletti-koeln-2026-12-28)",
+    "★ [Der fliegende Koffer Theater 31. Jan. 10:00 Uhr Horizont Theater · Köln](https://familienhopper.de/events/der-fliegende-koffer-koeln-2027-01-31)",
+    "★ [Spotlight Secrets Rätseltour \"Beethovens Familiengeheimnis\" Musik/Konzert Läuft bis 31. Mai 2027 Start der Tour · Bonn · 24 km](https://familienhopper.de/events/spotlight-secrets-raetseltour-beethovens-familiengeheimnis-bonn-2026-10-26)",
+    "★ [Heinzels Wintermärchen Markt/Flohmarkt 28. Dez. 11:00–22:00 Uhr Heumarkt / Alter Markt · Köln](https://familienhopper.de/events/heinzels-wintermaerchen-koeln-2026-11-23)",
+    "★ [Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme kostenlos) Führung 24. Jan. 15:00 Uhr Museum Ludwig · Köln](https://familienhopper.de/events/familienfuehrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilnahme-kostenlos-koeln-2027-01-24)",
+    "★ [Die leuchtenden Gärten: Lichterweg durch den Schlosspark Benrath Fest 28. Dez. 16:30–22:00 Uhr Schlosspark Benrath · Düsseldorf · 26 km](https://familienhopper.de/events/die-leuchtenden-gaerten-lichterweg-durch-den-schlosspark-benrath-duesseldorf-2026-12-28)",
+    "★ [Familien-Weihnachtspark 2026/2027 Museum/Ausstellung Läuft bis 3. Jan. 2027 Gertrudenhof · Köln](https://familienhopper.de/events/familien-weihnachtspark-2026-2027-koeln-2026-11-19)",
+    "★ [Das Neinhorn Kino 1. Jan. 14:30–15:42 Uhr Weisshaus Kino · Köln](https://familienhopper.de/events/das-neinhorn-koeln-2027-01-01)",
+    "★ [Ostercamp 1 Theater 22. März Kölner Spielecircus · Köln](https://familienhopper.de/events/ostercamp-1-koeln-2027-03-22)",
+    "★ [Pippi Langstrumpf (5+) Theater 9. Jan. 15:00–12:30 Uhr Junges Theater Bonn · Bonn · 25 km](https://familienhopper.de/events/pippi-langstrumpf-5-bonn-2027-01-09)",
+    "★ [Peter Pan Musik/Konzert 28. Jan. 10:00 Uhr KKT. Kölner Künstler:innen Theater · Köln](https://familienhopper.de/events/peter-pan-koeln-2027-01-28)",
+    "★ [Bonner Weihnachtscircus Theater 3. Jan. 13:00–21:20 Uhr Bonner Weihnachtscircus, Zeltpalast Pützchens Marktwiesen · Bonn · 26 km](https://familienhopper.de/events/bonner-weihnachtscircus-bonn-2026-12-17)",
+    "★ [Öffentliche Familienführung im Museum Koenig Führung 3. Jan. 14:00–15:00 Uhr Museum Koenig Bonn (Leibniz-Institut zur Analyse des Biodiversitätswandels) · Bonn · 26 km](https://familienhopper.de/events/oeffentliche-familienfuehrung-im-museum-koenig-bonn-2027-01-03)",
+    "★ [Ehrlich Brothers Theater 13. Feb. 19:00 Uhr LANXESS arena · Köln](https://familienhopper.de/events/ehrlich-brothers-koeln-2027-02-13)",
+    "★ [Christkindchenmarkt in Wiesdorf Markt/Flohmarkt Läuft bis 30. Dez. 11:00–20:00 Uhr Fußgängerzone Wiesdorf · Leverkusen · 11 km](https://familienhopper.de/events/christkindchenmarkt-in-wiesdorf-leverkusen-2026-11-19)",
+    "★ [Disney Descendants, ZOMBIES & Camp Rock: Worlds Collide Concert Tour Musik/Konzert 18. Feb. 19:00 Uhr LANXESS arena · Köln](https://familienhopper.de/events/disney-descendants-zombies-camp-rock-worlds-collide-concert-tour-koeln-2027-02-18)",
+    "★ [Holiday on Ice Musik/Konzert 20. März 15:00 Uhr LANXESS arena · Köln](https://familienhopper.de/events/holiday-on-ice-koeln-2027-03-20)",
+    "★ [Familienführung Führung 10. Jan. 13:00 Uhr Schloss Burg · Solingen · 26 km](https://familienhopper.de/events/familienfuehrung-solingen-2027-01-10)",
+    "★ [Monheimer Sternenzauber mit Eislaufbahn Sport/Bewegung 28. Dez. 10:00–21:00 Uhr Monheim Mitte · Monheim am Rhein · 18 km](https://familienhopper.de/events/monheimer-sternenzauber-mit-eislaufbahn-monheim-am-rhein-2026-12-28)",
+    "★ [Lachende PÄNZarena 2028 Theater 29. Jan. 11:30 Uhr LANXESS arena · Köln](https://familienhopper.de/events/lachende-paenzarena-2028-koeln-2028-01-29)",
+    "★ [CIRQUE DU SOLEIL - OVO Show/Zirkus 12. Mai 20:00 Uhr LANXESS arena · Köln](https://familienhopper.de/events/cirque-du-soleil-ovo-koeln-2027-05-12)",
+    "★ [Ballers' Paradise Wintercamp 2026 Sport/Bewegung Läuft bis 30. Dez. 09:00–15:00 Uhr Sporthalle Bezirkssportanlage Am Bandsbusch · Hilden · 25 km](https://familienhopper.de/events/ballers-paradise-wintercamp-2026-hilden-2026-12-27)",
+    "★ [Polaris und das Geheimnis der Polarnacht Spielen/Entdecken 2. Jan. 15:00 Uhr Galileum Solingen · Solingen · 25 km](https://familienhopper.de/events/polaris-und-das-geheimnis-der-polarnacht-solingen-2027-01-02)",
+    "★ [DINOSAURIER – Der Kampf ums Überleben Spielen/Entdecken 24. Jan. 16:30 Uhr Galileum Solingen · Solingen · 25 km](https://familienhopper.de/events/dinosaurier-der-kampf-ums-ueberleben-solingen-2027-01-24)",
+    "★ [Café feminin Workshop 11. Jan. 19:00–21:00 Uhr AWO Begegnungsraum (Eingang Grünstraße) · Langenfeld · 19 km](https://familienhopper.de/events/cafe-feminin-langenfeld-2027-01-11)",
+    "★ [Dreikönigsmarkt Markt/Flohmarkt 28. Dez. 12:00–20:00 Uhr Remigiusplatz · Bonn · 25 km](https://familienhopper.de/events/dreikoenigsmarkt-bonn-2026-12-28)",
+    "★ [Deine Freunde Theater 12. Dez. 17:00 Uhr LANXESS arena · Köln](https://familienhopper.de/events/deine-freunde-koeln-2027-12-12)",
+    "★ [Faszinierendes Weltall - Die große Kindershow LIVE Spielen/Entdecken 28. März 18:30 Uhr Galileum · Solingen · 25 km](https://familienhopper.de/events/faszinierendes-weltall-die-grosse-kindershow-live-solingen-2027-03-28)",
+    "★ [Cavalluna - Die Farben des Lebens Theater 8. Mai 14:00 Uhr LANXESS arena · Köln](https://familienhopper.de/events/cavalluna-die-farben-des-lebens-koeln-2027-05-08)",
+    "★ [28. Dez. Die Kuh Swantje](https://familienhopper.de/events/die-kuh-swantje-koeln-2026-12-28)",
+    "★ [31. Dez. Peppa Wutz live im Weihnachtspark](https://familienhopper.de/events/peppa-wutz-live-im-weihnachtspark-koeln-2026-12-31)",
+    "★ [1. Jan. Deine Schokoladentafel](https://familienhopper.de/events/deine-schokoladentafel-koeln-2027-01-01)",
+    "★ Auf unserer Seite „Kindertheater in Köln“ stehen aktuell 69 Vorstellungen, der nächste am 28.12.. Alle Angaben mit Link zur Originalquelle. [Kindertheater in Köln ansehen](https://familienhopper.de/koeln/kindertheater/)",
+    "★ Ja, 41 der aktuellen Termine sind laut Quelle kostenlos. [Kostenlose Familien-Events](https://familienhopper.de/koeln/kostenlos/)",
+    "★ 182 aktuelle Termine finden drinnen statt. [Drinnen-Ideen](https://familienhopper.de/koeln/indoor/)"
    ],
    "neue_termine": []
   },
   {
    "id": "kaenguru-familienmagazin-koeln-bonn",
    "url": "https://www.kaenguru-online.de/kalender",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
-   "sha256": "7ac524a7feac8ba894a0d8d8498a241ebfdd8097d077623fba78a5e2a63b835d",
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
+   "sha256": "62a4733dafe47c89ac695210bc7db25946c3dd3cfcf9fb3f4af26ffaa06c874f",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kaenguru-online.de/kalender",
      "http_status": 200,
-     "bytes": 106151,
-     "zeilen": 100,
+     "bytes": 105958,
+     "zeilen": 97,
      "termine": 20
     }
    ],
    "http_status": 200,
-   "bytes": 106151,
+   "bytes": 105958,
    "status": "ok",
-   "zeilen": 100,
+   "zeilen": 97,
    "termine": 20,
    "erstabruf": false,
    "neue_zeilen": [
-    "© Kölner Zoo Fotos Marcel Vogelfänger",
-    "[China Light-Festival 2026 Lichterfestival vom 11. Dezember 2026 bis 31. Januar 2027 mit berühmten Bauwerken und Tierfiguren aus aller Welt 27.12.2026, 17:30 Uhr Kölner Zoo, 50735 Köln](https://www.kaenguru-online.de/kalender/dies-und-das/china-light-festival-2026/2026-12-27)",
-    "★ [„Der fliegende Koffer\"](https://www.kaenguru-online.de/kalender/fuer-minis/der-fliegende-koffer/2026-12-27)",
-    "★ Ein Krabbeltheater-Stück für Kinder ab 2 Jahren nach Hans C. Andersen",
-    "27.12.2026",
-    "[„Der Feuervogel\"](https://www.kaenguru-online.de/kalender/theater/der-feuervogel/2026-12-27)",
-    "★ Ein Musikmärchen voll Freude und Schönheit nach russischen Märchen-Motiven",
-    "10:30 Uhr",
-    "Cassiopeia Bühne",
-    "[Armstrong – Die abenteuerliche Reise einer Maus zum Mond](https://www.kaenguru-online.de/kalender/natur-und-umwelt/armstrong-die-abenteuerliche-reise-einer-maus-zum-mond/2026-12-27)",
-    "★ Animiertes Weltraumabenteuer nach dem Bilderbuch von Torben Kuhlmann für Kinder ab 5 Jahren",
-    "10:30 - 11:30 Uhr",
-    "Planetarium Erkrath",
-    "Erkrath",
-    "★ [Familienführungen voller Staunen](https://www.kaenguru-online.de/kalender/museum/familienfuehrungen-voller-staunen-1/2026-12-27)",
-    "★ Familienführung für Familien mit Kindern ab 5 Jahren",
-    "Museum Ludwig",
-    "★ [Mitmach-Rallye für Familien](https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-27)",
-    "[„Pippi Langstrumpf\"](https://www.kaenguru-online.de/kalender/theater/pippi-langstrumpf-2/2026-12-27)",
-    "[Ein Pferd kommt selten allein](https://www.kaenguru-online.de/kalender/museum/ein-pferd-kommt-selten-allein-1/2026-12-27)",
-    "★ Führung für Kinder ab 5 Jahren",
-    "Museum für Ostasiatische Kunst",
-    "[Hürther Wintercircus](https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-27)",
-    "16:00 Uhr",
-    "★ [„Zirkus Paletti\"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-27)",
-    "So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzirkus",
-    "★ [Familienführung](https://www.kaenguru-online.de/kalender/museum/familienfuehrung-5/2026-12-27)",
-    "[„Der König verschenkt was\"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-27)",
-    "[Olympia hautnah](https://www.kaenguru-online.de/kalender/museum/olympia-hautnah/2026-12-27)",
-    "Öffentliche Führung durch das Deutsche Sport & Olympia Museum",
-    "11:30 - 12:30 Uhr",
-    "Deutsches Sport & Olympia Museum",
-    "★ [Märchenwald-Winterzauber](https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-27)",
-    "12:00 - 19:00 Uhr",
-    "[„Der Regenbogenfisch“](https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch/2026-12-27)",
-    "12:00 Uhr",
-    "[Der Räuber Hotzenplotz und die Mondrakete](https://www.kaenguru-online.de/kalender/natur-und-umwelt/der-raeuber-hotzenplotz-und-die-mondrakete-1/2026-12-27)",
-    "★ Animiertes 360°-Hörspiel nach Otfried Preußler für Kinder ab 5 Jahren",
-    "12:00 - 13:00 Uhr",
-    "[„Auf der Suche nach der Weihnachtswerkstatt\"](https://www.kaenguru-online.de/kalender/kino/auf-der-suche-nach-der-weihnachtswerkstatt-1/2026-12-27)",
-    "Die neunjährige Mari kann das Weihnachtsfest kaum erwarten",
-    "[„Der frechste Troll der Welt\"](https://www.kaenguru-online.de/kalender/kino/der-frechste-troll-der-welt/2026-12-27)",
-    "Klein, frech und ganz groß im Quatsch machen",
-    "12:45 Uhr",
-    "Lichtspiele Kalk",
-    "[Führung](https://www.kaenguru-online.de/kalender/fuehrung)",
-    "★ [Familienführung](https://www.kaenguru-online.de/kalender/fuehrung/familienfuehrung-3/2026-12-27)",
-    "★ Erlebt Schloss Burg und seine Geschichte bei einer geführten Tour für Familien",
-    "13:00 Uhr",
-    "Schloss Burg a.d. Wupper",
-    "[Steinzeit](https://www.kaenguru-online.de/kalender/museum/steinzeit/2026-12-27)",
-    "★ Familienführung",
-    "13:00 - 14:00 Uhr",
-    "Neanderthal Museum",
-    "Mettmann",
-    "[Die Olchis – Das große Weltraumabenteuer](https://www.kaenguru-online.de/kalender/natur-und-umwelt/die-olchis-das-grosse-weltraumabenteuer/2026-12-27)",
-    "★ Animiertes 360°-Weltraumabenteuer mit den Olchis für Kinder ab 5 Jahren",
-    "13:30 - 14:30 Uhr"
+    "© Neanderthal Museum",
+    "★ [Mit Oma und Opa in die Steinzeit Erlebnis mit den Großeltern für Kinder ab 6 Jahren 29.12.2026, 13:00 Uhr bis 15:00 Uhr Neanderthal Museum, 40822 Mettmann](https://www.kaenguru-online.de/kalender/museum/mit-oma-und-opa-in-die-steinzeit/2026-12-29)",
+    "★ [„Moby Dünn\"](https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-29)",
+    "★ Ein Krabbeltheaterstück für Kinder von 2 bis 5 Jahren",
+    "29.12.2026",
+    "[Winter-Workshops](https://www.kaenguru-online.de/kalender/dies-und-das/winter-workshops/2026-12-29)",
+    "★ Kreative Ferienworkshops mit Handwerken, Malen und Teamspielen für Kinder von 7 bis 10 Jahren",
+    "10:00 - 15:00 Uhr",
+    "x4kids by XcitePeople / Clarenhof",
+    "Frechen",
+    "★ [neander*Sternchen - Der aktuelle Sternenhimmel für Kinder](https://www.kaenguru-online.de/kalender/natur-und-umwelt/neandersternchen-der-aktuelle-sternenhimmel-fuer-kinder/2026-12-29)",
+    "★ Live moderierte Reise durch den Sternenhimmel für Kinder von 4 bis 11 Jahren",
+    "★ [Mitmach-Rallye für Familien](https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-29)",
+    "★ [„Zirkus Paletti\"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-29)",
+    "★ [Familienführung](https://www.kaenguru-online.de/kalender/museum/familienfuehrung-5/2026-12-29)",
+    "[„Der König verschenkt was\"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-29)",
+    "[Olympia hautnah](https://www.kaenguru-online.de/kalender/museum/olympia-hautnah/2026-12-29)",
+    "[Monsieur Matisse und seine fliegende Schere](https://www.kaenguru-online.de/kalender/museum/monsieur-matisse-und-seine-fliegende-schere/2026-12-29)",
+    "★ Ferienworkshop für Kinder ab 6 Jahren",
+    "11:30 - 14:30 Uhr",
+    "Von der Heydt-Museum",
+    "Wuppertal",
+    "[Steinzeit](https://www.kaenguru-online.de/kalender/museum/steinzeit/2026-12-29)",
+    "★ [Märchenwald-Winterzauber](https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-29)",
+    "[Der Regenbogenfisch und seine Freunde](https://www.kaenguru-online.de/kalender/natur-und-umwelt/der-regenbogenfisch-und-seine-freunde/2026-12-29)",
+    "★ 360°-Kinoabenteuer nach den Bilderbüchern von Markus Pfister für Kinder ab 4 Jahren",
+    "[Feste und Märkte](https://www.kaenguru-online.de/kalender/feste-und-maerkte)",
+    "[Das Haus vom Klaus – Wintermarkt](https://www.kaenguru-online.de/kalender/feste-und-maerkte/das-haus-vom-klaus-wintermarkt/2026-12-29)",
+    "Kleiner Wintermarkt mit Geschenkideen und kulinarischen Angeboten in der Kölner Südstadt",
+    "12:00 - 22:00 Uhr",
+    "COMEDIA Theater",
+    "[„Auf der Suche nach der Weihnachtswerkstatt\"](https://www.kaenguru-online.de/kalender/kino/auf-der-suche-nach-der-weihnachtswerkstatt-1/2026-12-29)",
+    "[Mit Oma und Opa in die Steinzeit](https://www.kaenguru-online.de/kalender/museum/mit-oma-und-opa-in-die-steinzeit/2026-12-29)",
+    "★ Erlebnis mit den Großeltern für Kinder ab 6 Jahren",
+    "13:00 - 15:00 Uhr",
+    "[Der Räuber Hotzenplotz und die Mondrakete](https://www.kaenguru-online.de/kalender/natur-und-umwelt/der-raeuber-hotzenplotz-und-die-mondrakete-1/2026-12-29)",
+    "[„Der Zauberlehrling\"](https://www.kaenguru-online.de/kalender/theater/der-zauberlehrling/2026-12-29)",
+    "★ Theatererlebnis für Kinder ab 4 Jahren",
+    "14:00 Uhr",
+    "[„Die Schöne und das Biest\"](https://www.kaenguru-online.de/kalender/theater/die-schoene-und-das-biest-1/2026-12-29)",
+    "★ Ein märchenhaftes Theaterstück über Mut, Freundschaft und die Frage, was wahre Schönheit eigentlich ausmacht für Kinder ab 4 Jahren",
+    "Metropol Theater",
+    "[Hürther Wintercircus](https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-29)",
+    "19:00 Uhr",
+    "[„Hänsel und Gretel\"](https://www.kaenguru-online.de/kalender/theater/haensel-und-gretel/2026-12-29)",
+    "★ Musikalisches Mitmachstück für Kinder ab 4 Jahren",
+    "Theater im Hof"
    ],
    "neue_termine": [
     {
-     "name": "Armstrong – Die abenteuerliche Reise einer Maus zum Mond",
+     "name": "Das Haus vom Klaus – Wintermarkt",
+     "location": {
+      "name": "Köln"
+     },
+     "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/das-haus-vom-klaus-wintermarkt/2026-12-29",
+     "kinder": false,
+     "quelle": "https://www.kaenguru-online.de/kalender"
+    },
+    {
+     "name": "Der Regenbogenfisch und seine Freunde",
      "location": {
       "name": "Erkrath"
      },
-     "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/armstrong-die-abenteuerliche-reise-einer-maus-zum-mond/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/der-regenbogenfisch-und-seine-freunde/2026-12-29",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
@@ -630,25 +660,7 @@
      "location": {
       "name": "Erkrath"
      },
-     "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/der-raeuber-hotzenplotz-und-die-mondrakete-1/2026-12-27",
-     "kinder": false,
-     "quelle": "https://www.kaenguru-online.de/kalender"
-    },
-    {
-     "name": "Die Olchis – Das große Weltraumabenteuer",
-     "location": {
-      "name": "Erkrath"
-     },
-     "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/die-olchis-das-grosse-weltraumabenteuer/2026-12-27",
-     "kinder": false,
-     "quelle": "https://www.kaenguru-online.de/kalender"
-    },
-    {
-     "name": "Ein Pferd kommt selten allein",
-     "location": {
-      "name": "Köln"
-     },
-     "url": "https://www.kaenguru-online.de/kalender/museum/ein-pferd-kommt-selten-allein-1/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/der-raeuber-hotzenplotz-und-die-mondrakete-1/2026-12-29",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
@@ -657,25 +669,7 @@
      "location": {
       "name": "Dortmund"
      },
-     "url": "https://www.kaenguru-online.de/kalender/museum/familienfuehrung-5/2026-12-27",
-     "kinder": true,
-     "quelle": "https://www.kaenguru-online.de/kalender"
-    },
-    {
-     "name": "Familienführung",
-     "location": {
-      "name": "Solingen"
-     },
-     "url": "https://www.kaenguru-online.de/kalender/fuehrung/familienfuehrung-3/2026-12-27",
-     "kinder": true,
-     "quelle": "https://www.kaenguru-online.de/kalender"
-    },
-    {
-     "name": "Familienführungen voller Staunen",
-     "location": {
-      "name": "Köln"
-     },
-     "url": "https://www.kaenguru-online.de/kalender/museum/familienfuehrungen-voller-staunen-1/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/museum/familienfuehrung-5/2026-12-29",
      "kinder": true,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
@@ -684,7 +678,16 @@
      "location": {
       "name": "Hürth"
      },
-     "url": "https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-29",
+     "kinder": false,
+     "quelle": "https://www.kaenguru-online.de/kalender"
+    },
+    {
+     "name": "Mit Oma und Opa in die Steinzeit",
+     "location": {
+      "name": "Mettmann"
+     },
+     "url": "https://www.kaenguru-online.de/kalender/museum/mit-oma-und-opa-in-die-steinzeit/2026-12-29",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
@@ -693,8 +696,17 @@
      "location": {
       "name": "Bonn"
      },
-     "url": "https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-29",
      "kinder": true,
+     "quelle": "https://www.kaenguru-online.de/kalender"
+    },
+    {
+     "name": "Monsieur Matisse und seine fliegende Schere",
+     "location": {
+      "name": "Wuppertal"
+     },
+     "url": "https://www.kaenguru-online.de/kalender/museum/monsieur-matisse-und-seine-fliegende-schere/2026-12-29",
+     "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
     {
@@ -702,7 +714,7 @@
      "location": {
       "name": "Odenthal"
      },
-     "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-29",
      "kinder": true,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
@@ -711,7 +723,7 @@
      "location": {
       "name": "Köln"
      },
-     "url": "https://www.kaenguru-online.de/kalender/museum/olympia-hautnah/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/museum/olympia-hautnah/2026-12-29",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
@@ -720,8 +732,26 @@
      "location": {
       "name": "Mettmann"
      },
-     "url": "https://www.kaenguru-online.de/kalender/museum/steinzeit/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/museum/steinzeit/2026-12-29",
      "kinder": false,
+     "quelle": "https://www.kaenguru-online.de/kalender"
+    },
+    {
+     "name": "Winter-Workshops",
+     "location": {
+      "name": "Frechen"
+     },
+     "url": "https://www.kaenguru-online.de/kalender/dies-und-das/winter-workshops/2026-12-29",
+     "kinder": false,
+     "quelle": "https://www.kaenguru-online.de/kalender"
+    },
+    {
+     "name": "neander*Sternchen - Der aktuelle Sternenhimmel für Kinder",
+     "location": {
+      "name": "Erkrath"
+     },
+     "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/neandersternchen-der-aktuelle-sternenhimmel-fuer-kinder/2026-12-29",
+     "kinder": true,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
     {
@@ -729,16 +759,7 @@
      "location": {
       "name": "Köln"
      },
-     "url": "https://www.kaenguru-online.de/kalender/kino/auf-der-suche-nach-der-weihnachtswerkstatt-1/2026-12-27",
-     "kinder": false,
-     "quelle": "https://www.kaenguru-online.de/kalender"
-    },
-    {
-     "name": "„Der Feuervogel\"",
-     "location": {
-      "name": "Köln"
-     },
-     "url": "https://www.kaenguru-online.de/kalender/theater/der-feuervogel/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/kino/auf-der-suche-nach-der-weihnachtswerkstatt-1/2026-12-29",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
@@ -747,43 +768,43 @@
      "location": {
       "name": "Köln"
      },
-     "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-29",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
     {
-     "name": "„Der Regenbogenfisch“",
+     "name": "„Der Zauberlehrling\"",
      "location": {
       "name": "Köln"
      },
-     "url": "https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/theater/der-zauberlehrling/2026-12-29",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
     {
-     "name": "„Der fliegende Koffer\"",
+     "name": "„Die Schöne und das Biest\"",
      "location": {
       "name": "Köln"
      },
-     "url": "https://www.kaenguru-online.de/kalender/fuer-minis/der-fliegende-koffer/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/theater/die-schoene-und-das-biest-1/2026-12-29",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
     {
-     "name": "„Der frechste Troll der Welt\"",
+     "name": "„Hänsel und Gretel\"",
      "location": {
       "name": "Köln"
      },
-     "url": "https://www.kaenguru-online.de/kalender/kino/der-frechste-troll-der-welt/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/theater/haensel-und-gretel/2026-12-29",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
     {
-     "name": "„Pippi Langstrumpf\"",
+     "name": "„Moby Dünn\"",
      "location": {
-      "name": "Bonn"
+      "name": "Köln"
      },
-     "url": "https://www.kaenguru-online.de/kalender/theater/pippi-langstrumpf-2/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-29",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     },
@@ -792,7 +813,7 @@
      "location": {
       "name": "Köln"
      },
-     "url": "https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-27",
+     "url": "https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-29",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender"
     }
@@ -801,8 +822,8 @@
   {
    "id": "koeln-de-tageskalender-kinderflohmaerkte",
    "url": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
    "sha256": "de4f4f39894766bd72230c42d4fb41150a3b32158b16f5be777cbf2e86782c3d",
    "geaendert": false,
    "fehler": null,
@@ -810,13 +831,13 @@
     {
      "url": "https://www.koeln.de/flohmaerkte/kinderflohmarkt-koeln-termine/",
      "http_status": 200,
-     "bytes": 342002,
+     "bytes": 342008,
      "zeilen": 57,
      "termine": 11
     }
    ],
    "http_status": 200,
-   "bytes": 342002,
+   "bytes": 342008,
    "status": "ok",
    "zeilen": 57,
    "termine": 11,
@@ -825,41 +846,46 @@
   {
    "id": "kindaling-koeln",
    "url": "https://www.kindaling.de/koeln",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
-   "sha256": "f9f56667fcfd04a0bf979895f782016bd924781c4796177424fe741c41116175",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
+   "sha256": "a4f562beff99453038a90ad1c87c4bf110134d496a78467a53d643ab2d306d10",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kindaling.de/koeln",
      "http_status": 200,
-     "bytes": 405012,
-     "zeilen": 38,
+     "bytes": 396503,
+     "zeilen": 35,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 405012,
+   "bytes": 396503,
    "status": "ok",
-   "zeilen": 38,
+   "zeilen": 35,
    "termine": 0,
-   "erstabruf": false
+   "erstabruf": false,
+   "neue_zeilen": [
+    "★ [Die wichtigsten Änderungen für Familien in 2027](https://www.kindaling.de/magazin/welche-aenderungen-2027-fuer-familien-anstehen)",
+    "★ [Silvester mit Kindern feiern](https://www.kindaling.de/magazin/silvester-mit-kindern)"
+   ],
+   "neue_termine": []
   },
   {
    "id": "mvp-de-kinder-events-koeln",
    "url": "https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
-   "sha256": "89a134826bd6fe77f32bc352d96d5cfe4428be60c648150878a83bda891cdd89",
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
+   "sha256": "6df425741e97498e627d15f3c3d9afbff624b4828687ed4351036b2d908a9153",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/",
      "http_status": 200,
-     "bytes": 430038,
-     "zeilen": 409,
+     "bytes": 430096,
+     "zeilen": 410,
      "termine": 0,
      "hinweise": [
       "Hauptbereich fast leer, ganze Seite verwendet"
@@ -867,25 +893,26 @@
     }
    ],
    "http_status": 200,
-   "bytes": 430038,
+   "bytes": 430096,
    "status": "ok",
-   "zeilen": 409,
+   "zeilen": 410,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "★ bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln",
-    "27.12.26 - 02.01.27",
-    "[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-28&checkout=2027-01-01&q=koeln&label=ms4)",
-    "28.12.26 - 01.01.27",
-    "[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-28&checkout=2027-01-01&q=koeln&label=ms4)"
+    "★ Dienstag, 29. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln",
+    "29.12.26 - 02.01.27",
+    "(morgen)",
+    "[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-30&checkout=2027-01-03&q=koeln&label=ms4)",
+    "30.12.26 - 03.01.27",
+    "[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-30&checkout=2027-01-03&q=koeln&label=ms4)"
    ],
    "neue_termine": []
   },
   {
    "id": "mit-vergnuegen-koeln-familien-events",
    "url": "https://koeln.mitvergnuegen.com/2026/events-kinder-familien/",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
    "sha256": "3cd7e815b1596aa529d19abe025a0f20b9b40d3ad490a0d8b13076c38a846e92",
    "geaendert": false,
    "fehler": null,
@@ -911,73 +938,61 @@
   {
    "id": "verliebtinkoeln-wochenendtipps",
    "url": "https://verliebtinkoeln.com/",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
-   "sha256": "68d22f465e3675731cf07b3dad62974e727da81c58f7d9fc267cc51f65156bc5",
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
+   "sha256": "37960f81ab75efecf1848275dbd67863775845381849fe905d37ac07233b55b1",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://verliebtinkoeln.com/",
      "http_status": 200,
-     "bytes": 221146,
-     "zeilen": 87,
+     "bytes": 222218,
+     "zeilen": 92,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 221146,
+   "bytes": 222218,
    "status": "ok",
-   "zeilen": 87,
+   "zeilen": 92,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "[Wie heißt die Mehrzahl dieser 7 kölschen Wörter? Mach den Test!](https://verliebtinkoeln.com/koelsche-mehrzahl-grammatik-quiz/)",
-    "★ Viele kölsche Wörter kennen wir noch aus unserer Kindheit. Doch selbst wenn wir wissen, was ein Begriff auf Hochdeutsch bedeutet, ist es manchmal gar nicht so einfach, die richtige Mehrzahl op Kölsch zu bilden. In unserem neuen kölschen Grammatik-Quiz haben wir sieben…",
-    "[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 27.12.2026 • 2 Min. Lesedauer",
-    "[Dat kölsche Sudoku am Montag](https://verliebtinkoeln.com/dat-koelsche-sudoku-am-montag/)",
-    "27.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)",
-    "[Kölsche Sudoku am Sonntag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-sonntag-hier-kostenlos-am-handy-oder-computer-spielen/)",
-    "Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn auf Trab,…",
-    "Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder direkt auf…",
-    "[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 27.12.2026 • 3, 3 Min. Lesedauer",
-    "★ Viele kölsche Wörter kennen wir noch aus unserer Kindheit. Doch selbst wenn wir wissen, was ein Begriff auf Hochdeutsch bedeutet, ist es manchmal…",
-    "Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn…",
-    "Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…"
+    "[Was verdient man im Kölner Stadtrat? Eine Politikerin legt ihre Zahlen offen](https://verliebtinkoeln.com/koeln-stadtrat-verdienst-aufwandsentschaedigung/)",
+    "Was verdient eigentlich jemand, der im Kölner Stadtrat sitzt? Die Kölner Grünen-Politikerin Sandra Schneeloch hat zum Jahresende auf Instagram ihren persönlichen Transparenzbericht veröffentlicht. Darin legt sie offen, wie viel Geld sie für ihre politische Arbeit erhält, woher die Einnahmen kommen und was…",
+    "[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 28.12.2026 • 4 Min. Lesedauer",
+    "[So soll die letzte Baulücke am Kölner Rudolfplatz künftig aussehen](https://verliebtinkoeln.com/bauluecke-rudolfplatz-koeln/)",
+    "28.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)",
+    "[Das wird 2027 in Köln teurer – und diese Preise bleiben stabil](https://verliebtinkoeln.com/koeln-2027-das-wird-teurer/)",
+    "[Steak essen in Köln: 7 Adressen von Porz bis zum Butzweilerhof](https://verliebtinkoeln.com/steakhaus-koeln/)",
+    "28.12.2026 • [Essen und Trinken in Köln](https://verliebtinkoeln.com/category/essen-und-trinken-in-koeln/), [Köln](https://verliebtinkoeln.com/category/koeln/)",
+    "Seit Jahrzehnten klafft wenige Hundert Meter vom Kölner Rudolfplatz entfernt eine Lücke zwischen den Häusern. Das Grundstück beschäftigte bereits die Kölner Politik und mehrere Gerichte.…",
+    "[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 28.12.2026 • 2 Min. Lesedauer",
+    "Parken, Müllabfuhr, Abwasser: Für viele Kölner steigen 2027 die Kosten im Alltag. Auch beim Deutschlandticket sowie bei bestimmten Strom- und Gasverträgen wird mehr fällig. Einige…",
+    "[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 28.12.2026 • 5 Min. Lesedauer"
    ],
    "neue_termine": []
   },
   {
    "id": "rausgegangen-koeln",
    "url": "https://rausgegangen.de/",
-   "abgerufen_um": "2026-12-27T23:53",
+   "abgerufen_um": "2026-12-29T03:24",
    "letzter_erfolg": null,
    "sha256": null,
    "geaendert": false,
-   "fehler": "https://rausgegangen.de/: robots.txt verbietet den Abruf",
+   "fehler": null,
    "selten_versuch": "2026-12-28",
-   "urls": [
-    {
-     "url": "https://rausgegangen.de/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt verbietet den Abruf",
-     "blocked": true
-    }
-   ],
+   "status": "skip",
+   "hinweis": "robots.txt verbietet den Abruf; wird montags erneut geprüft",
    "http_status": null,
-   "bytes": 0,
-   "status": "blocked",
-   "fehler_seit": "2026-12-27",
-   "fehler_tage": 1
+   "bytes": 0
   },
   {
    "id": "haenneschen-puppenspiele-der-stadt-koeln",
    "url": "https://www.haenneschen.de/spillplan/programmuebersicht/",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
+   "abgerufen_um": "2026-12-29T03:24",
+   "letzter_erfolg": "2026-12-29T03:24",
    "sha256": "103eafa2b8ebab93caf6898f855014990141bf4a7397bb7eb4334ca7161ca990",
    "geaendert": false,
    "fehler": null,
@@ -1000,36 +1015,34 @@
   {
    "id": "cassiopeia-buehne-holweide",
    "url": "https://www.kindaling.de/theater-kinos/cassiopeias-trailerbuehne-puppenspielsommer/koeln-holweide",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
-   "sha256": "fbbd48718ee5d6ef865ccf0bc6fdd8bbe5f29fbd377a46cdbad4eb71a5849eff",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
+   "sha256": "644de4f2c4aad532c2b28b2125fa687f612e6fb8e08cf860f9096fbcd4775084",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kindaling.de/theater-kinos/cassiopeias-trailerbuehne-puppenspielsommer/koeln-holweide",
      "http_status": 200,
-     "bytes": 394650,
-     "zeilen": 57,
+     "bytes": 394390,
+     "zeilen": 56,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 394650,
+   "bytes": 394390,
    "status": "ok",
-   "zeilen": 57,
+   "zeilen": 56,
    "termine": 0,
    "erstabruf": false,
-   "neue_zeilen": [
-    "★ [0 - 5 J](https://www.kindaling.de/indoorspielplaetze/freies-spiel-mitmachtheater-kreative-workshops/koeln-nippes)"
-   ],
+   "neue_zeilen": [],
    "neue_termine": []
   },
   {
    "id": "museen-koeln-veranstaltungskalender",
    "url": "https://www.museen.koeln/besuchen/veranstaltungen",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "6fb34013bc58e0f0c495171d5e76cde55effcc830eb46776347e25361f816939",
    "geaendert": false,
    "fehler": null,
@@ -1052,8 +1065,8 @@
   {
    "id": "stadt-koeln-veranstaltungskalender",
    "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender/",
-   "abgerufen_um": "2026-12-27T23:53",
-   "letzter_erfolg": "2026-12-27T23:53",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "7ae3f46d6ba876fb3439d2f5912dbc2ed451572a23943ff115e377af965f79cb",
    "geaendert": false,
    "fehler": null,
@@ -1076,8 +1089,8 @@
   {
    "id": "kaenguru-maerkte-kalender-kinderflohmaerkte-basare",
    "url": "https://www.kaenguru-online.de/kalender/maerkte",
-   "abgerufen_um": "2026-12-27T23:54",
-   "letzter_erfolg": "2026-12-27T23:54",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "13221ff4a941f17d9974368f0a0a76b554874aa79a5a66d93295eb07f3e7aebe",
    "geaendert": false,
    "fehler": null,
@@ -1085,13 +1098,13 @@
     {
      "url": "https://www.kaenguru-online.de/kalender/maerkte",
      "http_status": 200,
-     "bytes": 48542,
+     "bytes": 48540,
      "zeilen": 18,
      "termine": 2
     }
    ],
    "http_status": 200,
-   "bytes": 48542,
+   "bytes": 48540,
    "status": "ok",
    "zeilen": 18,
    "termine": 2,
@@ -1100,8 +1113,8 @@
   {
    "id": "kinderbasar-online-de-koeln-20-km",
    "url": "https://www.kinderbasar-online.de/Kinderbasar/Termine/Liste/l-K%C3%B6ln/r-20",
-   "abgerufen_um": "2026-12-27T23:54",
-   "letzter_erfolg": "2026-12-27T23:54",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "33efd11cee0345bc1bd5eba7cf244f5c6c3291e6f89bd96b5eebdf078cfe9819",
    "geaendert": false,
    "fehler": null,
@@ -1124,51 +1137,49 @@
   {
    "id": "kinderflohmarkt-com-koeln",
    "url": "https://kinderflohmarkt.com/de/koeln/",
-   "abgerufen_um": "2026-12-27T23:54",
-   "letzter_erfolg": "2026-12-27T23:54",
-   "sha256": "f29dd7cbe3ccaa9dd099878af821f521bde368d7a1ded42fe79496e4e735bcbd",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
+   "sha256": "796243f7b6ef7b2ec179a7a28e72bfb7496b5526275191c0fff46a3d0d4f946c",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://kinderflohmarkt.com/de/koeln/",
      "http_status": 200,
-     "bytes": 146261,
-     "zeilen": 357,
-     "termine": 13
+     "bytes": 150680,
+     "zeilen": 367,
+     "termine": 14
     }
    ],
    "http_status": 200,
-   "bytes": 146261,
+   "bytes": 150680,
    "status": "ok",
-   "zeilen": 357,
-   "termine": 13,
+   "zeilen": 367,
+   "termine": 14,
    "erstabruf": false,
    "neue_zeilen": [
-    "★ 14 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln",
-    "27. Februar 2027",
-    "★ Vorsortierte Kinderbörse Wickrathberg",
-    "Gemeindehaus (Hinter der Kirche)",
-    "41189 Wickrathberg",
-    "Datum 27.02.2027 Zeit",
-    "13 - 16 Uhr",
-    "Am Pastorat,",
-    "★ vorsortierte Börse, von klein bis Groß. Auch viel in großen Größen vorhanden, nicht nur Kita..",
-    "weitere Informationen vorsortierte Börse, von klein bis Groß. Auch viel in großen Größen vorhanden, nicht nur Kitagrößen.",
-    "Zubehör und Spielzeug auch sehr vielfältig.",
-    "Kontakt Anmeldung ab 27.12.2026 ausschließlich per Mail [E-Mail] unter Angabe der Größen und Großteile. Es ist ein vorsortierter Markt, d.h. Es gibt keine eigenen Tische.",
-    "★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/moenchengladbach/gemeindehaus-hinter-der-kirche-41189-wickrathberg-3898/)"
+    "★ 15 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln",
+    "28. Februar 2027",
+    "★ Kinderflohmarkt Stadthalle Hilden",
+    "Stadthalle Hilden",
+    "Datum 28.02.2027 Zeit",
+    "11 - 16 Uhr",
+    "Fritz-Gressard-Platz 1,",
+    "★ Am 28. Februar 2027 findet in der Stadthalle Hilden ein großer Kinderflohmarkt statt. Auf 1.500 m² gibt es Kl..",
+    "★ weitere Informationen Am 28. Februar 2027 findet in der Stadthalle Hilden ein großer Kinderflohmarkt statt. Auf 1.500 m² gibt es Kleidung, Spielzeug und vieles mehr. 11–16 Uhr, Eintritt 4 €, Kinder bis 14 Jahre frei.",
+    "★ Kontakt [mein-kinderflohmarkt.de/](https://mein-kinderflohmarkt.de/)",
+    "★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hilden/stadthalle-hilden-40721-hilden-10838/)"
    ],
    "neue_termine": [
     {
-     "name": "Vorsortierte Kinderbörse Wickrathberg, Gemeindehaus (Hinter der Kirche)",
-     "startDate": "2027-02-27T13:00:00+01:00",
-     "endDate": "2027-02-27T16:00:00+01:00",
+     "name": "Kinderflohmarkt Stadthalle Hilden, Stadthalle Hilden",
+     "startDate": "2027-02-28T11:00:00+01:00",
+     "endDate": "2027-02-28T16:00:00+01:00",
      "location": {
-      "name": "Gemeindehaus (Hinter der Kirche)",
-      "address": "Am Pastorat, 41189 Wickrathberg"
+      "name": "Stadthalle Hilden",
+      "address": "Fritz-Gressard-Platz 1, 40721 Hilden"
      },
-     "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/moenchengladbach/gemeindehaus-hinter-der-kirche-41189-wickrathberg-3898/",
+     "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hilden/stadthalle-hilden-40721-hilden-10838/",
      "eventStatus": "EventScheduled",
      "kinder": true,
      "quelle": "https://kinderflohmarkt.com/de/koeln/"
@@ -1178,8 +1189,8 @@
   {
    "id": "barber-s-puppentheater-fuer-kinder-tourneetheater",
    "url": "https://www.puppentheater-fuer-kinder.de",
-   "abgerufen_um": "2026-12-27T23:54",
-   "letzter_erfolg": "2026-12-27T23:54",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "d5b29722247f5e15b49d282538cb26af0baa3a3404052fb608d24c3912f5521d",
    "geaendert": false,
    "fehler": null,
@@ -1202,8 +1213,8 @@
   {
    "id": "lust-auf-leverkusen-familie-kinder",
    "url": "https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/",
-   "abgerufen_um": "2026-12-27T23:54",
-   "letzter_erfolg": "2026-12-27T23:54",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "72c823b020dc412fc41d63eedfa1b325905c0ee99437942d035b878aa262047d",
    "geaendert": false,
    "fehler": null,
@@ -1211,13 +1222,13 @@
     {
      "url": "https://lust-auf-leverkusen.de/veranstaltungen/kategorie/familie-kinder/",
      "http_status": 200,
-     "bytes": 785439,
+     "bytes": 785833,
      "zeilen": 69,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 785439,
+   "bytes": 785833,
    "status": "ok",
    "zeilen": 69,
    "termine": 0,
@@ -1226,8 +1237,8 @@
   {
    "id": "theater-im-walzwerk-pulheim-familienprogramm",
    "url": "https://theaterimwalzwerk.de/familienprogramm/",
-   "abgerufen_um": "2026-12-27T23:54",
-   "letzter_erfolg": "2026-12-27T23:54",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "a34bbde67c5494e9050626cbd8f06cc3091de652d222d229fe9723e928627ba2",
    "geaendert": false,
    "fehler": null,
@@ -1250,8 +1261,8 @@
   {
    "id": "buergerportal-bergisch-gladbach-kinder-familie",
    "url": "https://in-gl.de/event-type/kinder/",
-   "abgerufen_um": "2026-12-27T23:54",
-   "letzter_erfolg": "2026-12-27T23:54",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "6d19ba8971082eb02d1032d2fd570b42a79832081250934e7063b3c77b063156",
    "geaendert": false,
    "fehler": null,
@@ -1259,13 +1270,13 @@
     {
      "url": "https://in-gl.de/event-type/kinder/",
      "http_status": 200,
-     "bytes": 699791,
+     "bytes": 699587,
      "zeilen": 970,
      "termine": 6
     }
    ],
    "http_status": 200,
-   "bytes": 699791,
+   "bytes": 699587,
    "status": "ok",
    "zeilen": 970,
    "termine": 6,
@@ -1274,54 +1285,68 @@
   {
    "id": "kaenguru-kalender-fuer-minis-babys-kleinkinder",
    "url": "https://www.kaenguru-online.de/kalender/fuer-minis",
-   "abgerufen_um": "2026-12-27T23:54",
-   "letzter_erfolg": "2026-12-27T23:54",
-   "sha256": "d41236b342317e3243dc9507dbeef3ace2f3e034a51803ba007c7d702e5b80ff",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
+   "sha256": "224cd34f178b30d5e99e653c6d9a3708490fd3fd97beadf3e06bc2666f9dda5b",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kaenguru-online.de/kalender/fuer-minis",
      "http_status": 200,
-     "bytes": 95984,
-     "zeilen": 63,
+     "bytes": 95980,
+     "zeilen": 62,
      "termine": 20
     }
    ],
    "http_status": 200,
-   "bytes": 95984,
+   "bytes": 95980,
    "status": "ok",
-   "zeilen": 63,
+   "zeilen": 62,
    "termine": 20,
    "erstabruf": false,
    "neue_zeilen": [
-    "★ [Mit Baby ins Museum](https://www.kaenguru-online.de/kalender/fuer-minis/mit-baby-ins-museum-2/2027-01-12)",
-    "★ Führung und Gespräche über Kunst für Eltern mit Kindern bis 1 Jahr",
-    "12.01.2027",
-    "10:30 - 12:00 Uhr",
-    "Kunstmuseum Villa Zanders Berg. Gladbach",
-    "Bergisch Gladbach",
-    "★ [„Die kleine Eidechse\"](https://www.kaenguru-online.de/kalender/fuer-minis/die-kleine-eidechse/2027-01-15)",
-    "Auf einer griechischen Insel verirrt sich eine kleine Eidechse in einen Transporter",
-    "15.01.2027",
-    "11:00 Uhr"
+    "★ [„Spieglein, Spieglein\"](https://www.kaenguru-online.de/kalender/fuer-minis/spieglein-spieglein/2027-01-16)",
+    "16.01.2027",
+    "★ [„Die Prinzessin auf der Erbse\"](https://www.kaenguru-online.de/kalender/fuer-minis/2-die-prinzessin-auf-der-erbse/2027-01-16)",
+    "★ [„Moby Dünn\"](https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2027-01-17)",
+    "17.01.2027",
+    "★ [„Zirkus Paletti\"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2027-01-17)"
    ],
    "neue_termine": [
     {
-     "name": "Mit Baby ins Museum",
-     "location": {
-      "name": "Bergisch Gladbach"
-     },
-     "url": "https://www.kaenguru-online.de/kalender/fuer-minis/mit-baby-ins-museum-2/2027-01-12",
-     "kinder": true,
-     "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
-    },
-    {
-     "name": "„Die kleine Eidechse\"",
+     "name": "„Die Prinzessin auf der Erbse\"",
      "location": {
       "name": "Köln"
      },
-     "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-kleine-eidechse/2027-01-15",
+     "url": "https://www.kaenguru-online.de/kalender/fuer-minis/2-die-prinzessin-auf-der-erbse/2027-01-16",
+     "kinder": false,
+     "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+    },
+    {
+     "name": "„Moby Dünn\"",
+     "location": {
+      "name": "Köln"
+     },
+     "url": "https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2027-01-17",
+     "kinder": false,
+     "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+    },
+    {
+     "name": "„Spieglein, Spieglein\"",
+     "location": {
+      "name": "Köln"
+     },
+     "url": "https://www.kaenguru-online.de/kalender/fuer-minis/spieglein-spieglein/2027-01-16",
+     "kinder": false,
+     "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
+    },
+    {
+     "name": "„Zirkus Paletti\"",
+     "location": {
+      "name": "Köln"
+     },
+     "url": "https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2027-01-17",
      "kinder": false,
      "quelle": "https://www.kaenguru-online.de/kalender/fuer-minis"
     }
@@ -1330,8 +1355,8 @@
   {
    "id": "kath-familienzentrum-nippes-bilderstoeckchen-progr",
    "url": "https://www.kathfz-nippesbilderstoeckchen.de/programm-00001/index.html",
-   "abgerufen_um": "2026-12-27T23:54",
-   "letzter_erfolg": "2026-12-27T23:54",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "402094c007580b02b96f948d9678df2879b269c514897919bd33769ae5ae5b7f",
    "geaendert": false,
    "fehler": null,
@@ -1364,8 +1389,8 @@
   {
    "id": "kath-familienzentrum-mauenheim-niehl-weidenpesch",
    "url": "https://www.erzbistum-koeln.de/kirche_vor_ort/familienzentren/netzwerke_in_ihrer_region/koeln/mauenheim-niel-weidenpesch/angebote/index.html",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "7064bf82af093f38a2d5645732ccc66e7a3a6ff7e7f47c49fa5a963fd4993dba",
    "geaendert": false,
    "fehler": null,
@@ -1388,8 +1413,8 @@
   {
    "id": "weihnachtsmarkt-stadtgarten-kinderprogramm",
    "url": "https://www.weihnachtsmarkt-stadtgarten.de/kinderprogramm/",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "5cf6ad65b16806e881bdeff45f9e50216d1edb006af5cd5949e61339fe641148",
    "geaendert": false,
    "fehler": null,
@@ -1412,34 +1437,22 @@
   {
    "id": "tus-koeln-nippes-1919-eltern-kind-turnen",
    "url": "https://www.tusnippes.de/",
-   "abgerufen_um": "2026-12-27T23:55",
+   "abgerufen_um": "2026-12-29T03:25",
    "letzter_erfolg": null,
    "sha256": null,
    "geaendert": false,
-   "fehler": "https://www.tusnippes.de/: gesperrt (HTTP 403)",
+   "fehler": null,
    "selten_versuch": "2026-12-28",
-   "urls": [
-    {
-     "url": "https://www.tusnippes.de/",
-     "http_status": 403,
-     "bytes": 4543,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "gesperrt (HTTP 403)",
-     "blocked": true
-    }
-   ],
-   "http_status": 403,
-   "bytes": 4543,
-   "status": "blocked",
-   "fehler_seit": "2026-12-27",
-   "fehler_tage": 1
+   "status": "skip",
+   "hinweis": "Seite sperrt automatische Abrufe (HTTP 403); wird montags erneut geprüft",
+   "http_status": null,
+   "bytes": 0
   },
   {
    "id": "disdance-project-tanztheater-fuer-familien-alte-wu",
    "url": "https://disdanceproject.de/",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "3db917150b93e665de838d99ce122d6d0534f04faa4f7808ef9276ceb5435071",
    "geaendert": false,
    "fehler": null,
@@ -1447,13 +1460,13 @@
     {
      "url": "https://disdanceproject.de/",
      "http_status": 200,
-     "bytes": 125888,
+     "bytes": 125889,
      "zeilen": 163,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 125888,
+   "bytes": 125889,
    "status": "ok",
    "zeilen": 163,
    "termine": 0,
@@ -1462,8 +1475,8 @@
   {
    "id": "buergerhaus-kalk-programm-fuer-kinder",
    "url": "https://buergerhauskalk.de/veranstaltungen/fuer-kinder/",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "488bb1d2488f62bdfab383ffd30679e7567211c3b400b7f21605eb275903baf0",
    "geaendert": false,
    "fehler": null,
@@ -1486,8 +1499,8 @@
   {
    "id": "hochschule-fuer-musik-und-tanz-koeln-veranstaltung",
    "url": "https://www.hfmt-koeln.de/aktuelles/veranstaltungen/",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "cce128fb9f2dae09f3080c40ea320d0f602edb706b05770465c577182e1a1b5b",
    "geaendert": false,
    "fehler": null,
@@ -1495,14 +1508,14 @@
     {
      "url": "https://www.hfmt-koeln.de/aktuelles/veranstaltungen/",
      "http_status": 200,
-     "bytes": 440655,
+     "bytes": 440663,
      "zeilen": 310,
      "termine": 0
     },
     {
      "url": "https://www.hfmt-koeln.de/aktuelles/veranstaltungen/genre-kinderkonzert/",
      "http_status": 200,
-     "bytes": 171153,
+     "bytes": 171165,
      "zeilen": 72,
      "termine": 0,
      "hinweise": [
@@ -1511,7 +1524,7 @@
     }
    ],
    "http_status": 200,
-   "bytes": 611808,
+   "bytes": 611828,
    "status": "ok",
    "zeilen": 382,
    "termine": 0,
@@ -1520,8 +1533,8 @@
   {
    "id": "familienhopper-st-martin-koeln",
    "url": "https://familienhopper.de/koeln/st-martin/",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
    "sha256": "1bef5fecfa37b41d451044ecf0b6fde22da8b9aae4b8119ab543266ae9190772",
    "geaendert": false,
    "fehler": null,
@@ -1529,13 +1542,13 @@
     {
      "url": "https://familienhopper.de/koeln/st-martin/",
      "http_status": 200,
-     "bytes": 15381,
+     "bytes": 15374,
      "zeilen": 4,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 15381,
+   "bytes": 15374,
    "status": "ok",
    "zeilen": 4,
    "termine": 0,
@@ -1544,25 +1557,25 @@
   {
    "id": "kaenguru-musik-kalender-kinderkonzerte-musiktheate",
    "url": "https://www.kaenguru-online.de/kalender/musik",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
-   "sha256": "ca0da424d4e0491394ea171bfba77df30ecaf9b408dc93b57b3b3c693398e1af",
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
+   "sha256": "2a82d9d0c0c4ee2988953510bf33f5a8e608113ac339976a78367e094cecab9d",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kaenguru-online.de/kalender/musik",
      "http_status": 200,
-     "bytes": 86185,
-     "zeilen": 55,
-     "termine": 16
+     "bytes": 83513,
+     "zeilen": 53,
+     "termine": 15
     }
    ],
    "http_status": 200,
-   "bytes": 86185,
+   "bytes": 83513,
    "status": "ok",
-   "zeilen": 55,
-   "termine": 16,
+   "zeilen": 53,
+   "termine": 15,
    "erstabruf": false,
    "neue_zeilen": [],
    "neue_termine": []
@@ -1570,39 +1583,43 @@
   {
    "id": "foerderverein-kirchenmusik-in-porz-angebote-fuer-k",
    "url": "https://www.kirchenmusik-porz.de/spezielle-musikalische-angebote-fuer-kleinkinder",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
-   "sha256": "4c74513aaf1cfc34a5a6793bc60ba75878ccd329ff8120dc089ae184f94b9680",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:25",
+   "letzter_erfolg": "2026-12-29T03:25",
+   "sha256": "f9aa9712104765ffc8e15ddc35bd39e2e84fd05b0ad33e1aa3c463c1f6747db9",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kirchenmusik-porz.de/spezielle-musikalische-angebote-fuer-kleinkinder",
      "http_status": 200,
-     "bytes": 73065,
+     "bytes": 73093,
      "zeilen": 19,
      "termine": 0
     },
     {
      "url": "https://www.kirchenmusik-porz.de/veranstaltungstermine",
      "http_status": 200,
-     "bytes": 124906,
+     "bytes": 126020,
      "zeilen": 84,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 197971,
+   "bytes": 199113,
    "status": "ok",
    "zeilen": 103,
    "termine": 0,
-   "erstabruf": false
+   "erstabruf": false,
+   "neue_zeilen": [
+    "[Datei herunterladen](https://cdn.website-editor.net/s/35a5488e2a9845ddb8c264a9e8bcdfd0/files/uploaded/Jahresprogramm_2024_web.pdf?Expires=1801080821&Signature=QF2dQb~7B~Jcx343rt33QHyZxe3W313k3s0UtgOnBlkZXMm3dYoimkbC7k8HlMv3xW5Hyo95cOjUgp8~GUVjw-blSkj1X3-A7rMc8-ZcYt2Ix4-U8mFV~azNM4r9UkHD9Ekpqjrf~qSXxIoP8nAdXyl2x7G6vetTxj4HXfUNyu3pJAmYagLwjA9aCxf1RgdZwE0J9yrabjdCPYmg~Hn~4pGSirF5m71UOc8Gswhp~r3qqU94ftLGPhab3MSqmbIqkpOiVIvhb8xeiFfiJt1i19coAV5Ja7Sr0BC2KmPSOLG-CuN5VVz4wuwj2V2CkxkU35lb-vqgEZzkaPpUReNdPQ__&Key-Pair-Id=K2NXBXLF010TJW)"
+   ],
+   "neue_termine": []
   },
   {
    "id": "losgezogen-newsletter-und-blog-wirsindlosgezogen-d",
    "url": "https://www.wirsindlosgezogen.de/",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
    "sha256": "83f951fd0b3ce3ace4231b7b500accf9d634940cb4eb860a73c1af76530b6a4a",
    "geaendert": false,
    "fehler": null,
@@ -1639,10 +1656,10 @@
   {
    "id": "rodenkirchen-de-veranstaltungskalender-kinder-fami",
    "url": "https://www.rodenkirchen.de/kalender?kinder=1",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
    "sha256": "f544b4610e03fff4b3db68ef45aaa0a4b5d6d9bbd0bd10fe96d86bbd4275d0bf",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
@@ -1658,116 +1675,109 @@
    "status": "ok",
    "zeilen": 48,
    "termine": 0,
-   "erstabruf": false,
-   "neue_zeilen": [
-    "[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Meschenich 8](https://www.rodenkirchen.de/kalender/meschenich) [Raderberg 3](https://www.rodenkirchen.de/kalender/raderberg) [Rodenkirchen 34](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 22](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 35](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 8](https://www.rodenkirchen.de/kalender/zollstock)",
-    "[Markt 24](https://www.rodenkirchen.de/kalender/markt) [Kultur 6](https://www.rodenkirchen.de/kalender/kultur) [Musik 6](https://www.rodenkirchen.de/kalender/musik) [Senioren 17](https://www.rodenkirchen.de/kalender/senioren) [Sport 8](https://www.rodenkirchen.de/kalender/sport) [Karneval 28](https://www.rodenkirchen.de/kalender/karneval) [Workshop 1](https://www.rodenkirchen.de/kalender/workshop) [Sonstiges 22](https://www.rodenkirchen.de/kalender/sonstiges)"
-   ],
-   "neue_termine": []
+   "erstabruf": false
   },
   {
    "id": "muelheimer-freiheit-termine",
    "url": "https://koeln-muelheim.de/termine.php",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
-   "sha256": "af40a036b83bd02494a27e5da0707aa26357c4f6c0f5ea87bf926f5c0d172899",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
+   "sha256": "b3904826e88b8c9b9cd33c8fbf638369726dbca4903a8907cb3e93ff9f21bfed",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://koeln-muelheim.de/termine.php",
      "http_status": 200,
-     "bytes": 91136,
-     "zeilen": 81,
+     "bytes": 90925,
+     "zeilen": 90,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 91136,
+   "bytes": 90925,
    "status": "ok",
-   "zeilen": 81,
+   "zeilen": 90,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "Kalk - Am Mittwoch, den 30. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.",
-    "Silvesterlauf im Dünnwalder Busch (Grafik OSM)",
-    "[Anmeldeformular Silvesterlauf](http://silvesterlauf.lt-dtv.de/silvesterlauf/all/)",
-    "[Dünnwalder Turnverein 1905 e.V.](https://www.duennwalder-tv.de/)",
-    "Dünnwalder Silvesterlauf 2026",
-    "Dünnwald - Am Donnerstag, den 31. Dezember 2026, startet um 10:00 Uhr der jährliche Silvesterlauf durch den Dünnwalder Busch. Wer das neue Jahr sportlich beschließen möchte, ist herzlich willkommen.",
-    "Dieser Lauf ist für Einsteiger, Walker, Fortgeschrittene und Profis gedacht. Jeder bestimmt sein eigenes Tempo. Ob eine Stunde in Ruhe oder so viele Kilometer wie möglich, ist jedem selbst überlassen.",
-    "Die Veranstaltung findet bei jedem Wetter statt, sofern die Sicherheit der Teilnehmer nicht gefährdet wird. Die Ausgabe der Startunterlagen startet am Veranstaltungstag um 09:00 Uhr. Treffpunkt: Am Jungholz 1, 51069 Köln. (DTV)",
-    "Silvester in Berlin (Bild Marcel Berkmann, CC BY-SA 2.0, Wikipedia)",
-    "[Silvester-Nachrichten - auch 2015](https://koeln-muelheim.de/nachrichten.php?ID=21134&date=2022-12-27&KatID=186&)",
-    "[Silvester - Termine](https://koeln-muelheim.de/termine.php?KatID=186)",
-    "[Silvester / Wikipedia](http://de.wikipedia.org/wiki/Silvester)",
-    "Silvester 2026",
-    "Mülheim - Am Donnerstag, den 31. Dezember 2026 feiern wir unter lautem Getöse das Ende des alten und den Beginn des neuen Jahres. Die Feste haben alte germanische Wurzeln. Die Römer feierten das Jahresendfest erstmals im Januar 153 v. Christus.",
-    "Da verschoben sie den Jahresbeginn vom 1. März auf den 1. Januar. Die Bezeichnung \"Silvester\" geht auf das Jahr 1582 zurück. Die Gregorianische Kalenderreform verlegte den letzten Tag des Jahres vom 24. auf den 31.12., den Todestag des Papstes Silvester I. (Wikipedia)",
-    "Kommentar: Was denken Sie beim Jahreswechsel? a) Es war schlimm, aber endlich ist es vorbei b) neues Spiel, neues Glück oder c) her mit dem guten Leben! Wie auch immer, uns allen ein frohes neues Ja! (rb/MF)",
-    "Kommentar von Nostradummus am 28.12.2022",
-    "Eigentlich ist der Jahreswechsel eine gute Gelegenheit, sich zu entspannen, Luft zu holen und neuen Mut zu schöpfen. Das fällt aber nicht leicht: Ein Ungemach folgt auf das nächste: Grexit, Brexit, Trump, Ukraine, Inflation, und China und Taiwan stehen schon in den Startlöchern. Ein Schlag folgt auf den nächsten, Erholung Fehlanzeige. In den Pausen bekommen wir die Klimakrise um die Ohren geschlagen. Als Folge sinkt überall die Widerstandskraft und das Land kann sich vor Krankmeldungen nicht mehr retten..",
-    "Kommentar von Redaktion am 22.03.2025",
-    "Streng genommen, ist Silvester laut Bundesurlaubsgesetz kein Feiertag. Aber viele Betriebe handhaben das großzügiger. Hat da jemand \"Gott sei Dank\" gesagt? Also, \"Chef sei Dank\" trifft es wohl eher..",
-    "Silvesterlauf, Bild TUS Köln",
-    "[TUS Köln 1874 rrh e.V.](https://www.tuskoeln.de/veranstaltungen786e20e8)",
-    "GAG-Silvesterlauf 2026",
-    "Höhenberg - Am letzten Tag im Jahr noch mal die Laufschuhe schnüren? Das nächste Mal wird am Donnerstag, den 31. Dezember 2026 ab 11.00 Uhr der GAG-Silvesterlauf in der Merheimer Heide ausgetragen.",
-    "Der Silvesterlauf zählt zu den ältesten Volksläufen in der Region Köln. Start und Ziel ist das TuS-Stadion im Sportpark Höhenberg. Die Strecke ist ebenerdig und amtlich vermessen. Gelaufen wird die 10 km-Strecke durch die Merheimer Heide.",
-    "Auskünfte erhalten Sie beim TUS Köln rrh., Olpener Str. 278, 51103 Köln, [E-Mail] und auf der Homepage. Sie können sich ab sofort für den diesjährigen Silvesterlauf anmelden. Anmeldeschluss ist der 27.12.25. (TUS Köln)"
+    "Konzert im Forum, Am Büchelter Hof 9, 51373 Leverkusen (Bild © Forum)",
+    "[Aktuelle Termine](https://www.kulturstadtlev.de/forum/eigene-veranstaltungen/)",
+    "Silvesterkonzert im Forum 2026",
+    "Leverkusen - Am Donnerstag, den 31. Dezember 2026, geben die Bayerphilharmoniker ab 17:00 Uhr ein [Silvesterkonzert](https://lust-auf-leverkusen.de/veranstaltung/silvesterkonzert/) im großen Saal des Forum Leverkusen.",
+    "Zentraler Spielort ist das Kulturzentrum Forum mit angeschlossenem Restaurant, das außer einem Theater mit fast 1.000 Plätzen Räume für Messen, Ausstellungen und Versammlungen von Unternehmen, Organisationen und Vereinen bietet. [(Kulturstadt Lev)](https://www.kulturstadtlev.de/)",
+    "Kommentar: Vom Mülheimer Bahnhof aus ist man mit der S-Bahn in wenigen Minuten dort. Der Weg lohnt sich, nicht nur für die überregional bekannten Jazz-Tage. Schauen Sie mal in die aktuellen Termine. Es muss nicht immer Köln sein. (rb/MF)",
+    "Café Toré im Kulturbunker, Berliner Straße 20, 51063 Köln-Mülheim (Eigenes Bild)",
+    "[Kulturbunker Mülheim](https://kulturbunker-muelheim.de/)",
+    "Müllemer Jung – Lesung mit Gabriel Gerling",
+    "Mülheim - Eine [Lesung](https://kulturbunker-muelheim.de/event/mullemer-jung-lesung-mit-gabriel-gerling/) mit dem Autor Gabriel Gerling erwartet Bersucherinnen und Besucher des Café Toré am Donnerstag, den 31. Dezember 2026 um 16:00 Uhr.",
+    "In einer besonderen Lesung widmet sich der in Köln-Mülheim aufgewachsene Autor Gabriel Gerling den Müllemer und Kölner Schauplätzen seiner Bücher. Neben der Lesung gibt der Autor Einblicke in die Entstehung seiner Figuren und erzählt von der Bedeutung der Lokalgeschichte für sein literarisches Schaffen.",
+    "Im Anschluss an die Lesung besteht die Möglichkeit, den Abend gemeinsam im Café Toré ausklingen zu lassen. Eintritt: gegen Spende - Anmeldung: per E-Mail an [E-Mail] oder über Instagram (@gabgerling) (PR)",
+    "© Grafik OSM",
+    "[Stadt Köln dazu](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/gemeinsam-leuchten-zusammen-leben)",
+    "Lichtshow an Silvester",
+    "Köln - An Silvester, dem 31. Dezember 2026 gibt es unter dem Motto „Gemeinsam leuchten, zusammen leben“ eine Lichtshow am [Kölner Dom](https://www.openstreetmap.org/). Die Fassaden des Römisch-Germanischen Museums und des Domhotels werden mit Videoprojektionen angestrahlt.",
+    "Los geht die künstlerische Aktion am Silvesterabend um 18:30 Uhr. Die Illumination läuft bis 01:00 Uhr nachts. Um Mitternacht gibt es eine besondere Lichtinszenierung zum Start ins neue Jahr. Gezeigt werden Motive aus der Kölner Geschichte und Kultur.",
+    "Außerdem soll die Lichtkunst für Werte wie Respekt, Toleranz und Gemeinschaft stehen. Auf ein Bühnen- und Musikprogramm verzichtet die Stadt dieses Jahr allerdings wegen der baulichen Einschränkungen am Roncalliplatz. [(RadioKöln)](https://www.radiokoeln.de/artikel/besondere-lichtshow-an-silvester-2841620)",
+    "Kommentar von Spottdrossel am 28.12.2026",
+    "Wir können das neue Jahr damit beginnen, kurz über das Wort Lichtshow nachzudenken. Wäre Lichtschau nicht auch in Ordnung? Und wenn schon englisch, dann bitte Lightshow. Aber Lichtshow ist doch eine doofe Mischung, so wie Vanillepudding mit Senf..",
+    "Ein neues Jahr? Mir reicht schon ein neuer Tag.. (© rb/MF)",
+    "[Neujahrsfest / Wikipedia](http://de.wikipedia.org/wiki/Neujahrsfest)",
+    "[Vorsatz / Wikipedia](http://de.wikipedia.org/wiki/Vorsatz_%28Theologie%29)",
+    "Neujahr 2027 (§)",
+    "Mülheim - Willkommen am Freitag, den 01. Januar 2027 im neuen Jahr! So frisch und unberührt bekommen wir es nie wieder. Wir gehen am Neujahrstag gerne früh vor die Türe, meist kurz nach Tagesanbruch.",
+    "Zu Fuß, mit dem Rad oder Auto. Die Geschäfte sind zu, die Menschen im Bett. Auf der Straße ist niemand. Ein paar Gestalten trifft man schon, aber die sind nicht sehr menschenähnlich. Für kurze Zeit sind wir gefühlt allein auf der Welt.",
+    "Das neue Jahr wird wunderbar: Wir machen pünktlich die Steuer und essen weniger Fleisch und mehr Obst und Gemüse. Wir trinken weniger Bier und gönnen uns mehr Bewegung. Und vor allem eins: Wir halten uns an die guten Vorsätze! (rb/MF)"
    ],
    "neue_termine": []
   },
   {
    "id": "weisshaus-kino-kidskino",
    "url": "https://www.weisshaus-kino.de/",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
-   "sha256": "5256b35bb9c09db1db1d3be9103f79ca3f2823ccaf1e2c203c89124af524855e",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
+   "sha256": "6f78d4c57caa1c8bab778b8934621573f8ce04e3b9419e7477cc370cb47d7fe5",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.weisshaus-kino.de/",
      "http_status": 200,
-     "bytes": 32660,
-     "zeilen": 39,
+     "bytes": 30910,
+     "zeilen": 36,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 32660,
+   "bytes": 30910,
    "status": "ok",
-   "zeilen": 39,
+   "zeilen": 36,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "[17:20](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2FC5781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B), [19:20](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2FF5781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true …",
-    "[17:00](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2FD5781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B)",
-    "[19:45](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2FE5781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B)",
-    "[12:00](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F13681000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B)",
-    "[14:30](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F1D581000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B)",
-    "[11:30](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F00470000023FBCFQYG%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B)",
-    "[14:00](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2FB5781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B)",
-    "FROM INSIDE OUT – Die Architektur von Peter...",
-    "Das Neinhorn",
-    "La Bola Negra"
+    "[17:15](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F57781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B)",
+    "[15:15](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F67781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B), [19:50](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F96781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true …",
+    "[19:20](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F86781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B)",
+    "[16:50](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2FB6781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B)",
+    "[14:30](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2FE6781000023MHWBOTF%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B)",
+    "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und...",
+    "Asterix und das Königreich Nubien"
    ],
    "neue_termine": []
   },
   {
    "id": "eventfrog-koeln-kinder-familie",
    "url": "https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien.html",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
-   "sha256": "752aa0e396e7caf47caa92141ac56ed1a25a3fe1fe16311706a5663046ae365d",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
+   "sha256": "9a8152d98e14d7a628f5652495f0a9c5c788ed59a82c1909e06d010101aa4832",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien.html",
      "http_status": 200,
-     "bytes": 560509,
+     "bytes": 560626,
      "zeilen": 23,
      "termine": 0
     },
@@ -1788,35 +1798,34 @@
     {
      "url": "https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/wochenende.html",
      "http_status": 200,
-     "bytes": 517718,
+     "bytes": 526128,
      "zeilen": 7,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 2250853,
+   "bytes": 2259380,
    "status": "ok",
    "zeilen": 42,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 265 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)",
-    "[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 8 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)",
-    "★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 265 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)",
-    "[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 8 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)",
-    "★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 265 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)",
-    "[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 8 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)",
-    "Keine Events gefunden",
-    "Deine Suche ergab leider keinen Treffer. Passe deine Suche an.",
-    "Suche zurücksetzen"
+    "[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 7 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)",
+    "★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 263 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)",
+    "★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 263 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)",
+    "[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 7 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)",
+    "★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 263 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)",
+    "[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 7 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)",
+    "★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 263 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)",
+    "[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 7 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)"
    ],
    "neue_termine": []
   },
   {
    "id": "metropol-theater-koeln",
    "url": "https://www.metropol-theater-koeln.de/spielplan/",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
    "sha256": "3668ea13c410a4980e14d37f627889871c588f806b6b6453412975683a559f26",
    "geaendert": false,
    "fehler": null,
@@ -1839,8 +1848,8 @@
   {
    "id": "zirkusfabrik-dellbrueck",
    "url": "https://diezirkusfabrik.com",
-   "abgerufen_um": "2026-12-27T23:55",
-   "letzter_erfolg": "2026-12-27T23:55",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
    "sha256": "da009faa50a9b6815c0f2fcfa98f1f9b29e7182b2f825d8e8d64aa7637c56c42",
    "geaendert": false,
    "fehler": null,
@@ -1863,40 +1872,34 @@
   {
    "id": "comedia-theater",
    "url": "https://www.comedia-koeln.de/",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
-   "sha256": "19af715135444aad329f49ea6dbe196cb11f8e852188af5d99c4bf291023743f",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
+   "sha256": "05de8a2a94dd2bda481741c56d2877b57dc2d79e4c49a83bc9ad35dc77a6eef0",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.comedia-koeln.de/",
      "http_status": 200,
-     "bytes": 123931,
-     "zeilen": 110,
+     "bytes": 123898,
+     "zeilen": 109,
      "termine": 16
     }
    ],
    "http_status": 200,
-   "bytes": 123931,
+   "bytes": 123898,
    "status": "ok",
-   "zeilen": 110,
+   "zeilen": 109,
    "termine": 16,
    "erstabruf": false,
-   "neue_zeilen": [
-    "23.1.",
-    "Sa 16:00 Uhr",
-    "[FIGARINOS FAHRRADLADEN »](https://comedia-koeln.de/programm/unsere-gaeste/figarinos-fahrradladen-figarino-live-2026-2027/)",
-    "FIGARINA LIVE 2026/2027",
-    "[Tickets](https://www.eventim.de/event/figarinos-fahrradladen-figarino-live-2026-2027-comedia-theater-21900614/?srsltid=AfmBOoouZII4OID_LVNSVyNjv-K9LJurSOMhEuoFfac_N2QBs-QrTopN)"
-   ],
+   "neue_zeilen": [],
    "neue_termine": []
   },
   {
    "id": "casamax-theater",
    "url": "https://www.casamax-theater.de/",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
    "sha256": "a77d960cd215f8959204ef6d31211e20a0c89eb04272b2bd7c421f04dde80f31",
    "geaendert": false,
    "fehler": null,
@@ -1904,13 +1907,13 @@
     {
      "url": "https://www.casamax-theater.de/",
      "http_status": 200,
-     "bytes": 159097,
+     "bytes": 159092,
      "zeilen": 40,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 159097,
+   "bytes": 159092,
    "status": "ok",
    "zeilen": 40,
    "termine": 0,
@@ -1919,8 +1922,8 @@
   {
    "id": "kinderoper-koeln",
    "url": "https://www.oper.koeln/de/kinderoper",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
    "sha256": "b6e780c104e2b44f85c1db9650e73ad18e56a5e8262103610d5fc63ee6aa33b6",
    "geaendert": false,
    "fehler": null,
@@ -1943,75 +1946,72 @@
   {
    "id": "volksbuehne-am-rudolfplatz",
    "url": "https://volksbuehne-rudolfplatz.de/",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
-   "sha256": "e50e13525c2ea6dbdd5d518150402afefa5688a75c4ef1c36a8423115a6addf7",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
+   "sha256": "8b3973e8228d1c3473b955d3712de13781d54d4d8fb11bca0a99181556fff042",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://volksbuehne-rudolfplatz.de/",
      "http_status": 200,
-     "bytes": 27378,
+     "bytes": 27297,
      "zeilen": 23,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 27378,
+   "bytes": 27297,
    "status": "ok",
    "zeilen": 23,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "[So. 27.12.26 14.00 Uhr Himmel und Kölle Das Comedy-Musical (Nachmittagsveranstaltung)](https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-nachmittagsveranstaltung-2026-12-27/) [So. 27.12.26 18.00 Uhr Himmel und Kölle Das Comedy-Musical](https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-2026-12-27/) [Mo. 28.12.26 19.30 Uhr Onkel Fisch blickt zurück WDR 2 Zugabe Pur Jahresrückblicksshow](https://volksbuehne-rudolfplatz.de/programm/onkel-fisch-blickt-zurueck-wdr-2-zugabe-pur-jahresrueckblicksshow-2026-12-28/) [Di. 29.12.26 19.00 Uhr Gr …"
+    "[Di. 29.12.26 19.00 Uhr Grenzgang Live-Show Nordwegs – die etwas andere Reise nach Skandinavien Mit Thea & Christof Gerlitz](https://volksbuehne-rudolfplatz.de/programm/grenzgang-live-show-nordwegs-die-etwas-andere-reise-nach-skandinavien-mit-thea-christof-gerlitz-2026-12-29/) [Mi. 30.12.26 17:00 Uhr Linus Faber Elfenmission](https://volksbuehne-rudolfplatz.de/programm/linus-faber-elfenmission-2026-12-30/) [Do. 31.12.26 14.00 Uhr Himmel und Kölle Das Comedy-Musical (Nachmittagsveranstaltung)](https://volksbuehne-rudolfplatz.de/programm/himmel-und-koelle-das-comedy-musical-nachmittagsveranstalt …"
    ],
    "neue_termine": []
   },
   {
    "id": "qultor-kinder",
    "url": "https://www.qultor.de/veranstaltungen",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
-   "sha256": "0c43037745c73cd5a4882dd532580748fc0527f786b7bd29fed168cb75687146",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
+   "sha256": "8fcd1658c6145a40fa4bb1c4029b53bd5c2ff770eb727262a3d8d4ce5a3dff16",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.qultor.de/veranstaltungen",
      "http_status": 200,
-     "bytes": 292067,
-     "zeilen": 40,
+     "bytes": 294192,
+     "zeilen": 42,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 292067,
+   "bytes": 294192,
    "status": "ok",
-   "zeilen": 40,
+   "zeilen": 42,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "★ [Ticketlink](https://www.maerchenkompanie.de/stueck.html?slug=hansel-und-gretel&booking=auf_acda63b3728dbdecad4edcd5)",
-    "[Ticketlink](https://senftoepfchen-theater.reservix.de/tickets-die-koeln-show-jeder-mensch-kann-koelner-werden-in-nur-60-minuten-in-koeln-senftoepfchen-theater-am-30-12-2026/e2462323)",
-    "★ [Theater der Keller 8+ Kinder Theater Koproduktion mit der Jungen Theatergemeinde Köln: Der Tag, an dem die Oma das Internet kaputt gemacht hat Familienstück nach der Erzählung von Marc-Uwe Kling – Was passiert, wenn man die Oma mal fünf Minuten mit dem Internet alleine lässt? Genau, die Katastrophe 15:00 Uhr ab 11,50 € Theater der Keller | Köln](https://www.qultor.de/veranstaltungen/der-tag-an-dem-die-oma-das-internet-kaputt-gemacht-hat)",
-    "[Kabarett A-Z 12+ Lesung GENUG! Beste Reste Literarisches Kabarett mit Frank Meyer – Muss alles raus 4.0 19:30 Uhr Kabarett A-Z | Köln](https://www.qultor.de/veranstaltungen/genug-beste-reste)",
-    "[Ticketlink](https://kabarett-a-z.de/start/karten/)",
-    "[Orangerie Theater Theater KAFKA - in falschen Händen Nominiert für den Kölner Theaterpreis 2025 „Alles ist ausnahmslos, am liebsten ungelesen, zu verbrennen, und dies möglichst bald zu tun, bitte ich dich.“ 19:30 Uhr Orangerie Theater | Köln](https://www.qultor.de/veranstaltungen/kafka-in-falschen-haenden-2)",
-    "[Ticketlink](https://orangerie-theater.reservix.de/p/reservix/group/517529)",
-    "[Theater im Bauturm Theater Nominiert für den Kölner Theaterpreis 2025: Romeo und Julia. Ich fühl's nicht Mit Sektempfang · Nominiert für den Kölner Theaterpreis 2025 Von William Shakespeare, Kieran Joel und Ensemble – Ausgehend vom verzweifelten Versuch, die Balkonszene zu inszenieren, begibt sich Regisseur Kieran Joel ins Spiegelkabinett von Wahrhaftigkeit und Projektion, das jeder Liebesbeziehung zugrunde liegt. 20:00 Uhr ab 14,00 € Theater im Bauturm | Köln](https://www.qultor.de/veranstaltungen/romeo-und-julia-ich-fuehl-s-nicht)",
-    "Ausverkauft",
-    "Donnerstag, 31. Dezember 2026",
-    "★ [Horizont Theater 2+ Kinder Schauspiel Die Stoffmarie von Andreas Strigl – \"Eine ideale erste Hinführung zur Faszination von Theater.“ (Kölner Stadtanzeiger) 10:00 Uhr ab 11,50 € Horizont Theater | Köln](https://www.qultor.de/veranstaltungen/die-stoffmarie)",
-    "★ [KKT Kölner Künstler:innen Theater 4+ Kinder Puppenspiel Der kleine Eisbär Ein kleiner Eisbär trifft auf einen Bären, der Eis verkauft – Nanuk, ein kleiner Eisbär trifft auf Ursi, die Eis verkauft. Eine leise, berührende Geschichte über zwei Bären, Freundschaft und das Ankommen an einem neuen Ort. 15:00 Uhr ab 9,30 € KKT Kölner Künstler:innen Theater | Köln](https://www.qultor.de/veranstaltungen/der-kleine-eisbaer)"
+    "Hinweis",
+    "[Theater im Bauturm Theater Nominiert für den Kölner Theaterpreis 2025: Romeo und Julia. Ich fühl's nicht Nominiert für den Kölner Theaterpreis 2025 Von William Shakespeare, Kieran Joel und Ensemble – Ausgehend vom verzweifelten Versuch, die Balkonszene zu inszenieren, begibt sich Regisseur Kieran Joel ins Spiegelkabinett von Wahrhaftigkeit und Projektion, das jeder Liebesbeziehung zugrunde liegt. 20:00 Uhr ab 14,00 € Theater im Bauturm | Köln](https://www.qultor.de/veranstaltungen/romeo-und-julia-ich-fuehl-s-nicht)",
+    "[Theater im Bauturm Theater Nominiert für den Kölner Theaterpreis 2025: Romeo und Julia. Ich fühl's nicht Mit Sektempfang · Nominiert für den Kölner Theaterpreis 2025 Von William Shakespeare, Kieran Joel und Ensemble – Ausgehend vom verzweifelten Versuch, die Balkonszene zu inszenieren, begibt sich Regisseur Kieran Joel ins Spiegelkabinett von Wahrhaftigkeit und Projektion, das jeder Liebesbeziehung zugrunde liegt. 17:00 Uhr ab 25,00 € Theater im Bauturm | Köln](https://www.qultor.de/veranstaltungen/romeo-und-julia-ich-fuehl-s-nicht)",
+    "[Scala Theater 12+ Revue/Show Scala Theater - das kölsche Lustspielhaus: TRUDE Wat e ordinär Frauezemmer. Leck mich am Aasch. – TRUDE - Wat e ordinär Frauezemmer. Leck mich am Aasch. Hätz, Geföhl un Tschingderassabum! 17:30 Uhr Scala Theater | Köln](https://www.qultor.de/veranstaltungen/trude)",
+    "[Kabarett A-Z 12+ Theater Heilige Scheine Die neue Komödie! – Von und mit Corinne Walter + Frank Zollner 18:00 Uhr Kabarett A-Z | Köln](https://www.qultor.de/veranstaltungen/heilige-scheine)",
+    "[Horizont Theater Schauspiel Der Apfel von Katrin Wiegand – „Ich bin Schöpfer, kein Therapeut!“ 18:00 Uhr ab 33,50 € Horizont Theater | Köln](https://www.qultor.de/veranstaltungen/der-apfel)",
+    "[Theater im Bauturm Theater Nominiert für den Kölner Theaterpreis 2025: Romeo und Julia. Ich fühl's nicht Mit Sektempfang · Nominiert für den Kölner Theaterpreis 2025 Von William Shakespeare, Kieran Joel und Ensemble – Ausgehend vom verzweifelten Versuch, die Balkonszene zu inszenieren, begibt sich Regisseur Kieran Joel ins Spiegelkabinett von Wahrhaftigkeit und Projektion, das jeder Liebesbeziehung zugrunde liegt. 20:00 Uhr ab 35,00 € Theater im Bauturm | Köln](https://www.qultor.de/veranstaltungen/romeo-und-julia-ich-fuehl-s-nicht)",
+    "[Theater Tiefrot Theater \"BEZAHLT WIRD NICHT!\" Komödie von Eine anarchische Kult-Komödie – \"BEZAHLT WIRD NICHT!\" Komödie von Dario Fo / Franca Rame Regie: Volker Lippmann Premiere: 11.12.2026 um 20 Uhr im Theater Tiefrot, Dagobertstraße 32, 50668 Köln Weitere Vorstellungstermine: für Dezember und Januar folgen und werden auf unserer Webseite: www.theater-ti… 20:00 Uhr](https://www.qultor.de/veranstaltungen/bezahlt-wird-nicht-komoedie-von)",
+    "[Ticketlink](https://www.koelnticket.de)"
    ],
    "neue_termine": []
   },
   {
    "id": "cinenova-kinderkino",
    "url": "https://www.cinenova.de/",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
    "sha256": "8738600ed3ef23c8b8939af702688f08ccecca0dc775bd8cd72c559e6f788e64",
    "geaendert": false,
    "fehler": null,
@@ -2019,13 +2019,13 @@
     {
      "url": "https://www.cinenova.de/",
      "http_status": 200,
-     "bytes": 116439,
+     "bytes": 116473,
      "zeilen": 31,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 116439,
+   "bytes": 116473,
    "status": "ok",
    "zeilen": 31,
    "termine": 0,
@@ -2034,10 +2034,10 @@
   {
    "id": "koelner-dommusik",
    "url": "https://www.koelner-dommusik.de/",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
    "sha256": "9e559a2a23bce4f81d93c4dafcaa27ab0b299f6dc3fe60596e0edc58e2e976e7",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
@@ -2053,17 +2053,13 @@
    "status": "ok",
    "zeilen": 20,
    "termine": 0,
-   "erstabruf": false,
-   "neue_zeilen": [
-    "[31.12.2026 · 18.30 h · Kölner Dom Pontifikalamt](https://www.koelner-dommusik.de/veranstaltungen/1037) [06.01.26 · 10 h · Kölner Dom · Mädchenchor am Kölner Dom Pontifikalamt](https://www.koelner-dommusik.de/veranstaltungen/1038)"
-   ],
-   "neue_termine": []
+   "erstabruf": false
   },
   {
    "id": "kunstfreunde-koeln-familie",
    "url": "https://kunstfreunde.koeln/familiekunstfreunde",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
+   "abgerufen_um": "2026-12-29T03:26",
+   "letzter_erfolg": "2026-12-29T03:26",
    "sha256": "be174c60b2de571a2d8e9a8426600cee18143cc554eaedfd4f11e4d8bf5b2afc",
    "geaendert": false,
    "fehler": null,
@@ -2086,33 +2082,22 @@
   {
    "id": "odysseum-museum-mit-der-maus",
    "url": "https://www.odysseum.de/",
-   "abgerufen_um": "2026-12-27T23:56",
+   "abgerufen_um": "2026-12-29T03:27",
    "letzter_erfolg": null,
    "sha256": null,
    "geaendert": false,
-   "fehler": "https://www.odysseum.de/: robots.txt nicht erreichbar (Netzwerkfehler: DNS (Name nicht auflösbar))",
+   "fehler": null,
    "selten_versuch": "2026-12-28",
-   "urls": [
-    {
-     "url": "https://www.odysseum.de/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: DNS (Name nicht auflösbar))"
-    }
-   ],
+   "status": "skip",
+   "hinweis": "Seite antwortet nicht auf automatische Abrufe; wird montags erneut geprüft",
    "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-27",
-   "fehler_tage": 1
+   "bytes": 0
   },
   {
    "id": "koelner-zoo-veranstaltungen",
    "url": "https://www.koelnerzoo.de/",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
    "sha256": "e5a0f74392afa29c10616f724d9dcf2388c8b50504bc19b9f19803c59d4d8ae5",
    "geaendert": false,
    "fehler": null,
@@ -2135,8 +2120,8 @@
   {
    "id": "schokoladenmuseum",
    "url": "https://www.schokoladenmuseum.de/",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
    "sha256": "4e49929587fbfbbf1d75ba4099d2a2a155ab052f2bd94101401980fa20282c22",
    "geaendert": false,
    "fehler": null,
@@ -2159,32 +2144,32 @@
   {
    "id": "finkens-garten",
    "url": "http://www.finkensgarten.org",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-17T23:52",
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
    "sha256": "0362f2dd67e3accc88f75def78369a21d7370e5866052b4c736da22ac068bcc1",
    "geaendert": false,
-   "fehler": "http://www.finkensgarten.org: robots.txt nicht erreichbar (HTTP 503)",
+   "fehler": null,
    "urls": [
     {
      "url": "http://www.finkensgarten.org",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (HTTP 503)"
+     "http_status": 200,
+     "bytes": 69014,
+     "zeilen": 61,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-18",
-   "fehler_tage": 10
+   "http_status": 200,
+   "bytes": 69014,
+   "status": "ok",
+   "zeilen": 61,
+   "termine": 0,
+   "erstabruf": false
   },
   {
    "id": "querwaldein",
    "url": "https://www.querwaldein.de/",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
    "sha256": "bf95f6e87546a5c632c81ad333b489df4021691f76093188a82e8c3da0b4de01",
    "geaendert": false,
    "fehler": null,
@@ -2207,8 +2192,8 @@
   {
    "id": "wildpark-duennwald",
    "url": "http://www.wildpark-duennwald.de/",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
    "sha256": "697ad5684ed3c14e1ca81c5e341c88aa872717c6c9df167d4d88763fc7e7d538",
    "geaendert": false,
    "fehler": null,
@@ -2231,8 +2216,8 @@
   {
    "id": "glessener-muehlenhof",
    "url": "https://www.glessener-muehlenhof.de",
-   "abgerufen_um": "2026-12-27T23:56",
-   "letzter_erfolg": "2026-12-27T23:56",
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
    "sha256": "fb1fb87427a194fb58088347576aa8ddb1aa018c647dbd47bea5f35c3f550934",
    "geaendert": false,
    "fehler": null,
@@ -2255,8 +2240,8 @@
   {
    "id": "bueze-ehrenfeld",
    "url": "https://www.bueze.de/",
-   "abgerufen_um": "2026-12-27T23:57",
-   "letzter_erfolg": "2026-12-27T23:57",
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
    "sha256": "ce31bed4261d0a4a555028f6ca2ff0d2177fe4bf5c010b134c8883078455a2ea",
    "geaendert": false,
    "fehler": null,
@@ -2279,8 +2264,8 @@
   {
    "id": "buergerzentrum-chorweiler",
    "url": "https://www.buergerzentrum-chorweiler.de/",
-   "abgerufen_um": "2026-12-27T23:57",
-   "letzter_erfolg": "2026-12-27T23:57",
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
    "sha256": "4f36e3803e0128c38ed95652b7bce1be266118d015700d429402efe56f9010f4",
    "geaendert": false,
    "fehler": null,
@@ -2303,34 +2288,38 @@
   {
    "id": "alte-feuerwache-koeln",
    "url": "https://altefeuerwachekoeln.de/gesamtprogramm",
-   "abgerufen_um": "2026-12-27T23:57",
-   "letzter_erfolg": "2026-12-27T23:57",
-   "sha256": "b7306fa97084f96e01bc281934c84eb64cdbb6a59f07c0b37dcce92685bb9a8c",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
+   "sha256": "0b4a9ac5bc09d670326d0d78a4dba11551c82667e63df2761b5e33cf6a73c215",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://altefeuerwachekoeln.de/gesamtprogramm",
      "http_status": 200,
-     "bytes": 70036,
-     "zeilen": 36,
+     "bytes": 68370,
+     "zeilen": 34,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 70036,
+   "bytes": 68370,
    "status": "ok",
-   "zeilen": 36,
+   "zeilen": 34,
    "termine": 0,
-   "erstabruf": false
+   "erstabruf": false,
+   "neue_zeilen": [
+    "27"
+   ],
+   "neue_termine": []
   },
   {
    "id": "lutherkirche-nippes",
    "url": "https://www.lutherkirche-nippes.de/",
-   "abgerufen_um": "2026-12-27T23:57",
-   "letzter_erfolg": "2026-12-27T23:57",
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
    "sha256": "ecf7b1ac25ff265e3ddb191e5e24867178980191403f5bbae900bcf715a56f29",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
@@ -2346,42 +2335,42 @@
    "status": "ok",
    "zeilen": 61,
    "termine": 0,
-   "erstabruf": false,
-   "neue_zeilen": [
-    "10. Jan. 2027",
-    "So.., 11:00 Uhr | [Gottesdienst](https://www.lutherkirche-nippes.de/termin/gottesdienst-270110/)"
-   ],
-   "neue_termine": []
+   "erstabruf": false
   },
   {
    "id": "koelner-karneval-kinderkarneval",
    "url": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/",
-   "abgerufen_um": "2026-12-27T23:57",
-   "letzter_erfolg": "2026-12-27T23:57",
-   "sha256": "24281dd8279ffce1db6303714dc5ffe2d5b1aaa12bd62609bc3b1b71451d732a",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
+   "sha256": "87e5933ab0ce74d03f49385444148ebd8bc169dc570acabb2a099bc9f0055d47",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.koelner-karneval.org/karneval-tipps/kinderkarneval/",
      "http_status": 200,
-     "bytes": 342725,
+     "bytes": 342257,
      "zeilen": 188,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 342725,
+   "bytes": 342257,
    "status": "ok",
    "zeilen": 188,
    "termine": 0,
-   "erstabruf": false
+   "erstabruf": false,
+   "neue_zeilen": [
+    "[Peter Schwegmann](https://www.koelner-karneval.org/author/peter-schwegmann/) • 7. Okt. 2026, 22:27 • aktualisiert am 11. Okt. 2026 • 239 Aufrufe • 0 Kommentare",
+    "239 Aufrufe"
+   ],
+   "neue_termine": []
   },
   {
    "id": "koeln-deutz-de-events",
    "url": "https://www.koeln-deutz.de/events.html",
-   "abgerufen_um": "2026-12-27T23:57",
-   "letzter_erfolg": "2026-12-27T23:57",
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
    "sha256": "396c9bc258b1e7f15f116715fbc326f69cf36b175d264af843a9012049691dd6",
    "geaendert": false,
    "fehler": null,
@@ -2389,7 +2378,7 @@
     {
      "url": "https://www.koeln-deutz.de/events.html",
      "http_status": 200,
-     "bytes": 21305,
+     "bytes": 21243,
      "zeilen": 28,
      "termine": 0,
      "hinweise": [
@@ -2398,7 +2387,7 @@
     }
    ],
    "http_status": 200,
-   "bytes": 21305,
+   "bytes": 21243,
    "status": "ok",
    "zeilen": 28,
    "termine": 0,
@@ -2407,8 +2396,8 @@
   {
    "id": "theater-wolkenstein",
    "url": "https://www.wolkenstein-theater.de/",
-   "abgerufen_um": "2026-12-27T23:57",
-   "letzter_erfolg": "2026-12-27T23:57",
+   "abgerufen_um": "2026-12-29T03:27",
+   "letzter_erfolg": "2026-12-29T03:27",
    "sha256": "baf568956ead7201568bbb21f6f5f62fb3859be4f155e55ebb922a497a84da88",
    "geaendert": false,
    "fehler": null,
@@ -2431,32 +2420,46 @@
   {
    "id": "museum-ludwig-familienprogramm",
    "url": "https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen",
-   "abgerufen_um": "2026-12-27T23:57",
-   "letzter_erfolg": "2026-12-27T23:57",
-   "sha256": "9380fc68318d3e5621af8579a396625324555186b74b71077a190f6beee9b028",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
+   "sha256": "1197ed01d8124aa3ed4e3daaccb7f2683d82aa8db54aec3d003df709690dc063",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen",
      "http_status": 200,
-     "bytes": 115475,
+     "bytes": 120106,
      "zeilen": 43,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 115475,
+   "bytes": 120106,
    "status": "ok",
    "zeilen": 43,
    "termine": 0,
-   "erstabruf": false
+   "erstabruf": false,
+   "neue_zeilen": [
+    "★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/54982-familienfuehrungen-voller-staunen-familien-mit-kindern-ab-8-jahren-teilnahme-kostenlos.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=10&cHash=4693458c06c23bd112fabdbc20a5b2be5a36d245835d151706077e87ff707f52)",
+    "★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/55585-kunst-kindmaterial-matters-picasso-giacometti-experimentieren.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=22&cHash=1abc28ba2fbd1b53c3703f598af85fb659cfc0431585912342a7d36699595d55)",
+    "★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/54991-familienfuehrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilnahme-kostenlos.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=26&cHash=b52a55b5814ffb471ac9495c890936a1cce207293f47e3f80bad887adf48959b)",
+    "★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/55586-kunst-kindkiki-kuenstlerin-muse-ikone.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=32&cHash=53ca32bb09caf6236d43085b25c0d3961659d41b060678ca6e43a05fd85ad6e1)",
+    "★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/54992-familienfuehrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilnahme-kostenlos.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=44&cHash=525e2a4ac420cac982d236a783091597c7df74326a3c5e34f3695133b2e46d7c)",
+    "★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/55594-kunst-kindmoeglichkeitsraeume-andere-welten-denken.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=60&cHash=2a6790079ed1e33beb1f7b982b0e5e315748a86c82e5858f6b061fa0a597a77b)",
+    "★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/54984-familienfuehrungen-voller-staunen-familien-mit-kindern-ab-8-jahren-teilnahme-kostenlos.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=65&cHash=591a1d810a94bee3b7d13cc28af54e8b29ae10808520c26f290027a2929d4ab1)",
+    "★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/54993-familienfuehrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilnahme-kostenlos.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=72&cHash=8722b189e75a08317fa1ffe81db2088af9e6953a6df7226a6511a8ee01d7c67f)",
+    "★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/54985-familienfuehrungen-voller-staunen-familien-mit-kindern-ab-8-jahren-teilnahme-kostenlos.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=76&cHash=b13a954275a1c4d8a5dea56f727f160f2fadd9c64ced86039aceb930660eb86f)",
+    "★ KUNST+KIND Yves Klein - Im Blau versinken Führung 07. April 2027 11:00 - 11:45",
+    "★ [Termin speichern](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen/55598-kunst-kindyves-klein-im-blau-versinken.ics) [Link kopieren](https://www.museum-ludwig.de/de/besuch/programm-fuer-kinder-und-familien/familienfuehrungen?tx_news_pi1%5Baction%5D=month&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bnews%5D=77&cHash=6934a927f17d3c60bd7a3325b6ac2ed1a2db49949db2e4f7e60c104f9dd7244d)"
+   ],
+   "neue_termine": []
   },
   {
    "id": "barnes-crossing-kunstzentrum-wachsfabrik-rodenkirc",
    "url": "https://barnescrossing.de/programm/",
-   "abgerufen_um": "2026-12-27T23:57",
-   "letzter_erfolg": "2026-12-27T23:57",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
    "sha256": "11a92c8ca3fb2a23343cc691a54704786c0b0247913cb99c69f40b8a1c6ca2e0",
    "geaendert": false,
    "fehler": null,
@@ -2479,56 +2482,71 @@
   {
    "id": "bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder",
    "url": "https://www.bumannundsohn.de/programm",
-   "abgerufen_um": "2026-12-27T23:57",
-   "letzter_erfolg": "2026-12-27T23:57",
-   "sha256": "3182767d067bbf00888bd54e29730da72ec6edd6e69107e371d2cf5528375de4",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
+   "sha256": "65e766e887103d09bc9fd46200210974740c12ccf017bd7112a265c9a464458a",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.bumannundsohn.de/programm",
      "http_status": 200,
-     "bytes": 316410,
-     "zeilen": 533,
+     "bytes": 289462,
+     "zeilen": 480,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 316410,
+   "bytes": 289462,
    "status": "ok",
-   "zeilen": 533,
+   "zeilen": 480,
    "termine": 0,
-   "erstabruf": false
+   "erstabruf": false,
+   "neue_zeilen": [
+    "[Jan 2 to Jan 3](https://www.bumannundsohn.de/programm/2027/01/02/housegemacht)",
+    "[PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2027/01/02/housegemacht)",
+    "[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HOUSEGEMACHT&dates=20270102T210000Z/20270103T040000Z)",
+    "[ICS](https://www.bumannundsohn.de/programm/2027/01/02/housegemacht?format=ical)",
+    "DJ: SAHIL",
+    "[View Event →](https://www.bumannundsohn.de/programm/2027/01/02/housegemacht)"
+   ],
+   "neue_termine": []
   },
   {
    "id": "max-ernst-museum-bruehl-familienworkshops",
    "url": "https://maxernstmuseum.lvr.de",
-   "abgerufen_um": "2026-12-27T23:57",
-   "letzter_erfolg": "2026-12-23T00:53",
-   "sha256": "ee6fc8c2ac8f3ea39dcee049cc1aa68b4b4527a1d4794b3e029cd8d67a054126",
-   "geaendert": false,
-   "fehler": "https://maxernstmuseum.lvr.de: robots.txt nicht erreichbar (Timeout)",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
+   "sha256": "a8e917719083763652f4c85979b616633e1f2c77e30097857d6b18ce49a7433f",
+   "geaendert": true,
+   "fehler": null,
    "urls": [
     {
      "url": "https://maxernstmuseum.lvr.de",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 178536,
+     "zeilen": 30,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-24",
-   "fehler_tage": 4
+   "http_status": 200,
+   "bytes": 178536,
+   "status": "ok",
+   "zeilen": 30,
+   "termine": 0,
+   "erstabruf": false,
+   "neue_zeilen": [
+    "23.01.2027, 10:00",
+    "[Der Samstagsdruck](https://www.shop.maxernstmuseum.lvr.de/)",
+    "Das druckgrafische Werk von Max Ernst fasziniert durch die Vielfalt seiner Formen und Techniken. Auch lädt es dazu ein, sich mit dem Entstehungsprozess eingehender zu befassen und selbst Grafiken zu erstellen. [...]"
+   ],
+   "neue_termine": []
   },
   {
    "id": "maerchenwald-altenberg-odenthal-winterzauber",
    "url": "https://www.maerchenwald-altenberg.de",
-   "abgerufen_um": "2026-12-27T23:58",
-   "letzter_erfolg": "2026-12-27T23:58",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
    "sha256": "d6ff570d8907f99c31062aee207928fd2d2e194b807b80c3b72c10028b2dfe90",
    "geaendert": false,
    "fehler": null,
@@ -2551,8 +2569,8 @@
   {
    "id": "koelner-seilbahn",
    "url": "https://www.koelner-seilbahn.de/fahrten.html",
-   "abgerufen_um": "2026-12-27T23:58",
-   "letzter_erfolg": "2026-12-27T23:58",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
    "sha256": "d11dd59130f6683d318f6f4423167df677fac64138e68d30b816ec36b18e76cc",
    "geaendert": false,
    "fehler": null,
@@ -2575,34 +2593,32 @@
   {
    "id": "porzer-rheinkirchen-katholische-gemeinden-porz",
    "url": "https://www.porzer-rheinkirchen.de/",
-   "abgerufen_um": "2026-12-27T23:58",
-   "letzter_erfolg": "2026-12-27T23:58",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
    "sha256": "92735427dfaf7418c5237d7f68c97d6bb014e2d61b9da3d0168b9784f092c727",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.porzer-rheinkirchen.de/",
      "http_status": 200,
-     "bytes": 71458,
+     "bytes": 71470,
      "zeilen": 42,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 71458,
+   "bytes": 71470,
    "status": "ok",
    "zeilen": 42,
    "termine": 0,
-   "erstabruf": false,
-   "neue_zeilen": [],
-   "neue_termine": []
+   "erstabruf": false
   },
   {
    "id": "bauspielplatz-merheim",
    "url": "https://bauspielplatz-merheim.de/veranstaltungskalender/",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
    "sha256": "41d27b29a8bb97698363964fb7144768b72f685db7e7b207e44432be68f75fda",
    "geaendert": false,
    "fehler": null,
@@ -2625,8 +2641,8 @@
   {
    "id": "buergerzentrum-engelshof-porz-westhoven",
    "url": "https://engelshof.net/familienangebote/",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
    "sha256": "22e885a5caaabab131a66a6e35ecd6b4341cd825bf545a3804bf01cedc4a1a73",
    "geaendert": false,
    "fehler": null,
@@ -2634,13 +2650,13 @@
     {
      "url": "https://engelshof.net/familienangebote/",
      "http_status": 200,
-     "bytes": 67732,
+     "bytes": 67740,
      "zeilen": 19,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 67732,
+   "bytes": 67740,
    "status": "ok",
    "zeilen": 19,
    "termine": 0,
@@ -2649,8 +2665,8 @@
   {
    "id": "katholische-familienbildung-koeln",
    "url": "https://www.familienbildung-koeln.de/",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
    "sha256": "31e3a79bc53b1888ba28d9c72e6a22e32e51830ca7c0a76124c2a0a44dc3a15a",
    "geaendert": false,
    "fehler": null,
@@ -2673,10 +2689,10 @@
   {
    "id": "theater-im-puppenpavillon-bergisch-gladbach-bensbe",
    "url": "https://www.theater-im-puppenpavillon.de/spielplan/",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
    "sha256": "46371945d4b145453a053a00f61b684c7e73941b07a02c375bbe75104db7dad0",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
@@ -2692,17 +2708,13 @@
    "status": "ok",
    "zeilen": 38,
    "termine": 0,
-   "erstabruf": false,
-   "neue_zeilen": [
-    "Spielplan 2027"
-   ],
-   "neue_termine": []
+   "erstabruf": false
   },
   {
    "id": "kammerpuppenspiele-koeln-klettenberg",
    "url": "https://kammerpuppenspiele.de/koeln/",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
    "sha256": "47517f546236611f8c8b5598161b2fa02c44ee9cbb45a435cd219049713b8cbe",
    "geaendert": false,
    "fehler": null,
@@ -2725,8 +2737,8 @@
   {
    "id": "haus-der-familie-e-v-rondorf",
    "url": "https://hdf.koeln/12-veranstaltungen.html",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
    "sha256": "3ce240c421fe508c32aa2554fd89e6887abde2ae5c8accf7666ac2eb05e8902b",
    "geaendert": false,
    "fehler": null,
@@ -2749,34 +2761,32 @@
   {
    "id": "kunstmuseum-bonn-kalender-mit-mal-atelier",
    "url": "https://www.kunstmuseum-bonn.de/de/besuch/kalender/",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
+   "abgerufen_um": "2026-12-29T03:28",
+   "letzter_erfolg": "2026-12-29T03:28",
    "sha256": "910b4852a5088e235480d5f93b62b4b6deef9d25e877f70a1bf26931118b45f9",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kunstmuseum-bonn.de/de/besuch/kalender/",
      "http_status": 200,
-     "bytes": 290673,
+     "bytes": 290655,
      "zeilen": 164,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 290673,
+   "bytes": 290655,
    "status": "ok",
    "zeilen": 164,
    "termine": 0,
-   "erstabruf": false,
-   "neue_zeilen": [],
-   "neue_termine": []
+   "erstabruf": false
   },
   {
    "id": "kammeroper-koeln-spieltermine-huerth",
    "url": "https://www.kammeroper-koeln.de/gastspieltermine/",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
    "sha256": "16b18c0b4d712628685b50d9f947962ef4fa146374df986f32f5a134b1787b21",
    "geaendert": false,
    "fehler": null,
@@ -2799,32 +2809,37 @@
   {
    "id": "kaethe-kollwitz-museum-koeln-kalender",
    "url": "https://www.kollwitz.de/kalender",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
-   "sha256": "9484254a3aa3a8da53ef4ab555018622dacc643cf88adc7666420b954341f97b",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
+   "sha256": "a7e534cd2b99645f856c21436c446792219b6bee3614583e45d8e6d45524b952",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.kollwitz.de/kalender",
      "http_status": 200,
-     "bytes": 141902,
-     "zeilen": 124,
+     "bytes": 141605,
+     "zeilen": 122,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 141902,
+   "bytes": 141605,
    "status": "ok",
-   "zeilen": 124,
+   "zeilen": 122,
    "termine": 0,
-   "erstabruf": false
+   "erstabruf": false,
+   "neue_zeilen": [
+    "24",
+    "[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=199) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)"
+   ],
+   "neue_termine": []
   },
   {
    "id": "babykonzert-bonn",
    "url": "https://babykonzert.de/",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
    "sha256": "685225a506b1eb665d94a1b5a6fd9fee771070b6d702d561827eec1163d416f5",
    "geaendert": false,
    "fehler": null,
@@ -2847,32 +2862,61 @@
   {
    "id": "naturgut-ophoven-leverkusen",
    "url": "https://naturgut-ophoven.de/",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
-   "sha256": "9b82bd07ca4a203b8b77391200c186f731694be89dbe06048006637c2ef4796b",
-   "geaendert": false,
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
+   "sha256": "ad3a935097ad05c378387a48dcfcc80b7b1e43e0744716b6ffcb0858be1f6c98",
+   "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://naturgut-ophoven.de/",
      "http_status": 200,
-     "bytes": 152752,
-     "zeilen": 158,
+     "bytes": 149513,
+     "zeilen": 166,
      "termine": 4
     }
    ],
    "http_status": 200,
-   "bytes": 152752,
+   "bytes": 149513,
    "status": "ok",
-   "zeilen": 158,
+   "zeilen": 166,
    "termine": 4,
-   "erstabruf": false
+   "erstabruf": false,
+   "neue_zeilen": [
+    "Sonntag 17. Januar",
+    "11:00 - 14:00",
+    "Neujahrsempfang",
+    "Ohne Anmeldung",
+    "[Erwachsene](https://naturgut-ophoven.de/mec-category/erwachsene/)",
+    "★ Gemeinsam ins neue Jahr starten! Wir laden alle Mitglieder des Fördervereins und ihre Familien herzlich zu unserem Traditionellen Neujahrsempfang ein: Auf ein neues Jahr voller Ideen für eine nachhaltige Zukunft!",
+    "Treffpunkt: Stauffenbergstr. 17",
+    "kostenfrei",
+    "Keine Anmeldung erforderlich.",
+    "★ [Zum Google Kalender hinzufügen](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Neujahrsempfang&dates=20270117T100000Z/20270117T130000Z&details=Gemeinsam+ins+neue+Jahr+starten%21+Wir+laden+alle+Mitglieder+des+F%C3%B6rdervereins+und+ihre+Familien+herzlich+zu+unserem+Traditionellen+Neujahrsempfang+ein%3A+Auf+ein+neues+Jahr+voller+Ideen+f%C3%BCr+eine+nachhaltige+Zukunft%21%0D%0A%0D%0ATreffpunkt%3A+Stauffenbergstr.+17%0D%0A%0D%0Akostenfrei%0D%0A%0D%0AKeine+Anmeldung+erforderlich.)",
+    "[iCal / Outlook export](https://naturgut-ophoven.de/?method=ical&id=20533)"
+   ],
+   "neue_termine": [
+    {
+     "name": "Neujahrsempfang",
+     "startDate": "2027-01-17T11:00:00+01:00",
+     "endDate": "2027-01-17T14:00:00+01:00",
+     "offers": [
+      {
+       "priceCurrency": "EUR"
+      }
+     ],
+     "url": "https://naturgut-ophoven.de/events/neujahrsempfang/",
+     "eventStatus": "EventScheduled",
+     "kinder": true,
+     "quelle": "https://naturgut-ophoven.de/"
+    }
+   ]
   },
   {
    "id": "domforum-familienzeit",
    "url": "https://www.domforum.de",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
    "sha256": "cc606d9e86b695689c412bc752d0f6848a3fbae6ddb02895582399e53d8384e6",
    "geaendert": false,
    "fehler": null,
@@ -2895,9 +2939,9 @@
   {
    "id": "krippenfeiern-kindergottesdienste-heiligabend",
    "url": "https://www.koeln.de/weihnachten/weihnachten-gottesdienste-koeln",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
-   "sha256": "bf8fea2bf274f924b42586df4664fe4d024bc4482fc182dfe10426169bab6698",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
+   "sha256": "087186b03f21ae5aeff2b090ba1b0db6f4bb632f946205544728ad151906e8ca",
    "geaendert": true,
    "fehler": null,
    "urls": [
@@ -2911,14 +2955,14 @@
     {
      "url": "https://www.kirche-koeln.de/",
      "http_status": 200,
-     "bytes": 155879,
+     "bytes": 155475,
      "zeilen": 32,
      "termine": 0
     },
     {
      "url": "https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/",
      "http_status": 200,
-     "bytes": 43548,
+     "bytes": 43578,
      "zeilen": 131,
      "termine": 0,
      "hinweise": [
@@ -2927,28 +2971,35 @@
     }
    ],
    "http_status": 200,
-   "bytes": 505850,
+   "bytes": 505476,
    "status": "ok",
    "zeilen": 270,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "[Wenn das alte Jahr schmerzt und das neue Angst macht: Evangelische TelefonSeelsorge Köln ist da](https://www.kirche-koeln.de/silvester-und-neujahr-nicht-allein-evangelische-telefonseelsorge-koeln-bietet-rund-um-die-uhr-unterstuetzung-duplicate-66261/)",
-    "27. Dezember 2026",
-    "Während viele dankbar auf das vergangene Jahr zurückblicken und voller Hoffnung ins neue starten, blicken manche auf ein Jahr voller Schmerz und Verlust zurück. Oder in eine Zukunft, die ihnen …",
-    "[weiterlesen](https://www.kirche-koeln.de/silvester-und-neujahr-nicht-allein-evangelische-telefonseelsorge-koeln-bietet-rund-um-die-uhr-unterstuetzung-duplicate-66261/)",
-    "[Neues probieren, gut essen, Gemeinschaft erleben: Die FBS Köln kocht sich ins erste Quartal](https://www.kirche-koeln.de/neues-probieren-gut-essen-gemeinschaft-erleben-die-fbs-koeln-kocht-sich-ins-erste-quartal/)",
-    "Nach Weihnachten sind die Festtagsbraten, Plätzchen und schweren Soßen meist aufgegessen, und die Küche darf wieder leichter werden. Genau dafür …",
-    "[weiterlesen](https://www.kirche-koeln.de/neues-probieren-gut-essen-gemeinschaft-erleben-die-fbs-koeln-kocht-sich-ins-erste-quartal/)",
-    "Festliche Stimmung, ein gut gedeckter Tisch und Zeit für Begegnungen: Auch in diesem Jahr hat die Diakonie Köln und Region …"
+    "★ [Diakoniespende 2026/2027: Jetzt spenden für Kinder, Jugendliche und Familien in Krisen](https://www.kirche-koeln.de/diakoniespende-2026-2027-mehr-unterstuetzung-fuer-kinder-jugendliche-und-familien-in-krisen/)",
+    "29. Dezember 2026",
+    "★ Schulischer Druck, Konflikte in der Familie oder die Trennung der Eltern: Nicht immer können Kinder und Jugendliche ihre Sorgen allein bewältigen. Mit der diesjährigen Diakoniespende unterstützt der Evangelische Kirchenverband Köln …",
+    "★ [weiterlesen](https://www.kirche-koeln.de/diakoniespende-2026-2027-mehr-unterstuetzung-fuer-kinder-jugendliche-und-familien-in-krisen/)",
+    "[Wie nagelt man einen Pudding an die Wand? Faschismusprophylaxe in Zeiten der Polykrise](https://www.kirche-koeln.de/wie-nagelt-man-einen-pudding-an-die-wand-faschismusprophylaxe-in-zeiten-der-polykrise/)",
+    "28. Dezember 2026",
+    "„Droht ein neuer Faschismus?“ Unter diesem Titel sprach Richard Gebhardt, Politikwissenschaftler, Publizist und Referent in der Erwachsenenbildung, im Haus der …",
+    "[weiterlesen](https://www.kirche-koeln.de/wie-nagelt-man-einen-pudding-an-die-wand-faschismusprophylaxe-in-zeiten-der-polykrise/)",
+    "Während viele dankbar auf das vergangene Jahr zurückblicken und voller Hoffnung ins neue starten, blicken manche auf ein Jahr voller …",
+    "[\"Miteinander\"](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/Pfarrnachrichten_2026/pfarrnachrichten_2027_01-02.pdf)",
+    "★ Fest der Heiligen Familie (Sonntag in der Weihnachtsoktav)",
+    "1. Lesung: Sirach 3,2-6.12-14",
+    "2. Lesung: Kolosser 3,12-21",
+    "Evangelium: Lesejahr B - Lukas 2,22-40",
+    "[Erläuterung zum Sonntagsevangelium](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/2Feb_Darstellung_Lk2_22-40_Dorn.pdf)"
    ],
    "neue_termine": []
   },
   {
    "id": "rochus-musikschule-bickendorf",
    "url": "https://www.rochusmusikschule.de/ueber-uns/termine-und-veranstaltungen/termine/",
-   "abgerufen_um": "2026-12-27T23:59",
-   "letzter_erfolg": "2026-12-27T23:59",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
    "sha256": "175d05a7a582c6a267380eecd80dddf341113de67cb42e66c8a5ae4aa4b45e27",
    "geaendert": false,
    "fehler": null,
@@ -2971,8 +3022,8 @@
   {
    "id": "freie-waldorfschule-koeln-aktuelles",
    "url": "https://www.waldorfschule-koeln.de/aktuelles/",
-   "abgerufen_um": "2026-12-28T00:00",
-   "letzter_erfolg": "2026-12-28T00:00",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
    "sha256": "f324638def7d69dc8f35a10d480538bdc3efd1289ea01a2497dc24c64d78042b",
    "geaendert": false,
    "fehler": null,
@@ -2995,54 +3046,40 @@
   {
    "id": "eventguide-koeln-mit-kindern",
    "url": "https://eventguide.ai/de/koeln/mit-kindern",
-   "abgerufen_um": "2026-12-28T00:00",
-   "letzter_erfolg": "2026-12-28T00:00",
-   "sha256": "0fa5e5a870878a8059a9bd392e013fccb4e97ce03b706989869c32e979d0bb5e",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
+   "sha256": "1458af224d7e9f24d1c8e153eccff68b5750accc0cd72f298a6e14b533d63ef9",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://eventguide.ai/de/koeln/mit-kindern",
      "http_status": 200,
-     "bytes": 258196,
+     "bytes": 258435,
      "zeilen": 106,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 258196,
+   "bytes": 258435,
    "status": "ok",
    "zeilen": 106,
    "termine": 0,
    "erstabruf": false,
    "neue_zeilen": [
-    "★ 203 Veranstaltungen für Familien",
-    "[China Lights, Mo., 28. Dezember – So., 24. Januar 2027](https://eventguide.ai/de/event/china-lights-2026-12-28)",
-    "Mo., 28. Dezember – So., 24. Januar 2027",
-    "★ [Heinzels Wintermärchen, Fr., 01. Januar 2027 · 11:00 Uhr](https://eventguide.ai/de/event/heinzels-winterma-rchen-2027-01-01)",
-    "Fr., 01. Januar 2027 · 11:00 Uhr",
-    "[Kölner Hafen-Weihnachtsmarkt, Mo., 28. Dezember – So., 03. Januar 2027](https://eventguide.ai/de/event/ko-lner-hafen-weihnachtsmarkt-2026-12-28)",
-    "Mo., 28. Dezember – So., 03. Januar 2027",
-    "[14. Pfannekuchensitzung - Krickel Krakel Kreideback - Rita + der kleine SCHOSCH, Sa., 23. Januar 2027 – So., 24. Januar 2027](https://eventguide.ai/de/event/14-pfannekuchensitzung-krickel-krakel-kreideback-rita-der-kleine-schosch-2027-01-23)",
-    "Sa., 23. Januar 2027 – So., 24. Januar 2027",
-    "14. Pfannekuchensitzung - Krickel Krakel Kreideback - Rita + der kleine SCHOSCH",
-    "Bürgerzentrum Nippes",
-    "[14. Pfannekuchensitzung – Krickel Krakel Kreidebacke, Sa., 23. Januar 2027 – So., 24. Januar 2027](https://eventguide.ai/de/event/14-pfannekuchensitzung-krickel-krakel-kreidebacke-2027-01-23-451f122bdf55221a)",
-    "14. Pfannekuchensitzung – Krickel Krakel Kreidebacke",
-    "Bürgerzentrum Nippes – Scheune",
-    "★ [Kinderkostümsitzung, So., 24. Januar 2027 · 15:00 Uhr](https://eventguide.ai/de/event/kinderkostu-msitzung-2027-01-24)",
-    "Symbolbild",
-    "So., 24. Januar 2027 · 15:00 Uhr",
-    "★ Kinderkostümsitzung",
-    "Apostelgymnasium"
+    "★ 209 Veranstaltungen für Familien",
+    "[China Lights, Di., 29. Dezember – So., 24. Januar 2027](https://eventguide.ai/de/event/china-lights-2026-12-29)",
+    "Di., 29. Dezember – So., 24. Januar 2027",
+    "[Kölner Hafen-Weihnachtsmarkt, Di., 29. Dezember – So., 03. Januar 2027](https://eventguide.ai/de/event/ko-lner-hafen-weihnachtsmarkt-2026-12-29)",
+    "Di., 29. Dezember – So., 03. Januar 2027"
    ],
    "neue_termine": []
   },
   {
    "id": "engel-esel-produktionen-koeln",
    "url": "https://www.engelundesel.de",
-   "abgerufen_um": "2026-12-28T00:00",
-   "letzter_erfolg": "2026-12-28T00:00",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
    "sha256": "2267eea59fd310dbc20ba7f198e39d1bc7fb24a0be19fc6715c2b9babf4ccb3b",
    "geaendert": false,
    "fehler": null,
@@ -3065,36 +3102,53 @@
   {
    "id": "toni-singt-baby-beat-koeln",
    "url": "https://www.toni-singt.de/events/",
-   "abgerufen_um": "2026-12-28T00:00",
-   "letzter_erfolg": "2026-12-28T00:00",
-   "sha256": "2a2cea925f7787807bb6672bafe07ec32ee21c56f286dbfdf2be6eb90c5471e6",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
+   "sha256": "7c0c0276f8bbb29145f271f5d39a54c8ca4792c01f6fc762c686edd605a85c0a",
    "geaendert": true,
    "fehler": null,
    "urls": [
     {
      "url": "https://www.toni-singt.de/events/",
      "http_status": 200,
-     "bytes": 285594,
+     "bytes": 285574,
      "zeilen": 87,
      "termine": 12
     }
    ],
    "http_status": 200,
-   "bytes": 285594,
+   "bytes": 285574,
    "status": "ok",
    "zeilen": 87,
    "termine": 12,
    "erstabruf": false,
    "neue_zeilen": [
-    "28"
+    "29",
+    "★ [Karten kaufen](https://www.toni-singt.de/event/toni-singt-baby-beat-in-essen-22/)",
+    "4 Karten verfügbar",
+    "★ [Karten kaufen](https://www.toni-singt.de/event/toni-singt-baby-beat-in-koeln/)",
+    "9 Karten verfügbar",
+    "★ [Karten kaufen](https://www.toni-singt.de/event/toni-singt-baby-beat-in-essen-kray/)",
+    "7 Karten verfügbar",
+    "★ [Karten kaufen](https://www.toni-singt.de/event/toni-singt-baby-beat-in-essen-23/)",
+    "2 Karten verfügbar",
+    "[Karten kaufen](https://www.toni-singt.de/event/interne-vokalpaedagogische-grundlagen-i-toni-singt-in-loehne/)",
+    "12 Karten verfügbar",
+    "[Karten kaufen](https://www.toni-singt.de/event/vokalpaedagogische-grundlagen-i-toni-singt-in-wuppertal-2/)",
+    "[Karten kaufen](https://www.toni-singt.de/event/vokalpaedagogische-grundlagen-ii-toni-singt-in-menden/)",
+    "25 Karten verfügbar",
+    "[Karten kaufen](https://www.toni-singt.de/event/interne-vokalpaedagogische-grundlagen-ii-toni-singt-in-loehne/)",
+    "15 Karten verfügbar",
+    "[Karten kaufen](https://www.toni-singt.de/event/vokalpaedagogische-grundlagen-i-toni-singt-in-detmold-7/)",
+    "[Karten kaufen](https://www.toni-singt.de/event/musik-bewegt-dein-zukunftstag-musikpaedagogik-2027/)"
    ],
    "neue_termine": []
   },
   {
    "id": "literaturhaus-koeln-junges-literaturhaus",
    "url": "https://literaturhaus-koeln.de/programm/",
-   "abgerufen_um": "2026-12-28T00:00",
-   "letzter_erfolg": "2026-12-28T00:00",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
    "sha256": "171a0223246fbaa5da8ecb86031c699f3d06caa1db6f840030b7567c62ece388",
    "geaendert": false,
    "fehler": null,
@@ -3117,8 +3171,8 @@
   {
    "id": "vaeter-in-koeln-e-v",
    "url": "https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/",
-   "abgerufen_um": "2026-12-28T00:00",
-   "letzter_erfolg": "2026-12-28T00:00",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
    "sha256": "8ed106652402c25c0ddc485a5adedb7f2c23b9fb9bc97c9b981e809689f8985c",
    "geaendert": false,
    "fehler": null,
@@ -3126,13 +3180,13 @@
     {
      "url": "https://koelnervaeter.de/angebote/treffen-erlebnisse/vaeter-cafe-2/",
      "http_status": 200,
-     "bytes": 198402,
+     "bytes": 198400,
      "zeilen": 75,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 198402,
+   "bytes": 198400,
    "status": "ok",
    "zeilen": 75,
    "termine": 0,
@@ -3141,7 +3195,7 @@
   {
    "id": "zirkusyogakids-koeln",
    "url": "https://zirkusyogakids.de/?page_id=109",
-   "abgerufen_um": "2026-12-28T00:00",
+   "abgerufen_um": "2026-12-29T03:29",
    "letzter_erfolg": null,
    "sha256": null,
    "geaendert": false,
@@ -3160,13 +3214,13 @@
    "bytes": 0,
    "status": "fehler",
    "fehler_seit": "2026-12-23",
-   "fehler_tage": 5
+   "fehler_tage": 7
   },
   {
    "id": "theater-marabu-bonn",
    "url": "https://www.theater-marabu.de",
-   "abgerufen_um": "2026-12-28T00:00",
-   "letzter_erfolg": "2026-12-28T00:00",
+   "abgerufen_um": "2026-12-29T03:29",
+   "letzter_erfolg": "2026-12-29T03:29",
    "sha256": "bedcbd4a7e1844ab0c25acd5e977485be77c3b1f96c32dfc5661916df4a41a06",
    "geaendert": false,
    "fehler": null,
@@ -3189,8 +3243,8 @@
   {
    "id": "familienbildung-leverkusen",
    "url": "https://www.familienseminar.info/kurse",
-   "abgerufen_um": "2026-12-28T00:00",
-   "letzter_erfolg": "2026-12-28T00:00",
+   "abgerufen_um": "2026-12-29T03:30",
+   "letzter_erfolg": "2026-12-29T03:30",
    "sha256": "395f7e47c4eb6d9c6fce4141712bce64dfdc6a7428a5d9471be3f0109df4ebda",
    "geaendert": false,
    "fehler": null,
@@ -3198,13 +3252,13 @@
     {
      "url": "https://www.familienseminar.info/kurse",
      "http_status": 200,
-     "bytes": 657768,
+     "bytes": 657823,
      "zeilen": 381,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 657768,
+   "bytes": 657823,
    "status": "ok",
    "zeilen": 381,
    "termine": 0,
@@ -3213,8 +3267,8 @@
   {
    "id": "evangelische-gemeinde-ehrenfeld-angebote-fuer-kind",
    "url": "https://www.evangelisch-ehrenfeld.de/angebote-fuer/angebote-kinder/",
-   "abgerufen_um": "2026-12-28T00:00",
-   "letzter_erfolg": "2026-12-28T00:00",
+   "abgerufen_um": "2026-12-29T03:30",
+   "letzter_erfolg": "2026-12-29T03:30",
    "sha256": "965b63230b6501275c0621130a886cb9f2e1a8b9e8f82495111abbff85d17565",
    "geaendert": false,
    "fehler": null,
@@ -3237,10 +3291,10 @@
   {
    "id": "bundeskunsthalle-bonn-familienprogramm",
    "url": "https://www.bundeskunsthalle.de/familie",
-   "abgerufen_um": "2026-12-28T00:00",
-   "letzter_erfolg": "2026-12-28T00:00",
+   "abgerufen_um": "2026-12-29T03:30",
+   "letzter_erfolg": "2026-12-29T03:30",
    "sha256": "c8e66a9138511e7d11e81f963532e51e157a14169ceca0fcb12ce2d497984697",
-   "geaendert": true,
+   "geaendert": false,
    "fehler": null,
    "urls": [
     {
@@ -3256,18 +3310,13 @@
    "status": "ok",
    "zeilen": 61,
    "termine": 0,
-   "erstabruf": false,
-   "neue_zeilen": [
-    "[Kunstfrühstück So., 10. Januar, 10 – 12 Uhr](https://www.bundeskunsthalle.de/veranstaltungen/detail/27d6b094-3b6d-4790-b77c-de91a5ac2820)",
-    "[Zur Veranstaltung](https://www.bundeskunsthalle.de/veranstaltungen/detail/27d6b094-3b6d-4790-b77c-de91a5ac2820)"
-   ],
-   "neue_termine": []
+   "erstabruf": false
   },
   {
    "id": "koelnbaeder-lentpark-eislaufen",
    "url": "https://www.koelnbaeder.de/eis/lentpark/attraktionen/",
-   "abgerufen_um": "2026-12-28T00:00",
-   "letzter_erfolg": "2026-12-28T00:00",
+   "abgerufen_um": "2026-12-29T03:30",
+   "letzter_erfolg": "2026-12-29T03:30",
    "sha256": "c9315f8d1879966b6f8bbcfad749fdceea2b52c8ee2d75c28c5a016ba706ee60",
    "geaendert": false,
    "fehler": null,
@@ -3275,17 +3324,301 @@
     {
      "url": "https://www.koelnbaeder.de/eis/lentpark/attraktionen/",
      "http_status": 200,
-     "bytes": 370315,
+     "bytes": 370314,
      "zeilen": 92,
      "termine": 0
     }
    ],
    "http_status": 200,
-   "bytes": 370315,
+   "bytes": 370314,
    "status": "ok",
    "zeilen": 92,
    "termine": 0,
    "erstabruf": false
+  },
+  {
+   "id": "kunstmuseum-villa-zanders-bergisch-gladbach",
+   "url": "https://villa-zanders.de/bildung-und-vermittlung/kinder-jugendliche-und-familien/mit-baby-ins-museum/",
+   "abgerufen_um": "2026-12-29T03:30",
+   "letzter_erfolg": "2026-12-29T03:30",
+   "sha256": "ac3cb6ecc1a1024c776ef2552b741cec72e142eef95d8df6f3fee3b0f1c0865b",
+   "geaendert": true,
+   "fehler": null,
+   "urls": [
+    {
+     "url": "https://villa-zanders.de/bildung-und-vermittlung/kinder-jugendliche-und-familien/mit-baby-ins-museum/",
+     "http_status": 200,
+     "bytes": 39064,
+     "zeilen": 14,
+     "termine": 0
+    }
+   ],
+   "http_status": 200,
+   "bytes": 39064,
+   "status": "ok",
+   "zeilen": 14,
+   "termine": 0,
+   "erstabruf": true,
+   "neue_zeilen": [
+    "© Foto: Ruben Campodonico",
+    "Mechtild Frisch, Halbkreis, rot, 2003, Acryl auf Karton, perforiert, © VG Bild-Kunst, Bonn 2023",
+    "★ Mit Baby ins Museum",
+    "Jeden zweiten Dienstag des Monats von 10.30–12.00 Uhr",
+    "★ Hier haben junge Familien in einer entspannten und lockeren Atmosphäre die Möglichkeit, im Kunstmuseum Villa Zanders bei einer Führung Kunst zu erleben und anzuschauen - die Bandbreite reicht von der Romantik bis zur Gegenwartskunst. Im Anschluss haben Sie Gelegenheit zum persönlichen Austausch bei Kaffee oder Tee in den historischen Räumen der Villa Zanders.",
+    "Die nächsten Termine finden Sie in unserem [Kalender](https://villa-zanders.de/besuch/kalender/).",
+    "Wir sind voll und ganz auf Sie und Ihre Bedürfnisse eingestellt. Bei Bedarf kann gestillt, gefüttert und gewickelt werden.",
+    "★ Eingeladen sind Mütter und Väter mit ihren Babys bis 1 Jahr. Um Anmeldung wird gebeten, aber auch Kurzentschlossene sind herzlich willkommen.",
+    "★ 7 € pro Elternteil (Eintritt, Führung und Kaffee oder Tee).",
+    "Bitte beachten Sie, dass nur Barzahlung möglich ist.",
+    "Anmelden",
+    "★ Kath. Familienbildungsstätte Laurentiusstr. 4-12 51465 Bergisch Gladbach, Tel. 02202– 936390",
+    "© Fotos: Kunstmuseum Villa Zanders",
+    "© Fernsehbeitrag: WDR Lokalzeit"
+   ],
+   "neue_termine": []
+  },
+  {
+   "id": "theater-im-hof-koeln",
+   "url": "https://theater-im-hof.de/programm.html",
+   "abgerufen_um": "2026-12-29T03:30",
+   "letzter_erfolg": "2026-12-29T03:30",
+   "sha256": "d1370d299a900bfcbd0ce57c6962eb11dec38a4bd115a3ada22edaec047fb54f",
+   "geaendert": true,
+   "fehler": null,
+   "urls": [
+    {
+     "url": "https://theater-im-hof.de/programm.html",
+     "http_status": 200,
+     "bytes": 11376,
+     "zeilen": 55,
+     "termine": 0
+    }
+   ],
+   "http_status": 200,
+   "bytes": 11376,
+   "status": "ok",
+   "zeilen": 55,
+   "termine": 0,
+   "erstabruf": true,
+   "neue_zeilen": [
+    "DEZEMBER 2026",
+    "Hänsel und Gretel",
+    "★ für Kinder ab 5 Jahren, Märchenkompanie",
+    "29.12.2026, 14:00 Uhr",
+    "30.12.2026, 14:00 Uhr",
+    "★ [mehr Infos & Ticket kaufen](https://www.maerchenkompanie.de/stueck.html?slug=hansel-und-gretel)",
+    "JANUAR 2027",
+    "Layla und Minka",
+    "Спектакль «Лёля и Минька» в Кёльне.",
+    "По рассказам Михаила Зощенко",
+    "Das Theaterstück „Lelya und Minka“.",
+    "Nach Erzählungen von Michail Zoschtschenko",
+    "★ Familientheater in russischer Sprache (Kinder 6+)",
+    "Samstag, 09. Januar 2027, 14:00 Uhr und 17:00 Uhr",
+    "[Ticket kaufen](https://biletkartina.tv/ru/event/spektakl-lelya-i-minka-v-kelne-po-rasskazam-mikhaila-zoshchenko?utm_source=share&utm_medium=nativehttps://fienta.com/de/o/43586)",
+    "[PDF herunterladen](https://theater-im-hof.de/lundm.pdf)",
+    "[Trailer einsehen](https://drive.google.com/file/d/1VjkOGF0u5PPSou_8_A1AuL8FCVWuKk4j/view)",
+    "To match or not to match",
+    "von Gisela Nohl",
+    "Inszenierungskurs Schauspieltraining der Theaterakademie Köln",
+    "Premiere Freitag, 22.01.2027, 19:30 Uhr",
+    "Weitere Aufführungen:",
+    "Samstag, 23.01.2027, 19:30 Uhr",
+    "Sonntag, 24.01.2027, 19:30 Uhr",
+    "[Ticket kaufen](https://www.koelnticket.de/artist/box-theater-in-der-suedstadt/to-match-or-not-to-match-4279389/?affiliate=5SO)",
+    "Constellations",
+    "by Nick Payne",
+    "English Theatre Düsseldorf",
+    "Mittwoch, 27.01.2027 bis Samstag, 30.01.2027, jeweils 20:00 Uhr",
+    "Sonntag, 31.01.2027, 16:00 Uhr",
+    "[Ticket kaufen](https://www.english-theatre-duesseldorf.de/tickets/constellations)",
+    "[mehr Infos](https://www.english-theatre-duesseldorf.de/home)",
+    "FEBRUAR 2027",
+    "Zerboni Schauspielschule:",
+    "Aufführungen der Jahrgangsschüler/innen",
+    "Mittwoch, 10.02.27 und Mittwoch, 17.02.27, jeweils um 19:30 Uhr",
+    "geschlossene Veranstaltungen",
+    "Die Wunderübung",
+    "von Daniel Glattauer",
+    "Theater Ensemble BASDAA",
+    "premiere 19 Februar 2027 19:30 Uhr",
+    "20 Februar 2027 19:30 Uhr",
+    "21 Februar 2027 18:00 Uhr",
+    "[Ticket kaufen](https://fienta.com/de/s/die-wunderubung-von-daniel-glattauer)",
+    "MÄRZ 2027",
+    "Eine Frau braucht einen Plan",
+    "von Susanne Feiner",
+    "Ensemble Un?geschminkt",
+    "6 März 2027 19:30 Uhr",
+    "7 März 2027 18:00 Uhr",
+    "[Ticket kaufen](https://fienta.com/de?amp%3Bfbclid=PAZnRzaANIynRleHRuA2FlbQIxMQABp668N78-UsoBkv-ygAfyR-bf64qcLBqKtTnFL48dhxcu7DjmQYug1ky9cxB4_aem_IAYw8M_IOqZdIeZfyhBaxw&%3Bq=totschka&q=Eine+Frau+braucht+einen+Plan) [INFO zum Stück](https://theater-im-hof.de/efbep.pdf)",
+    "APRIL 2027",
+    "MAI 2027",
+    "JUNI 2027",
+    "JULI 2027"
+   ],
+   "neue_termine": []
+  },
+  {
+   "id": "musikschule-zauberklang-dellbrueck",
+   "url": "https://zauberklang.de/kurse/",
+   "abgerufen_um": "2026-12-29T03:30",
+   "letzter_erfolg": "2026-12-29T03:30",
+   "sha256": "38a24186dcd6dbb1d8e8731f91d915de45d8e6d035dced56f48efc3e655e2ebd",
+   "geaendert": true,
+   "fehler": null,
+   "urls": [
+    {
+     "url": "https://zauberklang.de/kurse/",
+     "http_status": 200,
+     "bytes": 293626,
+     "zeilen": 134,
+     "termine": 0
+    }
+   ],
+   "http_status": 200,
+   "bytes": 293626,
+   "status": "ok",
+   "zeilen": 134,
+   "termine": 0,
+   "erstabruf": true,
+   "neue_zeilen": [
+    "Unsere Kurse",
+    "★ Wir bieten liebevoll gestaltete Musik- und Tanzkurse voller Klang und Magie! Ob als Baby, Kind, Teen oder Erwachsener, es ist für jeden etwas dabei. Fehlt etwas, das du dir wünschst? Dann schreib uns gerne!",
+    "★ Eltern und Kinder lieben unseren kreativen Kindertanzkurs ab 1 Jahr, bei dem sowohl die Kinder als auch die Eltern viel Bewegungsfreude haben und die verschiedenen Musikstile genießen!",
+    "★ Eltern-Kind",
+    "★ Klangkinder",
+    "★ Eltern-Kind-Musikkurs",
+    "★ 0 – 3 Jahre und Babys im Bauch",
+    "★ [Tanztatzen](https://zauberklang.de/kindertanz/)",
+    "★ Eltern-Kind-Tanzkurs",
+    "★ 1 – 4 Jahre",
+    "Rhythmusriesen",
+    "★ 4 – 6 Jahre",
+    "★ Kinder",
+    "[Instrumentenkarussell](https://zauberklang.de/instrumentenkarussell/)",
+    "★ Musikkurs für Kinder",
+    "★ 5 – 8 Jahre",
+    "Zusammenspiel",
+    "Gemeinsam Musik machen",
+    "7 – 10 Jahre",
+    "[Trommelhelden](https://zauberklang.de/trommelkurs/)",
+    "Rhythmus, Spaß & Gemeinschaft",
+    "Teens",
+    "11 – 17 Jahre",
+    "Songproducing",
+    "Musikkurs für Teens",
+    "11 – 15 Jahre",
+    "Warum bei Zauberklang buchen?",
+    "Einzeltermine buchbar",
+    "keine Vertragsbindung",
+    "kleine Gruppen (max. 6)",
+    "★ plus 30min kostenlose Elternberatung",
+    "★ Eltern-Kind-Musikkurs für Kinder von 0 bis 3 Jahren & Babys im Bauch",
+    "★ Wir sitzen gemeinsam im Kreis, singen Lieder, machen Fingerspiele, Reime und Rhythmen. Wir erkunden Instrumente und tanzen kleine Tänzchen. Die Stunden werden phantasievoll und mit viel Liebe von mir vorbereitet, orientieren sich an den Jahreszeiten und Festen und halten immer wieder tolle Überraschungen bereit. Darüber hinaus wiederhole ich viele Lieder, die den Alltag von Kindern und Eltern sehr erleichtern, also z.B. Lieder für das Aufwachen, Wickeln, Warten, Hände waschen, Essen, Übergänge, Beruhigen, Einschlafen und vieles mehr!",
+    "Musiziert mit uns durch’s Jahr!",
+    "Sommermusik",
+    "Herbstmusik",
+    "★ Laternenzeit",
+    "Weihnachtsmusik",
+    "Winter & Lichter",
+    "Lieder für den Alltag: an- & ausziehen, raus- & reingehen, warten, spielen & aufräumen",
+    "Karnevalsmusik",
+    "Essen, waschen, wickeln, Zähne putzen",
+    "Oster- & Tierlieder",
+    "Frühlingsmusik",
+    "Trommelmusik",
+    "Urlaubsmusik",
+    "★ Sowohl für die Erwachsenen als auch für die Kinder gilt: Alles kann, nichts muss! Die Kinder können sich im Raum frei bewegen und alle können mitmachen oder auch einfach genießen, in dem sie nur zuschauen und zuhören. Im Kurs habt ihr die wunderbare Gelegenheit, andere Eltern kennenzulernen, euch auszutauschen oder zu verabreden. Gerne könnt ihr mir eure Liedwünsche mitteilen, mich nach Texten, Noten oder Spotify- und Youtube-Links fragen.",
+    "★ Für Babys im Bauch, auf dem Arm oder in der Tage",
+    "★ Wir lassen für die Babys Instrumente erklingen. Im Bauch, auf dem Arm oder in der Trage lassen wir unsere Babys beim Tanzen unseren Rhythmus spüren. Ab ca. der 26. Schwangerschaftswoche können Babys im Bauch bereits Stimmen, Geräusche, Klänge und Musik wahrnehmen. Die Lieder, die wir singen, wird dein Baby später außerhalb des Bauches wiedererkennen, sich sehr darüber freuen und ganz viel Sicherheit, Geborgenheit und Liebe spüren. Mit den Liedern, die Übergänge im Alltag extrem erleichtern, seid ihr bestens ausgerüstet für einen gelungenen Start ins Leben!",
+    "Auf einen Blick",
+    "★ Was: Eltern-Kind-Musikkurs für Kinder von 0-3 Jahren mit erwachsener Bezugsperson",
+    "★ Wann: montags 9:30 – 10:15 Uhr + 30 min kostenlose Elternberatung",
+    "★ Wie lange: 45min Musik machen + 30min kostenlose Elternberatung",
+    "Wo: Musikschule Zauberklang, Bergisch Gladbacher Str. 437 in Holweide",
+    "★ Anreise: 3 Auto-Parkplätze direkt am Haus, Hof für Fahrräder, Platz für Kinderwagen im Hausflur, Straßenbahnhaltestelle Vischeringstraße 5 Gehminuten entfernt",
+    "★ Wer: Anna Buchin, Pädagogin, Musikschulleiterin & Elterncoach",
+    "Einzeltermine buchbar!",
+    "★ Alle Kurstermine sind einzeln buchbar. So habt ihr maxibale Flexibilität. Sobald mindestens 4 Eltern-Kind-Paare bis 21 Uhr des Vorabends einen Kurstermin gebucht haben, findet der Kurs statt. Bei Nichterreichen der Mindestteilnehmerzahl wird eure Buchung automatisch storniert. Verabredet euch also gerne mit Freund*innen, Nachbar*innen, Mamas aus eurem Rückbildungskurs, Stillgruppe, Krabbelgruppe etc. Ich freue mich auf euch!",
+    "“Meine Tochter hatte sehr sehr sehr viel Spaß in deinem Kurs und auch ich bin begeistert.”",
+    "Mama S.",
+    "★ “Sehr zu empfehlen! Wir haben den Kurs sehr gerne besucht. Mussten aufgrund der Eingewöhnung nun leider aufhören. Sowohl für Mama als auch fürs Kind ein Riesen Spaß!” Mama L.",
+    "★ “Ich möchte dir ein Lob aussprechen: Deine Kurse machen nicht nur meinem Kind Spaß, sondern auch mir machen sie ganz viel Freude! Ich bin danach so ruhig und glücklich! ” Mama S.",
+    "Tanztatzen",
+    "★ Kreativer Eltern-Kind-Tanzkurs für Kinder von 1 bis 4 Jahren",
+    "★ Auch Kleinkinder wollen schon tanzen! Sicher habt ihr das schon bemerkt, wenn ihr Musik angemacht habt! Wippt dein Kind mit den Knien? Deshalb gibt es nun diesen wunderbaren Eltern-Kind-Tanzkurs für Kinder ab ca. Laufalter bis einschließlich 4 Jahren.",
+    "★ Im hellen Tanzraum tauchen die Kleinkinder zusammen mit euch (Mama, Papa, Oma, Opa oder eine andere Bezugsperson) ein in phantasievolle Körper- und Bewegungserfahrungen. Zu verschiedenen Musikstilen entwickle ich phantasievolle Tanz-, Bewegungs- und Entspannungsideen, mit denen ihr viel Rhythmusgefühl entwickelt und vielfältige Stimmungen genießen könnt. Die Ideen könnt ihr ganz einfach auch zuhause in der Küche weitertanzen. 🙂 Lasst euch verzaubern! Ich freue mich auf euch!",
+    "★ Was: Tanzkurs für Kinder von 1-4 Jahren mit einem Elternteil/Bezugsperson",
+    "Wo: Tanzraum von Ballett-Dance Akademie, Leskanpark, Waltherstr. 49-51, 51069 Köln",
+    "Aufgepasst: Der Leskanpark ist groß. Kommt beim ersten Mal früher, um die Ballettschule zu finden. An jedem Tor findet ihr einen Lageplan. Die Ballettschule liegt an der Seite der S-Bahngleise.",
+    "★ Von wem: Anna Buchin, Pädagogin, Musikschulleiterin und Elterncoach",
+    "★ Wie viel: 44€/Eltern-Kind-Paar/Monat",
+    "Schnupperstunde für 10€ buchbar!",
+    "Eine einzelne Schnupperstunde kann online gebucht werden. Ich rate euch gerne zu einer längeren Schnupperzeit von beispielsweise 4-6 Terminen. Da der Kurs monatlich kündbar ist, könnt ihr einfach einen festen Platz buchen und macht damit alles richtig! 🙂",
+    "★ Eltern-Kind-Musikkurs für Kinder von 4 bis 6 Jahren",
+    "★ Jedes Kind und jedes Elternteil erhält eine Trommel. Wir sitzen im Kreis und machen viele fantasievolle Trommelspiele. Die Kinder lernen über die Trommel mit viel Freude wichtige Grundlagen der Musik wie Rhythmik, Dynamik, Groove, Breaks und vieles mehr.",
+    "★ Neben dem Trommeln fließen immer wieder fantasievolle Musikspiele ein, in denen weitere musikalische Grundfähigkeiten erlernt werden wie auditive Aufmerksamkeit, fantasievoller Umgang mit Musik in Geschichten und im Alltag, Verbinden von Musik mit Ausdruck, Bewegung und Tanz. Dabei können die Kinder verschiedene Instrumente kennenlernen und ausprobieren, z.B. Klavier, Gitarre, Ukulele, Glockenspiel, Samba-Instrumente etc.",
+    "Alle Stunden werden abwechslungsreich, kreativ und liebevoll von mir vorbereitet, orientieren sich an den Jahreszeiten und Festen und halten immer wieder tolle Überraschungen bereit. Wir nutzen ausserdem die Kraft und Magie der Musik, um uns mit Liedern und Affirmationen zu stärken und zu feiern! 🙂",
+    "★ Was: Eltern-Kind-Musikkurs für Kinder von ca. 4-6 Jahren mit erwachsener Bezugsperson",
+    "★ Wo: Feierhalle, Waldorfkita An der Aue, Seels Klosterhöfchen 2, 51069 Köln Dellbrück",
+    "Wie oft: 1 mal wöchentlich, je 45min Musik",
+    "Eine einzelne Schnupperstunde kann online gebucht werden. Ich rate euch gerne zu einer längeren Schnupperzeit von beispielsweise 4-6 Terminen. Da der Kurs monatlich kündbar ist, könnt ihr dafür einfach einen festen Platz buchen und macht damit alles richtig! 🙂",
+    "Trommelhelden",
+    "★ Musikkurs für Kinder von 7 bis 10 Jahren",
+    "Rhythmus, Spaß und Gemeinschaft!",
+    "★ Trommeln macht Kindern nicht nur Spaß – es stärkt Selbstvertrauen, Konzentration, Kreativität und das Gefühl, Teil einer Gemeinschaft zu sein.",
+    "★ In unserem Trommelkurs erleben die Kinder die faszinierende Welt der Rhythmen. Gemeinsam entdecken wir mitreißende Grooves, fantasievolle Rhythmusspiele, Body-Percussion, kleine Trommelstücke und jede Menge musikalische Abenteuer.",
+    "★ Rhythmen lassen sich besonders leicht lernen, wenn sie mit Sprache verbunden werden. Deshalb werden bei uns Rhythmen nicht nur getrommelt, sondern mit magischen Worten lebendig gemacht, die das Lernen erleichtern und die Kinder an ihre eigenen Stärken sowie an die Schönheit der Welt erinnern.",
+    "“Du bist toll! Ganz einfach wundervoll!”",
+    "★ Was: Trommelkurs für Kinder von 7-10 Jahren",
+    "Instrumentenkarussell",
+    "★ Musikkurs für Kinder von 5 bis 8 Jahren",
+    "★ Die Kinder entdecken grundlegende Elemente von Musik wie Klangfarben, Harmonien, Melodien, Tonhöhen, Rhythmen, Instrumente, Musikstile und viiieeeeles mehr. Die Freude an Musik wird geweckt bzw. weiter gefördert. Durch Lieder, Tänze, rhythmische Bewegungen, Spiele, Rätsel, Klanggeschichten und gemeinsames Musizieren tauchen die Kinder ganzheitlich in die zauberhafte Welt der Musik ein. Musik tut Körper und Seele gut und bereichert viele Entwicklungsbereiche.",
+    "★ Die Musikpädagogin bietet durch die abwechslungsreiche und phantasievolle Gestaltung der Stunden den Kinder sowohl Impulse und Anleitung, als auch Zeit zum selbstständigen Ausprobieren und Entwickeln der eigenen Kreativität. Dadurch können das intuitive Musikverständnis, erste Kenntnisse und praktische Fähigkeiten der Kinder wachsen. Dies macht nicht nur unglaublich viel Spaß, sondern ist auch eine ideale Ausgangsbasis für ihre weitere musikalische Reise.",
+    "★ Außerdem haben die Kinder viel Zeit, verschiedene Instrumente kennenzulernen und selbst auszuprobieren. Mit dabei sind: Klavier, Gitarre, E-Gitarre, Ukulele, Gesang, Geige, Cajon und andere Percussion-Instrumente. Einfach Spielweisen entführen sie schon in den Zauber des jeweiligen Instruments und zuletzt wird sogar ein kleines Zusammenspiel möglich. Sie lernen außerdem bereits die entsprechende Körperhaltung und Anschlagtechnik kennen, die für das Spielen der Instrumente von Vorteil ist. Der Kurs kann gerne mehrmals belegt werden, solange wie die Kinder Freude daran haben und bis sie sich ent …",
+    "★ Was: Musikkurs mit Instrumentenkarussell für Kinder von 5-8 Jahren",
+    "Wo: Musikschule Zauberklang, Bergisch Gladbacher Str. 437, 51067 Köln Holweide",
+    "Buchung: Blockkurse von ca. 4-6 Terminen im Voraus buchbar",
+    "Wer: Greta Pumpe",
+    "★ Der Unterricht findet in Kleingruppen von max. 5 Kindern statt. Die Kurse sind nicht aufeinander aufbauend. Es gibt über das ganze Jahr verteilt Kurse, z.B. Frühlingsmusik, Sommermusik, Herbstmusik, Wintermusik, Tiermusik etc., die nach Belieben hintereinander gebucht werden können. In der ersten Stunde dürfen die Eltern als sicherer Hafen mit im Musikraum sitzen, wenn die Kinder sich das wüschen. Ab der 2. Stunde werden die Kinder eingeladen, den Kurs ohne elterliche Begleitung zu besuchen. Für die Eltern gibt es im Flur und in unserem anderen Musikraum genug Platz zum Warten und Quatschen.",
+    "★ Musikkurs für Kinder von 7 – 10 Jahren und für Teens von 11-17 Jahren",
+    "★ Musik machen macht Spaß! Doch gemeinsam Musik zu machen, bringt eine Freude, die man nicht beschreiben kann. Du musst sie erlebt haben! Bei diesem Musikkurs machen die Kinder gemeinsam Musik. Alle Kinder können mitmachen! Es ist egal, ob sie schon bei uns im Einzelunterricht sind oder nicht. Jeder spielt mit seinem Instrument und seinen Fähigkeiten mit!",
+    "★ In dem Kurs erleben die Kinder, wie viel Spaß das gemeinsame Musizieren macht, was eine sehr wichtige und großartige Erfahrung ist. Darüber hinaus lernen sie unglaublich viel: Sie entwickeln ein Gefühl für andere Instrumente, für Struktur und Dynamik in der Musik. Sie erarbeiten ein kleines gemeinsames Repertoire, das sie auch auf die Bühne bringen können. Sie lernen, auf die anderen Stimmen zu hören. Sie können neue Instrumente ausprobieren. Und vieles vieles mehr!",
+    "★ Was: Musikkurs für Kinder von 7-10 Jahren und von 11-17 Jahren, mit verschiedenen Instrumenten",
+    "Wo: Musikschule Zauberklang, Bergisch Gladbacher Str. 437, 51067 Köln Holweide, Raum Straße",
+    "Wieoft: 1 mal wöchentlich, je 45min Musik",
+    "Einstieg jederzeit möglich, monatlich kündbar. Kleingruppen von 2 bis 4 Schüler:innen.",
+    "Nutzt diese Gelegenheit gerne zusammen mit euren Freund*innen!",
+    "10€ monatlichen Rabatt für Schüler*innen, die unseren Einzelunterricht besuchen!",
+    "Musikkurs für Teens von 11 bis 15 Jahren",
+    "Du interessierst dich für Musik und digitale Medien? Du hast total Lust, deinen eigenen Song zu produzieren? Egal ob du schon musikalische Vorerfahrung hast oder noch nicht: Mit uns kannst du deinen eigenen Song produzieren.",
+    "★ Liebe Eltern, schenkt eurem Teen ein unvergessliches Erlebnis: In unserem Songproducing-Kurs wird Musik zum Abenteuer! Euer Teen lernt nicht nur die Grundlagen des Songwritings und Produzierens, sondern kann auch seine eigenen Songs komponieren und aufnehmen – von der ersten Idee bis zum fertigen Track! Ganz nebenbei können die Kids ihre Fähigkeiten an verschiedenen Instrumenten entdecken oder ausbauen!",
+    "Unser Kurs ist speziell darauf ausgerichtet, die Kreativität zu fördern und digitale Fähigkeiten in der Musikproduktion zu vermitteln. Ganz gleich, ob euer Teen bereits musikalische Vorkenntnisse hat oder einfach nur Spaß an Musik und digitalen Medien – wir holen es dort ab, wo es steht.",
+    "✔ Förderung von Kreativität, Teamarbeit und Selbstvertrauen",
+    "✔ Erweiterung von sowohl digitalen als auch musikalischen Fähigkeiten",
+    "✔ Einblick in die Welt der Musikproduktion – von Beats bis zu Vocals",
+    "✔ Am Ende des Kurses: Der erste eigene Song zum Mitnehmen!",
+    "Musik ist nicht nur ein Hobby, sie ist eine Sprache, die jeder sprechen kann – egal, wie alt du bist oder woher du kommst.",
+    "Es macht uns sehr glücklich zu wissen, dass unser Wirken weit über die Schule hinausgeht. Denn wenn unsere Schüler*innen mit ihrem Zauberklang andere Menschen verzaubern, wird die Welt noch bunter!",
+    "[Unser Team](https://zauberklang.de/team)",
+    "Finde deinen Zauberklang!",
+    "Telefon & WhatsApp:",
+    "+49 (0) 156 - 7937 8801",
+    "Email:",
+    "[E-Mail]",
+    "[Kontakt](https://zauberklang.de/kontakt)",
+    "[AGB](https://zauberklang.de/agb)",
+    "[Impressum](https://zauberklang.de/impressum)",
+    "[DSGVO](https://zauberklang.de/dsgvo)",
+    "[Kündigung](https://zauberklang.msvplus.de/online-kuendigung/)",
+    "[Widerruf](https://zauberklang.msvplus.de/online-widerruf/)",
+    "kreativ sein",
+    "Musik erleben",
+    "Zauberklang finden",
+    "Copyright © 2026 Musikschule Zauberklang. Alle Rechte vorbehalten."
+   ],
+   "neue_termine": []
   }
  ]
 }

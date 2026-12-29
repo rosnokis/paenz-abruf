@@ -6,23 +6,15 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [„Der fliegende Koffer"](https://www.kaenguru-online.de/kalender/fuer-minis/der-fliegende-koffer/2026-12-27)
-★ Ein Krabbeltheater-Stück für Kinder ab 2 Jahren nach Hans C. Andersen
-27.12.2026
-10:00 Uhr
-Horizont Theater
-Köln
-★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-27)
-So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzirkus
-11:30 Uhr
-★ [„Die Kuh Swantje"](https://www.kaenguru-online.de/kalender/fuer-minis/die-kuh-swantje/2026-12-28)
-★ Das Ensemble Nicopoulos zeigt ein Krabbeltheater für Kinder ab 2 Jahren
-28.12.2026
-★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-28)
 ★ [„Moby Dünn"](https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-29)
 ★ Ein Krabbeltheaterstück für Kinder von 2 bis 5 Jahren
 29.12.2026
+10:00 Uhr
+Horizont Theater
+Köln
 ★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-29)
+So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzirkus
+11:30 Uhr
 ★ [„Moby Dünn"](https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-30)
 30.12.2026
 ★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-30)
@@ -44,8 +36,8 @@ So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzi
 10.01.2027
 ★ [Kunstzwerge](https://www.kaenguru-online.de/kalender/fuer-minis/kunstzwerge/2027-01-10)
 ★ Kunstworkshop für Kinder von 1 bis 2 Jahren
-12:00 Uhr
 10:30 Uhr
+12:00 Uhr
 Bundeskunsthalle Bonn
 Bonn
 ★ [„BlubberBlasen SeifenZauber"](https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2027-01-10)
@@ -64,3 +56,10 @@ Bergisch Gladbach
 Auf einer griechischen Insel verirrt sich eine kleine Eidechse in einen Transporter
 15.01.2027
 11:00 Uhr
+★ [„Spieglein, Spieglein"](https://www.kaenguru-online.de/kalender/fuer-minis/spieglein-spieglein/2027-01-16)
+★ Das Ensemble Nicopoulos zeigt ein Krabbeltheater für Kinder ab 2 Jahren
+16.01.2027
+★ [„Die Prinzessin auf der Erbse"](https://www.kaenguru-online.de/kalender/fuer-minis/2-die-prinzessin-auf-der-erbse/2027-01-16)
+★ [„Moby Dünn"](https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2027-01-17)
+17.01.2027
+★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2027-01-17)

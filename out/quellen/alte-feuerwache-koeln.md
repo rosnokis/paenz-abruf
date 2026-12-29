@@ -26,10 +26,8 @@ MO
 24
 25
 26
+27
 28
-SO 27.12.
-[SO 27.12. Narcotics Anonymous | persisch 14:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-persisch-13/)
-[SO 27.12. Narcotics Anonymous 18:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-6/)
 DI 29.12.
 [DI 29.12. Anonyme Alkoholiker 19:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-6/)
 MI 30.12.

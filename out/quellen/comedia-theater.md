@@ -51,7 +51,7 @@ Die nächsten Termine
 Di 19:00 Uhr
 [Annette Frier: FUN FACTS witzig, wichtig, richtig »](https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-annette-frier/)
 Comedia Theater (Roter Saal)
-[Tickets](https://rausgegangen.de/events/annette-frier-fun-facts-witzig-wichtig-richtig-0/)
+[Hinweis](https://tickets.qultor.de/veranstaltungshinweis)
 31.12.
 Do 19:00 Uhr
 [Silvester Spektakel in der HALLE »](https://comedia-koeln.de/magazin/silvester-spektakel-in-der-halle/)
@@ -72,7 +72,6 @@ So 19:00 Uhr
 14.1.
 Do 20:00 Uhr
 [Abdul Kader Chahin: Ehrenlos »](https://comedia-koeln.de/programm/unsere-gaeste/abdul-kader-chahin-ehrenlos/)
-[Hinweis](https://tickets.qultor.de/veranstaltungshinweis)
 17.1.
 So 18:00 Uhr
 Premiere

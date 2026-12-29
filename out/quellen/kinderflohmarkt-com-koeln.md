@@ -3,7 +3,7 @@
 ## Quelle: https://kinderflohmarkt.com/de/koeln/
 ★ [Kinderflohmärkte Köln](https://kinderflohmarkt.com/de/koeln/) [Nordrhein-Westfalen / NRW, DE](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/)
 ★ Termine für Flohmärkte und Basare in Köln, um gebrauchte Kindersachen zu verkaufen & zu finden
-★ 14 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln
+★ 15 aktuelle Kinderflohmarkt / Babybasar-Termine in Köln
 ★ 🙋🏻‍♀️ Der Kauf von Baby- und Kinder-Ausstattung sowie -bekleidung ist erfahrungsgemäß nicht billig 💸 und
 die lieben Kleinen wachsen schnell heraus, so dass oft schöne und gut erhaltene Teile einfach
 nicht mehr benötigt werden.
@@ -162,6 +162,18 @@ weitere Informationen vorsortierte Börse, von klein bis Groß. Auch viel in gro
 Zubehör und Spielzeug auch sehr vielfältig.
 Kontakt Anmeldung ab 27.12.2026 ausschließlich per Mail [E-Mail] unter Angabe der Größen und Großteile. Es ist ein vorsortierter Markt, d.h. Es gibt keine eigenen Tische.
 ★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/moenchengladbach/gemeindehaus-hinter-der-kirche-41189-wickrathberg-3898/)
+Sonntag,
+28. Februar 2027
+★ Kinderflohmarkt Stadthalle Hilden
+Stadthalle Hilden
+40721 Hilden
+Datum 28.02.2027 Zeit
+11 - 16 Uhr
+Fritz-Gressard-Platz 1,
+★ Am 28. Februar 2027 findet in der Stadthalle Hilden ein großer Kinderflohmarkt statt. Auf 1.500 m² gibt es Kl..
+★ weitere Informationen Am 28. Februar 2027 findet in der Stadthalle Hilden ein großer Kinderflohmarkt statt. Auf 1.500 m² gibt es Kleidung, Spielzeug und vieles mehr. 11–16 Uhr, Eintritt 4 €, Kinder bis 14 Jahre frei.
+★ Kontakt [mein-kinderflohmarkt.de/](https://mein-kinderflohmarkt.de/)
+★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hilden/stadthalle-hilden-40721-hilden-10838/)
 ★ Kinderflohmärkte & Kinderbasare im März 2027
 6. März 2027
 ★ Kinderflohmarkt und Schulranzenbasar
@@ -203,7 +215,6 @@ Schluchtstrasse 19,
 13. März 2027
 ★ Mein Kinderkram Hilden
 Gemeindezentrum an der Friedenskirche Hilden
-40721 Hilden
 Datum 13.03.2027 Zeit
 14 - 17 Uhr
 Molzhausweg 2,
@@ -220,7 +231,6 @@ Seien Sie herzlich willkommen!
 ★ Kontakt [www.mein-kinderkram.de](https://www.mein-kinderkram.de)
 ★ [Details & Kontakt](https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hilden/gemeindezentrum-an-der-friedenskirche-hilden-40721-hilden-1677/)
 ★ Kinderflohmärkte & Kinderbasare im Mai 2027
-Sonntag,
 23. Mai 2027
 ★ Vorsortierter Kindersachenflohmarkt Sommer 2027
 ★ Familienzentrum Hippolytusgarten

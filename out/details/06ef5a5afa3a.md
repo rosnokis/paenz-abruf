@@ -1,5 +1,5 @@
 URL: https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623
-ABGERUFEN: 2026-12-27T23:51
+ABGERUFEN: 2026-12-29T03:22
 VON: tickets.yml
 
 Der König verschenkt was
@@ -83,7 +83,7 @@ Wed
 30
 03:00 PM
 04:10 PM
-[buy ticket Der König verschenkt was December 30, 2026 15:12](https://shop.oper.koeln/webshop/webticket/shop?event=2243)
+sold out
 Wed, 30.12.2026, 15:00
 [Lana Sophie Westendorf](https://www.oper.koeln/westendorf-lana-sophie)
 [Ferhat Baday](https://www.oper.koeln/baday-ferhat)
@@ -93,7 +93,6 @@ Friday, 1 January 2027
 Fri
 01
 [Der König verschenkt was](https://www.oper.koeln/produktion/der-koenig-verschenkt-was)
-[buy ticket Der König verschenkt was January 01, 2027 15:01](https://shop.oper.koeln/webshop/webticket/shop?event=2245)
 Fri, 01.01.2027, 15:00
 [Lena Geiger](https://www.oper.koeln/geiger-lena)
 [Wonjun Kim](https://www.oper.koeln/kim-wonjun)

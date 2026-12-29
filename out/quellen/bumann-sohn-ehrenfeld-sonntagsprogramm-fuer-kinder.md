@@ -1,99 +1,28 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 25 to Dec 26](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
-[PARTY // TOO HOT](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
-Fri, Dec 25, 2026
-10:00 PM
-22:00
-Sat, Dec 26, 2026
-5:00 AM
-05:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20TOO%20HOT&dates=20261225T210000Z/20261226T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/25/toohot?format=ical)
-FREITAG / 25.12.26 / 22:00 - 05:00
-TOO HOT
-DJ: JULES MILANO
-MUSIC: HIPHOP x R&B x HOUSE x LATE 90s x EARLY 00s
-FREE ENTRY
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
-[Dec 26 to Dec 27](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
-[Party](https://www.bumannundsohn.de/programm?category=Party)
-[PARTY // FELIZ BUMIDAD](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
-7:00 PM
-19:00
-Sun, Dec 27, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD&dates=20261226T180000Z/20261227T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2?format=ical)
-SAMSTAG / 26.12.26 / 19:00 - 05:00
-FELIZ BUMIDAD VOL. 2
-LA VENGANZA DE SANTA
-PERREO x CUMBIA x REGGAETON x BAILE
-FREE ENTRY - INDOOR
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
-[Dec 27 1:00 PM 13:00](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency)
-[DJ](https://www.bumannundsohn.de/programm?category=DJ), [Party](https://www.bumannundsohn.de/programm?category=Party)
-[Coffee Frequency](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency)
-Sunday, December 27, 2026
-1:00 PM
-6:00 PM
-13:00
-18:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Coffee%20Frequency&dates=20261227T120000Z/20261227T170000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency?format=ical)
-SONNTAG / 27.12.26 / 13:00 - 18:00
-GOOD COFFEE x GOOD MUSIC x GOOD ENERGY
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency)
-[Dec 27 to Dec 28](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
-[Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
-[KARAOKE](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
-Mon, Dec 28, 2026
-1:00 AM
-01:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261227T180000Z/20261228T000000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/27/karaoke?format=ical)
-SONNTAG / 27.12.26 / 19:00
-KARAOKE
-BRING YOUR FAVOURITE SONGS & FRIENDS!
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
-[Dec 28 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
+[Dec 29 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
 [Konzert](https://www.bumannundsohn.de/programm?category=Konzert)
-[OK KID Jahresabschluss-Zusatzkonzert](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
-Monday, December 28, 2026
+[OK KID Jahresabschluss-Konzert](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
+Tuesday, December 29, 2026
 6:30 PM
 9:00 PM
 18:30
 21:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=OK%20KID%20Jahresabschluss-Zusatzkonzert&dates=20261228T173000Z/20261228T200000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert?format=ical)
-MONTAG / 28.12.26 / 18:30 - 21:00
-Einlass: 18:30 Uhr
-Beginn: 19:00 Uhr
-SOLD OUT
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
-[Dec 28 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
-[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
-[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261228T173000Z/20261228T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo?format=ical)
-MONTAG / 28.12.26 / 18:30 - 22:00
-★ Bringt gerne eure eigenen Tassen & Stifte mit – so seid ihr bestens vorbereitet. Für Tassen von uns verlangen wir 2,50€ Pfand pro Tasse. Teilnahme ab 18 Jahren.
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-11)
-Auch ohne Reservierung dürft ihr mitspielen.
-Eintritt ist frei.
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
-[Dec 29 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
-[OK KID Jahresabschluss-Konzert](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
-Tuesday, December 29, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=OK%20KID%20Jahresabschluss-Konzert&dates=20261229T173000Z/20261229T200000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert?format=ical)
 DIENSTAG / 29.12.26 / 18:30 - 21:00
+Einlass: 18:30 Uhr
+Beginn: 19:00 Uhr
+SOLD OUT
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
 [Dec 31 to Jan 1](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
+[Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
 [SILVESTER PARTY // LIBERTÉ - Die schönste Party der Welt!](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
 Thu, Dec 31, 2026
 Fri, Jan 1, 2027
+5:00 AM
+05:00
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=SILVESTER%20PARTY%20%2F%2F%20LIBERT%C3%89%20-%20Die%20sch%C3%B6nste%20Party%20der%20Welt%21&dates=20261231T200000Z/20270101T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte?format=ical)
 MITTWOCH / 31.12.26 / 21:00 - 05:00
@@ -106,6 +35,7 @@ MUSIC: R&B x AFRO x POP x SINGALONGS x HITSx HYMNEN
 [TICKETS](https://t.rausgegangen.de/tickets/silvester-party-liberte-die-schonste-party-der-welt-1)
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
 [Jan 1 to Jan 2](https://www.bumannundsohn.de/programm/2027/01/01/dayone)
+[DJ](https://www.bumannundsohn.de/programm?category=DJ), [Party](https://www.bumannundsohn.de/programm?category=Party)
 [PARTY // DAY ONE](https://www.bumannundsohn.de/programm/2027/01/01/dayone)
 8:00 PM
 20:00
@@ -113,23 +43,32 @@ Sat, Jan 2, 2027
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20DAY%20ONE&dates=20270101T190000Z/20270102T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2027/01/01/dayone?format=ical)
 FREITAG / 01.01.2027 / 20:00 - 05:00
+FREE ENTRY
 [View Event →](https://www.bumannundsohn.de/programm/2027/01/01/dayone)
-[Jan 2 to Jan 3](https://www.bumannundsohn.de/programm/2027/01/02/boogienights)
-[PARTY // BOOGIE NIGHTS](https://www.bumannundsohn.de/programm/2027/01/02/boogienights)
+[Jan 2 to Jan 3](https://www.bumannundsohn.de/programm/2027/01/02/housegemacht)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [DJ](https://www.bumannundsohn.de/programm?category=DJ)
+[PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2027/01/02/housegemacht)
+10:00 PM
+22:00
 Sun, Jan 3, 2027
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BOOGIE%20NIGHTS&dates=20270102T210000Z/20270103T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2027/01/02/boogienights?format=ical)
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HOUSEGEMACHT&dates=20270102T210000Z/20270103T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2027/01/02/housegemacht?format=ical)
 SAMSTAG / 02.01.27 / 22:00 - 05:00
-Boogie Nights
+HOUSEGEMACHT
+DJ: SAHIL
 MUSIC: HOUSE
-[View Event →](https://www.bumannundsohn.de/programm/2027/01/02/boogienights)
+[View Event →](https://www.bumannundsohn.de/programm/2027/01/02/housegemacht)
 [Jan 7 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2027/01/07/gluehweinbingo)
+[Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2027/01/07/gluehweinbingo)
 Thursday, January 7, 2027
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20270107T173000Z/20270107T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2027/01/07/gluehweinbingo?format=ical)
 DONNERSTAG / 07.01.27 / 18:30 - 22:00
+★ Bringt gerne eure eigenen Tassen & Stifte mit – so seid ihr bestens vorbereitet. Für Tassen von uns verlangen wir 2,50€ Pfand pro Tasse. Teilnahme ab 18 Jahren.
 [RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-12)
+Auch ohne Reservierung dürft ihr mitspielen.
+Eintritt ist frei.
 [View Event →](https://www.bumannundsohn.de/programm/2027/01/07/gluehweinbingo)
 [Jan 8 to Jan 9](https://www.bumannundsohn.de/programm/2027/01/08/toohot)
 [PARTY // TOO HOT](https://www.bumannundsohn.de/programm/2027/01/08/toohot)
@@ -138,6 +77,9 @@ Sat, Jan 9, 2027
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20TOO%20HOT&dates=20270108T210000Z/20270109T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2027/01/08/toohot?format=ical)
 FREITAG / 08.01.27 / 22:00 - 05:00
+TOO HOT
+DJ: JULES MILANO
+MUSIC: HIPHOP x R&B x HOUSE x LATE 90s x EARLY 00s
 [View Event →](https://www.bumannundsohn.de/programm/2027/01/08/toohot)
 [Jan 9 to Jan 10](https://www.bumannundsohn.de/programm/2027/01/09/housegemacht)
 [PARTY // HOUSEGEMACHT](https://www.bumannundsohn.de/programm/2027/01/09/housegemacht)
@@ -145,7 +87,6 @@ Sun, Jan 10, 2027
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20HOUSEGEMACHT&dates=20270109T210000Z/20270110T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2027/01/09/housegemacht?format=ical)
 SAMSTAG / 09.01.27 / 22:00 - 05:00
-HOUSEGEMACHT
 DJ: ESZTER x STEFFEN DAMM
 [View Event →](https://www.bumannundsohn.de/programm/2027/01/09/housegemacht)
 [Jan 14 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2027/01/14/gluehweinbingo)
@@ -253,6 +194,65 @@ Wed, Feb 10, 2027
 DIENSTAG / 09.02.2027 / 16:00 - 03:00
 [TICKETS](https://t.rausgegangen.de/tickets/karneval-dienstag-2027)
 [View Event →](https://www.bumannundsohn.de/programm/2027/02/09/karnevaldienstag2027)
+[Dec 28 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
+[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
+Monday, December 28, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261228T173000Z/20261228T210000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo?format=ical)
+MONTAG / 28.12.26 / 18:30 - 22:00
+[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-11)
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
+[Dec 28 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
+[OK KID Jahresabschluss-Zusatzkonzert](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=OK%20KID%20Jahresabschluss-Zusatzkonzert&dates=20261228T173000Z/20261228T200000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert?format=ical)
+MONTAG / 28.12.26 / 18:30 - 21:00
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/28/okkidjahresabschlusszusatzkonzert)
+[Dec 27 to Dec 28](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
+[KARAOKE](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
+Sun, Dec 27, 2026
+7:00 PM
+19:00
+Mon, Dec 28, 2026
+1:00 AM
+01:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=KARAOKE&dates=20261227T180000Z/20261228T000000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/27/karaoke?format=ical)
+SONNTAG / 27.12.26 / 19:00
+KARAOKE
+BRING YOUR FAVOURITE SONGS & FRIENDS!
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/27/karaoke)
+[Dec 27 1:00 PM 13:00](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency)
+[Coffee Frequency](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency)
+Sunday, December 27, 2026
+1:00 PM
+6:00 PM
+13:00
+18:00
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Coffee%20Frequency&dates=20261227T120000Z/20261227T170000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency?format=ical)
+SONNTAG / 27.12.26 / 13:00 - 18:00
+GOOD COFFEE x GOOD MUSIC x GOOD ENERGY
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/27/coffeefrequency)
+[Dec 26 to Dec 27](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
+[Party](https://www.bumannundsohn.de/programm?category=Party)
+[PARTY // FELIZ BUMIDAD](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
+Sat, Dec 26, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20FELIZ%20BUMIDAD&dates=20261226T180000Z/20261227T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2?format=ical)
+SAMSTAG / 26.12.26 / 19:00 - 05:00
+FELIZ BUMIDAD VOL. 2
+LA VENGANZA DE SANTA
+PERREO x CUMBIA x REGGAETON x BAILE
+FREE ENTRY - INDOOR
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/26/felizbumidadvol2)
+[Dec 25 to Dec 26](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
+[PARTY // TOO HOT](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
+Fri, Dec 25, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20TOO%20HOT&dates=20261225T210000Z/20261226T040000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/25/toohot?format=ical)
+FREITAG / 25.12.26 / 22:00 - 05:00
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/25/toohot)
 [Dec 23 to Dec 24](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 [KARAOKE](https://www.bumannundsohn.de/programm/2026/12/23/karaoke)
 Wed, Dec 23, 2026
@@ -479,58 +479,5 @@ Sun, Dec 6, 2026
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BOOGIE%20NIGHTS&dates=20261205T210000Z/20261206T040000Z)
 [ICS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights?format=ical)
 SAMSTAG / 05.12.26 / 22:00 - 05:00
+Boogie Nights
 [View Event →](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
-[Dec 5 3:30 PM 15:30](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
-[Augsburg - 1. FC Köln](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
-Saturday, December 5, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Augsburg%20-%201.%20FC%20K%C3%B6ln&dates=20261205T143000Z/20261205T163000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln?format=ical)
-SAMSTAG / 05.12.26 / 15:30 - 17:30
-Augsburg - 1. FC Köln
-LIVE auf dem Ehrenfelder Weihnachtsmarkt
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/5/augsburgkoeln)
-[Dec 5 2:00 PM 14:00](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
-[GIRLHOOD - XMAS TOUR](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=GIRLHOOD%20-%20XMAS%20TOUR&dates=20261205T130000Z/20261205T170000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour?format=ical)
-SAMSTAG / 05.12.26 / 14:00 - 18:00
-[TICKETS](https://ticket2go.de/tickets-kaufen/xmas-day-raves-k%C3%B6ln-k%C3%B6ln-ehrenfeld-05-12-2026-6036)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/5/girlhoodxmastour)
-[Dec 4 to Dec 5](https://www.bumannundsohn.de/programm/2026/12/04/crush)
-[PARTY // CRUSH](https://www.bumannundsohn.de/programm/2026/12/04/crush)
-Fri, Dec 4, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20CRUSH&dates=20261204T210000Z/20261205T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/04/crush?format=ical)
-FREITAG / 04.12.26 / 22:00 - 05:00
-CRUSH
-DJ: da.mian
-MUSIC: HIPHOP x RnB x CLASSICS
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/04/crush)
-[Dec 3 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
-[Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
-Thursday, December 3, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20261203T173000Z/20261203T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo?format=ical)
-DONNERSTAG / 03.12.26 / 18:30 - 22:00
-[RESERVIERUNG](https://t.rausgegangen.de/tickets/gluhwein-bingo-7)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/03/gluhweinbingo)
-[Dec 2 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
-[Concert: COILGUNS](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
-Wednesday, December 2, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Concert%3A%20COILGUNS&dates=20261202T180000Z/20261202T210000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/02/coliguns?format=ical)
-MITTWOCH / 02.12.26 / 19:00 - 22:00
-COILGUNS
-[TICKETS](https://www.eventim.de/event/coilguns-bumann-sohn-21774651/)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/02/coliguns)
-[Dec 1 7:00 PM 19:00](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
-[Love at first slide - Queer Edition](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)
-Tuesday, December 1, 2026
-11:30 PM
-23:30
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Love%20at%20first%20slide%20-%20Queer%20Edition&dates=20261201T180000Z/20261201T223000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition?format=ical)
-DIENSTAG / 01.12.26 / 19:00 - 23:30
-Power Point Dating by Rausgegangen
-[TICKETS](https://rausgegangen.de/events/queer-love-at-first-slide-koln-power-point-dating-by-rausgeg-0/)
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/01/loveatfirstslidequeeredition)

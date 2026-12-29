@@ -22,30 +22,18 @@ Weitere Termine und Angebote
 [Musikalische Angebote der evangelischen Kirchengemeinde Köln-Porz](https://www.kirchenmusik-porz.de/weitere-musikalische-angebote)
 
 ## Quelle: https://www.kirchenmusik-porz.de/veranstaltungstermine
-[Datei herunterladen](https://cdn.website-editor.net/s/35a5488e2a9845ddb8c264a9e8bcdfd0/files/uploaded/Jahresprogramm_2024_web.pdf?Expires=1800351712&Signature=c00DtIuS67TY2~3~NqK44kvRUeFhoW6-KE5FD9g8mMwyuFVR5St8gaKrcPZvTIqOTgsPM4QVCG~cu9UmrwBlkExz-1zHGbWhWPIO7RcdjMXAx~PdRSY5sfj4DqcA0dV4HJhS~WUt96bsNvJRFDk3etZfHrYqgAEXOLHLKlwt-J3Enzd5zgc7DTTlWp8TcNSlM3UHMh6NWPujRZiHMK3yKuPv1lzX5WGvKNFoE6IuYwGOa3LFHeXWcHG8R0vXdSrVVH~78IHJBiP6t~8gOHVNr9WHAzA0MlsEAHcbcKp9FIBHv0OYzV7Z-rx~qv7XunDPhEJBZ0qCBqbwhxRASH8mDg__&Key-Pair-Id=K2NXBXLF010TJW)
+[Datei herunterladen](https://cdn.website-editor.net/s/35a5488e2a9845ddb8c264a9e8bcdfd0/files/uploaded/Jahresprogramm_2024_web.pdf?Expires=1801080821&Signature=QF2dQb~7B~Jcx343rt33QHyZxe3W313k3s0UtgOnBlkZXMm3dYoimkbC7k8HlMv3xW5Hyo95cOjUgp8~GUVjw-blSkj1X3-A7rMc8-ZcYt2Ix4-U8mFV~azNM4r9UkHD9Ekpqjrf~qSXxIoP8nAdXyl2x7G6vetTxj4HXfUNyu3pJAmYagLwjA9aCxf1RgdZwE0J9yrabjdCPYmg~Hn~4pGSirF5m71UOc8Gswhp~r3qqU94ftLGPhab3MSqmbIqkpOiVIvhb8xeiFfiJt1i19coAV5Ja7Sr0BC2KmPSOLG-CuN5VVz4wuwj2V2CkxkU35lb-vqgEZzkaPpUReNdPQ__&Key-Pair-Id=K2NXBXLF010TJW)
 Konzerte und Veranstaltungen 2026
 Sie möchten über unsere Termine auf dem Laufenden bleiben? Abonnieren Sie unseren Newsletter!
-Sonntag, 13. Dezember, 17 Uhr
-Markuskirche
-F. Mendelssohn Bartholdy: Lobgesang op. 52
-Anna Herbst, Sopran
-Ulrike Mertens, Sopran
-Fabian Strotmann, Tenor
-Porzer Kantorei
-Kantorei „Coro con Spirito“ Dellbrück (Einstudierung Mechthild Brand)
-Neues Rheinisches Kammerorchester
-Leitung: Thomas Wegst
-Eintritt:
-VVK 20 €, erm. 12 €, Abendkasse 25 €, erm. 15 €
-Das Konzert ist in einer ersten Aufführung unter der Leitung von Mechthild Brand bereits am Samstag, den 12.12. um 19.30 Uhr in der
-Trinitatiskirche Köln
-zu hören.
 Samstag, 13. März 2027, 15 Uhr
+Markuskirche
 Moderiertes Abschiedskonzert mit Highlights aus
 26 Jahren
+Porzer Kantorei
 Jazz- und Gospelchor „Keep On Singing"
 ★ Kinder- und Jugendchöre der Gemeinde
 Ein Sinfonieorchester
+Leitung: Thomas Wegst
 Eintritt frei
 Ostersonntag, 28. März 2027, 11 Uhr
 Entpflichtungsgottesdienst Kantor Thomas Wegst
@@ -53,6 +41,18 @@ Jazz- und Gospelchor „Keep On Singing“
 Solisten und Orchester
 Liturgie: Pfarrer Andreas Daniels
 Vergangene Veranstaltungen
+Sonntag, 13. Dezember, 17 Uhr
+F. Mendelssohn Bartholdy: Lobgesang op. 52
+Anna Herbst, Sopran
+Ulrike Mertens, Sopran
+Fabian Strotmann, Tenor
+Kantorei „Coro con Spirito“ Dellbrück (Einstudierung Mechthild Brand)
+Neues Rheinisches Kammerorchester
+Eintritt:
+VVK 20 €, erm. 12 €, Abendkasse 25 €, erm. 15 €
+Das Konzert ist in einer ersten Aufführung unter der Leitung von Mechthild Brand bereits am Samstag, den 12.12. um 19.30 Uhr in der
+Trinitatiskirche Köln
+zu hören.
 Sonntag, 8. November, 17 Uhr
 Akkordeonkonzert
 (Instrument des Jahres 2026)

@@ -2,15 +2,15 @@
 
 ## Quelle: https://eventguide.ai/de/koeln/mit-kindern
 ★ Events mit Kindern in Köln
-★ 203 Veranstaltungen für Familien
+★ 209 Veranstaltungen für Familien
 ★ Was kannst du in Köln mit Kindern unternehmen? Hier findest du aktuelle Veranstaltungen mit Familienbezug. Prüfe auf der Eventseite Altersempfehlung, Zeiten und Eintritt, bevor ihr loszieht.
 [Cirque Bouffon – Harmonia, So., 03. Januar 2027 · 17:30 Uhr](https://eventguide.ai/de/event/cirque-bouffon-2027-01-03-a1c652af595d12e8)
 So., 03. Januar 2027 · 17:30 Uhr
 Cirque Bouffon – Harmonia
 Kirche St. Michael
 ab 59,50 €
-[China Lights, Mo., 28. Dezember – So., 24. Januar 2027](https://eventguide.ai/de/event/china-lights-2026-12-28)
-Mo., 28. Dezember – So., 24. Januar 2027
+[China Lights, Di., 29. Dezember – So., 24. Januar 2027](https://eventguide.ai/de/event/china-lights-2026-12-29)
+Di., 29. Dezember – So., 24. Januar 2027
 China Lights
 Kölner Zoo
 [Der kleine Eisbär, Do., 31. Dezember – Di., 05. Januar 2027](https://eventguide.ai/de/event/der-kleine-eisba-r-2026-12-31-62b070e3ade2ad7a)
@@ -48,18 +48,18 @@ Heumarkt
 [LeseWelten, Sa., 02. Januar 2027 – Sa., 30. Januar 2027](https://eventguide.ai/de/event/lesewelten-2027-01-02)
 Sa., 02. Januar 2027 – Sa., 30. Januar 2027
 LeseWelten
-[Linus Faber - Eine magische Elfenmission, Mi., 30. Dezember · 17:00 Uhr](https://eventguide.ai/de/event/linus-faber-eine-magische-elfenmission-2026-12-30)
-Mi., 30. Dezember · 17:00 Uhr
-Linus Faber - Eine magische Elfenmission
-Volksbühne Am Rudolfplatz
-ab 31,75 €
 ★ [Die Zauberflöte für die ganze Familie, Di., 29. Dezember · 15:00 Uhr](https://eventguide.ai/de/event/die-zauberflo-te-fu-r-die-ganze-familie-2026-12-29-e4272d253c875a76)
 Di., 29. Dezember · 15:00 Uhr
 ★ Die Zauberflöte für die ganze Familie
 Theater am Tanzbrunnen
 ab 31,40 €
-[Kölner Hafen-Weihnachtsmarkt, Mo., 28. Dezember – So., 03. Januar 2027](https://eventguide.ai/de/event/ko-lner-hafen-weihnachtsmarkt-2026-12-28)
-Mo., 28. Dezember – So., 03. Januar 2027
+[Linus Faber - Eine magische Elfenmission, Mi., 30. Dezember · 17:00 Uhr](https://eventguide.ai/de/event/linus-faber-eine-magische-elfenmission-2026-12-30)
+Mi., 30. Dezember · 17:00 Uhr
+Linus Faber - Eine magische Elfenmission
+Volksbühne Am Rudolfplatz
+ab 31,75 €
+[Kölner Hafen-Weihnachtsmarkt, Di., 29. Dezember – So., 03. Januar 2027](https://eventguide.ai/de/event/ko-lner-hafen-weihnachtsmarkt-2026-12-29)
+Di., 29. Dezember – So., 03. Januar 2027
 Kölner Hafen-Weihnachtsmarkt
 Am Schokoladenmuseum Köln
 [lit.COLOGNE, Fr., 26. Februar 2027 – So., 14. März 2027](https://eventguide.ai/de/event/lit-cologne-2027-02-25)

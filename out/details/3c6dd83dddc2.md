@@ -1,5 +1,5 @@
 URL: https://www.qultor.de/veranstaltungen/trude
-ABGERUFEN: 2026-12-24T00:44
+ABGERUFEN: 2026-12-29T03:22
 VON: qultor-kinder
 
 Scala Theater - das kölsche Lustspielhaus: TRUDE
@@ -7,9 +7,9 @@ Wat e ordinär Frauezemmer. Leck mich am Aasch.
 Vorschaubild © Scala Theater | Veranstaltungsbild © Scala Theater
 Beschreibung Spieltermine
 Nächster Termin
-Sonntag 27.12.2026, 17:30 Uhr
+Dienstag 29.12.2026, 19:30 Uhr
 Scala Theater
-Alle 109 Termine & Tickets
+Alle 107 Termine & Tickets
 Beschreibung
 ca. 180 Minuten
 Mit Pause
@@ -23,12 +23,10 @@ Hätz, Geföhl un Tschingderassabum!
 Termine und Tickets
 Spieltermine
 Alle Termine: Scala Theater, Hohenzollernring 48, 50672 Köln
-Sonntag 27.12.2026 17:30 Uhr
+Dienstag 29.12.2026 19:30 Uhr
 [Scala Theater](https://www.qultor.de/kulturschaffende/scala-theater)
 Hohenzollernring 48 | 50672 Köln
 [Ticketlink](https://scala.koeln/termine-tickets/)
-Montag 28.12.2026 19:30 Uhr
-Dienstag 29.12.2026 19:30 Uhr
 Mittwoch 30.12.2026 19:30 Uhr
 Donnerstag 31.12.2026 17:30 Uhr
 Samstag 02.01.2027 19:30 Uhr
@@ -138,10 +136,8 @@ Sonntag 27.06.2027 17:30 Uhr
 Schaltfläche: Abschnitte dieser Seite
 Schaltfläche: Weiterlesen
 Schaltfläche: Termin teilen
-Schaltfläche: Alle 109 Termine anzeigen
+Schaltfläche: Alle 107 Termine anzeigen
 Schaltfläche: Cookie-Einstellungen
-Termin (strukturiert): 2026-12-27T17:30:00+01:00 | TRUDE | Scala Theater | Hohenzollernring 48, 50672 Köln | EventScheduled
-Termin (strukturiert): 2026-12-28T19:30:00+01:00 | TRUDE | Scala Theater | Hohenzollernring 48, 50672 Köln | EventScheduled
 Termin (strukturiert): 2026-12-29T19:30:00+01:00 | TRUDE | Scala Theater | Hohenzollernring 48, 50672 Köln | EventScheduled
 Termin (strukturiert): 2026-12-30T19:30:00+01:00 | TRUDE | Scala Theater | Hohenzollernring 48, 50672 Köln | EventScheduled
 Termin (strukturiert): 2026-12-31T17:30:00+01:00 | TRUDE | Scala Theater | Hohenzollernring 48, 50672 Köln | EventScheduled
@@ -160,3 +156,5 @@ Termin (strukturiert): 2027-01-22T19:30:00+01:00 | TRUDE | Scala Theater | Hohen
 Termin (strukturiert): 2027-01-23T19:30:00+01:00 | TRUDE | Scala Theater | Hohenzollernring 48, 50672 Köln | EventScheduled
 Termin (strukturiert): 2027-01-24T17:30:00+01:00 | TRUDE | Scala Theater | Hohenzollernring 48, 50672 Köln | EventScheduled
 Termin (strukturiert): 2027-01-28T19:30:00+01:00 | TRUDE | Scala Theater | Hohenzollernring 48, 50672 Köln | EventScheduled
+Termin (strukturiert): 2027-01-29T19:30:00+01:00 | TRUDE | Scala Theater | Hohenzollernring 48, 50672 Köln | EventScheduled
+Termin (strukturiert): 2027-01-30T19:30:00+01:00 | TRUDE | Scala Theater | Hohenzollernring 48, 50672 Köln | EventScheduled

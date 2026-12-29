@@ -110,9 +110,17 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+★ [Diakoniespende 2026/2027: Jetzt spenden für Kinder, Jugendliche und Familien in Krisen](https://www.kirche-koeln.de/diakoniespende-2026-2027-mehr-unterstuetzung-fuer-kinder-jugendliche-und-familien-in-krisen/)
+29. Dezember 2026
+★ Schulischer Druck, Konflikte in der Familie oder die Trennung der Eltern: Nicht immer können Kinder und Jugendliche ihre Sorgen allein bewältigen. Mit der diesjährigen Diakoniespende unterstützt der Evangelische Kirchenverband Köln …
+★ [weiterlesen](https://www.kirche-koeln.de/diakoniespende-2026-2027-mehr-unterstuetzung-fuer-kinder-jugendliche-und-familien-in-krisen/)
+[Wie nagelt man einen Pudding an die Wand? Faschismusprophylaxe in Zeiten der Polykrise](https://www.kirche-koeln.de/wie-nagelt-man-einen-pudding-an-die-wand-faschismusprophylaxe-in-zeiten-der-polykrise/)
+28. Dezember 2026
+„Droht ein neuer Faschismus?“ Unter diesem Titel sprach Richard Gebhardt, Politikwissenschaftler, Publizist und Referent in der Erwachsenenbildung, im Haus der …
+[weiterlesen](https://www.kirche-koeln.de/wie-nagelt-man-einen-pudding-an-die-wand-faschismusprophylaxe-in-zeiten-der-polykrise/)
 [Wenn das alte Jahr schmerzt und das neue Angst macht: Evangelische TelefonSeelsorge Köln ist da](https://www.kirche-koeln.de/silvester-und-neujahr-nicht-allein-evangelische-telefonseelsorge-koeln-bietet-rund-um-die-uhr-unterstuetzung-duplicate-66261/)
 27. Dezember 2026
-Während viele dankbar auf das vergangene Jahr zurückblicken und voller Hoffnung ins neue starten, blicken manche auf ein Jahr voller Schmerz und Verlust zurück. Oder in eine Zukunft, die ihnen …
+Während viele dankbar auf das vergangene Jahr zurückblicken und voller Hoffnung ins neue starten, blicken manche auf ein Jahr voller …
 [weiterlesen](https://www.kirche-koeln.de/silvester-und-neujahr-nicht-allein-evangelische-telefonseelsorge-koeln-bietet-rund-um-die-uhr-unterstuetzung-duplicate-66261/)
 [Neues probieren, gut essen, Gemeinschaft erleben: Die FBS Köln kocht sich ins erste Quartal](https://www.kirche-koeln.de/neues-probieren-gut-essen-gemeinschaft-erleben-die-fbs-koeln-kocht-sich-ins-erste-quartal/)
 Nach Weihnachten sind die Festtagsbraten, Plätzchen und schweren Soßen meist aufgegessen, und die Küche darf wieder leichter werden. Genau dafür …
@@ -129,14 +137,6 @@ Können wir einander in Zeiten von Krieg, gesellschaftlicher Spaltung und persö
 24. Dezember 2026
 „Denn siehe, ich will ein Neues schaffen, jetzt wächst es auf, erkennt ihr’s denn nicht?“ – Jesaja 43,19 Ein Jahr …
 [weiterlesen](https://www.kirche-koeln.de/wir-wuenschen-frohe-und-gesegnete-weihnachten/)
-[Unsere Wochentipps: Kirchengemeinden laden zu Weihnachtsgottesdiensten ein](https://www.kirche-koeln.de/unsere-wochentipps-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein/)
-23. Dezember 2026
-Natürlich haben wir heute besondere Wochentipps: Die evangelischen Kirchengemeinden in Köln und Region laden dazu ein, gemeinsam Weihnachten zu feiern. …
-[weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-kirchengemeinden-laden-zu-weihnachtsgottesdiensten-ein/)
-[Wenn Weihnachten wehtut: Ein offenes Ohr für Sorgen und Ängste](https://www.kirche-koeln.de/evangelische-telefonseelsorge-koeln-ist-rund-um-die-uhr-da-auch-an-weihnachten-2/)
-22. Dezember 2026
-Während andere Weihnachtsgeschenke aussuchen, suchen manche Menschen einen Blumenstrauß für ein Grab aus. Während sich viele auf gemeinsame Stunden mit …
-[weiterlesen](https://www.kirche-koeln.de/evangelische-telefonseelsorge-koeln-ist-rund-um-die-uhr-da-auch-an-weihnachten-2/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und
@@ -239,7 +239,7 @@ Skip to Main Content
 [Büros und Öffnungszeiten](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/kontakt/index.html)
 [Veranstaltungen](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/veranstaltungen/)
 [Archiv](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/archiv/)
-["Miteinander"](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/Pfarrnachrichten_2026/pfarrnachrichten_2026_51-52.pdf)
+["Miteinander"](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/Pfarrnachrichten_2026/pfarrnachrichten_2027_01-02.pdf)
 Aktuelle Wochenmitteilungen
 [Pastoralkonzept MauNieWei](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/Pastoralkonzept_online.pdf)
 [Caritas in MauNieWei](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/2023_aktuell/2023_Flyer_Caritas.pdf)
@@ -261,12 +261,12 @@ ist online
 16.08.2020
 Firmung - Wiedereintritt/Konversion - Erwachsenentaufe
 Der Pfarrverband MauNieWei im Kölner Norden umfasst die katholischen Kirchengemeinden der Stadtteile Mau enheim, Nie hl und Wei denpesch: [St. Qurinus](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/quirinus/index.html), [Salvator](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/salvator/index.html), [St. Katharina](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/st_katharina/index.html), [St. Clemens](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/ueber_uns/kirchorte/s …
-Heiligabend
-1. Lesung: Jesaja 62,1-5
-2. Lesung: Apostelgeschichte 13,16-17.22-25
+★ Fest der Heiligen Familie (Sonntag in der Weihnachtsoktav)
+1. Lesung: Sirach 3,2-6.12-14
+2. Lesung: Kolosser 3,12-21
 [Erläuterungen zu den Sonntagslesungen](https://www.bibelwerk.de/verein/was-wir-bieten/sonntagslesungen/6-sonntagslesungen/)
-Evangelium: Lesejahr ABC - Matthäus 1,1-25
-[Erläuterung zum Sonntagsevangelium](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/W_Abend_Mt1_1-25_Stowasser.pdf)
+Evangelium: Lesejahr B - Lukas 2,22-40
+[Erläuterung zum Sonntagsevangelium](https://gemeinden.erzbistum-koeln.de/export/sites/gemeinden/seelsorgebereich-mauniewei/.content/.galleries/downloads/2Feb_Darstellung_Lk2_22-40_Dorn.pdf)
 Bibelprojekt des Erzbistums Köln mit den
 Auslegungen der Sonntagslesungen
 [in-principio.de](https://www.in-principio.de/sonntags-lesungen/jahr-uebersicht/Lesejahr-A-2025-2026/)

@@ -52,6 +52,19 @@
   "quelle": "https://kinderflohmarkt.com/de/koeln/"
  },
  {
+  "name": "Kinderflohmarkt Stadthalle Hilden, Stadthalle Hilden",
+  "startDate": "2027-02-28T11:00:00+01:00",
+  "endDate": "2027-02-28T16:00:00+01:00",
+  "location": {
+   "name": "Stadthalle Hilden",
+   "address": "Fritz-Gressard-Platz 1, 40721 Hilden"
+  },
+  "url": "https://kinderflohmarkt.com/de/nordrhein-westfalen-nrw/hilden/stadthalle-hilden-40721-hilden-10838/",
+  "eventStatus": "EventScheduled",
+  "kinder": true,
+  "quelle": "https://kinderflohmarkt.com/de/koeln/"
+ },
+ {
   "name": "Kindersachenflohmarkt, Waldorfhaus e.V.",
   "startDate": "2027-03-06T10:00:00+01:00",
   "endDate": "2027-03-06T13:00:00+01:00",

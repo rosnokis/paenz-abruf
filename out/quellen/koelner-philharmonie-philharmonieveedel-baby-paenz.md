@@ -4,66 +4,6 @@
 ★ PhilharmonieVeedel Pänz
 Concerts for children aged 2 and above
 ★ Here you'll find music for families and nursery groups! Right in the neighbourhood, musical journeys of discovery invite you to join in, marvel and dream. There's something for every taste: exciting jazz grooves, wistful melodies from faraway lands and thrilling ensemble music from yesterday and today.
-Thu
-11.02.2027
-10:30
-[2-6 years](https://www.koelner-philharmonie.de/en/events?tags=45)
-[Family](https://www.koelner-philharmonie.de/en/events?tags=26)
-[Im Veedel](https://www.koelner-philharmonie.de/en/events?tags=29)
-Bürgerzentrum Chorweiler
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9536)
-»So bin ich«
-[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8140&language=en)
-Fri
-12.02.2027
-Bürgerzentrum Nippes – Altenberger Hof
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9537)
-[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8141&language=en)
-16:00
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9538)
-Sat
-13.02.2027
-15:00
-Bürgerhaus Kalk
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9539)
-Sun
-14.02.2027
-11:00
-COMEDIA Theater
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9540)
-14:00
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9541)
-Mon
-15.02.2027
-Bürgerzentrum Ehrenfeld (BüzE)
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9542)
-[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8146&language=en)
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9543)
-Wed
-17.02.2027
-Bürgerzentrum Engelshof e. V.
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9544)
-[Tickets](https://tickets.koelner-philharmonie.de/webshop/webticket/shop?mandant=300&event=8148&language=en)
-15.04.2027
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9552)
-»Traumfänger«
-16.04.2027
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9553)
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9554)
-17.04.2027
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9555)
-18.04.2027
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9556)
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9557)
-19.04.2027
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9558)
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9559)
-26.06.2027
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9567)
-»Überraschung«
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9568)
-27.06.2027
-★ [PhilharmonieVeedel Pänz](https://www.koelner-philharmonie.de/en/events/philharmonieveedel-paenz/9569)
 
 ## Quelle: https://www.koelner-philharmonie.de/en/events?tags=26
 Concerts

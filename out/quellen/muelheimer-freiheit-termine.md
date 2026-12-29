@@ -8,33 +8,9 @@
 [Termine](https://koeln-muelheim.de/termine.php)
 Filter
 Suche
-Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
-Schallplatten-Börse in der Stadthalle Köln, Jan-Wellem-Straße 2, 51065 Köln-Mülheim (Bild Schallplattenbörse)
-[Lageplan / OSM](https://www.openstreetmap.org/)
-[Schallplatten-Börsen](https://www.schallplatten-boersen.de/)
-[Stadthalle Köln](https://www.stadthalle-koeln.de/)
-Schallplattenbörse in der Stadthalle Köln
-Mülheim - Am Sonntag, den 27. Dezember 2026 von 11:00 - 16:00 Uhr, findet in der Stadthalle wieder die Schallplatten- & CD-Börse Köln statt. Auch im Börsenangebot sind Musik -DVDs, Kassetten, Poster, Books, Sammlerzubehör und Fan-Souvenirs.
-★ Über 50 Aussteller bieten an diesem Tag ein riesiges Angebot an Tonträgern jeder Art und Stilrichtung seit den 50er Jahren bis zu den aktuellsten Neuerscheinungen. Der Eintritt kostet 5,- Euro, Kinder bis 12 Jahre frei.
-Ab den 90er Jahren begann der Siegeszug der CD's, die die Platten verdrängten. Heute hat sich der Wind wieder gedreht und CD's wiederum sind auf dem Rückzug. Nun sind etwa zwei Drittel des Börsenangebotes aus Vinyl. (PR)
-[Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
-[Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
-Lichtspiele Kalk - Dune: Part Three
-Kalk - Am Sonntag, den 27. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
-Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
-Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
-Die Rettung der Sternenfee Mira © Scimmedia
-[Aktuelle Termine](https://galileum.ticketfritz.de/Event/Kalender/0/6268?Typ=Stichwort&Wert=%C3%B6ffentlich)
-[Galileum Solingen](http://galileum-solingen.de/)
-[Wikipedia](https://de.wikipedia.org/wiki/Galileum_Solingen)
-Polaris und das Geheimnis der Polarnacht
-★ Solingen - Am Sonntag, den 27. Dezember 2026 seht ihr im Galileum um 16:30 Uhr [Polaris und das Geheimnis der Polarnacht](https://galileum-solingen.de/shows/polaris-und-das-geheimnis-der-polarnacht/), eine liebevolle und unterhaltsame Entdeckungsreise für die ganze Familie!
-Im Juli 2019 wurde das Planetarium das erste Mal geöffnet. Viele Jahre sammelte der Verein Walter-Horn-Gesellschaft Geld. Jetzt ist das Planetarium fertig. Entstanden ist ein hochmodernes Planetarium, das in Europa einzigartig ist.
-Der Leiter der Solinger Sternwarte, Frank Lungenstraß, ist begeistert: "Noch nie wurde in einen freistehenden Kugelgas-Behälter ein Planetarium eingebaut.“ Durch zwei nur 4 m große Öffnungen wurde das Bau-Material in die Kugel bugsiert. (WDR)
-Lichtspiele Kalk: Barrio Triste
-Kalk - Am Montag, den 28. Dezember 2026 zeigen die Lichtspiele Kalk um 22:00 Uhr den Film [Barrio Triste](https://www.filmstarts.de/kritiken/1000027882.html) in der spanischen Originalsprachfassung mit deutschen Untertiteln.
 Die Zauberflöte im Theater am Tanzbrunnen Rheinparkweg 1 50679 Köln
 [Aktuelle Termine](https://koelncongress.de/eventkalender/)
+[Lageplan / OSM](https://www.openstreetmap.org/)
 [Tanzbrunnen / Wikipedia](http://de.wikipedia.org/wiki/Tanzbrunnen)
 ★ Die Zauberflöte für die ganze Familie
 ★ Deutz - Am Dienstag, den 29. Dezember 2026, wird um 15:00 Uhr im Theater am Tanzbrunnen "Die Zauberflöte" in einer kindgerechten Fassung für die ganze Familie aufgeführt.
@@ -46,7 +22,13 @@ Völkerball im Palladium
 Mülheim - Am Dienstag, den 29. Dezember 2026 um 20:00 Uhr, ist Völkerball zu Gast im Palladium. Einlass ist um 18:30 Uhr. Das Gebäude wurde 1899 als Maschinenbauhalle gebaut und dient seit 1998 als Veranstaltungsort, hauptsächlich für Konzerte.
 Betrieben wird das Palladium von der Köln Event Veranstaltungs- Gesellschaft mbH, die auch das E-Werk betreibt. Das Palladium hat Platz für bis zu 4.000 Besucher. (Wikipedia)
 Das Palladium ist mit dem KVB-Bus 150 gut zu erreichen, der zwischen Corintostraße und Bahnhof Mülheim pendelt. Mit der Bahn geht es bis zu Keupstraße und dann einige Meter zu Fuß. Wer mit dem Auto kommt, sollte auf der Carlswerkstraße einen Parkplatz finden. (rb/MF)
+Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
+[Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
+[Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
+Lichtspiele Kalk - Dune: Part Three
 Kalk - Am Dienstag, den 29. Dezember 2026 zeigen die Lichtspiele Kalk um 16:00 Uhr und um 19:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
+Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
+Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
 Kalk - Am Mittwoch, den 30. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
 Silvesterlauf im Dünnwalder Busch (Grafik OSM)
 [Anmeldeformular Silvesterlauf](http://silvesterlauf.lt-dtv.de/silvesterlauf/all/)
@@ -74,6 +56,33 @@ GAG-Silvesterlauf 2026
 Höhenberg - Am letzten Tag im Jahr noch mal die Laufschuhe schnüren? Das nächste Mal wird am Donnerstag, den 31. Dezember 2026 ab 11.00 Uhr der GAG-Silvesterlauf in der Merheimer Heide ausgetragen.
 Der Silvesterlauf zählt zu den ältesten Volksläufen in der Region Köln. Start und Ziel ist das TuS-Stadion im Sportpark Höhenberg. Die Strecke ist ebenerdig und amtlich vermessen. Gelaufen wird die 10 km-Strecke durch die Merheimer Heide.
 Auskünfte erhalten Sie beim TUS Köln rrh., Olpener Str. 278, 51103 Köln, [E-Mail] und auf der Homepage. Sie können sich ab sofort für den diesjährigen Silvesterlauf anmelden. Anmeldeschluss ist der 27.12.25. (TUS Köln)
+Konzert im Forum, Am Büchelter Hof 9, 51373 Leverkusen (Bild © Forum)
+[Aktuelle Termine](https://www.kulturstadtlev.de/forum/eigene-veranstaltungen/)
+Silvesterkonzert im Forum 2026
+Leverkusen - Am Donnerstag, den 31. Dezember 2026, geben die Bayerphilharmoniker ab 17:00 Uhr ein [Silvesterkonzert](https://lust-auf-leverkusen.de/veranstaltung/silvesterkonzert/) im großen Saal des Forum Leverkusen.
+Zentraler Spielort ist das Kulturzentrum Forum mit angeschlossenem Restaurant, das außer einem Theater mit fast 1.000 Plätzen Räume für Messen, Ausstellungen und Versammlungen von Unternehmen, Organisationen und Vereinen bietet. [(Kulturstadt Lev)](https://www.kulturstadtlev.de/)
+Kommentar: Vom Mülheimer Bahnhof aus ist man mit der S-Bahn in wenigen Minuten dort. Der Weg lohnt sich, nicht nur für die überregional bekannten Jazz-Tage. Schauen Sie mal in die aktuellen Termine. Es muss nicht immer Köln sein. (rb/MF)
+Café Toré im Kulturbunker, Berliner Straße 20, 51063 Köln-Mülheim (Eigenes Bild)
+[Kulturbunker Mülheim](https://kulturbunker-muelheim.de/)
+Müllemer Jung – Lesung mit Gabriel Gerling
+Mülheim - Eine [Lesung](https://kulturbunker-muelheim.de/event/mullemer-jung-lesung-mit-gabriel-gerling/) mit dem Autor Gabriel Gerling erwartet Bersucherinnen und Besucher des Café Toré am Donnerstag, den 31. Dezember 2026 um 16:00 Uhr.
+In einer besonderen Lesung widmet sich der in Köln-Mülheim aufgewachsene Autor Gabriel Gerling den Müllemer und Kölner Schauplätzen seiner Bücher. Neben der Lesung gibt der Autor Einblicke in die Entstehung seiner Figuren und erzählt von der Bedeutung der Lokalgeschichte für sein literarisches Schaffen.
+Im Anschluss an die Lesung besteht die Möglichkeit, den Abend gemeinsam im Café Toré ausklingen zu lassen. Eintritt: gegen Spende - Anmeldung: per E-Mail an [E-Mail] oder über Instagram (@gabgerling) (PR)
+© Grafik OSM
+[Stadt Köln dazu](https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/gemeinsam-leuchten-zusammen-leben)
+Lichtshow an Silvester
+Köln - An Silvester, dem 31. Dezember 2026 gibt es unter dem Motto „Gemeinsam leuchten, zusammen leben“ eine Lichtshow am [Kölner Dom](https://www.openstreetmap.org/). Die Fassaden des Römisch-Germanischen Museums und des Domhotels werden mit Videoprojektionen angestrahlt.
+Los geht die künstlerische Aktion am Silvesterabend um 18:30 Uhr. Die Illumination läuft bis 01:00 Uhr nachts. Um Mitternacht gibt es eine besondere Lichtinszenierung zum Start ins neue Jahr. Gezeigt werden Motive aus der Kölner Geschichte und Kultur.
+Außerdem soll die Lichtkunst für Werte wie Respekt, Toleranz und Gemeinschaft stehen. Auf ein Bühnen- und Musikprogramm verzichtet die Stadt dieses Jahr allerdings wegen der baulichen Einschränkungen am Roncalliplatz. [(RadioKöln)](https://www.radiokoeln.de/artikel/besondere-lichtshow-an-silvester-2841620)
+Kommentar von Spottdrossel am 28.12.2026
+Wir können das neue Jahr damit beginnen, kurz über das Wort Lichtshow nachzudenken. Wäre Lichtschau nicht auch in Ordnung? Und wenn schon englisch, dann bitte Lightshow. Aber Lichtshow ist doch eine doofe Mischung, so wie Vanillepudding mit Senf..
+Ein neues Jahr? Mir reicht schon ein neuer Tag.. (© rb/MF)
+[Neujahrsfest / Wikipedia](http://de.wikipedia.org/wiki/Neujahrsfest)
+[Vorsatz / Wikipedia](http://de.wikipedia.org/wiki/Vorsatz_%28Theologie%29)
+Neujahr 2027 (§)
+Mülheim - Willkommen am Freitag, den 01. Januar 2027 im neuen Jahr! So frisch und unberührt bekommen wir es nie wieder. Wir gehen am Neujahrstag gerne früh vor die Türe, meist kurz nach Tagesanbruch.
+Zu Fuß, mit dem Rad oder Auto. Die Geschäfte sind zu, die Menschen im Bett. Auf der Straße ist niemand. Ein paar Gestalten trifft man schon, aber die sind nicht sehr menschenähnlich. Für kurze Zeit sind wir gefühlt allein auf der Welt.
+Das neue Jahr wird wunderbar: Wir machen pünktlich die Steuer und essen weniger Fleisch und mehr Obst und Gemüse. Wir trinken weniger Bier und gönnen uns mehr Bewegung. Und vor allem eins: Wir halten uns an die guten Vorsätze! (rb/MF)
 Lade weitere Termine...
 Bitte alle Felder ausfüllen
 Name
