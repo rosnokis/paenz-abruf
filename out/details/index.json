@@ -4708,7 +4708,7 @@
   "von": "muelheimer-freiheit-termine"
  },
  "https://www.cineplex.de/koeln/film/disney-junior-mitmachkino-januar-2027-FF441000012FWBXJYB": {
-  "abgerufen": "2026-12-30T01:33",
+  "abgerufen": "2026-12-30T02:39",
   "fehler": "gesperrt (HTTP 403)",
   "von": "tickets.yml"
  },
@@ -11419,7 +11419,7 @@
   "von": "weisshaus-kino-kidskino"
  },
  "https://www.westticket.de/artist/cirque-bouffon/": {
-  "abgerufen": "2026-12-30T01:33",
+  "abgerufen": "2026-12-30T02:39",
   "fehler": "robots.txt nicht erreichbar (Timeout)",
   "von": "tickets.yml"
  },

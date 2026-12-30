@@ -1,16 +1,19 @@
 {
  "stand": "2026-12-30T01:33",
- "versuche": 0,
+ "versuche": 1,
  "wetter_fehler": null,
  "extra": {
   "details": 90,
-  "details_fehler": 3,
+  "details_fehler": 5,
   "tickets": 284,
   "tickets_abgelaufen": [
    "https://www.mvp.de/koeln/veranstaltungen/zauberfloete-fuer-die-ganze-familie-mit-erzaehler-koeln/"
   ],
   "kandidaten": 10,
-  "kandidaten_wartend": 134
+  "kandidaten_wartend": 134,
+  "nachgeholt": [
+   "02:39 Uhr: 0 von 1 Quellen"
+  ]
  },
  "results": [
   {

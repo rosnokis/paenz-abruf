@@ -6,6 +6,7 @@ Wetter: ok (out/wetter.json)
 Legende: ★ = Kleinkind-Stichwort gefunden (nur Markierung, nichts gefiltert). Volltext je Quelle: out/quellen/<id>.md, Termine: out/quellen/<id>.events.json
 Detailseiten: 90 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 284 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
 Abgelaufene Ticketseiten (nicht mehr geprüft, bitte aus config/tickets.yml entfernen): https://www.mvp.de/koeln/veranstaltungen/zauberfloete-fuer-die-ganze-familie-mit-erzaehler-koeln/
+Ausgefallene Quellen erneut versucht: 02:39 Uhr: 0 von 1 Quellen
 
 ## Geändert (nur neue Zeilen/Termine gegenüber dem letzten erfolgreichen Abruf)
 Nur Zeilen entfallen oder umsortiert, nichts Neues: verein-klug-nippes, stadtbibliothek-koeln-nippes-chorweiler, mvp-de-kinder-events-koeln, kaenguru-musik-kalender-kinderkonzerte-musiktheate
