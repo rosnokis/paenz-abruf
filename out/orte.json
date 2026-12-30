@@ -1,14 +1,10 @@
 {
-"stand": "2026-12-29",
+"stand": "2026-12-30",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
-"Aqualand, Merianstraße 1, Chorweiler": [
-51.02674,
-6.90857
-],
-"Cineplex Filmpalast, Hohenzollernring 22, Innenstadt": [
-50.93792,
-6.93982
+"Gut Leidenhausen, Haus des Waldes, Porz": [
+50.89701,
+7.09957
 ],
 "Adenauerallee 37, Bonn": [
 50.73195,
@@ -37,6 +33,10 @@
 "Apostelgymnasium (Aula), Biggestraße 2, Lindenthal": [
 50.93249,
 6.91603
+],
+"Aqualand, Merianstraße 1, Chorweiler": [
+51.02674,
+6.90857
 ],
 "Arithmeum, Lennéstr. 2, Bonn": [
 50.73054,
@@ -121,6 +121,10 @@
 "CINENOVA, Herbrandstraße 11, Ehrenfeld": [
 50.95135,
 6.9113
+],
+"Cineplex Filmpalast, Hohenzollernring 22, Innenstadt": [
+50.93792,
+6.93982
 ],
 "City Center Porz, Josefstraße 12–14, Porz": [
 50.8846,
