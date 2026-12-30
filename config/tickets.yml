@@ -29,10 +29,6 @@ seiten:
   note: Franzosensitzung för Pänz, 28.01.2027
   bis: '2027-01-28'
   seit: '2026-12-16'
-- url: https://www.mvp.de/koeln/veranstaltungen/zauberfloete-fuer-die-ganze-familie-mit-erzaehler-koeln/
-  note: Die Zauberflöte für die ganze Familie, 29.12.2026
-  bis: '2026-12-29'
-  seit: '2026-12-16'
 - url: https://volksbuehne-rudolfplatz.de/programm/linus-faber-elfenmission-2026-12-30/
   note: 'Linus Faber: Elfenmission, 30.12.2026'
   bis: '2026-12-30'
@@ -125,3 +121,11 @@ seiten:
   note: Disney Junior Mitmach-Kino (Cineplex Filmpalast), 16.01.
   bis: '2027-01-17'
   seit: '2026-12-29'
+- url: https://www.guerzenich-orchester.de/en/event-detail/heldinnen
+  note: Familienkonzert Heldinnen, 28.02.
+  bis: '2027-02-28'
+  seit: '2026-12-30'
+- url: https://www.qultor.de/veranstaltungen/paulina-und-der-zirkus-papilotte
+  note: Paulina & der Zirkus Papilotte (Metropol Theater), bis 27.02.
+  bis: '2027-02-27'
+  seit: '2026-12-30'
