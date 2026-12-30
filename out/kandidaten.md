@@ -1,17 +1,17 @@
-STAND: 2026-12-29T03:22
+STAND: 2026-12-30T01:33
 # Veranstalter-Kandidaten (noch keine Quelle)
 
 Domains, die auf Übersichtsseiten in Zeilen mit Kleinkind-Stichwort verlinkt sind und noch nicht in config/quellen.yml stehen. Jede Domain erscheint nur einmal (danach in kandidaten-gesehen.json). Nur Hinweise: vor Aufnahme prüfen.
 
-- **x4kids.club** (3× bei kindaling-koeln, kaenguru-familienmagazin-koeln-bonn): [Weiter zum Anbieter](http://www.x4kids.club) – Detailseite https://www.kindaling.de/sonstige-veranstaltungen/grosser-familientag-weihnachts-kreativwerkstatt-nikolaus/koeln-ehrenfeld: Am Tag vor Nikolaus wird’s kreativ! SELGROS am Butzweiler Hof lä
-- **steb-koeln.de** (2× bei verliebtinkoeln-wochenendtipps, mit-vergnuegen-koeln-familien-events): [StEB erläutern die beschlossene Erhöhung und ihre Musterrechnung](https://steb-koeln.de/presse/news/2026/pressemitteilung_gebuehrensaetze_2027) – Detailseite https://verliebtinkoeln.com/koeln-2027-das-wird-teurer/: Anzeige
-- **allianz.de** (3× bei kindaling-koeln): [Allianz Private Krankenversicherung](https://www.allianz.de/gesundheit/krankenzusatzversicherung-kind/) – Detailseite https://www.kindaling.de/magazin/welche-aenderungen-2027-fuer-familien-anstehen: Welche Änderungen 2027 für Familien anstehen
-- **steaksausallerwelt.de** (2× bei verliebtinkoeln-wochenendtipps): [Dodo](https://www.steaksausallerwelt.de/) – Detailseite https://verliebtinkoeln.com/steakhaus-koeln/: Anzeige
-- **von-der-heydt-museum.de** (2× bei kaenguru-familienmagazin-koeln-bonn): [www.von-der-heydt-museum.de/](http://www.von-der-heydt-museum.de/) – Detailseite https://www.kaenguru-online.de/kalender/fuer-minis/kunst-und-kinderwagen/2026-12-18: Für Minis
-- **abaccos-steakhouse.de** (1× bei verliebtinkoeln-wochenendtipps): [Abacco’s Steakhouse Köln](https://www.abaccos-steakhouse.de/koeln) – Detailseite https://verliebtinkoeln.com/steakhaus-koeln/: Anzeige
-- **ad.doubleclick.net** (1× bei mit-vergnuegen-koeln-familien-events): [Mehr Info](https://ad.doubleclick.net/ddm/trackclk/N2472798.3070202MITVERGNUEGEN/B36748485.455505229;dc_trk_aid=650052547;dc_trk_cid=264103815;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1) – Detailseite https://koeln.mitvergnuegen.com/2026/kultur-events/: [Christin Otto](https://koeln.mitvergnuegen.com/author/christinotto/)
-- **adler-maerkte.de** (1× bei kaenguru-familienmagazin-koeln-bonn): [www.adler-maerkte.de](http://www.adler-maerkte.de) – Detailseite https://www.kaenguru-online.de/kalender/maerkte/7-modellspielzeug-markt/2026-12-13: Flohmärkte
-- **alpaka-farm-inti.de** (1× bei verliebtinkoeln-wochenendtipps): [Alpaka-Farm Inti](https://www.alpaka-farm-inti.de/ubernachtungen/?utm_source=chatgpt.com) – Detailseite https://verliebtinkoeln.com/7-aussergewoehnliche-orte-um-in-koeln-und-umgebung-zu-uebernachten/: Anzeige
-- **aqualand.de** (1× bei kindaling-koeln): [Weiter zum Anbieter](https://aqualand.de/aktionen-events/) – Detailseite https://www.kindaling.de/sonstige-veranstaltungen/familientag-im-aqualand-koeln/koeln-chorweiler: Beim Familientag im AQUALAND erwartet die ganze Familie ein Nachmittag voller Spiel, Spaß 
+- **ardmediathek.de** (1× bei verliebtinkoeln-wochenendtipps): [ARD-Mediathek](https://www.ardmediathek.de/video/tatort/die-guten-leute-2026/wdr/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNDlhMzE4MDItN2I0ZS00NDkxLTg4NzQtYmRkMTkwNmEyMjIy) – Detailseite https://verliebtinkoeln.com/koeln-tatort-die-guten-leute/: Anzeige
+- **artconnection.koeln** (1× bei mit-vergnuegen-koeln-familien-events): [Mehr Info](https://artconnection.koeln/) – Detailseite https://koeln.mitvergnuegen.com/2026/ausstellungen/: [Christin Otto](https://koeln.mitvergnuegen.com/author/christinotto/)
+- **basecamp-bonn.de** (1× bei verliebtinkoeln-wochenendtipps): [BaseCamp Bonn](https://www.basecamp-bonn.de/?utm_source=chatgpt.com) – Detailseite https://verliebtinkoeln.com/7-aussergewoehnliche-orte-um-in-koeln-und-umgebung-zu-uebernachten/: Anzeige
+- **baumhaus-schaeferwagen.de** (1× bei verliebtinkoeln-wochenendtipps): [Baumhaus und Schäferwagen](https://www.baumhaus-schaeferwagen.de/preise---konditionen-bh.html?utm_source=chatgpt.com) – Detailseite https://verliebtinkoeln.com/7-aussergewoehnliche-orte-um-in-koeln-und-umgebung-zu-uebernachten/: Anzeige
+- **benny-fieldman-nonett.de** (1× bei qultor-kinder): [https://www.benny-fieldman-nonett.de](https://www.benny-fieldman-nonett.de) – Detailseite https://www.qultor.de/veranstaltungen/lindy-hop-heaven-swing-the-church-8: LINDY HOP HEAVEN – SWING THE CHURCH
+- **bergbaumuseum.de** (1× bei kaenguru-familienmagazin-koeln-bonn): [www.bergbaumuseum.de](http://www.bergbaumuseum.de) – Detailseite https://www.kaenguru-online.de/kalender/museum/brabbeln-und-anderes-erlaubt/2026-12-08: Museum
+- **beros-kinderwelten.de** (1× bei familienhopper-koeln): [Zur Originalseite →](https://beros-kinderwelten.de/beros-kinderwelt-koeln/eintrittspreise/) – Detailseite https://familienhopper.de/koeln/indoor/: [← Alle Familien-Events](https://familienhopper.de/index.html)
+- **boennsch-abc.de** (1× bei verliebtinkoeln-wochenendtipps): [Bönnsch-ABC](https://www.boennsch-abc.de/) – Detailseite https://verliebtinkoeln.com/spricht-man-in-bonn-noch-koelsch-eine-erklaerung/: Anzeige
+- **bogenschiessen-koeln.com** (1× bei kaenguru-familienmagazin-koeln-bonn): [www.bogenschiessen-koeln.com](http://www.bogenschiessen-koeln.com) – Detailseite https://www.kaenguru-online.de/kalender/sport/bogenbaukurs/2026-12-06: Sport
+- **bootshaus-5.ticket.io** (1× bei mit-vergnuegen-koeln-familien-events): [Mehr Info](https://bootshaus-5.ticket.io/aNmWrY9A/?lang=de) – Detailseite https://koeln.mitvergnuegen.com/2026/11-11-partys-karneval/: [Redaktion](https://koeln.mitvergnuegen.com/author/redaktionkoeln/)
 
-… 144 weitere warten bis zur nächsten Nacht.
+… 134 weitere warten bis zur nächsten Nacht.

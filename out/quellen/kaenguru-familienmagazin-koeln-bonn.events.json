@@ -1,28 +1,28 @@
 [
  {
-  "name": "Das Haus vom Klaus – Wintermarkt",
+  "name": "Circus Charles Monroe im Glanz der Weihnachtszeit",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/das-haus-vom-klaus-wintermarkt/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/circus-charles-monroe-im-glanz-der-weihnachtszeit/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Der Regenbogenfisch und seine Freunde",
+  "name": "Die Olchis – Das große Weltraumabenteuer",
   "location": {
    "name": "Erkrath"
   },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/der-regenbogenfisch-und-seine-freunde/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/die-olchis-das-grosse-weltraumabenteuer/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Der Räuber Hotzenplotz und die Mondrakete",
+  "name": "Dinosaurier – Der Kampf ums Überleben",
   "location": {
    "name": "Erkrath"
   },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/der-raeuber-hotzenplotz-und-die-mondrakete-1/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/dinosaurier-der-kampf-ums-ueberleben-1/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -31,8 +31,17 @@
   "location": {
    "name": "Dortmund"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/familienfuehrung-5/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/museum/familienfuehrung-5/2026-12-30",
   "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Glücksnasen",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/feste-und-maerkte/gluecksnasen/2026-12-30",
+  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -40,7 +49,7 @@
   "location": {
    "name": "Hürth"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -49,7 +58,7 @@
   "location": {
    "name": "Mettmann"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/mit-oma-und-opa-in-die-steinzeit/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/museum/mit-oma-und-opa-in-die-steinzeit/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -58,17 +67,8 @@
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2026-12-30",
   "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Monsieur Matisse und seine fliegende Schere",
-  "location": {
-   "name": "Wuppertal"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/museum/monsieur-matisse-und-seine-fliegende-schere/2026-12-29",
-  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -76,7 +76,7 @@
   "location": {
    "name": "Odenthal"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-30",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -85,7 +85,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/olympia-hautnah/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/museum/olympia-hautnah/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -94,7 +94,7 @@
   "location": {
    "name": "Mettmann"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/steinzeit/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/museum/steinzeit/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -103,7 +103,7 @@
   "location": {
    "name": "Frechen"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/winter-workshops/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/winter-workshops/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -112,17 +112,8 @@
   "location": {
    "name": "Erkrath"
   },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/neandersternchen-der-aktuelle-sternenhimmel-fuer-kinder/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/neandersternchen-der-aktuelle-sternenhimmel-fuer-kinder/2026-12-30",
   "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Auf der Suche nach der Weihnachtswerkstatt\"",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/kino/auf-der-suche-nach-der-weihnachtswerkstatt-1/2026-12-29",
-  "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
@@ -130,16 +121,16 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Der Zauberlehrling\"",
+  "name": "„Der Regenbogenfisch“",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/der-zauberlehrling/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-2/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -148,7 +139,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/die-schoene-und-das-biest-1/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/theater/die-schoene-und-das-biest-1/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -157,7 +148,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/haensel-und-gretel/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/theater/haensel-und-gretel/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -166,7 +157,16 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-30",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Percy Jackson - The Lightning Thief\"",
+  "location": {
+   "name": "Bonn"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/theater/percy-jackson-the-lightning-thief/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -175,7 +175,7 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-29",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-30",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  }

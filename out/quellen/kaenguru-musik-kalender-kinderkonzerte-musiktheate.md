@@ -6,19 +6,17 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-29)
-★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
-29.12.2026
-11:30 Uhr
-★ Kinderoper Köln
-Köln
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2026-12-30)
+★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
 30.12.2026
 15:00 Uhr
+★ Kinderoper Köln
+Köln
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2027-01-01)
 01.01.2027
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2027-01-02)
 02.01.2027
+11:30 Uhr
 [Feuerwerk der Turnkunst – hope Tournee 2027](https://www.kaenguru-online.de/kalender/musik/feuerwerk-der-turnkunst-hope-tournee-2027/2027-01-10)
 ★ Turnshow mit Akrobatik, Artistik und Choreografien für die ganze Familie
 10.01.2027

@@ -59,7 +59,6 @@ Kartenausschnitt geändert.
 ★ Kinderoper, KÖLN
 ★ Dienstag, 29. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
 29.12.26 - 02.01.27
-(heute)
 ab
 26,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
@@ -67,7 +66,7 @@ ab
 Volksbühne am Rudolfplatz, KÖLN
 Mittwoch, 30. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Linus Faber - Eine magische Elfenmission
 30.12.2026
-(morgen)
+(heute)
 31,75 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21811448/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)

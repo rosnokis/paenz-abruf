@@ -95,7 +95,7 @@ Entdecke die besten Restaurants, Bars und Plätze in deiner Nähe.
 [Zur neuen Karte!](https://koeln.mitvergnuegen.com/tipps/)
 Diese Artikel könnten dich interessieren
 ★ [21 Ausflüge mit Kindern in und um Köln](https://koeln.mitvergnuegen.com/2026/ausfluege-mit-kindern/)
+[11 Silvester-Partys in Köln, auf denen ihr ins neue Jahr feiern könnt](https://koeln.mitvergnuegen.com/2026/silvester-partys/)
 ★ [11 weihnachtliche Unternehmungen mit Kindern in und um Köln](https://koeln.mitvergnuegen.com/2026/weihnachtliche-unternehmungen-mit-kindern/)
 [11 Kultur-Events in Köln, die ihr nicht verpassen solltet](https://koeln.mitvergnuegen.com/2026/kultur-events/)
-[11 Ausstellungen in Köln, die ihr nicht verpassen solltet](https://koeln.mitvergnuegen.com/2026/ausstellungen/)
 [Zurück zur Startseite](https://koeln.mitvergnuegen.com)

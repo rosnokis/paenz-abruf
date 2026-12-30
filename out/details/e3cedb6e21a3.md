@@ -1,5 +1,5 @@
 URL: https://www.rodenkirchen.de/kalender/raderberg
-ABGERUFEN: 2026-12-24T00:44
+ABGERUFEN: 2026-12-30T01:33
 VON: rodenkirchen-de-veranstaltungskalender-kinder-fami
 
 Veranstaltungen in Raderberg
@@ -24,7 +24,7 @@ Di 9 März
 Musik · 20:00 Uhr · Eintritt 15,50 € [6. Raderbergkonzert - Blechbläserensemble Salaputia Brass: „Tänze ohne Grenzen“](https://www.rodenkirchen.de/termin/438-6-raderbergkonzert-blechblaeserensemble-salaputia-brass)
 Dienstag, 9. März 2027, Deutschlandfunk Kammermusiksaal, Raderberggürtel 40 · Raderberg
 Termine nach Veedel
-[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Meschenich 8](https://www.rodenkirchen.de/kalender/meschenich) [Raderberg 3](https://www.rodenkirchen.de/kalender/raderberg) [Rodenkirchen 36](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 22](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 31](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 10](https://www.rodenkirchen.de/kalender/zollstock)
+[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Meschenich 8](https://www.rodenkirchen.de/kalender/meschenich) [Raderberg 3](https://www.rodenkirchen.de/kalender/raderberg) [Rodenkirchen 33](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 22](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 35](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 8](https://www.rodenkirchen.de/kalender/zollstock)
 Termine nach Thema in Raderberg
 [Musik 3](https://www.rodenkirchen.de/kalender/raderberg/musik)
 Schaltfläche: Veedel wählen

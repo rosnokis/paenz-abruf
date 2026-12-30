@@ -104,7 +104,7 @@ Kosten: nur Eintritt, ohne Anmeldung
 22
 YOGA IM KOLLWITZ
 10:00 – 11:00
-Kunst, Körper, Atem
+Kunst, Körper, Atem --ausgebucht
 Yoga & Kunst im Dialog
 Yoga im Museum
 Erleben Sie das Kollwitz Museum auf eine neue, achtsame Weise: Nach einer kurzen thematischen Einführung in die Werke der Künstlerin vertiefen Sie die Eindrücke in einer sanften Yogapraxis mit Atemübungen und Meditation. Eine Stunde, die Kunst und Körper verbindet und Raum für Ruhe, Präsenz und Inspiration schenkt.
@@ -113,13 +113,14 @@ Bitte mitbringen: Yogamatte sowie bequeme Kleidung.
 Dauer: 60 Minuten
 Kosten: 10,00 € / erm. 7,00 €
 Anmeldeschluss: 19.01.2027
-Online-Tickets erhältlich bis 3 Werktage vorher
-[Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=167&vt=213) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=213) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
+Diese Veranstaltung ist leider ausgebucht.
+[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=213) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
 23
 SCHREIBEN IM KOLLWITZ
 Wenn die Seele ins Schwingen kommt — Kreatives Schreiben
 Der Workshop »Kreatives Schreiben« bietet Ihnen die Möglichkeit, mit den Werken von Käthe Kollwitz in einen besonderen, vielleicht neuen Dialog zu treten. Wir werden eine ihrer Arbeiten als Impuls nutzen, selbst schöpferisch tätig zu werden. Inspiriert von einem Bild, einer Plastik, machen wir uns auf die Reise, uns selbst und die Welt von Käthe Kollwitz zu entdecken und dabei vielleicht besser zu verstehen. Papier und Stift werden unsere Werkzeuge sein. Bringen Sie gerne Ihre Lieblingsschreibutensilien mit, wenn Sie möchten.
 Anmeldeschluss: 20.01.2027
+Online-Tickets erhältlich bis 3 Werktage vorher
 [Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=168&vt=214) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=214) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
 24
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=199) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)

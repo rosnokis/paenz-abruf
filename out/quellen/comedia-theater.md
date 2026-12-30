@@ -47,11 +47,6 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-29.12.
-Di 19:00 Uhr
-[Annette Frier: FUN FACTS witzig, wichtig, richtig »](https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-annette-frier/)
-Comedia Theater (Roter Saal)
-[Hinweis](https://tickets.qultor.de/veranstaltungshinweis)
 31.12.
 Do 19:00 Uhr
 [Silvester Spektakel in der HALLE »](https://comedia-koeln.de/magazin/silvester-spektakel-in-der-halle/)
@@ -64,6 +59,7 @@ bis 22:00 Uhr
 Sa 19:00 Uhr
 [Anette Dowideit: Ich bin doch kein Rassist, aber … »](https://comedia-koeln.de/programm/unsere-gaeste/anette-dowideit-ich-bin-doch-kein-rassist-aber-abgesagt/)
 Für eine ehrliche Debatte über Migration
+Comedia Theater (Roter Saal)
 Entfällt
 10.1.
 So 15:00 Uhr
@@ -72,6 +68,7 @@ So 19:00 Uhr
 14.1.
 Do 20:00 Uhr
 [Abdul Kader Chahin: Ehrenlos »](https://comedia-koeln.de/programm/unsere-gaeste/abdul-kader-chahin-ehrenlos/)
+[Hinweis](https://tickets.qultor.de/veranstaltungshinweis)
 17.1.
 So 18:00 Uhr
 Premiere
@@ -108,5 +105,9 @@ Sa 16:00 Uhr
 [FIGARINOS FAHRRADLADEN »](https://comedia-koeln.de/programm/unsere-gaeste/figarinos-fahrradladen-figarino-live-2026-2027/)
 FIGARINA LIVE 2026/2027
 [Tickets](https://www.eventim.de/event/figarinos-fahrradladen-figarino-live-2026-2027-comedia-theater-21900614/?srsltid=AfmBOoouZII4OID_LVNSVyNjv-K9LJurSOMhEuoFfac_N2QBs-QrTopN)
+Sa 20:30 Uhr
+[Gaston Stabiszewski: Soft Ultra »](https://comedia-koeln.de/programm/unsere-gaeste/gaston-stabiszewski-soft-ultra/)
+Comedia Theater (Studio)
+[Tickets](https://rausgegangen.de/events/gaston-stabiszewski-soft-ultra-1/)
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

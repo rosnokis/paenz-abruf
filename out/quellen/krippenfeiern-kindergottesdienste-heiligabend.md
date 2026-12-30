@@ -110,9 +110,13 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Unsere Wochentipps: ACK-Neujahrsgottesdienst, Empfänge und Konzerte zum Jahresauftakt 2027](https://www.kirche-koeln.de/unsere-wochentipps-gottesdienste-konzerte-und-neujahrsempfaenge-zum-jahresauftakt-2027/)
+30. Dezember 2026
+Mit festlichen Gottesdiensten, stimmungsvollen Konzerten und Neujahrsempfängen begrüßen die evangelischen Kirchengemeinden in Köln und der Region das Jahr 2027. Neben musikalischen Höhepunkten laden auch eine Kalligraphie-Ausstellung und ein Kreativworkshop zur …
+[weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-gottesdienste-konzerte-und-neujahrsempfaenge-zum-jahresauftakt-2027/)
 ★ [Diakoniespende 2026/2027: Jetzt spenden für Kinder, Jugendliche und Familien in Krisen](https://www.kirche-koeln.de/diakoniespende-2026-2027-mehr-unterstuetzung-fuer-kinder-jugendliche-und-familien-in-krisen/)
 29. Dezember 2026
-★ Schulischer Druck, Konflikte in der Familie oder die Trennung der Eltern: Nicht immer können Kinder und Jugendliche ihre Sorgen allein bewältigen. Mit der diesjährigen Diakoniespende unterstützt der Evangelische Kirchenverband Köln …
+★ Schulischer Druck, Konflikte in der Familie oder die Trennung der Eltern: Nicht immer können Kinder und Jugendliche ihre Sorgen allein …
 ★ [weiterlesen](https://www.kirche-koeln.de/diakoniespende-2026-2027-mehr-unterstuetzung-fuer-kinder-jugendliche-und-familien-in-krisen/)
 [Wie nagelt man einen Pudding an die Wand? Faschismusprophylaxe in Zeiten der Polykrise](https://www.kirche-koeln.de/wie-nagelt-man-einen-pudding-an-die-wand-faschismusprophylaxe-in-zeiten-der-polykrise/)
 28. Dezember 2026
@@ -133,10 +137,6 @@ Festliche Stimmung, ein gut gedeckter Tisch und Zeit für Begegnungen: Auch in d
 25. Dezember 2026
 Können wir einander in Zeiten von Krieg, gesellschaftlicher Spaltung und persönlicher Verunsicherung einfach „Frohe Weihnachten“ wünschen? Stadtsuperintendent Bernhard Seiger ist …
 [weiterlesen](https://www.kirche-koeln.de/koennen-wir-einander-einfach-frohe-weihnachten-wuenschen-weihnachtspredigt-aus-der-reformationskirche-von-stadtsuperintendent-bernhard-seiger/)
-[Ein Segen vom Segensbüro: Wir wünschen frohe Weihnachten!](https://www.kirche-koeln.de/wir-wuenschen-frohe-und-gesegnete-weihnachten/)
-24. Dezember 2026
-„Denn siehe, ich will ein Neues schaffen, jetzt wächst es auf, erkennt ihr’s denn nicht?“ – Jesaja 43,19 Ein Jahr …
-[weiterlesen](https://www.kirche-koeln.de/wir-wuenschen-frohe-und-gesegnete-weihnachten/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

@@ -8,28 +8,13 @@
 [Termine](https://koeln-muelheim.de/termine.php)
 Filter
 Suche
-Die Zauberflöte im Theater am Tanzbrunnen Rheinparkweg 1 50679 Köln
-[Aktuelle Termine](https://koelncongress.de/eventkalender/)
-[Lageplan / OSM](https://www.openstreetmap.org/)
-[Tanzbrunnen / Wikipedia](http://de.wikipedia.org/wiki/Tanzbrunnen)
-★ Die Zauberflöte für die ganze Familie
-★ Deutz - Am Dienstag, den 29. Dezember 2026, wird um 15:00 Uhr im Theater am Tanzbrunnen "Die Zauberflöte" in einer kindgerechten Fassung für die ganze Familie aufgeführt.
-Der Tanzbrunnen ist eine Veranstaltungs- Stätte nördlich der alten Kölner Messehallen am Rheinufer in Deutz. Das als Kultur- und Freizeitpark genutzte Areal erstreckt sich über ca. 30.000 Quadratmeter. [(Wikipedia)](http://de.wikipedia.org/wiki/Tanzbrunnen)
-Jedes Jahr wartet der Tanzbrunnen mit einem gut gemischten Programm auf. Einzelheiten finden Sie links unter "Aktuelle Termine" auf der Veranstalter-Homepage. Die Adresse lautet: Rheinparkweg 1, 50679 Köln. (rb/MF)
-Palladium Köln, Schanzenstraße 40, 51063 Köln-Mülheim (© rb/MF)
-[Palladium](http://www.palladium-koeln.de/)
-Völkerball im Palladium
-Mülheim - Am Dienstag, den 29. Dezember 2026 um 20:00 Uhr, ist Völkerball zu Gast im Palladium. Einlass ist um 18:30 Uhr. Das Gebäude wurde 1899 als Maschinenbauhalle gebaut und dient seit 1998 als Veranstaltungsort, hauptsächlich für Konzerte.
-Betrieben wird das Palladium von der Köln Event Veranstaltungs- Gesellschaft mbH, die auch das E-Werk betreibt. Das Palladium hat Platz für bis zu 4.000 Besucher. (Wikipedia)
-Das Palladium ist mit dem KVB-Bus 150 gut zu erreichen, der zwischen Corintostraße und Bahnhof Mülheim pendelt. Mit der Bahn geht es bis zu Keupstraße und dann einige Meter zu Fuß. Wer mit dem Auto kommt, sollte auf der Carlswerkstraße einen Parkplatz finden. (rb/MF)
 Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
 [Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
 [Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
 Lichtspiele Kalk - Dune: Part Three
-Kalk - Am Dienstag, den 29. Dezember 2026 zeigen die Lichtspiele Kalk um 16:00 Uhr und um 19:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
+Kalk - Am Mittwoch, den 30. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
 Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
 Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
-Kalk - Am Mittwoch, den 30. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
 Silvesterlauf im Dünnwalder Busch (Grafik OSM)
 [Anmeldeformular Silvesterlauf](http://silvesterlauf.lt-dtv.de/silvesterlauf/all/)
 [Dünnwalder Turnverein 1905 e.V.](https://www.duennwalder-tv.de/)
@@ -51,11 +36,13 @@ Eigentlich ist der Jahreswechsel eine gute Gelegenheit, sich zu entspannen, Luft
 Kommentar von Redaktion am 22.03.2025
 Streng genommen, ist Silvester laut Bundesurlaubsgesetz kein Feiertag. Aber viele Betriebe handhaben das großzügiger. Hat da jemand "Gott sei Dank" gesagt? Also, "Chef sei Dank" trifft es wohl eher..
 Silvesterlauf, Bild TUS Köln
+[Lageplan / OSM](https://www.openstreetmap.org/)
 [TUS Köln 1874 rrh e.V.](https://www.tuskoeln.de/veranstaltungen786e20e8)
 GAG-Silvesterlauf 2026
 Höhenberg - Am letzten Tag im Jahr noch mal die Laufschuhe schnüren? Das nächste Mal wird am Donnerstag, den 31. Dezember 2026 ab 11.00 Uhr der GAG-Silvesterlauf in der Merheimer Heide ausgetragen.
 Der Silvesterlauf zählt zu den ältesten Volksläufen in der Region Köln. Start und Ziel ist das TuS-Stadion im Sportpark Höhenberg. Die Strecke ist ebenerdig und amtlich vermessen. Gelaufen wird die 10 km-Strecke durch die Merheimer Heide.
 Auskünfte erhalten Sie beim TUS Köln rrh., Olpener Str. 278, 51103 Köln, [E-Mail] und auf der Homepage. Sie können sich ab sofort für den diesjährigen Silvesterlauf anmelden. Anmeldeschluss ist der 27.12.25. (TUS Köln)
+Kalk - Am Donnerstag, den 31. Dezember 2026 zeigen die Lichtspiele Kalk um 12:30 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
 Konzert im Forum, Am Büchelter Hof 9, 51373 Leverkusen (Bild © Forum)
 [Aktuelle Termine](https://www.kulturstadtlev.de/forum/eigene-veranstaltungen/)
 Silvesterkonzert im Forum 2026
@@ -83,6 +70,21 @@ Neujahr 2027 (§)
 Mülheim - Willkommen am Freitag, den 01. Januar 2027 im neuen Jahr! So frisch und unberührt bekommen wir es nie wieder. Wir gehen am Neujahrstag gerne früh vor die Türe, meist kurz nach Tagesanbruch.
 Zu Fuß, mit dem Rad oder Auto. Die Geschäfte sind zu, die Menschen im Bett. Auf der Straße ist niemand. Ein paar Gestalten trifft man schon, aber die sind nicht sehr menschenähnlich. Für kurze Zeit sind wir gefühlt allein auf der Welt.
 Das neue Jahr wird wunderbar: Wir machen pünktlich die Steuer und essen weniger Fleisch und mehr Obst und Gemüse. Wir trinken weniger Bier und gönnen uns mehr Bewegung. Und vor allem eins: Wir halten uns an die guten Vorsätze! (rb/MF)
+Adler Spielzeugmarkt in der Stadthalle Köln, Jan-Wellem-Straße 2, 51065 Köln-Mülheim (Foto: ADLER Modellspielzeugmärkte)
+[ADLER Modellspielzeugmärkte](http://www.adler-maerkte.de/)
+[Stadthalle Köln](https://stadthalle.koeln/)
+Modellspielzeugmarkt in Köln Mülheim
+Mülheim - Am Freitag, den 01. Januar 2027, findet in der Stadthalle Köln Mülheim von 13:00 - 17:00 Uhr ein Modellspielzeugmarkt statt. Veranstalter sind die Adler-Märkte, die auch im Umland viele Spielzeugmärkte organisieren.
+Ein Eldorado für die Modell-Spielzeugenthusiasten. Von Opas erstem Auto aus Blech bis hin zur digitalen Modelleisenbahn oder den Modellautos der Rennwagen von den bekannten Weltmeistern, finden die Besucher alles, was die Herzen höherschlagen lässt.
+★ Auch ist der Warentausch oder Verkauf von Besuchern an Händlern erlaubt. Schätze aus dem Keller, der Vitrine oder vom Dachboden also einfach mitbringen. Der Eintritt beträgt 7,00 Euro für Erwachsene. Freier Eintritt für Kinder bis 14 in Begleitung Erziehungsberechtigter. (PR)
+Mehr Fahrräder = weniger Staus, Dreck und Lärm. (Bild Freie Wege Dellbrück)
+[Brauhaus Dellbrück](https://brauhaus-dellbrueck.de/)
+[Freie Wege Dellbrück](http://www.freie-wege-dellbrueck.de/)
+[Treffpunkt / OSM](https://www.openstreetmap.org/)
+Freitagsradeln in Dellbrück..
+Dellbrück - Am Freitag, den 01. Januar 2027, startet um 18:00 Uhr unser gemeinsames Radeln. Wir treffen uns auf dem Dellbrücker Marktplatz an der Kemperwiese. Wir fahren ohne festgelegtes Ziel und folgen dem Radler an der Spitze.
+Das kennen wir von der Critical Mass. Anschließend, nach circa 1 bis 1,5 Stunden, beschließen wir unsere Ausfahrt mit einer Einkehr. Wer bei Regen nicht fahren möchte, kann sich gerne eine Stunde später im Brauhaus Dellbrück zu uns gesellen.
+Die Ausfahrt findet an jedem ersten Freitag im Monat statt. Neben dem Freizeitcharakter wollen wir mit der Ausfahrt Radfahrerpräsenz im Viertel zeigen. Soll die Verkehrswende gelingen, muss die Stadt mehr für den Radverkehr tun. (PR)
 Lade weitere Termine...
 Bitte alle Felder ausfüllen
 Name

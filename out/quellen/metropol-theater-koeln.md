@@ -72,5 +72,5 @@ Februar
 Druckversion
 [Sitemap](https://www.metropol-theater-koeln.de/sitemap/)
 Webansicht Mobile-Ansicht
-[Logout](https://118.sb.mywebsite-editor.com/app/cms/logout.php)
-[Seite bearbeiten](https://118.sb.mywebsite-editor.com/app/708744512/481663/)
+[Logout](https://1404.sb.mywebsite-editor.online/app/cms/logout.php)
+[Seite bearbeiten](https://1404.sb.mywebsite-editor.online/app/708744512/481663/)

@@ -46,7 +46,7 @@ Eine Kooperation mit der Kunsthochschule für Medien Köln | Seminar-Präsentati
 22.01.2027
 Fr, 20:00 Uhr
 ★ Performance von Wang Chong Ein überraschendes Solo über kreative Risikobereitschaft von Wang Chong, Chinas umtriebigsten Theaterregisseur. Es ist nicht nur ein erhellendes Porträt von Familie und Popkultur, sondern auch eine bewegende Betrachtung der Rolle von Künstler:innen und Provokateur:innen in unsicheren Zeiten. Heute mit Publikumsgespräch im Anschluss an die Vorstellung
-[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-27&tx_calendarize_calendar%5BstartDate%5D=2026-12-28&cHash=97813ee6d923dacb7eb261ac6749fb0e)
+[Rollstuhlgerecht](https://www.fwt-koeln.de/spielplan/barrierefreier-zugang?tx_calendarize_calendar%5BendDate%5D=2027-01-28&tx_calendarize_calendar%5BstartDate%5D=2026-12-29&cHash=1e49bf8b4c4bae6c7da20df673ae692d)
 [Tickets](https://tickets.qultor.de/event/made-in-china-2-0/made-in-china-2-0-2027-01-22-2000)
 23.01.2027
 Sa, 20:00 Uhr
@@ -55,7 +55,7 @@ Sa, 20:00 Uhr
 24.01.2027
 So, 16:00 Uhr
 ★ Performance für Kinder und Jugendliche | Wir spüren Sehnsucht nach Veränderung, Sicherheit, Zukunftsideen und manchmal auch am liebsten nach Stillstand. Doch wie kommt das zusammen? Koproduktion pulk fiktion mit FFT Düsseldorf, Theater an der Ruhr Mülheim & FWT. Für alle ab 10 Jahren
-★ [Kinder](https://www.fwt-koeln.de/spielplan/kinder?tx_calendarize_calendar%5BendDate%5D=2027-01-27&tx_calendarize_calendar%5BstartDate%5D=2026-12-28&cHash=97813ee6d923dacb7eb261ac6749fb0e) [Koproduktion](https://www.fwt-koeln.de/spielplan/koproduktion?tx_calendarize_calendar%5BendDate%5D=2027-01-27&tx_calendarize_calendar%5BstartDate%5D=2026-12-28&cHash=97813ee6d923dacb7eb261ac6749fb0e)
+★ [Kinder](https://www.fwt-koeln.de/spielplan/kinder?tx_calendarize_calendar%5BendDate%5D=2027-01-28&tx_calendarize_calendar%5BstartDate%5D=2026-12-29&cHash=1e49bf8b4c4bae6c7da20df673ae692d) [Koproduktion](https://www.fwt-koeln.de/spielplan/koproduktion?tx_calendarize_calendar%5BendDate%5D=2027-01-28&tx_calendarize_calendar%5BstartDate%5D=2026-12-29&cHash=1e49bf8b4c4bae6c7da20df673ae692d)
 [Tickets](https://tickets.qultor.de/event/der-schnee-von-gestern/der-schnee-von-gestern-2027-01-24-1600)
 25.01.2027
 Mo, 10:00 Uhr

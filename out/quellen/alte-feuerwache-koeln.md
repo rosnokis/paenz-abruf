@@ -28,8 +28,7 @@ MO
 26
 27
 28
-DI 29.12.
-[DI 29.12. Anonyme Alkoholiker 19:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-6/)
+29
 MI 30.12.
 [MI 30.12. Anonyme Alkoholiker | englisch 20:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-englisch-16/)
 DO 31.12.

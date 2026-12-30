@@ -1,24 +1,5 @@
 [
  {
-  "name": "Annette Frier: FUN FACTS witzig, wichtig, richtig",
-  "startDate": "2026-12-29T19:00:00+01:00",
-  "endDate": "2026-12-29T20:50:00+01:00",
-  "location": {
-   "name": "Comedia Theater (Roter Saal)",
-   "address": "Vondelstraße 4–8, 50677 Köln"
-  },
-  "offers": [
-   {
-    "price": "5.00",
-    "priceCurrency": "EUR"
-   }
-  ],
-  "url": "https://comedia-koeln.de/programm/unsere-gaeste/fun-facts-annette-frier/",
-  "eventStatus": "EventScheduled",
-  "kinder": false,
-  "quelle": "https://www.comedia-koeln.de/"
- },
- {
   "name": "Anette Dowideit: Ich bin doch kein Rassist, aber …",
   "startDate": "2027-01-09T19:00:00+01:00",
   "endDate": "2027-01-09T20:30:00+01:00",
@@ -299,6 +280,25 @@
    }
   ],
   "url": "https://comedia-koeln.de/programm/unsere-stuecke/unsere-produktionen/der-zauber-von-oz/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Gaston Stabiszewski: Soft Ultra",
+  "startDate": "2027-01-23T20:30:00+01:00",
+  "endDate": "2027-01-23T22:30:00+01:00",
+  "location": {
+   "name": "Comedia Theater (Studio)",
+   "address": "Vondelstraße 4-8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "5.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-gaeste/gaston-stabiszewski-soft-ultra/",
   "eventStatus": "EventScheduled",
   "kinder": false,
   "quelle": "https://www.comedia-koeln.de/"
