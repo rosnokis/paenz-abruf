@@ -830,7 +830,7 @@
   },
   "https://www.cineplex.de/koeln/film/disney-junior-mitmachkino-januar-2027-FF441000012FWBXJYB": {
    "fehler": "gesperrt (HTTP 403)",
-   "versucht": "2026-12-31T01:27"
+   "versucht": "2026-12-31T02:20"
   },
   "https://www.fwt-koeln.de/veranstaltung/open-end-babybuehne-20261202": {
    "art": "ticketliste",
@@ -883,7 +883,7 @@
   },
   "https://www.guerzenich-orchester.de/en/event-detail/heldinnen": {
    "fehler": "HTTP 404",
-   "versucht": "2026-12-31T01:27"
+   "versucht": "2026-12-31T02:20"
   },
   "https://www.gut-leidenhausen.de/aktuelles/kreativkurs-malen-auf-holzscheiten-12/": {
    "art": "ticketliste",
@@ -1715,7 +1715,7 @@
   },
   "https://www.westticket.de/artist/cirque-bouffon/": {
    "fehler": "robots.txt nicht erreichbar (Timeout)",
-   "versucht": "2026-12-31T01:27"
+   "versucht": "2026-12-31T02:20"
   },
   "https://www.wildpark-duennwald.de/?start=10": {
    "art": "detailseite",
@@ -1730,5 +1730,5 @@
    "txt": "Drinnen und draußen · Schloss Türnich 1, Kerpen. Samstag 14 bis 21 Uhr, Sonntag 12 bis 20 Uhr. Zwei Erwachsene mit zwei Kindern unter 18 zahlen 18 Euro, ohne An"
   }
  },
- "stand": "2026-12-31T01:27"
+ "stand": "2026-12-31T02:20"
 }

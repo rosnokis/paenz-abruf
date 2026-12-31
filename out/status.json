@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-31T01:27",
- "anfragen": 348,
+ "anfragen": 12,
  "wetter_fehler": null,
  "quellen": [
   {
@@ -1200,26 +1200,25 @@
   {
    "id": "weisshaus-kino-kidskino",
    "url": "https://www.weisshaus-kino.de/",
-   "abgerufen_um": "2026-12-31T01:31",
-   "letzter_erfolg": "2026-12-30T01:36",
-   "sha256": "f38b1291eddc9c181f64ca62459499079928e29a969ffc3f96ba6ea54a628099",
-   "geaendert": false,
-   "fehler": "https://www.weisshaus-kino.de/: robots.txt nicht erreichbar (Timeout)",
+   "abgerufen_um": "2026-12-31T02:20",
+   "letzter_erfolg": "2026-12-31T02:20",
+   "sha256": "869ae0635947f8b303bc6f4bebb2d395a027ea13f374285928be3d88b6688cb6",
+   "geaendert": true,
+   "fehler": null,
    "urls": [
     {
      "url": "https://www.weisshaus-kino.de/",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Timeout)"
+     "http_status": 200,
+     "bytes": 26882,
+     "zeilen": 29,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-31",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 26882,
+   "status": "ok",
+   "zeilen": 29,
+   "termine": 0
   },
   {
    "id": "eventfrog-koeln-kinder-familie",
@@ -1558,26 +1557,25 @@
   {
    "id": "finkens-garten",
    "url": "http://www.finkensgarten.org",
-   "abgerufen_um": "2026-12-31T01:33",
-   "letzter_erfolg": "2026-12-30T01:37",
+   "abgerufen_um": "2026-12-31T02:20",
+   "letzter_erfolg": "2026-12-31T02:20",
    "sha256": "0362f2dd67e3accc88f75def78369a21d7370e5866052b4c736da22ac068bcc1",
    "geaendert": false,
-   "fehler": "http://www.finkensgarten.org: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)",
+   "fehler": null,
    "urls": [
     {
      "url": "http://www.finkensgarten.org",
-     "http_status": null,
-     "bytes": 0,
-     "zeilen": 0,
-     "termine": 0,
-     "fehler": "robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)"
+     "http_status": 200,
+     "bytes": 69014,
+     "zeilen": 61,
+     "termine": 0
     }
    ],
-   "http_status": null,
-   "bytes": 0,
-   "status": "fehler",
-   "fehler_seit": "2026-12-31",
-   "fehler_tage": 1
+   "http_status": 200,
+   "bytes": 69014,
+   "status": "ok",
+   "zeilen": 61,
+   "termine": 0
   },
   {
    "id": "querwaldein",

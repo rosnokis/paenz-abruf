@@ -1,11 +1,12 @@
 STAND: 2026-12-31T01:27
 # Pänz-Quellen – Abruf 31.12.2026 01:27
 
-Quellen: 113 | ok: 105 | geändert: 30 | Fehler: 4 | blockiert: 1 | übersprungen: 3
+Quellen: 113 | ok: 107 | geändert: 31 | Fehler: 2 | blockiert: 1 | übersprungen: 3
 Wetter: ok (out/wetter.json)
 Legende: ★ = Kleinkind-Stichwort gefunden (nur Markierung, nichts gefiltert). Volltext je Quelle: out/quellen/<id>.md, Termine: out/quellen/<id>.events.json
 Detailseiten: 90 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 287 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
 Abgelaufene Ticketseiten (nicht mehr geprüft, bitte aus config/tickets.yml entfernen): https://www.qultor.de/veranstaltungen/die-schoene-und-das-biest, https://volksbuehne-rudolfplatz.de/programm/linus-faber-elfenmission-2026-12-30/
+Ausgefallene Quellen erneut versucht: 02:20 Uhr: 2 von 4 Quellen (weisshaus-kino-kidskino, finkens-garten)
 
 ## Geändert (nur neue Zeilen/Termine gegenüber dem letzten erfolgreichen Abruf)
 Nur Zeilen entfallen oder umsortiert, nichts Neues: stadtbibliothek-koeln-nippes-chorweiler, cassiopeia-buehne-holweide, kaenguru-musik-kalender-kinderkonzerte-musiktheate, aqualand-chorweiler
@@ -15,8 +16,7 @@ Neue Termine (2):
 - Sa 30.01.2027 12:00 – Offene Fahrradwerkstatt – Offene Fahrradwerkstatt, Offene Fahrradwerkstatt
 - Sa 30.01.2027 15:00 – Offene Baustelle Stöckchen – Offene Baustelle Stöckchen, Offene Baustelle Stöckchen
 Neue Zeilen (6, davon 0 ★):
-  30. Januar 2027
-  … +5 weitere (davon 0 ★), siehe out/quellen/verein-klug-nippes.md
+  … +6 weitere (davon 0 ★), siehe out/quellen/verein-klug-nippes.md
 
 ### KKT Kölner Künstler:innen Theater (`kkt-koelner-kuenstler-innen-theater`)
 Neue Zeilen (8, davon 1 ★):
@@ -30,8 +30,7 @@ Neue Zeilen (6, davon 1 ★):
   ★ Manche Kinder nehmen Lärm, Licht und
   Menschenansammlungen stärker wahr als
   andere, etwa wenn sie hochsensibel oder
-  hochbegabt sind, ADHS haben oder im
-  … +2 weitere (davon 0 ★), siehe out/quellen/horizont-theater.md
+  … +3 weitere (davon 0 ★), siehe out/quellen/horizont-theater.md
 
 ### Freies Werkstatt Theater (BabyBühne) (`freies-werkstatt-theater-babybuehne`)
 Neue Zeilen (2, davon 1 ★):
@@ -75,7 +74,6 @@ Neue Zeilen (22, davon 22 ★):
 Neue Termine (20):
 - ? – China Light-Festival 2026 – Köln – [Details](https://www.kaenguru-online.de/kalender/dies-und-das/china-light-festival-2026/2027-01-01)
 - ? – Circus Charles Monroe im Glanz der Weihnachtszeit – Köln – [Details](https://www.kaenguru-online.de/kalender/dies-und-das/circus-charles-monroe-im-glanz-der-weihnachtszeit/2026-12-31)
-- ? – Circus Charles Monroe im Glanz der Weihnachtszeit – Köln – [Details](https://www.kaenguru-online.de/kalender/dies-und-das/circus-charles-monroe-im-glanz-der-weihnachtszeit/2027-01-01)
 - ★ ? – Mitmach-Rallye für Familien – Bonn – [Details](https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2027-01-01)
 - ★ ? – Märchenwald-Winterzauber – Odenthal – [Details](https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-31)
 - ★ ? – Märchenwald-Winterzauber – Odenthal – [Details](https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2027-01-01)
@@ -91,15 +89,14 @@ Neue Zeilen (51, davon 10 ★):
   ★ [Mitmach-Rallye für Familien](https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2027-01-01)
   ★ [Märchenwald-Winterzauber](https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2027-01-01)
   ★ Der Schokoladenkurs für alle Schokoladenfans ab 8 Jahren
-  … +54 weitere (davon 0 ★), siehe out/quellen/kaenguru-familienmagazin-koeln-bonn.md
+  … +55 weitere (davon 0 ★), siehe out/quellen/kaenguru-familienmagazin-koeln-bonn.md
 
 ### mvp.de – Kinder-Events Köln (`mvp-de-kinder-events-koeln`)
 Neue Zeilen (5, davon 1 ★):
   ★ bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
   30.12.26 - 02.01.27
   [Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-31&checkout=2027-01-04&q=koeln&label=ms4)
-  31.12.26 - 04.01.27
-  … +1 weitere (davon 0 ★), siehe out/quellen/mvp-de-kinder-events-koeln.md
+  … +2 weitere (davon 0 ★), siehe out/quellen/mvp-de-kinder-events-koeln.md
 
 ### Mit Vergnügen Köln – Familien-Events (`mit-vergnuegen-koeln-familien-events`)
 Neue Zeilen (1, davon 0 ★):
@@ -120,8 +117,7 @@ Neue Zeilen (6, davon 3 ★):
   ★ [KUNST+KIND: Mit Baby ins Ludwig](https://www.kaenguru-online.de/kalender/fuer-minis/kunstkind-mit-baby-ins-ludwig-3/2027-01-20)
   ★ Junge Eltern haben die Gelegenheit, den Babyalltag hinter sich zu lassen
   19.01.2027
-  20.01.2027
-  … +1 weitere (davon 0 ★), siehe out/quellen/kaenguru-kalender-fuer-minis-babys-kleinkinder.md
+  … +2 weitere (davon 0 ★), siehe out/quellen/kaenguru-kalender-fuer-minis-babys-kleinkinder.md
 
 ### Hochschule für Musik und Tanz Köln – Veranstaltungen (`hochschule-fuer-musik-und-tanz-koeln-veranstaltung`)
 Neue Zeilen (8, davon 0 ★):
@@ -139,6 +135,11 @@ Neue Zeilen (8, davon 0 ★):
   Bild Toyota
   [Lageplan / OSM](http://www.openstreetmap.org/)
   … +6 weitere (davon 0 ★), siehe out/quellen/muelheimer-freiheit-termine.md
+
+### Weisshaus Kino – KidsKino (`weisshaus-kino-kidskino`)
+Neue Zeilen (3, davon 0 ★):
+  [16:00](https://www.weisshaus-kino.de/ticket?l=*kinoheld*%0AcinemaPath%3A+%26apos%3Bkino%2Fkoeln%2Fweisshaus-kino-koeln%2Fvorstellung%2F1B470000023FBCFQYG%26apos%3B%2C%0Atarget%3A+%26apos%3Bself%26apos%3B%2C%0AnoChange%3A+true%2C%0Arb%3A+%26apos%3B1%26apos%3B%2C%0Alang%3A+%26apos%3Bde%26apos%3B%2C%0Amode%3A+%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A+%26apos%3B%26apos%3B)
+  … +2 weitere (davon 0 ★), siehe out/quellen/weisshaus-kino-kidskino.md
 
 ### Eventfrog Köln – Kinder & Familie (`eventfrog-koeln-kinder-familie`)
 Neue Zeilen (8, davon 4 ★):
@@ -193,16 +194,14 @@ Neue Zeilen (10, davon 10 ★):
 ### Käthe Kollwitz Museum Köln – Kalender (`kaethe-kollwitz-museum-koeln-kalender`)
 Neue Zeilen (15, davon 0 ★):
   18
-  »… und noch dazu eine Frau …«.
-  … +13 weitere (davon 0 ★), siehe out/quellen/kaethe-kollwitz-museum-koeln-kalender.md
+  … +14 weitere (davon 0 ★), siehe out/quellen/kaethe-kollwitz-museum-koeln-kalender.md
 
 ### Krippenfeiern und Kindergottesdienste an Heiligabend (`krippenfeiern-kindergottesdienste-heiligabend`)
 Neue Zeilen (9, davon 2 ★):
   ★ Gutes Essen, starke Kinder – Sternsingen für gesunde Ernährung
   ★ Am 09. Januar ziehen die Sternsinger*innen durch die Straßen des Pfarrverbandes MauNieWei. Mit dem Kreidezeichen „20*C+M+B+27“ bringen sie als die „Heiligen Drei Könige“ den Segen „Christus mansionem benedicat“ – „Christus segne dieses Haus“ zu den Menschen und sammeln für Not leidende Kinder in aller Welt. Wer den Besuch unserer Sternsinger wünscht, meldet sich gerne im Pastoralbüro:
   [Jahreslosung 2027: „Fürchte dich nicht“ – eine Botschaft, die Mut macht](https://www.kirche-koeln.de/jahreslosung-2027-fuerchte-dich-nicht-eine-botschaft-die-mut-macht/)
-  31. Dezember 2026
-  … +5 weitere (davon 0 ★), siehe out/quellen/krippenfeiern-kindergottesdienste-heiligabend.md
+  … +6 weitere (davon 0 ★), siehe out/quellen/krippenfeiern-kindergottesdienste-heiligabend.md
 
 ### Eventguide Köln – Mit Kindern (`eventguide-koeln-mit-kindern`)
 Neue Zeilen (12, davon 3 ★):
@@ -210,23 +209,19 @@ Neue Zeilen (12, davon 3 ★):
   ★ [Kinderkostümfest, Fr., 29. Januar 2027 · 15:30 Uhr](https://eventguide.ai/de/event/kinderkostu-mfest-2027-01-29)
   ★ Kinderkostümfest
   [China Lights, Fr., 01. Januar 2027 – So., 24. Januar 2027](https://eventguide.ai/de/event/china-lights-2027-01-01)
-  Fr., 01. Januar 2027 – So., 24. Januar 2027
-  ab 22 €
-  … +6 weitere (davon 0 ★), siehe out/quellen/eventguide-koeln-mit-kindern.md
+  … +8 weitere (davon 0 ★), siehe out/quellen/eventguide-koeln-mit-kindern.md
 
 ### Toni singt (Baby Beat, Köln) (`toni-singt-baby-beat-koeln`)
 Neue Zeilen (1, davon 0 ★):
   31
 
 ## Unverändert
-freizeitkalender-bezirk-nippes-woechentliches-pdf, buergerzentrum-nippes-altenberger-hof, programmheft-katholische-familienzentren-koeln-mit, koelner-philharmonie-philharmonieveedel-baby-paenz, guerzenich-orchester-angebote-fuer-familien, ehrenfeldstudios, stadthalle-koeln-muelheim, tante-astrid-e-v-ehrenfeld, gut-leidenhausen, koeln-de-tageskalender-kinderflohmaerkte, kindaling-koeln, haenneschen-puppenspiele-der-stadt-koeln, museen-koeln-veranstaltungskalender, stadt-koeln-veranstaltungskalender, kaenguru-maerkte-kalender-kinderflohmaerkte-basare, kinderbasar-online-de-koeln-20-km, kinderflohmarkt-com-koeln, barber-s-puppentheater-fuer-kinder-tourneetheater, lust-auf-leverkusen-familie-kinder, theater-im-walzwerk-pulheim-familienprogramm, buergerportal-bergisch-gladbach-kinder-familie, kath-familienzentrum-nippes-bilderstoeckchen-progr, kath-familienzentrum-mauenheim-niehl-weidenpesch, weihnachtsmarkt-stadtgarten-kinderprogramm, disdance-project-tanztheater-fuer-familien-alte-wu, buergerhaus-kalk-programm-fuer-kinder, familienhopper-st-martin-koeln, foerderverein-kirchenmusik-in-porz-angebote-fuer-k, losgezogen-newsletter-und-blog-wirsindlosgezogen-d, metropol-theater-koeln, zirkusfabrik-dellbrueck, comedia-theater, casamax-theater, kinderoper-koeln, koelner-dommusik, kunstfreunde-koeln-familie, koelner-zoo-veranstaltungen, schokoladenmuseum, querwaldein, wildpark-duennwald, glessener-muehlenhof, bueze-ehrenfeld, buergerzentrum-chorweiler, lutherkirche-nippes, koeln-deutz-de-events, theater-wolkenstein, barnes-crossing-kunstzentrum-wachsfabrik-rodenkirc, bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder, maerchenwald-altenberg-odenthal-winterzauber, koelner-seilbahn, porzer-rheinkirchen-katholische-gemeinden-porz, bauspielplatz-merheim, buergerzentrum-engelshof-porz-westhoven, katholische-familienbildung-koeln, theater-im-puppenpavillon-bergisch-gladbach-bensbe, kammerpuppenspiele-koeln-klettenberg, haus-der-familie-e-v-rondorf, kunstmuseum-bonn-kalender-mit-mal-atelier, kammeroper-koeln-spieltermine-huerth, babykonzert-bonn, naturgut-ophoven-leverkusen, domforum-familienzeit, rochus-musikschule-bickendorf, freie-waldorfschule-koeln-aktuelles, engel-esel-produktionen-koeln, literaturhaus-koeln-junges-literaturhaus, vaeter-in-koeln-e-v, theater-marabu-bonn, familienbildung-leverkusen, evangelische-gemeinde-ehrenfeld-angebote-fuer-kind, bundeskunsthalle-bonn-familienprogramm, koelnbaeder-lentpark-eislaufen, kunstmuseum-villa-zanders-bergisch-gladbach, theater-im-hof-koeln, musikschule-zauberklang-dellbrueck
+freizeitkalender-bezirk-nippes-woechentliches-pdf, buergerzentrum-nippes-altenberger-hof, programmheft-katholische-familienzentren-koeln-mit, koelner-philharmonie-philharmonieveedel-baby-paenz, guerzenich-orchester-angebote-fuer-familien, ehrenfeldstudios, stadthalle-koeln-muelheim, tante-astrid-e-v-ehrenfeld, gut-leidenhausen, koeln-de-tageskalender-kinderflohmaerkte, kindaling-koeln, haenneschen-puppenspiele-der-stadt-koeln, museen-koeln-veranstaltungskalender, stadt-koeln-veranstaltungskalender, kaenguru-maerkte-kalender-kinderflohmaerkte-basare, kinderbasar-online-de-koeln-20-km, kinderflohmarkt-com-koeln, barber-s-puppentheater-fuer-kinder-tourneetheater, lust-auf-leverkusen-familie-kinder, theater-im-walzwerk-pulheim-familienprogramm, buergerportal-bergisch-gladbach-kinder-familie, kath-familienzentrum-nippes-bilderstoeckchen-progr, kath-familienzentrum-mauenheim-niehl-weidenpesch, weihnachtsmarkt-stadtgarten-kinderprogramm, disdance-project-tanztheater-fuer-familien-alte-wu, buergerhaus-kalk-programm-fuer-kinder, familienhopper-st-martin-koeln, foerderverein-kirchenmusik-in-porz-angebote-fuer-k, losgezogen-newsletter-und-blog-wirsindlosgezogen-d, metropol-theater-koeln, zirkusfabrik-dellbrueck, comedia-theater, casamax-theater, kinderoper-koeln, koelner-dommusik, kunstfreunde-koeln-familie, koelner-zoo-veranstaltungen, schokoladenmuseum, finkens-garten, querwaldein, wildpark-duennwald, glessener-muehlenhof, bueze-ehrenfeld, buergerzentrum-chorweiler, lutherkirche-nippes, koeln-deutz-de-events, theater-wolkenstein, barnes-crossing-kunstzentrum-wachsfabrik-rodenkirc, bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder, maerchenwald-altenberg-odenthal-winterzauber, koelner-seilbahn, porzer-rheinkirchen-katholische-gemeinden-porz, bauspielplatz-merheim, buergerzentrum-engelshof-porz-westhoven, katholische-familienbildung-koeln, theater-im-puppenpavillon-bergisch-gladbach-bensbe, kammerpuppenspiele-koeln-klettenberg, haus-der-familie-e-v-rondorf, kunstmuseum-bonn-kalender-mit-mal-atelier, kammeroper-koeln-spieltermine-huerth, babykonzert-bonn, naturgut-ophoven-leverkusen, domforum-familienzeit, rochus-musikschule-bickendorf, freie-waldorfschule-koeln-aktuelles, engel-esel-produktionen-koeln, literaturhaus-koeln-junges-literaturhaus, vaeter-in-koeln-e-v, theater-marabu-bonn, familienbildung-leverkusen, evangelische-gemeinde-ehrenfeld-angebote-fuer-kind, bundeskunsthalle-bonn-familienprogramm, koelnbaeder-lentpark-eislaufen, kunstmuseum-villa-zanders-bergisch-gladbach, theater-im-hof-koeln, musikschule-zauberklang-dellbrueck
 
 ## Fehler, Sperren, Hinweise
 - `rausgegangen-koeln`: skip – robots.txt verbietet den Abruf; wird montags erneut geprüft
 - `tus-koeln-nippes-1919-eltern-kind-turnen`: skip – Seite sperrt automatische Abrufe (HTTP 403); wird montags erneut geprüft
-- `weisshaus-kino-kidskino`: fehler (seit 2026-12-31) – https://www.weisshaus-kino.de/: robots.txt nicht erreichbar (Timeout)
 - `odysseum-museum-mit-der-maus`: skip – Seite antwortet nicht auf automatische Abrufe; wird montags erneut geprüft
-- `finkens-garten`: fehler (seit 2026-12-31) – http://www.finkensgarten.org: robots.txt nicht erreichbar (Netzwerkfehler: ConnectionError)
 - `max-ernst-museum-bruehl-familienworkshops`: fehler (seit 2026-12-31) – https://maxernstmuseum.lvr.de: robots.txt nicht erreichbar (Timeout)
 - `zirkusyogakids-koeln`: fehler (seit 2026-12-23) – https://zirkusyogakids.de/?page_id=109: robots.txt nicht erreichbar (gesperrt: interne Adresse nicht erlaubt (zirkusyogakids.de -> ::))
 - `cineplex-filmpalast-koeln-kinderkino`: blocked (seit 2026-12-30) – https://www.cineplex.de/koeln: gesperrt (HTTP 403)
