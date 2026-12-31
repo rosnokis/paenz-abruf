@@ -1,5 +1,5 @@
 URL: https://www.oper.koeln/en/productions/der-konig-verschenkt-was/623
-ABGERUFEN: 2026-12-30T01:33
+ABGERUFEN: 2026-12-31T01:27
 VON: tickets.yml
 
 Der König verschenkt was
@@ -58,43 +58,36 @@ Statisterie
 Orchester
 [Gürzenich-Orchester Köln](https://www.oper.koeln/guerzenich-orchester-koeln)
 Please refer to the respective event listings for the current cast.
-December 2026
-Wednesday, 30 December 2026
-Wed
-30
-[Der König verschenkt was](https://www.oper.koeln/en/production/der-konig-verschenkt-was)
+January 2027
+Friday, 1 January 2027
+Fri
+01
+[Der König verschenkt was](https://www.oper.koeln/produktion/der-koenig-verschenkt-was)
 03:00 PM
 to
 04:10 PM
 ★ Kinderoper
 ★ Keine Pause | Für alle ab 6 Jahren
 sold out
-Wed, 30.12.2026, 15:00
+Fri, 01.01.2027, 15:00
 ★ Libretto von Martin Baltscheit
 ★ Auftragswerk der Kinderoper Köln
 ★ Für alle ab 6 Jahren
 [Rainer Mühlbach](https://www.oper.koeln/muehlbach-rainer)
-[Laura Kriese](https://www.oper.koeln/kriese-laura)
-[Ferhat Baday](https://www.oper.koeln/baday-ferhat)
-[Wolfgang Stefan Schwaiger](https://www.oper.koeln/schwaiger-wolfgang-stefan)
-January 2027
-Friday, 1 January 2027
-Fri
-01
-[Der König verschenkt was](https://www.oper.koeln/produktion/der-koenig-verschenkt-was)
-Fri, 01.01.2027, 15:00
 [Lana Sophie Westendorf](https://www.oper.koeln/westendorf-lana-sophie)
+[Ferhat Baday](https://www.oper.koeln/baday-ferhat)
 [Lena Geiger](https://www.oper.koeln/geiger-lena)
 [Wonjun Kim](https://www.oper.koeln/kim-wonjun)
+[Wolfgang Stefan Schwaiger](https://www.oper.koeln/schwaiger-wolfgang-stefan)
 [KS Dalia Schaechter](https://www.oper.koeln/schaechter-ks-dalia)
 Saturday, 2 January 2027
 Sat
 02
+[Der König verschenkt was](https://www.oper.koeln/en/production/der-konig-verschenkt-was)
 11:30 AM
 12:40 PM
-[buy ticket Der König verschenkt was January 02, 2027 11:01](https://shop.oper.koeln/webshop/webticket/shop?event=2244)
-23.00 €
 Sat, 02.01.2027, 11:30
+[Laura Kriese](https://www.oper.koeln/kriese-laura)
 [Geonmuk Lim](https://www.oper.koeln/lim-geonmuk)
 Past Events
 October 2026
@@ -108,6 +101,7 @@ Sun
 Sun, 11.10.2026, 11:30
 Sun, 11.10.2026, 15:00
 Wednesday, 14 October 2026
+Wed
 14
 Wed, 14.10.2026, 11:30
 [Tobias Lusser](https://www.oper.koeln/lusser-tobias)
@@ -135,6 +129,7 @@ Sunday, 25 October 2026
 25
 Sun, 25.10.2026, 11:30
 Friday, 30 October 2026
+30
 Fri, 30.10.2026, 18:00
 November 2026
 Wednesday, 4 November 2026
@@ -164,6 +159,7 @@ Thursday, 19 November 2026
 19
 Thu, 19.11.2026, 11:30
 anschließend Nachgespräch
+December 2026
 Tuesday, 1 December 2026
 Tue, 01.12.2026, 11:30
 Wednesday, 9 December 2026
@@ -193,6 +189,8 @@ Sun, 27.12.2026, 11:30
 Tuesday, 29 December 2026
 29
 Tue, 29.12.2026, 11:30
+Wednesday, 30 December 2026
+Wed, 30.12.2026, 15:00
 Trailer
 Connect to an external provider?
 To play this content, a connection to an external service will be established. Personal data (e.g. your IP address) will be transmitted to the respective provider.

@@ -99,6 +99,21 @@ Kosten: nur Eintritt, ohne Anmeldung
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=220) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 17
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=198) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
+18
+»… und noch dazu eine Frau …«.
+Käthe Kollwitz — eine Stimme in Bildern
+Die Jury der Herbstausstellung in der Preußischen Akademie der Künste bei der Prüfung eingereichter Arbeiten, 1927, von links: Philipp Franck, August Kraus, Käthe Kollwitz, Max Liebermann, Fritz Klimsch und Ulrich Hübner, Fotograf unbek., Reproabzug, Nachlass Kollwitz, Kollwitz Museum Köln, Archiv, Inv.-Nr. F 01.e-02.
+Vortrag und Rundgang mit Katharina Koselleck
+Bis heute gilt sie als Vorbild: Käthe Kollwitz (1867—1945) war eine Pionierin in einer Kunstwelt, in der Frauen nur schwer Zugang zu Ausbildung und Anerkennung fanden. Sie aber wurde nicht nur Mitglied der Preußischen Akademie der Künste, sondern leitete die Meisterklasse für Grafik. Woher kam sie und was prägte ihren Blick auf die Welt?
+Bei ihrem Vortrag mit Rundgang im Kollwitz Museum Köln zeigt Direktorin Katharina Koselleck anhand ausgewählter Werke, wie Kollwitz eine eigene Bildsprache entwickelte und mit ihr auf die sozialen und politischen Fragen ihrer Zeit antwortete. Ihre Kunst berührt und regt bis heute zum Nachdenken an.
+In der Sonderausstellung weitet Hanna Nagel (1907—1975) den Blick: Unbequem, scharfsinnig und ihrer Zeit weit voraus, entlarvt sie Geschlechterrollen, Machtmissbrauch und gesellschaftliche Missstände.
+Eine Veranstaltung in Zusammenarbeit mit der Karl Rahner Akademie
+Anmeldung erforderlich
+[www.karl-rahner-akademie.de](https://www.karl-rahner-akademie.de/kurssuche/kurs/und-noch-dazu-eine-Frau/27102)
+Kosten: 16,00 € / erm. 8,00 €
+[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=230) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
+In Kooperation mit
+[(öffnet in neuem Fenster)](https://www.karl-rahner-akademie.de/kurssuche/kurs/und-noch-dazu-eine-Frau/27102)
 21
 [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=209) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)
 22
@@ -122,5 +137,3 @@ Der Workshop »Kreatives Schreiben« bietet Ihnen die Möglichkeit, mit den Werk
 Anmeldeschluss: 20.01.2027
 Online-Tickets erhältlich bis 3 Werktage vorher
 [Tickets kaufen](https://www.kollwitz.de/default.aspx?s=5744&id=168&vt=214) [Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=214) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=7572)
-24
-[Mehr erfahren](https://www.kollwitz.de/default.aspx?s=6309&vt_id=199) [Zur Ausstellung](https://www.kollwitz.de/default.aspx?s=3129)

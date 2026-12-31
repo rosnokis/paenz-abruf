@@ -106,7 +106,6 @@ Weihnachtsferien - Stöckchen geschlossen
 29
 30
 31
-30. Dezember 2026
 31. Dezember 2026
 1. Januar 2027
 2. Januar 2027
@@ -153,6 +152,12 @@ KLuG eV bei LOSS MER SINGE - zum Kornbrenner, Nippes
 [Weitere Details anzeigen](https://www.google.com/calendar/event?eid=M2IyazBiNW40Z3M4NzVxbXFjbzQzc2o4MjMgZ2JtbTgxdTA2dmE1MjlvbWJkZDh0a2sxZ2dAZw&ctz=Europe/Berlin)
 23. Januar 2027 12:00 - 17:00
 [Weitere Details anzeigen](https://www.google.com/calendar/event?eid=a2c5bGI3ZjhjOW10bTRtNjJuYnMyN25tdThfMjAyNzAxMjNUMTEwMDAwWiBnYm1tODF1MDZ2YTUyOW9tYmRkOHRrazFnZ0Bn&ctz=Europe/Berlin)
+30. Januar 2027
+30. Januar 2027 12:00 - 17:00
+[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=a2c5bGI3ZjhjOW10bTRtNjJuYnMyN25tdThfMjAyNzAxMzBUMTEwMDAwWiBnYm1tODF1MDZ2YTUyOW9tYmRkOHRrazFnZ0Bn&ctz=Europe/Berlin)
+Offene Baustelle Stöckchen
+30. Januar 2027 15:00 - 18:00
+[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=Nmxoc2ZuODV2bHQwNW5scjhubGxkaG41NmogZ2JtbTgxdTA2dmE1MjlvbWJkZDh0a2sxZ2dAZw&ctz=Europe/Berlin)
 
 ## Quelle: https://klugev.de/projekte/familien-gestalten-die-stadt/
 ★ Familien gestalten

@@ -1,5 +1,5 @@
 URL: https://www.rodenkirchen.de/kalender/zollstock
-ABGERUFEN: 2026-12-27T23:51
+ABGERUFEN: 2026-12-31T01:27
 VON: rodenkirchen-de-veranstaltungskalender-kinder-fami
 
 Veranstaltungen in Zollstock
@@ -41,7 +41,7 @@ Di 9 Feb.
 Karneval · 0:00 Uhr [Zollstocker Dienstagszug](https://www.rodenkirchen.de/termin/321-zollstocker-dienstagszug)
 Dienstag, 9. Februar 2027, Markusstraße 50968 Köln · Zollstock · kostenlos
 Termine nach Veedel
-[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Meschenich 8](https://www.rodenkirchen.de/kalender/meschenich) [Raderberg 3](https://www.rodenkirchen.de/kalender/raderberg) [Rodenkirchen 34](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 22](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 35](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 8](https://www.rodenkirchen.de/kalender/zollstock)
+[Immendorf 1](https://www.rodenkirchen.de/kalender/immendorf) [Meschenich 8](https://www.rodenkirchen.de/kalender/meschenich) [Raderberg 3](https://www.rodenkirchen.de/kalender/raderberg) [Rodenkirchen 32](https://www.rodenkirchen.de/kalender/rodenkirchen) [Rondorf 22](https://www.rodenkirchen.de/kalender/rondorf) [Sürth 35](https://www.rodenkirchen.de/kalender/suerth) [Weiß 1](https://www.rodenkirchen.de/kalender/weiss) [Zollstock 8](https://www.rodenkirchen.de/kalender/zollstock)
 Termine nach Thema in Zollstock
 [Markt 4](https://www.rodenkirchen.de/kalender/zollstock/markt) [Karneval 4](https://www.rodenkirchen.de/kalender/zollstock/karneval)
 Schaltfläche: Veedel wählen

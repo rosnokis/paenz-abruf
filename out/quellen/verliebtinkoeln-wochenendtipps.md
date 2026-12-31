@@ -3,24 +3,27 @@
 ## Quelle: https://verliebtinkoeln.com/
 Anzeige
 Aktuelles
+[Wie der Rhein den Kölner Rikschas das Wasser abgrub](https://verliebtinkoeln.com/wie-der-rhein-den-koelner-rikschas-das-wasser-abgrub/)
+Dieser Text stammt aus dem Newsletter des Kölner Presseclubs. Autor ist Peter Pauls, ehemaliger Chefredakteur des Kölner Stadt-Anzeigers. Verliebt in Köln übernimmt den Text mit freundlicher Genehmigung des Autors. Haben Sie sich schon einmal gefragt, was eine Fahrradrikscha mit dem Pegelstand des…
+[Köln](https://verliebtinkoeln.com/category/koeln/) • 30.12.2026 • 4 Min. Lesedauer
+[Silvester mit Hund: Flughafen Köln/Bonn wird auch 2026 zum Rückzugsort](https://verliebtinkoeln.com/flughafen-koeln-bonn-wird-silvester-rueckzugsort-fuer-hundebesitzer/)
+30.12.2026 • [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
+[Silvester 2026 in Köln: Wo Böller und Raketen verboten sind](https://verliebtinkoeln.com/silvester-koeln-feuerwerksverbot-2026/)
+30.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
+[Kölsche Sudoku am Mittwoch: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-mittwoch-hier-kostenlos-am-handy-oder-computer-spielen/)
+30.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Dat kölsche Sudoku am Dienstag](https://verliebtinkoeln.com/dat-koelsche-sudoku-am-dienstag/)
-Der Montag is geschafft, der Kopp noch müde? Dann hilft nur eins: ein Sudoku mit kölschem Flair! Zwischen Zahl und Zahl findest du vielleicht auch die Antwort auf die großen Fragen des Lebens – oder wenigstens, wo die 7 hingehört. Das kölsche…
-[Köln](https://verliebtinkoeln.com/category/koeln/) • 29.12.2026 • 2 Min. Lesedauer
+29.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/)
 [Kennst du diese 7 Geheimnisse des Kölner Rathauses? Teste dein Wissen](https://verliebtinkoeln.com/koelner-rathaus-quiz-geschichte/)
 29.12.2026 • [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
 [Was verdient man im Kölner Stadtrat? Eine Politikerin legt ihre Zahlen offen](https://verliebtinkoeln.com/koeln-stadtrat-verdienst-aufwandsentschaedigung/)
 28.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/)
-[So soll die letzte Baulücke am Kölner Rudolfplatz künftig aussehen](https://verliebtinkoeln.com/bauluecke-rudolfplatz-koeln/)
-[Das wird 2027 in Köln teurer – und diese Preise bleiben stabil](https://verliebtinkoeln.com/koeln-2027-das-wird-teurer/)
-[Steak essen in Köln: 7 Adressen von Porz bis zum Butzweilerhof](https://verliebtinkoeln.com/steakhaus-koeln/)
-28.12.2026 • [Essen und Trinken in Köln](https://verliebtinkoeln.com/category/essen-und-trinken-in-koeln/), [Köln](https://verliebtinkoeln.com/category/koeln/)
-[Wie heißt die Mehrzahl dieser 7 kölschen Wörter? Mach den Test!](https://verliebtinkoeln.com/koelsche-mehrzahl-grammatik-quiz/)
-27.12.2026 • [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
-Wer in Köln über den Alter Markt läuft, hat ihn direkt vor Augen: den historischen Rathausturm mit seinen vielen Figuren. Auf der anderen Seite des…
-[Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 29.12.2026 • 2 Min. Lesedauer
-Was verdient eigentlich jemand, der im Kölner Stadtrat sitzt? Die Kölner Grünen-Politikerin Sandra Schneeloch hat zum Jahresende auf Instagram ihren persönlichen Transparenzbericht veröffentlicht. Darin legt…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 28.12.2026 • 4 Min. Lesedauer
+Für viele Hundebesitzer in Köln stellt sich zum Jahreswechsel wieder die Frage: Wo kann man mit seinem Vierbeiner Silvester verbringen, ohne dem Lärm von Böllern…
+[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 30.12.2026 • 3 Min. Lesedauer
+Auf der Hohenzollernbrücke, an der Deutzer Rheinpromenade und in Teilen der Altstadt dürfen in der Silvesternacht weder Raketen noch Böller mitgebracht oder gezündet werden. Die…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 30.12.2026 • 3 Min. Lesedauer
 [Köln Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/)
+Für viele Hundebesitzer in Köln stellt sich zum Jahreswechsel wieder die Frage: Wo kann man mit seinem Vierbeiner Silvester verbringen, ohne dem Lärm…
 [21 Dinge, die jeder Kölner einmal im Leben gemacht haben sollte](https://verliebtinkoeln.com/21-dinge-die-jeder-koelner-einmal-im-leben-gemacht-haben-sollte/)
 Es gibt ja diese Dinge, die man gerne einmal im Leben gemacht haben möchte. So eine Art kleine To Do-Liste fürs Leben in…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 25.12.2026 • 2 Min. Lesedauer
@@ -30,9 +33,6 @@ Wer schon einmal über die römische Hafenstraße am Kölner Dom gegangen ist, d
 [Ludwig Sebus (101): Seine Rede als Ehrenbürger im Wortlaut](https://verliebtinkoeln.com/ludwig-sebus-ehrenbuerger-koeln/)
 Ludwig Sebus ist seit Freitag (18. Dezember 2026) Ehrenbürger der Stadt Köln. Bei einem Festakt im Historischen Rathaus erhielt der 101-jährige Krätzchensänger die…
 [Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 19.12.2026 • 2 Min. Lesedauer
-[75 Jahre nach Adenauer-Ansprache: ARD überträgt Christmette aus St. Aposteln](https://verliebtinkoeln.com/ard-christmette-koeln-st-aposteln-adenauer/)
-★ An Heiligabend überträgt Das Erste die Christmette live aus St. Aposteln am Kölner Neumarkt. In dieser Kirche feierte Konrad Adenauer schon als Kind…
-[Echt kölsche Geschichten](https://verliebtinkoeln.com/category/koeln-geschichten-infos/), [Köln](https://verliebtinkoeln.com/category/koeln/) • 18.12.2026 • 2 Min. Lesedauer
 [Kölsche Sprache](https://verliebtinkoeln.com/category/koelsche-sprache-und-koelsch-als-sprache-und-dialekt/)
 [Weihnachten auf Kölsch: Heißt es Kreßdaach oder Weihnaach?](https://verliebtinkoeln.com/wie-heisst-weihnachten-in-koeln/)
 Ob Äppelschlot mit Wöschje, der geschmückte Kreßbaum oder der Besuch der Christmette: Rund um Weihnachten gibt es in Köln viele eigene Traditionen und…
@@ -60,14 +60,15 @@ Historische Fotografien vom alten Köln, eine Reise in die Polarregionen oder au
 Morgens am Kölner Hauptbahnhof in den ICE steigen und am frühen Nachmittag bereits an der Nordsee spazieren gehen: Das ist auch im Sommer…
 [Ausflugstipps Köln](https://verliebtinkoeln.com/category/ausflugstipps-koeln-eifel-bergisches-land-reisetipps/), [Köln](https://verliebtinkoeln.com/category/koeln/), [Köln Nachrichten](https://verliebtinkoeln.com/category/koeln-nachrichten-aktuelle-news-aus-koeln/) • 25.12.2026 • 2 Min. Lesedauer
 [Köln-Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/)
+Willkommen beim kölschen Sudoku am Mittwoch und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
+[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 30.12.2026 • 2, 2, 2 Min. Lesedauer
 Wer in Köln über den Alter Markt läuft, hat ihn direkt vor Augen: den historischen Rathausturm mit seinen vielen Figuren. Auf der anderen…
+[Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 29.12.2026 • 2 Min. Lesedauer
+[Wie heißt die Mehrzahl dieser 7 kölschen Wörter? Mach den Test!](https://verliebtinkoeln.com/koelsche-mehrzahl-grammatik-quiz/)
 ★ Viele kölsche Wörter kennen wir noch aus unserer Kindheit. Doch selbst wenn wir wissen, was ein Begriff auf Hochdeutsch bedeutet, ist es manchmal…
 [Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 27.12.2026 • 2 Min. Lesedauer
 [Dat kölsche Sudoku am Montag](https://verliebtinkoeln.com/dat-koelsche-sudoku-am-montag/)
 Montagmorgen, de Kaffeeduft in der Luft – wat fehlt? Richtig: Ein kleines Rätsel für zwischendurch! Unser kölsches Sudoku bringt nicht nur dein Hirn…
-[Kölsche Sudoku am Sonntag: Hier kostenlos am Handy oder Computer spielen](https://verliebtinkoeln.com/koelsche-sudoku-am-sonntag-hier-kostenlos-am-handy-oder-computer-spielen/)
-Willkommen beim kölschen Sudoku am Sonntag und schön, dat Do do bes! Das kölsche Sudoku ist KOSTENLOS. Du kannst es am Computer oder…
-[Köln](https://verliebtinkoeln.com/category/koeln/), [Kölsche Quizze](https://verliebtinkoeln.com/category/koeln-quiz-raetsel/) • 27.12.2026 • 3, 3 Min. Lesedauer
 [1. FC Köln](https://verliebtinkoeln.com/category/aktuelle-nachrichten-zum-1-fc-koeln/)
 [1. FC Köln nach Leizpig-Gala: Wie weit ist der FC unter René Wagner?](https://verliebtinkoeln.com/1-fc-koeln-leipzig-entwicklung-rene-wagner/)
 Fünf Tore gegen Elversberg, vier gegen Leipzig. Dazwischen schied der 1. FC Köln im DFB-Pokal bei Holstein Kiel aus und verlor in Augsburg.…

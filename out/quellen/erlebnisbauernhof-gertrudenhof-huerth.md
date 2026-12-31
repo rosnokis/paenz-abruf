@@ -24,7 +24,7 @@ Garantierter Einlass mit Online-Ticket
 Bauernmarkt
 entdecken
 Heutige Öffnungszeiten
-Dienstag, 29.12.2026
+Mittwoch, 30.12.2026
 10.00 – 19.00 Uhr
 Bauernmarktgelände
 9.30 – 18.30 Uhr

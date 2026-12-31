@@ -110,9 +110,13 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Jahreslosung 2027: „Fürchte dich nicht“ – eine Botschaft, die Mut macht](https://www.kirche-koeln.de/jahreslosung-2027-fuerchte-dich-nicht-eine-botschaft-die-mut-macht/)
+31. Dezember 2026
+„Fürchte dich nicht, denn ich bin mit dir; hab keine Angst, denn ich bin dein Gott!“ (Jesaja 41,10) – mit diesen Worten aus dem Alten Testament begleitet die Jahreslosung 2027 …
+[weiterlesen](https://www.kirche-koeln.de/jahreslosung-2027-fuerchte-dich-nicht-eine-botschaft-die-mut-macht/)
 [Unsere Wochentipps: ACK-Neujahrsgottesdienst, Empfänge und Konzerte zum Jahresauftakt 2027](https://www.kirche-koeln.de/unsere-wochentipps-gottesdienste-konzerte-und-neujahrsempfaenge-zum-jahresauftakt-2027/)
 30. Dezember 2026
-Mit festlichen Gottesdiensten, stimmungsvollen Konzerten und Neujahrsempfängen begrüßen die evangelischen Kirchengemeinden in Köln und der Region das Jahr 2027. Neben musikalischen Höhepunkten laden auch eine Kalligraphie-Ausstellung und ein Kreativworkshop zur …
+Mit festlichen Gottesdiensten, stimmungsvollen Konzerten und Neujahrsempfängen begrüßen die evangelischen Kirchengemeinden in Köln und der Region das Jahr 2027. Neben …
 [weiterlesen](https://www.kirche-koeln.de/unsere-wochentipps-gottesdienste-konzerte-und-neujahrsempfaenge-zum-jahresauftakt-2027/)
 ★ [Diakoniespende 2026/2027: Jetzt spenden für Kinder, Jugendliche und Familien in Krisen](https://www.kirche-koeln.de/diakoniespende-2026-2027-mehr-unterstuetzung-fuer-kinder-jugendliche-und-familien-in-krisen/)
 29. Dezember 2026
@@ -133,10 +137,6 @@ Nach Weihnachten sind die Festtagsbraten, Plätzchen und schweren Soßen meist a
 26. Dezember 2026
 Festliche Stimmung, ein gut gedeckter Tisch und Zeit für Begegnungen: Auch in diesem Jahr hat die Diakonie Köln und Region …
 [weiterlesen](https://www.kirche-koeln.de/gemeinsam-weihnachten-feiern-diakonie-laedt-wohnungslose-menschen-zum-traditionellen-weihnachtsbrunch-ein/)
-[„Können wir einander einfach frohe Weihnachten wünschen?“ – Weihnachtspredigt aus der Reformationskirche von Stadtsuperintendent Bernhard Seiger](https://www.kirche-koeln.de/koennen-wir-einander-einfach-frohe-weihnachten-wuenschen-weihnachtspredigt-aus-der-reformationskirche-von-stadtsuperintendent-bernhard-seiger/)
-25. Dezember 2026
-Können wir einander in Zeiten von Krieg, gesellschaftlicher Spaltung und persönlicher Verunsicherung einfach „Frohe Weihnachten“ wünschen? Stadtsuperintendent Bernhard Seiger ist …
-[weiterlesen](https://www.kirche-koeln.de/koennen-wir-einander-einfach-frohe-weihnachten-wuenschen-weihnachtspredigt-aus-der-reformationskirche-von-stadtsuperintendent-bernhard-seiger/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und
@@ -270,8 +270,9 @@ Evangelium: Lesejahr B - Lukas 2,22-40
 Bibelprojekt des Erzbistums Köln mit den
 Auslegungen der Sonntagslesungen
 [in-principio.de](https://www.in-principio.de/sonntags-lesungen/jahr-uebersicht/Lesejahr-A-2025-2026/)
-Wer soll unser Patron werden?
-Hier können Sie das Formular auch digital einreichen:
-https://www.kirche-im-veedel.de/patronatsfindung
+Aktion Dreikönigssingen 2027
+★ Gutes Essen, starke Kinder – Sternsingen für gesunde Ernährung
+★ Am 09. Januar ziehen die Sternsinger*innen durch die Straßen des Pfarrverbandes MauNieWei. Mit dem Kreidezeichen „20*C+M+B+27“ bringen sie als die „Heiligen Drei Könige“ den Segen „Christus mansionem benedicat“ – „Christus segne dieses Haus“ zu den Menschen und sammeln für Not leidende Kinder in aller Welt. Wer den Besuch unserer Sternsinger wünscht, meldet sich gerne im Pastoralbüro:
+Tel. 743549 oder per eMail [E-Mail]
 [Impressum](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/impressum/)
 [Datenschutz](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/datenschutz/)

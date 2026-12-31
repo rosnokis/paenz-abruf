@@ -4,7 +4,7 @@
 IMMER WAS LOS IM AQUALAND
 Aktionen & Events
 ★ Entdecken Sie unsere Motto-Saunafeste, Aquapartys oder Aktionen für Kinder: Hier halten wir Sie über unser aktuelles Eventprogramm auf dem Laufenden!
-30. Dezember 10:00 Uhr
+6. Januar 10:00 Uhr
 Beauty Day
 Jeden Mittwoch ist Beauty Day! Freuen Sie sich auf ein abwechslungsreiches Wellnessprogramm mit besonderen Highlights für alle Gäste und zusätzlichen Angeboten speziell für Frauen.
 Exklusiv für Frauen:
@@ -18,9 +18,6 @@ Breathwork Workshop – Einführung in bewusstes Atmen
 Kostenlose Peelings zum Selbermischen
 Extra-Highlight:
 Jeden Mittwoch erhalten Sie 20 % Rabatt auf alle Beauty-Massagen, inklusive Hamam-Anwendungen sowie Algen-, Honig-, Hot-Chocolate- und Rassoul-Massagen.
-30
-Dez.
-6. Januar 10:00 Uhr
 Jan.
 9. Januar 19:00 Uhr
 Lange Saunanacht: Winterglanz

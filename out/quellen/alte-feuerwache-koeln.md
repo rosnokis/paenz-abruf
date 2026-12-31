@@ -29,8 +29,7 @@ MO
 27
 28
 29
-MI 30.12.
-[MI 30.12. Anonyme Alkoholiker | englisch 20:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-englisch-16/)
+30
 DO 31.12.
 [DO 31.12. SHGD Hansaring | Selbsthilfe Depressionen 18:00 Alte Feuerwache Köln](https://altefeuerwachekoeln.de/programm/shgd-hansaring-selbsthilfe-depressionen-17/)
 [DO 31.12. Anonyme Alkoholiker | lesbisch/schwul 19:30 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-lesbisch-schwul-17/)

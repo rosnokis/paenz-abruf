@@ -290,6 +290,9 @@ April 2027
 [Talentakademie zu Gast in der Musikhochschule](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/06-04-2025-matinee-konzert-der-talentakademie-1-1/)
 10.04.2027
 Talentakademie zu Gast in der Musikhochschule
+[Violoncelloabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-01-2026-violoncelloabend-1-1-2/)
+28.04.2027
+Violoncelloabend
 Mai 2027
 [Sinfoniekonzert](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/01-11-2023-sinfoniekonzert-junge-talente-2-1-1/)
 05.05.2027
@@ -311,6 +314,11 @@ Juni 2027
 11.06.2027
 [Musikalische Kaffeetafel](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/21-01-2024-musikalische-kaffeetafel-1-1-1-2-2-1-1-1-1-1/)
 13.06.2027
+[Violoncelloabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/12-01-2026-violoncelloabend-1-1-2-1/)
+15.06.2027
+Juli 2027
+[Gesangsabend](https://www.hfmt-koeln.de/aktuelles/veranstaltungen/30-01-2024-gesangsabend-2-1-1-2-1-1/)
+03.07.2027
 
 ## Quelle: https://www.hfmt-koeln.de/aktuelles/veranstaltungen/genre-kinderkonzert/
 Springe zum Haupt-Inhalt

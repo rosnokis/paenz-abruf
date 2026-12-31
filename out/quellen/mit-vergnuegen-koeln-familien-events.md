@@ -96,6 +96,6 @@ Entdecke die besten Restaurants, Bars und Plätze in deiner Nähe.
 Diese Artikel könnten dich interessieren
 ★ [21 Ausflüge mit Kindern in und um Köln](https://koeln.mitvergnuegen.com/2026/ausfluege-mit-kindern/)
 [11 Silvester-Partys in Köln, auf denen ihr ins neue Jahr feiern könnt](https://koeln.mitvergnuegen.com/2026/silvester-partys/)
+[11 Dinge, die ihr am Wochenende in Köln machen könnt](https://koeln.mitvergnuegen.com/2026/wochenende/)
 ★ [11 weihnachtliche Unternehmungen mit Kindern in und um Köln](https://koeln.mitvergnuegen.com/2026/weihnachtliche-unternehmungen-mit-kindern/)
-[11 Kultur-Events in Köln, die ihr nicht verpassen solltet](https://koeln.mitvergnuegen.com/2026/kultur-events/)
 [Zurück zur Startseite](https://koeln.mitvergnuegen.com)

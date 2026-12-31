@@ -174,5 +174,27 @@
   },
   "kinder": false,
   "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Offene Fahrradwerkstatt",
+  "startDate": "2027-01-30T12:00:00+01:00",
+  "endDate": "2027-01-30T17:00:00+01:00",
+  "location": {
+   "name": "Offene Fahrradwerkstatt",
+   "address": "Offene Fahrradwerkstatt"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
+ },
+ {
+  "name": "Offene Baustelle Stöckchen",
+  "startDate": "2027-01-30T15:00:00+01:00",
+  "endDate": "2027-01-30T18:00:00+01:00",
+  "location": {
+   "name": "Offene Baustelle Stöckchen",
+   "address": "Offene Baustelle Stöckchen"
+  },
+  "kinder": false,
+  "quelle": "https://klugev.de/kalender/"
  }
 ]

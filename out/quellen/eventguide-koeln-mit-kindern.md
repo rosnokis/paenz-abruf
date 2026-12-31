@@ -2,17 +2,18 @@
 
 ## Quelle: https://eventguide.ai/de/koeln/mit-kindern
 ★ Events mit Kindern in Köln
-★ 206 Veranstaltungen für Familien
+★ 204 Veranstaltungen für Familien
 ★ Was kannst du in Köln mit Kindern unternehmen? Hier findest du aktuelle Veranstaltungen mit Familienbezug. Prüfe auf der Eventseite Altersempfehlung, Zeiten und Eintritt, bevor ihr loszieht.
 [Cirque Bouffon – Harmonia, So., 03. Januar 2027 · 17:30 Uhr](https://eventguide.ai/de/event/cirque-bouffon-2027-01-03-a1c652af595d12e8)
 So., 03. Januar 2027 · 17:30 Uhr
 Cirque Bouffon – Harmonia
 Kirche St. Michael
 ab 59,50 €
-[China Lights, Mi., 30. Dezember – So., 24. Januar 2027](https://eventguide.ai/de/event/china-lights-2026-12-30)
-Mi., 30. Dezember – So., 24. Januar 2027
+[China Lights, Fr., 01. Januar 2027 – So., 24. Januar 2027](https://eventguide.ai/de/event/china-lights-2027-01-01)
+Fr., 01. Januar 2027 – So., 24. Januar 2027
 China Lights
 Kölner Zoo
+ab 22 €
 [Der kleine Eisbär, Do., 31. Dezember – Di., 05. Januar 2027](https://eventguide.ai/de/event/der-kleine-eisba-r-2026-12-31-62b070e3ade2ad7a)
 Ortsbild
 Do., 31. Dezember – Di., 05. Januar 2027
@@ -48,13 +49,8 @@ Heumarkt
 [LeseWelten, Sa., 02. Januar 2027 – Sa., 30. Januar 2027](https://eventguide.ai/de/event/lesewelten-2027-01-02)
 Sa., 02. Januar 2027 – Sa., 30. Januar 2027
 LeseWelten
-[Linus Faber - Eine magische Elfenmission, Mi., 30. Dezember · 17:00 Uhr](https://eventguide.ai/de/event/linus-faber-eine-magische-elfenmission-2026-12-30)
-Mi., 30. Dezember · 17:00 Uhr
-Linus Faber - Eine magische Elfenmission
-Volksbühne Am Rudolfplatz
-ab 31,75 €
-[Kölner Hafen-Weihnachtsmarkt, Mi., 30. Dezember – So., 03. Januar 2027](https://eventguide.ai/de/event/ko-lner-hafen-weihnachtsmarkt-2026-12-30)
-Mi., 30. Dezember – So., 03. Januar 2027
+[Kölner Hafen-Weihnachtsmarkt, Do., 31. Dezember – So., 03. Januar 2027](https://eventguide.ai/de/event/ko-lner-hafen-weihnachtsmarkt-2026-12-31)
+Do., 31. Dezember – So., 03. Januar 2027
 Kölner Hafen-Weihnachtsmarkt
 Am Schokoladenmuseum Köln
 [lit.COLOGNE, Fr., 26. Februar 2027 – So., 14. März 2027](https://eventguide.ai/de/event/lit-cologne-2027-02-25)
@@ -69,10 +65,6 @@ RheinEnergieSTADION
 Do., 31. Dezember · 16:15 Uhr
 Silvester-Krimilichtertour 2026/2027: Der Fluch des Untoten
 Köln Rodenkirchen Maternusplatz / Mitte des Platzes
-[Gebrannte Mandeln für Grisou, Do., 07. Januar 2027 · 16:00 Uhr](https://eventguide.ai/de/event/gebrannte-mandeln-fu-r-grisou-2027-01-07-5404b3c64207b6ae)
-Do., 07. Januar 2027 · 16:00 Uhr
-Gebrannte Mandeln für Grisou
-Museum Schnütgen
 [Engel&Esel-Produktionen, So., 10. Januar 2027 · 11:00 Uhr](https://eventguide.ai/de/event/engel-esel-produktionen-2027-01-10)
 So., 10. Januar 2027 · 11:00 Uhr
 Engel&Esel-Produktionen
@@ -85,6 +77,11 @@ MOTORWORLD Köln
 Di., 26. Januar 2027 · 19:30 Uhr
 ★ Familiensitzung
 Sartory
+★ [14. Pfannekuchensitzung – die Karnevalsshow für alle ab 4 Jahren, Sa., 30. Januar 2027 – So., 31. Januar 2027](https://eventguide.ai/de/event/14-pfannekuchensitzung-die-karnevalsshow-fu-r-alle-ab-4-jahren-2027-01-30)
+Sa., 30. Januar 2027 – So., 31. Januar 2027
+★ 14. Pfannekuchensitzung – die Karnevalsshow für alle ab 4 Jahren
+Comedia Theater
+ab 12 €
 [15 Jahre Miljö Das große Tanzbrunnen Open Air, Sa., 03. Juli 2027 · 19:00 Uhr](https://eventguide.ai/de/event/15-jahre-miljo-das-gro-e-tanzbrunnen-open-air-2027-07-03)
 Sa., 03. Juli 2027 · 19:00 Uhr
 15 Jahre Miljö Das große Tanzbrunnen Open Air
@@ -101,9 +98,10 @@ Symbolbild
 So., 24. Januar 2027 · 15:00 Uhr
 ★ Kinderkostümsitzung
 Apostelgymnasium
-★ [14. Pfannekuchensitzung – die Karnevalsshow für alle ab 4 Jahren, Sa., 30. Januar 2027 – So., 31. Januar 2027](https://eventguide.ai/de/event/14-pfannekuchensitzung-die-karnevalsshow-fu-r-alle-ab-4-jahren-2027-01-30)
-Sa., 30. Januar 2027 – So., 31. Januar 2027
-★ 14. Pfannekuchensitzung – die Karnevalsshow für alle ab 4 Jahren
-Comedia Theater
-ab 12 €
+★ [Kinderkostümfest, Fr., 29. Januar 2027 · 15:30 Uhr](https://eventguide.ai/de/event/kinderkostu-mfest-2027-01-29)
+Fr., 29. Januar 2027 · 15:30 Uhr
+★ Kinderkostümfest
+Gymnasium Thusneldastraße
+[Pfannekuchensitzung, Sa., 30. Januar 2027 – So., 31. Januar 2027](https://eventguide.ai/de/event/pfannekuchensitzung-2027-01-30-534f9e7f64945d54)
+Pfannekuchensitzung
 ★ [Mehr laden](https://eventguide.ai/de/koeln/mit-kindern?page=2)

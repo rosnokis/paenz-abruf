@@ -54,29 +54,28 @@ Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Kartenausschnitt geändert.
-★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
-★ Kinderfreundliches Event
-★ Kinderoper, KÖLN
-★ Dienstag, 29. Dezember 2026 bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
-29.12.26 - 02.01.27
-ab
-26,50 €
-★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 [Linus Faber - Eine magische Elfenmission - KÖLN](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
+★ Kinderfreundliches Event
 Volksbühne am Rudolfplatz, KÖLN
 Mittwoch, 30. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Linus Faber - Eine magische Elfenmission
 30.12.2026
-(heute)
+ab
 31,75 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21811448/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
+★ Kinderoper, KÖLN
+★ bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
+30.12.26 - 02.01.27
+26,50 €
+★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
 Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-30&checkout=2027-01-03&q=koeln&label=ms4)
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-31&checkout=2027-01-04&q=koeln&label=ms4)
 freie Objekte in Köln bei casamundo.de
 Reisedaten:
-30.12.26 - 03.01.27
+31.12.26 - 04.01.27
 ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-30&checkout=2027-01-03&q=koeln&label=ms4)
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-31&checkout=2027-01-04&q=koeln&label=ms4)
 Hier ist noch ein Plätzchen frei
 So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
 aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere

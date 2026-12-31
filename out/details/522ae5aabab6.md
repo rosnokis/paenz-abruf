@@ -1,28 +1,19 @@
 URL: https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html
-ABGERUFEN: 2026-12-27T23:51
+ABGERUFEN: 2026-12-31T01:27
 VON: eventfrog-koeln-kinder-familie
 
 Quellenangabe: Urban Escape Games
 ★ Familien-Schatzsuche Köln: Rätsel-Tour Altstadt
-28. Dezember 2026 - 17. September 2027
+31. Dezember 2026 - 17. September 2027
 Öffnungszeiten
 Mo. – So., 00:01 – 08:00 | 08:00 – 16:00 | 16:00 – 23:59
 Altstadt Köln (DE)
-264 Termine
+261 Termine
 [Im Kalender speichern](https://eventfrog.de/stream/de/eventgroup/7507181188680837705.ics)
 Termine
 Datumsbereich wählen
 ab dem
 Bis
-Mo
-Montag
-★ [28. Dezember 2026, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181194003411750.html)
-Di
-Dienstag
-★ [29. Dezember 2026, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181194045354794.html)
-Mi
-Mittwoch
-★ [30. Dezember 2026, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181194087297841.html)
 Do
 Donnerstag
 ★ [31. Dezember 2026, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181194129240883.html)
@@ -35,8 +26,14 @@ Samstag
 So
 Sonntag
 ★ [3. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181194263458642.html)
+Mo
+Montag
 ★ [4. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181194305401684.html)
+Di
+Dienstag
 ★ [5. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181194347344726.html)
+Mi
+Mittwoch
 ★ [6. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181194389287768.html)
 ★ [7. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181194435425114.html)
 ★ [8. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181194477368156.html)
@@ -53,7 +50,10 @@ Sonntag
 ★ [19. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181195442058142.html)
 ★ [20. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181195484001189.html)
 ★ [21. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181195530138574.html)
-239 weitere Events verfügbar
+★ [22. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181195572081621.html)
+★ [23. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181195618218971.html)
+★ [24. Januar 2027, 00:01 Uhr](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/familien-schatzsuche-koeln-raetsel-tour-altstadt-koeln-7507181195660162016.html)
+236 weitere Events verfügbar
 ★ [Alle Daten anzeigen](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705/termine.html)
 Beschreibung
 ★ Eure Familie. Gemeinsam entdeckt ihr Köln auf einer spannenden Rätsel-Tour durch die Altstadt. Ob große oder kleine Entdecker – dieses Familienabenteuer verbindet gemeinsames Entdecken, Knobeln und Erinnerungen sammeln.
@@ -66,10 +66,10 @@ Veranstalter:in: Matthias Möbius c/o IP-Management #10937
 Matthias Möbius c/o IP-Management #10937
 Du hast eine Frage an die Veranstalter:in? Dann kontaktiere sie gleich direkt:
 Schaltfläche: Event teilen
-Schaltfläche: An allen Terminen 264
+Schaltfläche: An allen Terminen 261
 Schaltfläche: Heute 1
 Schaltfläche: Morgen 1
-Schaltfläche: Diese Woche 7
+Schaltfläche: Diese Woche 4
 Schaltfläche: Dieses Wochenende 3
 Schaltfläche: Nächste Woche 7
 Schaltfläche: Nächsten Monat 31
@@ -80,10 +80,7 @@ Schaltfläche: mehr anzeigen weniger anzeigen
 Schaltfläche: Karte anzeigen (Daten werden von Google Maps geladen)
 Schaltfläche: Veranstalter:in kontaktieren
 Schaltfläche: Cookie-Einstellungen
-Termin (strukturiert): 2026-12-28T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | EventScheduled
-Termin (strukturiert): 2026-12-28T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled
-Termin (strukturiert): 2026-12-29T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled
-Termin (strukturiert): 2026-12-30T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled
+Termin (strukturiert): 2026-12-31T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | EventScheduled
 Termin (strukturiert): 2026-12-31T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled
 Termin (strukturiert): 2027-01-01T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled
 Termin (strukturiert): 2027-01-02T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled
@@ -100,3 +97,6 @@ Termin (strukturiert): 2027-01-12T00:01:00+01:00 | Familien-Schatzsuche Köln: R
 Termin (strukturiert): 2027-01-13T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled
 Termin (strukturiert): 2027-01-14T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled
 Termin (strukturiert): 2027-01-15T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled
+Termin (strukturiert): 2027-01-16T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled
+Termin (strukturiert): 2027-01-17T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled
+Termin (strukturiert): 2027-01-18T00:01:00+01:00 | Familien-Schatzsuche Köln: Rätsel-Tour Altstadt | Altstadt Köln | Bahnhofsvorplatz 1, 50667 Köln | 25.00 EUR InStock | EventScheduled

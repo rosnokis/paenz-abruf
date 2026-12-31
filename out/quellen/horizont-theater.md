@@ -34,6 +34,12 @@ PREMIERE: ["Die Räuber"](https://www.horizont-theater.de/produktionen/dieraeube
 Gastspiel: ["Aranyalkony"](https://www.horizont-theater.de/produktionen/aranyalkony.html) S0 24. Januar um 19:30 Uhr
 [Karten bestellen](https://www.horizont-theater.de/kartenbestellung/karten.html)
 PREMIERE am 28.10.26 um 20 Uhr "Der Apfel"
+★ Manche Kinder nehmen Lärm, Licht und
+Menschenansammlungen stärker wahr als
+andere, etwa wenn sie hochsensibel oder
+hochbegabt sind, ADHS haben oder im
+Spektrum sind. Bei uns im Horizont Theater
+sind alle willkommen.
 [Twitter (öffnet in neuem Fenster)](https://twitter.com/HorizontTheater)
 [Facebook (öffnet in neuem Fenster)](https://www.facebook.com/pages/Horizont-Theater-K%C3%B6ln/135600866504454)
 [Google Plus (öffnet in neuem Fenster)](https://plus.google.com/105866005724519095211/posts)

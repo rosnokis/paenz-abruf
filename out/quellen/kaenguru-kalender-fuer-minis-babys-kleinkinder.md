@@ -6,21 +6,17 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [„Moby Dünn"](https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2026-12-30)
-★ Ein Krabbeltheaterstück für Kinder von 2 bis 5 Jahren
-30.12.2026
-10:00 Uhr
-Horizont Theater
-Köln
-★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2026-12-30)
-So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzirkus
-11:30 Uhr
 ★ [„Die Stoffmarie"](https://www.kaenguru-online.de/kalender/fuer-minis/die-stoffmarie/2026-12-31)
 ★ Das Ensemble Nicopoulos spielt für Kinder ab 2 Jahren.
 31.12.2026
+10:00 Uhr
+Horizont Theater
+Köln
 ★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2027-01-02)
+So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzirkus
 02.01.2027
 ★ [„Die Stoffmarie"](https://www.kaenguru-online.de/kalender/fuer-minis/die-stoffmarie/2027-01-02)
+11:30 Uhr
 ★ [„Die Prinzessin auf der Erbse"](https://www.kaenguru-online.de/kalender/fuer-minis/2-die-prinzessin-auf-der-erbse/2027-01-03)
 ★ Ein Krabbeltheater für Kinder ab 2 Jahren
 03.01.2027
@@ -58,6 +54,7 @@ Auf einer griechischen Insel verirrt sich eine kleine Eidechse in einen Transpor
 16.01.2027
 ★ [„Die Prinzessin auf der Erbse"](https://www.kaenguru-online.de/kalender/fuer-minis/2-die-prinzessin-auf-der-erbse/2027-01-16)
 ★ [„Moby Dünn"](https://www.kaenguru-online.de/kalender/fuer-minis/moby-duenn/2027-01-17)
+★ Ein Krabbeltheaterstück für Kinder von 2 bis 5 Jahren
 17.01.2027
 ★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2027-01-17)
 ★ [„Der Grüffelo"](https://www.kaenguru-online.de/kalender/fuer-minis/der-grueffelo/2027-01-17)
@@ -67,3 +64,9 @@ Junges Theater Bonn
 ★ [„Der Grüffelo"](https://www.kaenguru-online.de/kalender/fuer-minis/der-grueffelo/2027-01-18)
 18.01.2027
 09:30 Uhr
+★ [„Der Grüffelo"](https://www.kaenguru-online.de/kalender/fuer-minis/der-grueffelo/2027-01-19)
+19.01.2027
+★ [KUNST+KIND: Mit Baby ins Ludwig](https://www.kaenguru-online.de/kalender/fuer-minis/kunstkind-mit-baby-ins-ludwig-3/2027-01-20)
+★ Junge Eltern haben die Gelegenheit, den Babyalltag hinter sich zu lassen
+20.01.2027
+Freunde des Wallraf-Richartz-Museum und des Museum Ludwig

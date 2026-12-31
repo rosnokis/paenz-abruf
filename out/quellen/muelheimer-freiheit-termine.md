@@ -8,13 +8,7 @@
 [Termine](https://koeln-muelheim.de/termine.php)
 Filter
 Suche
-Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
-[Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
-[Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
-Lichtspiele Kalk - Dune: Part Three
-Kalk - Am Mittwoch, den 30. Dezember 2026 zeigen die Lichtspiele Kalk um 17:00 Uhr und um 20:00 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
-Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
-Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
+Konzert im Forum, Am Büchelter Hof 9, 51373 Leverkusen (Bild © Forum)
 Silvesterlauf im Dünnwalder Busch (Grafik OSM)
 [Anmeldeformular Silvesterlauf](http://silvesterlauf.lt-dtv.de/silvesterlauf/all/)
 [Dünnwalder Turnverein 1905 e.V.](https://www.duennwalder-tv.de/)
@@ -42,8 +36,13 @@ GAG-Silvesterlauf 2026
 Höhenberg - Am letzten Tag im Jahr noch mal die Laufschuhe schnüren? Das nächste Mal wird am Donnerstag, den 31. Dezember 2026 ab 11.00 Uhr der GAG-Silvesterlauf in der Merheimer Heide ausgetragen.
 Der Silvesterlauf zählt zu den ältesten Volksläufen in der Region Köln. Start und Ziel ist das TuS-Stadion im Sportpark Höhenberg. Die Strecke ist ebenerdig und amtlich vermessen. Gelaufen wird die 10 km-Strecke durch die Merheimer Heide.
 Auskünfte erhalten Sie beim TUS Köln rrh., Olpener Str. 278, 51103 Köln, [E-Mail] und auf der Homepage. Sie können sich ab sofort für den diesjährigen Silvesterlauf anmelden. Anmeldeschluss ist der 27.12.25. (TUS Köln)
+Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln (Alle Bilder © Lichtspiele Kalk)
+[Lageplan / OSM](http://www.openstreetmap.org/search?query=K%C3%B6ln%2C%20kalk-m%C3%BClheimer%20stra%C3%9Fe%20130)
+[Lichtspiele Kalk](http://www.lichtspiele-kalk.de/)
+Lichtspiele Kalk - Dune: Part Three
 Kalk - Am Donnerstag, den 31. Dezember 2026 zeigen die Lichtspiele Kalk um 12:30 Uhr den Film [Dune: Part Three](https://www.filmstarts.de/kritiken/324508.html) in der Originalsprachfassung mit deutschen Untertiteln.
-Konzert im Forum, Am Büchelter Hof 9, 51373 Leverkusen (Bild © Forum)
+Das letzte Kino, in dem die Lichter für immer ausgingen, waren 1987 die Corso-Lichtspiele. Zeitweise gab es in dem Stadtteil, vor allem zwischen den Weltkriegen, elf Kinos. Nun knüpfen Jennifer Schlieper und Felix Seifert mit den „Lichtspielen Kalk“ an alte Traditionen an.
+Das Haus an der Kalk-Mülheimer Straße 130-132, in dem von 1947-1974 die Union-Lichtspiele waren, eröffnete am Freitag, den 22.12.17 mit "Star Wars - der letzte Jedi" und einer Grusel-Spätvorstellung den Spielbetrieb. (rb/MF)
 [Aktuelle Termine](https://www.kulturstadtlev.de/forum/eigene-veranstaltungen/)
 Silvesterkonzert im Forum 2026
 Leverkusen - Am Donnerstag, den 31. Dezember 2026, geben die Bayerphilharmoniker ab 17:00 Uhr ein [Silvesterkonzert](https://lust-auf-leverkusen.de/veranstaltung/silvesterkonzert/) im großen Saal des Forum Leverkusen.
@@ -85,6 +84,14 @@ Freitagsradeln in Dellbrück..
 Dellbrück - Am Freitag, den 01. Januar 2027, startet um 18:00 Uhr unser gemeinsames Radeln. Wir treffen uns auf dem Dellbrücker Marktplatz an der Kemperwiese. Wir fahren ohne festgelegtes Ziel und folgen dem Radler an der Spitze.
 Das kennen wir von der Critical Mass. Anschließend, nach circa 1 bis 1,5 Stunden, beschließen wir unsere Ausfahrt mit einer Einkehr. Wer bei Regen nicht fahren möchte, kann sich gerne eine Stunde später im Brauhaus Dellbrück zu uns gesellen.
 Die Ausfahrt findet an jedem ersten Freitag im Monat statt. Neben dem Freizeitcharakter wollen wir mit der Ausfahrt Radfahrerpräsenz im Viertel zeigen. Soll die Verkehrswende gelingen, muss die Stadt mehr für den Radverkehr tun. (PR)
+Bild Toyota
+[Lageplan / OSM](http://www.openstreetmap.org/)
+[Toyota / Wikipedia](https://de.wikipedia.org/wiki/Toyota)
+[Toyota Collection](http://www.toyota-collection.de/de/home.php)
+Toyota Collection Museum - Besuchertag
+Köln - Am Samstag, den 02. Januar 2027 können Sie von 10:00 Uhr bis 14:00 Uhr das Toyota-Museum besuchen. Die Marke Toyota: Über zehn Millionen verkaufte Hybridfahrzeuge, der Mirai als erstes Großserien- Brennstoffzellenfahrzeug.
+Erfolge von Toyota Racing und das Bekenntnis zu Kundenorientierung, Fahrspaß und der Mobilität für alle. Kreativität und Leidenschaft finden sich schon in der Geschichte des Unternehmens und seinen Wurzeln in der japanischen Textilindustrie des 19. Jahrhunderts. (PR)
+Kommentar: Die Ausstellung ist an jeden ersten Samstag im Monat von 10:00 Uhr bis 14:00 Uhr geöffnet. Sonderveranstaltungen sind auf der Homepage von Toyota. Der Eintritt ist frei. Toyota-Ausstellungshalle, Toyota-Allee 2, 50858 Köln-Marsdorf. (rb/MF)
 Lade weitere Termine...
 Bitte alle Felder ausfüllen
 Name

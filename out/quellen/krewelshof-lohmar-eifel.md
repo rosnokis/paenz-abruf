@@ -17,7 +17,7 @@ Wenn der Duft von Glühwein in der Luft liegt und funkelnde Lichter den Hof erhe
 [Winterhof Eifel](https://krewelshof.de/eifel/termine-events/winterhof/)
 [Winterhof Lohmar](https://krewelshof.de/lohmar/termine-events/winterhof/)
 Folge uns auf Social Media
+[Hallo Januar – wir freuen uns auf Dich! ❄️ Auch i](https://www.instagram.com/p/DhkEF2gnS1d/)
 [Ein guter Start ins neue Jahr beginnt mit einem ri](https://www.instagram.com/reel/DhfBk09gxla/)
 [Wir können es kaum erwarten, mit Euch in einen far](https://www.instagram.com/reel/DhZu1exAzmW/)
 [Zeit für einen kleinen Weihnachtsausflug! ❄️ Ihr](https://www.instagram.com/p/DhP00QOIp_c/)
-[Heute steht auch bei uns die Zeit mit unseren Lieb](https://www.instagram.com/p/DhP0uMHItaT/)

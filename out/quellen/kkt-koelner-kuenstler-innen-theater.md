@@ -3,13 +3,14 @@
 ## Quelle: https://www.k-k-t.de
 Herzlich willkommen!
 Liebes Publikum,
-wir spielen auch an Heiligabend 👼 und am 2. Weihnachtsfeiertag!
-Im Café könnt ihr vor und nach der Vorstellung heißen Kaffee und Kakao ☕️ genießen, dazu leckere Muffins oder Donuts 🍩.
-★ [Ein Weihnachtsmärchen](https://www.k-k-t.de/ganzjungestheater) bringt die bekannte Geschichte über den geizigen Mr. Scrooge 🎩 auf die Bühne. Schauspiel mit Figurentheater
-nimmt euch mit auf eine ganz besondere Reise und zeigt, was Weihnachten 🎄 bedeuten kann.
-Silvester und Anfang Januar erzählt [Der kleine Eisbär](https://www.k-k-t.de/stuecke/der-kleine-eisbaer) Nanuk 🐻‍❄️ von seiner Reise Richtung Süden. Dort trifft er auf Braunbärin 🐻 Ursi, die Eis verkauft. Eine leise, berührende Geschichte über zwei Bären, Freundschaft und das Ankommen an einem neuen Ort.
-Weitere Termine für die Spielzeit 26/27 findet ihr in unserem [SPIELPLAN](https://www.k-k-t.de/spielplan).
-Wir freuen uns auf euch und wünschen frohe Festtage! 🧡
+wir lassen 2026 hinter uns – mit all seinen großen Auftritten und kleinen Pannen. Und wir starten voller Spielfreude ins Jahr 2027.
+Eines ist sicher: Langweilig wird's im KKT bestimmt nicht! Im Januar könnt ihr zunächst diese Stücke anschauen:
+[Der kleine Eisbär](https://www.k-k-t.de/stuecke/der-kleine-eisbaer) 🐻‍❄️ erzählt von Nanuks Reise Richtung Süden. Dort trifft er auf Braunbärin 🐻 Ursi, die Eis verkauft. Eine leise, berührende Geschichte über zwei Bären, Freundschaft und das Ankommen an einem neuen Ort.
+Im [Winternachtstraum](https://www.k-k-t.de/ganzjungestheater) rufen die Wesen von Pherasekias Undine und Paul, weil sie das Rätsel um die Königsgeschwister lösen müssen und wundersame Knollentrolle 🧌, Linge und Elfen 🧝🏼‍♀️ helfen ihnen dabei.
+Am Fuße eines Berges lebt [Das kleine Zottel Mottel](https://www.k-k-t.de/ganzjungestheater) zufrieden in seiner bunten Zottelwelt. Dort tut es wundersame Dinge, übt das Fliegen 🪽 und möchte unbedingt einmal über den Berg ⛰️ hinaus...
+★ Eine fantasievolle Mitmach-Geschichte über ein zotteliges Wesen, das neugierig seine Umgebung erkundet und dabei einen Freund findet.
+Alle Termine bis Ende März findet ihr in unserem [SPIELPLAN](https://www.k-k-t.de/spielplan).
+Wir freuen uns auf ein neues Jahr mit euch. 🧡
 Euer KKT - das Theater der Vielfalt in Ehrenfeld
 ★ Die Bärenklasse der Kardingal-Frings-Schule: "Liebes Team vom Kölner Künstlertheater, heute durften wir mit der gesamten Stufe 1 der Kardinal-Frings-Schule euren wunderbaren Sommer(nachts)traum anschauen. Die Kinder der Bärenklasse haben begeistert mit gefiebert und überschwänglich erzählt. Auch ich bin immer noch ganz berauscht von der liebevollen Gestaltung und kurzweiligen Inszenierung! Und eins ist schon jetzt klar: Wir brauchen unbedingt eine Hängematte auf dem Schulhof!! DANKE, DANKE, DANKE für Eure phantastische Kunst."
 Omar Jatta: „Ihr seid ein kleiner Laden, aber Ihr seid diverser als ein ganzes Fußballfeld.“
