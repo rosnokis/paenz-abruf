@@ -17,10 +17,6 @@ seiten:
   note: Circus Charles Monroe, 18.12.2026 bis 03.01.2027
   bis: '2027-01-03'
   seit: '2026-11-20'
-- url: https://www.qultor.de/veranstaltungen/die-schoene-und-das-biest
-  note: Die Schöne und das Biest (Metropol Theater), 28.11.–30.12.2026
-  bis: '2026-12-30'
-  seit: '2026-11-23'
 - url: https://www.kollwitz.de/default.aspx?s=6309&vt_id=224
   note: Elternzeit mit Baby Kollwitz Museum, 14.12.2026 bis 15.02.2027
   bis: '2027-02-15'
@@ -28,10 +24,6 @@ seiten:
 - url: https://franzosensitzung.koeln
   note: Franzosensitzung för Pänz, 28.01.2027
   bis: '2027-01-28'
-  seit: '2026-12-16'
-- url: https://volksbuehne-rudolfplatz.de/programm/linus-faber-elfenmission-2026-12-30/
-  note: 'Linus Faber: Elfenmission, 30.12.2026'
-  bis: '2026-12-30'
   seit: '2026-12-16'
 - url: https://www.westticket.de/artist/cirque-bouffon/
   note: Harmonia, Cirque Bouffon, bis 03.01.2027
@@ -121,11 +113,15 @@ seiten:
   note: Disney Junior Mitmach-Kino (Cineplex Filmpalast), 16.01.
   bis: '2027-01-17'
   seit: '2026-12-29'
-- url: https://www.guerzenich-orchester.de/en/event-detail/heldinnen
-  note: Familienkonzert Heldinnen, 28.02.
-  bis: '2027-02-28'
-  seit: '2026-12-30'
 - url: https://www.qultor.de/veranstaltungen/paulina-und-der-zirkus-papilotte
   note: Paulina & der Zirkus Papilotte (Metropol Theater), bis 27.02.
   bis: '2027-02-27'
   seit: '2026-12-30'
+- url: https://www.haenneschen.de/spillplan/auffuehrung/kinderpuppensitzung-2027/
+  note: Hänneschen Kinderpuppensitzung, 15.–29.01.
+  bis: '2027-01-29'
+  seit: '2026-12-31'
+- url: https://www.mvp.de/koeln/veranstaltungen/flora-sinfonie-orchester-kinderkonzert-fuer-kinder-ab-6-jahren/
+  note: Flora Sinfonie Kinderkonzert, 13./14.03.
+  bis: '2027-03-14'
+  seit: '2026-12-31'
