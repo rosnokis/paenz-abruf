@@ -1,10 +1,10 @@
 {
-"stand": "2026-12-30",
+"stand": "2026-12-31",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
-"Gut Leidenhausen, Haus des Waldes, Porz": [
-50.89701,
-7.09957
+"Finkens Garten, Friedrich-Ebert-Straße 49, Rodenkirchen": [
+50.88856,
+6.98533
 ],
 "Adenauerallee 37, Bonn": [
 50.73195,
@@ -237,6 +237,10 @@
 "Gloria Theater, Apostelnstraße 13, Innenstadt": [
 50.93768,
 6.94491
+],
+"Gut Leidenhausen, Haus des Waldes, Porz": [
+50.89701,
+7.09957
 ],
 "Gut Leidenhausen, Karthäuserhäuschen, Porz-Eil": [
 50.89701,

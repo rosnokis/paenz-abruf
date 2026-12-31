@@ -2,9 +2,6 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Finkens Garten, Friedrich-Ebert-Straße 49, Rodenkirchen
-  veedel: Rodenkirchen
-  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
@@ -327,6 +324,12 @@ orte:
   lon: 7.10792
   quelle: osm
   stand: '2026-12-23'
+- place: Finkens Garten, Friedrich-Ebert-Straße 49, Rodenkirchen
+  veedel: Rodenkirchen
+  lat: 50.88856
+  lon: 6.98533
+  quelle: osm
+  stand: '2026-12-31'
 - place: Freies Werkstatt Theater, Zugweg 10, Südstadt
   veedel: Südstadt
   lat: 50.91943
