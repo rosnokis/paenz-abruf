@@ -153,6 +153,9 @@ def fetch_one(f: Fetcher, url: str, opts: dict, ignore) -> Section:
         if opts.get("ab") or opts.get("bis"):
             sec.lines, h = extract.cut(sec.lines, opts.get("ab"), opts.get("bis"))
             sec.hints += h
+        if (tl := opts.get("termine_aus_links")) is not None:
+            sec.events += extract.events_from_links(sec.lines, opts["heute"], float(tl.get("umkreis_km", 15)),
+                                                    int(tl.get("tage", 92)), tl.get("ohne"))
         if opts.get("folge_pdf") and r.ctype.startswith("text/html"):
             pat = re.compile(opts["folge_pdf"], re.IGNORECASE)
             sec.pdf_links = [u for u in extract.links_matching(r.content, r.final_url, pat)
@@ -222,8 +225,9 @@ def process(f: Fetcher, src: dict, today: date, old_md: str) -> tuple[list[Secti
     """Return sections (in order) and an optional source-level hint."""
     ignore = compile_ignore(src)
     base_opts = {k: src[k] for k in ("selector", "js", "js_klick", "js_klick_max", "typ", "ab", "bis", "doppelt",
-                                     "folge_pdf", "folge_link") if k in src}
-    per_url = ("selector", "ab", "bis", "folge_pdf", "folge_link")
+                                     "folge_pdf", "folge_link", "termine_aus_links") if k in src}
+    base_opts["heute"] = today
+    per_url = ("selector", "ab", "bis", "folge_pdf", "folge_link", "termine_aus_links")
     hint = None
 
     if src.get("typ") == "nippes_pdf":

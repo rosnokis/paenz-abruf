@@ -8,6 +8,7 @@ import html
 import io
 import json
 import re
+from datetime import date, datetime, timedelta
 from urllib.parse import urldefrag, urljoin, urlsplit
 
 from bs4 import BeautifulSoup, Comment, NavigableString, Tag
@@ -401,6 +402,56 @@ def extract_events(soup: BeautifulSoup, base: str) -> list[dict]:
 
 def event_key(ev: dict) -> str:
     return "|".join([ev.get("name", ""), ev.get("startDate", "") or "", ev.get("url", "") or ""])
+
+
+# ------------------------------------------------- Termine aus Linklisten
+MONATE = ("jan", "feb", "mär", "apr", "mai", "jun", "jul", "aug", "sep", "okt", "nov", "dez")
+LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+LISTENTERMIN = re.compile(
+    r"^(?P<name>.+?) (?P<art>[A-ZÄÖÜ][a-zäöüß]+(?:/[A-ZÄÖÜ][a-zäöüß]+)?) "
+    r"(?P<tag>\d{1,2})\. ?(?P<monat>[A-Za-zä]{3})[a-zä]*\.?(?: (?P<jahr>\d{4}))?(?: ·)? "
+    r"(?P<zeit>\d{1,2}:\d{2})(?:[–-]\d{1,2}:\d{2})? Uhr (?P<ort>.+)$")
+
+
+def events_from_links(lines: list[str], today: date, umkreis_km: float = 15, tage: int = 92,
+                      ohne: str | None = None) -> list[dict]:
+    """Events of overview pages that carry everything in the link text, e.g.
+    [Title Theater 3. Jan. 11:30 Uhr Venue · City · 12 km](https://…/events/title-2027-01-03).
+    The link ends with the first date of the event; the text shows the next one. Running exhibitions
+    ("Läuft bis …"), places beyond umkreis_km, past events and those more than `tage` days ahead are left out."""
+    weg = re.compile(ohne, re.IGNORECASE) if ohne else None
+    events: list[dict] = []
+    keys: set[str] = set()
+    for line in lines:
+        for text, url in LINK.findall(line):
+            m, ab = LISTENTERMIN.match(text), re.search(r"-(\d{4})-(\d{2})-(\d{2})/?$", url)
+            if not m or not ab or m["monat"].lower() not in MONATE or (weg and weg.search(text)):
+                continue
+            km = re.search(r" · (\d+) km$", m["ort"])
+            if km and int(km[1]) > umkreis_km:
+                continue
+            monat, tag = MONATE.index(m["monat"].lower()) + 1, int(m["tag"])
+            jahr = int(m["jahr"] or ab[1])
+            if not m["jahr"] and (monat, tag) < (int(ab[2]), int(ab[3])):
+                jahr += 1
+            try:
+                start = datetime(jahr, monat, tag, *map(int, m["zeit"].split(":")))
+            except ValueError:
+                continue
+            if not today <= start.date() <= today + timedelta(days=tage):
+                continue
+            ort, name = re.sub(r" · \d+ km$", "", m["ort"]), m["name"].strip()
+            if " " not in name:  # "Kinderkostümfest": only the venue tells several of them apart
+                name += f" ({ort.split(' · ')[0]})"
+                # paenz.js drops a trailing "-31" when an event is ticked off by URL; that would also hide
+                # other events of the same name and month. "%2D" is the same address, but keeps the day.
+                url = re.sub(r"-(\d\d)/?$", r"%2D\1", url)
+            ev = {"name": name, "startDate": start.strftime("%Y-%m-%dT%H:%M"),
+                  "location": {"name": ort.split(" · ")[0], "address": ort.split(" · ")[-1]}, "url": url}
+            if (k := event_key(ev)) not in keys:
+                keys.add(k)
+                events.append(ev)
+    return events
 
 
 # --------------------------------------------------------------- PDF

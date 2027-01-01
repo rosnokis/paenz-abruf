@@ -10,13 +10,13 @@ import json
 import re
 import tempfile
 import unittest
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import yaml
 
-from scraper import details, main, pflege
+from scraper import details, extract, main, pflege
 from scraper.fetch import Response
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -146,6 +146,25 @@ class Ablauf(unittest.TestCase):
         md = (self.root / "out" / "quellen" / "blog.md").read_text()
         self.assertIn("## Quelle: " + neu, md)
         self.assertIn("Selbst drucken im Museum", md)
+
+    def test_termine_aus_links(self):
+        u = "https://liste-attrappe.koeln/events/"
+        def a(slug, text): return f'<a href="{u}{slug}">{text}</a>'
+        zeilen = [a("figarino-koeln-2026-12-12", "Figarinos Laden Theater 12. Dez. 16:00 Uhr Comedia · Köln"),
+                  a("fest-koeln-2026-12-13", "Kinderfest Fest 13. Dez. 14:00–16:30 Uhr Aula Nord · Köln · 9 km"),
+                  a("zoo-koeln-2026-11-20", "Lichter im Zoo Tiererlebnis 3. Jan. 17:30 Uhr Zoo · Köln"),
+                  a("fern-bonn-2026-12-14", "Zu weit weg Theater 14. Dez. 15:00 Uhr Oper · Bonn · 25 km"),
+                  a("gross-koeln-2026-12-15", "Erst später Workshop ab 8 Jahren Workshop 15. Dez. 15:00 Uhr Museum · Köln"),
+                  a("dauer-koeln-2026-11-01", "Ausstellung Theater Läuft bis 3. Jan. 2027 Zelt · Köln"),
+                  a("alt-koeln-2026-11-02", "Schon vorbei Theater 2. Nov. 15:00 Uhr Saal · Köln"),
+                  a("spaet-koeln-2027-04-02", "Noch lange hin Theater 2. Apr. 15:00 Uhr Saal · Köln")]
+        lines = extract.html_to_lines(html(*zeilen), "https://liste-attrappe.koeln/")[0]
+        ev = extract.events_from_links(lines, date(2026, 12, 1), 15, 42, r"\bab 8\b")
+        self.assertEqual([(e["name"], e["startDate"]) for e in ev],
+                         [("Figarinos Laden", "2026-12-12T16:00"), ("Kinderfest (Aula Nord)", "2026-12-13T14:00"),
+                          ("Lichter im Zoo", "2027-01-03T17:30")])
+        self.assertEqual(ev[1]["location"], {"name": "Aula Nord", "address": "Köln"})
+        self.assertEqual(ev[1]["url"], u + "fest-koeln-2026-12%2D13")
 
     def test_folge_link_ohne_textmuster_ignoriert_menue(self):
         start = "https://blog-attrappe.koeln/"

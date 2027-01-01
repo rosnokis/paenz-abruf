@@ -58,6 +58,7 @@ Optionale Felder:
 | `ab`, `bis` | regulärer Ausdruck: Text erst ab der ersten passenden Zeile behalten bzw. vor der nächsten passenden Zeile abschneiden (z. B. `ab: "^November 2026$"`-artige Monatsüberschriften); wirkt nur auf die Haupt-URL, Unterseiten eigene Werte |
 | `folge_pdf` | regulärer Ausdruck für PDF-Links auf der Seite; bis zu 2 passende PDFs werden mitgelesen (z. B. Halbjahres-Programmhefte mit wechselndem Dateinamen) |
 | `folge_link` | folgt Links im bereinigten Seitentext (ohne Menü und Fußzeile) auf derselben Website, in Seitenreihenfolge: `muster` (regulärer Ausdruck für die Adresse), optional `text` (regulärer Ausdruck für den Linktext), `max` (Anzahl, Standard 1). Für Blogs, deren Startseite die neueste Ausgabe verlinkt |
+| `termine_aus_links` | macht aus Linktexten der Form „Titel Theater 3. Jan. 11:30 Uhr Ort · Stadt · 12 km“ einzelne Termine für die Lückenprüfung (Familienhopper): `umkreis_km` (Standard 15), `tage` (Vorausschau, Standard 92), `ohne` (regulärer Ausdruck für Linktexte, die wegfallen). Zusammen mit `{}` gelten die Standardwerte |
 | `ignoriere` | Liste regulärer Ausdrücke; passende Zeilen werden verworfen (gegen tägliches Rauschen wie Uhrzeiten, Zähler, Zufalls-Teaser) |
 | `skip` | Grund als Text; Quelle wird nicht abgerufen und als `skip` gemeldet |
 

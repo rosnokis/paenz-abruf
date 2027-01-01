@@ -115,6 +115,10 @@ quellen:
   name: Familienhopper Köln
   group: Übersichten
   url: https://familienhopper.de/koeln/
+  termine_aus_links:
+    umkreis_km: 15
+    tage: 42
+    ohne: bibliothek|Gertrudenhof|Horizont Theater|LANXESS arena|NS-Dokumentationszentrum|Uhr Köln$|\bab (6|7|8|9|1\d)\b|Erwachsene
   note: 'Tagesaktuell: heute, morgen, Wochenende, St. Martin, Flohmarkt. Detailseiten verlinken die Originalquelle.'
 - id: kaenguru-familienmagazin-koeln-bonn
   harvest: true

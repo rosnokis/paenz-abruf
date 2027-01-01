@@ -2,14 +2,29 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
+- place: Aula der GGS Buschfeldstraße, Buschfeldstraße 46, Holweide
+  veedel: Holweide
+  versuche: 0
+- place: Aula der Realschule Dechenstraße, Neuehrenfeld
+  veedel: Neuehrenfeld
+  versuche: 0
+- place: Blaue-Funken-Turm (Sachsenturm), Südstadt
+  veedel: Südstadt
+  versuche: 0
 - place: Eventhalle des Festkomitees Kölner Karneval
   veedel: Ehrenfeld
   versuche: 1
   grund: kein passender Treffer nahe Ehrenfeld
+- place: Festzelt Am Heckweg, Longerich
+  veedel: Longerich
+  versuche: 0
 - place: Forum der Gesamtschule Holweide, Holweide
   veedel: Holweide
   versuche: 1
   grund: kein passender Treffer nahe Holweide
+- place: Gymnasium Thusneldastraße, Thusneldastraße 15–17, Deutz
+  veedel: Deutz
+  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
@@ -18,6 +33,12 @@ orte:
   veedel: Porz
   versuche: 3
   grund: kein passender Treffer nahe Porz
+- place: Maritim Hotel Köln, Heumarkt 20, Altstadt
+  veedel: Altstadt
+  versuche: 0
+- place: Mehrzweckhalle der Ildefons-Herwegen-Schule, Kirchweg 138, Junkersdorf
+  veedel: Junkersdorf
+  versuche: 0
 - place: Pfarr- und Gemeindesaal Heidkamp, Bergisch Gladbach
   veedel: Bergisch Gladbach
   versuche: 3
@@ -26,6 +47,9 @@ orte:
   veedel: Bonn
   versuche: 3
   grund: kein passender Treffer nahe Bonn
+- place: Willy-Brandt-Gesamtschule, Im Weidenbruch 214, Höhenhaus
+  veedel: Höhenhaus
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
