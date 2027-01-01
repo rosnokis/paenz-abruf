@@ -706,9 +706,10 @@ quellen:
   url: https://aqualand.de/aktionen-events/
   note: Familientage und Babyschwimmkurse.
   seit: '2026-12-29'
-- id: cineplex-filmpalast-koeln-kinderkino
-  name: Cineplex Filmpalast Köln - Kinderkino
-  group: Übersichten
-  url: https://www.cineplex.de/koeln
-  note: Kinderkino und Mitmach-Kino für Vorschulkinder.
-  seit: '2026-12-29'
+- id: stadt-koeln-stadtnatur-programm-2027
+  name: Stadt Köln – Veranstaltungsprogramm Stadtnatur 2027
+  group: Draußen & Höfe
+  url: https://www.stadt-koeln.de/mediaasset/content/pdf67/sk_522_26_veranstaltungsprogramm_2027_amt_67_barrierefrei.pdf
+  note: Jahresprogramm 2027 als PDF mit Naturführungen, teils ab 3 Jahren. Für 2028 die neue Ausgabe eintragen.
+  typ: pdf
+  seit: '2027-01-01'
