@@ -5,6 +5,7 @@ Quellen: 113 | ok: 107 | geändert: 32 | Fehler: 2 | blockiert: 1 | übersprunge
 Wetter: ok (out/wetter.json)
 Legende: ★ = Kleinkind-Stichwort gefunden (nur Markierung, nichts gefiltert). Volltext je Quelle: out/quellen/<id>.md, Termine: out/quellen/<id>.events.json
 Detailseiten: 91 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 295 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
+Ausgefallene Quellen erneut versucht: 02:41 Uhr: 0 von 2 Quellen
 
 ## Geändert (nur neue Zeilen/Termine gegenüber dem letzten erfolgreichen Abruf)
 Nur Zeilen entfallen oder umsortiert, nichts Neues: stadtbibliothek-koeln-nippes-chorweiler, guerzenich-orchester-angebote-fuer-familien, bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder, koelner-seilbahn, katholische-familienbildung-koeln

@@ -872,7 +872,7 @@
   },
   "https://www.cineplex.de/koeln/film/disney-junior-mitmachkino-januar-2027-FF441000012FWBXJYB": {
    "fehler": "gesperrt (HTTP 403)",
-   "versucht": "2027-01-01T01:26"
+   "versucht": "2027-01-01T02:41"
   },
   "https://www.eventbrite.de/e/der-zauberer-von-oz-tickets-2003764642987": {
    "art": "detailseite",
@@ -1770,7 +1770,7 @@
   },
   "https://www.westticket.de/artist/cirque-bouffon/": {
    "fehler": "robots.txt nicht erreichbar (Timeout)",
-   "versucht": "2027-01-01T01:26"
+   "versucht": "2027-01-01T02:41"
   },
   "https://www.wildpark-duennwald.de/?start=10": {
    "art": "detailseite",
@@ -1779,5 +1779,5 @@
    "txt": "Was für ein Auftakt! Die ersten 3 Vorstellungen unseres Theaterstücks \"Das Wirtshaus in Dünnwald\" waren ein voller Erfolg! An allen 3 Aufführungen haben die Zus"
   }
  },
- "stand": "2027-01-01T01:26"
+ "stand": "2027-01-01T02:41"
 }
