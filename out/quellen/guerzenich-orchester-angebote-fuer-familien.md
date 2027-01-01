@@ -5,7 +5,6 @@ Programm
 Termine nach Monat filtern
 Alle Termine
 Januar
-2027
 Februar
 März
 April
@@ -14,6 +13,7 @@ Juni
 Juli
 09.01.2027
 09.01.
+2027
 Sa., 20:00
 Kölner Philharmonie
 Sinfoniekonzert für junge Erwachsene

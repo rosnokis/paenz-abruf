@@ -16,7 +16,7 @@ Olpener Straße 935
 [E-Mail]
 SOCIAL MEDIA
 Werde Fan und verpasse keine Infos mehr rund um die schönste Seite Kölns. Veranstaltungen, Breaking News und lesenswerte Inhalte rund um Köln-Deutz
-Copyright 2026 [W&L Agentur](https://www.wl-agentur.de). Alle Rechte vorbehalten. | In Zusammenarbeit mit der [IG DEUTZ](https://www.koeln-deutz.de/ig-deutz.html)
+Copyright 2027 [W&L Agentur](https://www.wl-agentur.de). Alle Rechte vorbehalten. | In Zusammenarbeit mit der [IG DEUTZ](https://www.koeln-deutz.de/ig-deutz.html)
 [Datenschutzerklärung](https://www.koeln-deutz.de/datenschutz.html) [Impressum](https://www.koeln-deutz.de/impressum.html)
 Home
 [Aktuelles](https://www.koeln-deutz.de/aktuelles.html)

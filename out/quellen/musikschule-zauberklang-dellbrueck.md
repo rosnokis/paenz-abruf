@@ -134,4 +134,4 @@ Email:
 kreativ sein
 Musik erleben
 Zauberklang finden
-Copyright © 2026 Musikschule Zauberklang. Alle Rechte vorbehalten.
+Copyright © 2027 Musikschule Zauberklang. Alle Rechte vorbehalten.

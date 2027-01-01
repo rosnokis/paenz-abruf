@@ -6,16 +6,14 @@
 ★ Hier findet ihr Termine für Babys, Kleinkinder, Familien und Schwangere in Köln, Bonn und der Region. Die Bandbreite reicht von Elternthemen vor der Geburt bis zu Veranstaltungen, die ihr mit euren Babys und Kleinkindern besuchen könnt.
 ★ Möchtet ihr erfahren wo ihr schöne [Baby-Geschäfte in Köln und Bonn](https://www.kaenguru-online.de/themen/rund-ums-baby/shoppen-fuers-baby-geschaefte-in-koeln-und-bonn) findet? Dann schaut doch mal bei unserem Artikel dazu vorbei.
 ★ [Für Minis](https://www.kaenguru-online.de/kalender/fuer-minis)
-★ [„Die Stoffmarie"](https://www.kaenguru-online.de/kalender/fuer-minis/die-stoffmarie/2026-12-31)
-★ Das Ensemble Nicopoulos spielt für Kinder ab 2 Jahren.
-31.12.2026
-10:00 Uhr
-Horizont Theater
-Köln
 ★ [„Zirkus Paletti"](https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2027-01-02)
 So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzirkus
 02.01.2027
+10:00 Uhr
+Horizont Theater
+Köln
 ★ [„Die Stoffmarie"](https://www.kaenguru-online.de/kalender/fuer-minis/die-stoffmarie/2027-01-02)
+★ Das Ensemble Nicopoulos spielt für Kinder ab 2 Jahren.
 11:30 Uhr
 ★ [„Die Prinzessin auf der Erbse"](https://www.kaenguru-online.de/kalender/fuer-minis/2-die-prinzessin-auf-der-erbse/2027-01-03)
 ★ Ein Krabbeltheater für Kinder ab 2 Jahren
@@ -29,8 +27,8 @@ So einen kleinen Zirkus gibt’s nirgendwo, außer vielleicht, es ist ein Flohzi
 10.01.2027
 ★ [Kunstzwerge](https://www.kaenguru-online.de/kalender/fuer-minis/kunstzwerge/2027-01-10)
 ★ Kunstworkshop für Kinder von 1 bis 2 Jahren
-10:30 Uhr
 12:00 Uhr
+10:30 Uhr
 Bundeskunsthalle Bonn
 Bonn
 ★ [„BlubberBlasen SeifenZauber"](https://www.kaenguru-online.de/kalender/fuer-minis/blubberblasen-seifenzauber/2027-01-10)
@@ -70,3 +68,8 @@ Junges Theater Bonn
 ★ Junge Eltern haben die Gelegenheit, den Babyalltag hinter sich zu lassen
 20.01.2027
 Freunde des Wallraf-Richartz-Museum und des Museum Ludwig
+★ [„Kasperle und der kleine Hund"](https://www.kaenguru-online.de/kalender/fuer-minis/kasperle-und-der-kleine-hund/2027-01-21)
+★ Ein lustiges Puppentheaterstück zum Mitlachen und Mitsingen vom LUK-Puppentheater für Kinder ab 2 Jahren
+21.01.2027
+16:00 Uhr
+Bürgerhaus Kalk

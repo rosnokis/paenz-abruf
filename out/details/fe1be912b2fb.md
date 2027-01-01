@@ -1,5 +1,5 @@
 URL: https://lossmersinge.ticket.io/
-ABGERUFEN: 2026-12-31T01:27
+ABGERUFEN: 2027-01-01T01:26
 VON: tickets.yml
 
 Veranstaltung
@@ -9,10 +9,11 @@ Fr. 05.02.2027
 schedule Uhrzeit
 19:00 Uhr
 location_on Adresse/Location: BALLONI Event I BALLONI Hallen Köln, Köln
+confirmation_number Tickets ab 19,00 Euro
 info A U S V E R K A U F T!!!
 Schön, wenn wir uns alle im großem Stil auch an Karneval wieder sehen!
 Vorverkaufsstart: 19.12.2026 um 11:00 Uhr
-Online-Vorverkauf nicht möglich
+[Tickets Tickets arrow_forward_ios](https://lossmersinge.ticket.io/G0911AQD/)
 [Zeddelweetschaff Kneipentour 2027- Singe för Jod in Zimmermanns Jassweetschaff](https://lossmersinge.ticket.io/uPvXC1hb/)
 Do. 07.01.2027
 19:30 Uhr
@@ -21,6 +22,7 @@ Es gibt bei der Loss mer singe ZEDDELWEETSCHAFF EinsingTour 2027 wieder speziell
 VVK-Start: 28.11.26 ab 11 Uhr!
 A U S V E R K A U F T!!!
 [Facebook Event FB-Event](https://facebook.com/1686725356128882)
+Online-Vorverkauf nicht möglich
 [Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Em Ahle Kohberg](https://lossmersinge.ticket.io/KeHeqewr/)
 Fr. 08.01.2027
 location_on Adresse/Location: em ahle Kohberg, Köln
@@ -78,7 +80,7 @@ info Der Vorverkauf für die Loss mer singe Sitzung 2027 im Theater am Tanzbrunn
 Karten gibt es gestaffelt nach Sitzblöcken von 33 bis 39 Euro plus Gebühren - max. sechs Karten pro Bestellung. Bitte beachtet, dass möglichst nur Karten pärchensweise abgegeben werden, die Sitzplätze sollten gegenüberliegen. Wir versuchen vor allem zu vermeiden, dass einzelne Plätze frei bleiben. So können wir mehr Menschen unterbringen und niemand muss alleine kommen. Danke! Euer Loss mer singe Team.
 Einlass: 17:30 Uhr
 [Tickets Tickets arrow_forward_ios](https://lossmersinge.ticket.io/3JvNsByK/)
-Termin (strukturiert): 2027-02-05T19:00:00+01:00 | Loss mer singe Party am Karnevalsfreitag | BALLONI Event I BALLONI Hallen Köln | Ehrenfeldgürtel 96, 50823 Köln | 0 EUR OutOfStock | EventScheduled
+Termin (strukturiert): 2027-02-05T19:00:00+01:00 | Loss mer singe Party am Karnevalsfreitag | BALLONI Event I BALLONI Hallen Köln | Ehrenfeldgürtel 96, 50823 Köln | 19 EUR InStock | EventScheduled
 Termin (strukturiert): 2027-01-07T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027- Singe för Jod in Zimmermanns Jassweetschaff | Zimmermanns Jassweetschaff | Subbelrather Straße 543, 50827 Köln | 0 EUR OutOfStock | EventScheduled
 Termin (strukturiert): 2027-01-08T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod im Em Ahle Kohberg | em ahle Kohberg | Ostmerheimer Straße 455, 51109 Köln | 0 EUR OutOfStock | EventScheduled
 Termin (strukturiert): 2027-01-08T19:30:00+01:00 | Zeddelweetschaff Kneipentour 2027 - Singe för Jod in der BRAUWELT Köln | BRAUWELT KÖLN | Kalker Hauptstraße 260, 51103 Köln | 0 EUR OutOfStock | EventScheduled

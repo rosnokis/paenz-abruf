@@ -26,17 +26,17 @@ Unsere nächsten Aufführungen
 [Der kleine Eisbär](https://www.k-k-t.de/stuecke/der-kleine-eisbaer)
 Ein kleiner Eisbär trifft auf eine Bärin, die Eis verkauft
 Nächste Termine
-Donnerstag, 31. Dezember 2026
-15:00 Uhr
 Samstag, 02. Januar 2027
 16:00 Uhr
 Sonntag, 03. Januar 2027
+15:00 Uhr
+Dienstag, 05. Januar 2027
+10:00 Uhr
 [(Ein) Winternachtstraum](https://www.k-k-t.de/stuecke/winternachtstraum)
 Undine und Paul finden den verlorenen König
 Samstag, 09. Januar 2027
 Sonntag, 10. Januar 2027
 Dienstag, 12. Januar 2027
-10:00 Uhr
 Bitte vorab reservieren
 [Das kleine Zottel Mottel](https://www.k-k-t.de/stuecke/das-kleine-zottel-mottel)
 Das kleine Zottel Mottel entdeckt die Welt

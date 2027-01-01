@@ -1,25 +1,12 @@
 # Bumann & Sohn (Ehrenfeld) – Sonntagsprogramm für Kinder (bumann-sohn-ehrenfeld-sonntagsprogramm-fuer-kinder)
 
 ## Quelle: https://www.bumannundsohn.de/programm
-[Dec 29 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
-[Konzert](https://www.bumannundsohn.de/programm?category=Konzert)
-[OK KID Jahresabschluss-Konzert](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
-Tuesday, December 29, 2026
-6:30 PM
-9:00 PM
-18:30
-21:00
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=OK%20KID%20Jahresabschluss-Konzert&dates=20261229T173000Z/20261229T200000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert?format=ical)
-DIENSTAG / 29.12.26 / 18:30 - 21:00
-Einlass: 18:30 Uhr
-Beginn: 19:00 Uhr
-SOLD OUT
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
 [Dec 31 to Jan 1](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
 [Event](https://www.bumannundsohn.de/programm?category=Event), [Party](https://www.bumannundsohn.de/programm?category=Party)
 [SILVESTER PARTY // LIBERTÉ - Die schönste Party der Welt!](https://www.bumannundsohn.de/programm/2026/12/31/silvesterparty-liberte)
 Thu, Dec 31, 2026
+9:00 PM
+21:00
 Fri, Jan 1, 2027
 5:00 AM
 05:00
@@ -62,6 +49,8 @@ MUSIC: HOUSE
 [Party](https://www.bumannundsohn.de/programm?category=Party), [Event](https://www.bumannundsohn.de/programm?category=Event)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2027/01/07/gluehweinbingo)
 Thursday, January 7, 2027
+6:30 PM
+18:30
 [Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=Gl%C3%BChwein%20BINGO&dates=20270107T173000Z/20270107T210000Z)
 [ICS](https://www.bumannundsohn.de/programm/2027/01/07/gluehweinbingo?format=ical)
 DONNERSTAG / 07.01.27 / 18:30 - 22:00
@@ -194,6 +183,17 @@ Wed, Feb 10, 2027
 DIENSTAG / 09.02.2027 / 16:00 - 03:00
 [TICKETS](https://t.rausgegangen.de/tickets/karneval-dienstag-2027)
 [View Event →](https://www.bumannundsohn.de/programm/2027/02/09/karnevaldienstag2027)
+[Dec 29 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
+[Konzert](https://www.bumannundsohn.de/programm?category=Konzert)
+[OK KID Jahresabschluss-Konzert](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
+Tuesday, December 29, 2026
+[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=OK%20KID%20Jahresabschluss-Konzert&dates=20261229T173000Z/20261229T200000Z)
+[ICS](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert?format=ical)
+DIENSTAG / 29.12.26 / 18:30 - 21:00
+Einlass: 18:30 Uhr
+Beginn: 19:00 Uhr
+SOLD OUT
+[View Event →](https://www.bumannundsohn.de/programm/2026/12/29/okkidjahresabschlusskonzert)
 [Dec 28 6:30 PM 18:30](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
 [Glühwein BINGO](https://www.bumannundsohn.de/programm/2026/12/28/gluhweinbingo)
 Monday, December 28, 2026
@@ -472,12 +472,3 @@ SONNTAG / 06.12.26 / 14:30 - 15:30
 📍Bartholomäus-Schink-Straße 2, 50825 Köln
 14:30 Uhr - Eintritt frei
 ★ [View Event →](https://www.bumannundsohn.de/programm/2026/12/06/dernikolauskommtaufdenehrenfelderweihnachtsmarkt)
-[Dec 5 to Dec 6](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
-[PARTY // BOOGIE NIGHTS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)
-Sat, Dec 5, 2026
-Sun, Dec 6, 2026
-[Google Calendar](http://www.google.com/calendar/event?action=TEMPLATE&text=PARTY%20%2F%2F%20BOOGIE%20NIGHTS&dates=20261205T210000Z/20261206T040000Z)
-[ICS](https://www.bumannundsohn.de/programm/2026/12/5/boogienights?format=ical)
-SAMSTAG / 05.12.26 / 22:00 - 05:00
-Boogie Nights
-[View Event →](https://www.bumannundsohn.de/programm/2026/12/5/boogienights)

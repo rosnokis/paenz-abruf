@@ -28,10 +28,6 @@ Anlässlich der Sommersonnenwende, dem längsten Tag des Jahres, fährt die Köl
 Genießen Sie die Skyline bei einem wunderbaren Sonnenuntergang und entdecken Sie mit etwas Glück bei dieser Nachtfahrt eine Sternschnuppe am Himmel. Gondeln können Sie bis 00:00 Uhr nachts, die letzte Hin- und Rückfahrt findet um 23:45 Uhr statt.
 29.08.2026: "Kölner Nacht der Seilbahn" bis 00:00 Uhr
 Schweben Sie bis 00:00 Uhr über den Rhein und genießen Sie den letzten Samstag der Sommerferien in NRW. Die letzte Hin- und Rückfahrt findet um 23:45 Uhr statt.
-01.08.2026: "Kölner Lichter" bis 00:30 Uhr
-Die Kölner Seilbahn ist an diesem Tag mit folgenden verlängerten Öffnungszeiten in Betrieb:
-Von 10:00 Uhr bis 22:00 Uhr und von 23:30 bis 00:30 Uhr ist die Seilbahn für alle zugänglich (letzte Fahrt jeweils 15 Minuten zuvor)
-Von 22:15 Uhr bis 23:30 Uhr ist die Seilbahn nur für Gäste der Veranstaltung "Kölner Lichter schwebend genießen" geöffnet (geschlossene Gesellschaft)
 12.09.2026: "Indian Summer" bis 00:00 Uhr
 Erleben Sie eine Nachtfahrt zum Indian Summer bis 00:00 Uhr mit Sonnenuntergang im Spätsommer. Die letzte Hin- und Rückfahrt findet um 23:45 Uhr statt.
 17.10.2026: "Herbstnachtfahrt" bis 00:00 Uhr

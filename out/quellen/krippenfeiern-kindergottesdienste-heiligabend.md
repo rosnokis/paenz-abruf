@@ -110,9 +110,16 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Segensbüro schickt Segensgruß zum neuen Jahr](https://www.kirche-koeln.de/ein-segensgruss-zum-neuen-jahr-mit-hoffnung-ins-jahr-2027/)
+1. Januar 2027
+Wir wünschen euch ein frohes und gesegnetes neues Jahr! Mit einem Segensgruß von Pfarrer Sebastian Baer-Henney aus dem Segensbüro „Hätzjeföhl“ möchten wir euch ins neue Jahr begleiten: „Segen, das ist …
+[weiterlesen](https://www.kirche-koeln.de/ein-segensgruss-zum-neuen-jahr-mit-hoffnung-ins-jahr-2027/)
+[Neues Jahr, neue Wege: Evangelische Gemeinden feiern drei Zusammenschlüsse](https://www.kirche-koeln.de/neues-jahr-neue-wege-evangelische-gemeinden-feiern-drei-zusammenschluesse/)
+Mit dem Jahreswechsel beginnt für neun evangelische Kirchengemeinden in Köln ein neues Kapitel: Zum 1. Januar 2027 schließen sie sich …
+[weiterlesen](https://www.kirche-koeln.de/neues-jahr-neue-wege-evangelische-gemeinden-feiern-drei-zusammenschluesse/)
 [Jahreslosung 2027: „Fürchte dich nicht“ – eine Botschaft, die Mut macht](https://www.kirche-koeln.de/jahreslosung-2027-fuerchte-dich-nicht-eine-botschaft-die-mut-macht/)
 31. Dezember 2026
-„Fürchte dich nicht, denn ich bin mit dir; hab keine Angst, denn ich bin dein Gott!“ (Jesaja 41,10) – mit diesen Worten aus dem Alten Testament begleitet die Jahreslosung 2027 …
+„Fürchte dich nicht, denn ich bin mit dir; hab keine Angst, denn ich bin dein Gott!“ (Jesaja 41,10) – mit …
 [weiterlesen](https://www.kirche-koeln.de/jahreslosung-2027-fuerchte-dich-nicht-eine-botschaft-die-mut-macht/)
 [Unsere Wochentipps: ACK-Neujahrsgottesdienst, Empfänge und Konzerte zum Jahresauftakt 2027](https://www.kirche-koeln.de/unsere-wochentipps-gottesdienste-konzerte-und-neujahrsempfaenge-zum-jahresauftakt-2027/)
 30. Dezember 2026
@@ -130,13 +137,6 @@ Mit festlichen Gottesdiensten, stimmungsvollen Konzerten und Neujahrsempfängen 
 27. Dezember 2026
 Während viele dankbar auf das vergangene Jahr zurückblicken und voller Hoffnung ins neue starten, blicken manche auf ein Jahr voller …
 [weiterlesen](https://www.kirche-koeln.de/silvester-und-neujahr-nicht-allein-evangelische-telefonseelsorge-koeln-bietet-rund-um-die-uhr-unterstuetzung-duplicate-66261/)
-[Neues probieren, gut essen, Gemeinschaft erleben: Die FBS Köln kocht sich ins erste Quartal](https://www.kirche-koeln.de/neues-probieren-gut-essen-gemeinschaft-erleben-die-fbs-koeln-kocht-sich-ins-erste-quartal/)
-Nach Weihnachten sind die Festtagsbraten, Plätzchen und schweren Soßen meist aufgegessen, und die Küche darf wieder leichter werden. Genau dafür …
-[weiterlesen](https://www.kirche-koeln.de/neues-probieren-gut-essen-gemeinschaft-erleben-die-fbs-koeln-kocht-sich-ins-erste-quartal/)
-[Gemeinsam Weihnachten feiern: Diakonie Köln und Region lädt wohnungslose Menschen zum Weihnachtsbrunch ein](https://www.kirche-koeln.de/gemeinsam-weihnachten-feiern-diakonie-laedt-wohnungslose-menschen-zum-traditionellen-weihnachtsbrunch-ein/)
-26. Dezember 2026
-Festliche Stimmung, ein gut gedeckter Tisch und Zeit für Begegnungen: Auch in diesem Jahr hat die Diakonie Köln und Region …
-[weiterlesen](https://www.kirche-koeln.de/gemeinsam-weihnachten-feiern-diakonie-laedt-wohnungslose-menschen-zum-traditionellen-weihnachtsbrunch-ein/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und
@@ -252,11 +252,6 @@ Prävention in MauNieWei
 Runder Tisch MauNieWei
 Hier finden Sie Informationen über die Arbeit mit unseren neuen Nachbarn
 Aktuelle Nachrichten
-[Programm des Katholischen Bildungswerks Köln](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/aktuelles/Programm-des-Katholischen-Bildungswerks-Koeln/)
-01.09.2026
-für das
-[2. Halbjahr 2026](https://programm.bildungswerk-ev.de/webflip/Kath_Bildungswerk_Koeln/2026_2/index.html)
-ist online
 [Die Tür steht offen](https://gemeinden.erzbistum-koeln.de/seelsorgebereich-mauniewei/aktuelles/Die-Tuer-steht-offen/)
 16.08.2020
 Firmung - Wiedereintritt/Konversion - Erwachsenentaufe

@@ -81,6 +81,8 @@ MO08 MÄR
 DI09 MÄR
 MI10 MÄR
 DO11 MÄR
+SA13 MÄR
+★ Altersempfehlung ab 6 Jahre | Marburg, HLTM
 SO14 MÄR
 14:00 Uhr
 ★ Altersempfehlung ab 6 Jahre | Aschaffenburg, Stadttheater

@@ -1,16 +1,5 @@
 [
  {
-  "name": "Liebig goes Stöckchen // Umzugsphase",
-  "startDate": "2026-10-31T00:00:59+01:00",
-  "endDate": "2026-12-31T23:59:01+01:00",
-  "location": {
-   "name": "Liebig goes Stöckchen // Umzugsphase",
-   "address": "Liebig goes Stöckchen // Umzugsphase"
-  },
-  "kinder": true,
-  "quelle": "https://klugev.de/kalender/"
- },
- {
   "name": "WINTERPAUSE",
   "startDate": "2026-12-23T00:00:59+01:00",
   "endDate": "2027-01-05T23:59:01+01:00",

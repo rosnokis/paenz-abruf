@@ -1,35 +1,224 @@
 # Alte Feuerwache (Agnesviertel) (alte-feuerwache-koeln)
 
 ## Quelle: https://altefeuerwachekoeln.de/gesamtprogramm
-Dezember 2026
-DI
-MI
-DO
+Januar 2027
 FR
 SA
-SO
-MO
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-DO 31.12.
-[DO 31.12. SHGD Hansaring | Selbsthilfe Depressionen 18:00 Alte Feuerwache Köln](https://altefeuerwachekoeln.de/programm/shgd-hansaring-selbsthilfe-depressionen-17/)
-[DO 31.12. Anonyme Alkoholiker | lesbisch/schwul 19:30 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-lesbisch-schwul-17/)
+SO 03.01.
+[SO 03.01. Narcotics Anonymous | persisch 14:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-persisch-14/)
+[SO 03.01. Narcotics Anonymous 18:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-7/)
+MO 04.01.
+[Selbsthilfe The Green Room | psycholgoische Beratung für Künstler*innen 09:30 · Konferenzraum | Steigeturm](https://altefeuerwachekoeln.de/programm/the-green-room-psycholgoische-beratung-fuer-kuenstlerinnen-13/)
+[Senioren*innen, Politik & Gesellschaft Seniorennetzwerk Neustadt-Nord | Gespächsgruppe 11:00 · Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/seniorennetzwerk-neustadt-nord-gespaechsgruppe-5/)
+[MO 04.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-394/)
+[MO 04.01. DAKO | Konversationskurs Deutsch B1 16:30 Raum 5 | Steigeturm](https://altefeuerwachekoeln.de/programm/englisch-fuer-anfaengerinnen-dako-e-v-16/)
+★ [MO 04.01. Junior house | Schauspielkurs für Kinder und Jugendliche 17:00 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/junior-house-schauspielkurs-fuer-kinder-und-jugendliche-110/)
+[MO 04.01. DAKO | Englischkurs "Let's learn English" A2 18:00 Raum 5 | Steigeturm](https://altefeuerwachekoeln.de/programm/sprich-dich-fit-konversationskurs-deutsch-dako-e-v-13/)
+★ [MO 04.01. Junior house | Schauspielkurs für Kinder und Jugendliche 18:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/junior-house-schauspielkurs-fuer-kinder-und-jugendliche/)
+[MO 04.01. Taubenhaucher - Improtheater 19:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/taubenhaucher-improtheater-13/)
+[MO 04.01. Chor JJVBB 20:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-jjvbb-10/)
+DI 05.01.
+[Jugend Studio Beats/Texte/Gesang 16:00 · Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-19/)
+[Politik & Gesellschaft Recht auf Stadt 19:00 · Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/recht-auf-stadt-5/)
+[DI 05.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-395/)
+[DI 05.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-28/)
+[DI 05.01. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-15/)
+[DI 05.01. Singen1 19:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/singen1-227/)
+[DI 05.01. Anonyme Alkoholiker 19:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-7/)
+MI 06.01.
+[Senioren*innen, Bewegung Neue Energie Tanken durch Freien Tanz | 60+ 11:30 · Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-113/)
+[Frauen, TINAQ+ und Queers, Kreatives Nähen mit Paula 18:00 · M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/naehen-mit-paula-12/)
+[MI 06.01. DAKO | Yoga / Stuhl-Pysio 08:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/yoga-fuer-frauen-dako-e-v-223/)
+[MI 06.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-396/)
+[MI 06.01. Neue Energie Tanken durch Freien Tanz 10:00 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-5/)
+[MI 06.01. TRAGWEIT – Nachhaltig abnehmen 18:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/nachhaltig-abnehmen-5/)
+[MI 06.01. Living Colours | Musicalgruppe 19:30 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/living-colours-15/)
+[MI 06.01. Chorillas | Chor 20:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chorillas-15/)
+[MI 06.01. Anonyme Alkoholiker | englisch 20:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-englisch-17/)
+DO 07.01.
+[Politik & Gesellschaft Clean Up bei der Alten Feuerwache 13:00 · Hof](https://altefeuerwachekoeln.de/programm/clean-up-bei-der-alten-feuerwache-3/)
+[Politik & Gesellschaft, Kreatives Funkraum meets Café Konekti - Krimiabend 18:00 · Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/funkraum-meets-cafe-konekti-krimiabend/)
+[Jugend DJ-Angebot 18:00 · Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/dj-angebot-8/)
+[DO 07.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-397/)
+[DO 07.01. DAKO | BeratungsCafé 15:30 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/cafefamilia-6/)
+[DO 07.01. Spiel- und SprachCafé Konekti 16:00 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/spiel-und-sprachcafe-konekti-5/)
+[DO 07.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-29/)
+[DO 07.01. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-16/)
+[DO 07.01. Good Vibes | Chor 17:40 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-good-vibes-16/)
+[DO 07.01. SHGD Hansaring | Selbsthilfe Depressionen 18:00 Alte Feuerwache Köln](https://altefeuerwachekoeln.de/programm/shgd-hansaring-selbsthilfe-depressionen-18/)
+[DO 07.01. Brasilianische Tänze | Samba de Gafieira 19:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/brasilianische-tanze-samba-de-gafieira-4/)
+[DO 07.01. Der Chor der Donnerstags probt 19:15 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/der-chor-der-donnerstags-probt-10/)
+[DO 07.01. Antons Erben | Improvisationstheater 19:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/antons-erben-improvisationstheater-16/)
+[DO 07.01. Anonyme Alkoholiker | lesbisch/schwul 19:30 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-lesbisch-schwul-18/)
+[DO 07.01. Folklore Balkan-Tänze 20:15 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/folklore-balkan-taenze-13/)
+FR 08.01.
+[FR 08.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-398/)
+[FR 08.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-30/)
+[FR 08.01. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-20/)
+[FR 08.01. Write & Sing Your Song 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/write-sing-your-song-10/)
+SA 09.01.
+[SA 09.01. Griechische Folklore Tanzgruppe | Tanz und Kultur 15:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/griechische-folklore-tanzgruppe-tanz-und-kultur-5/)
+[SA 09.01. Eritreischer Sozial und -Kulturverein | Frauengruppe 16:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/frauengruppe-des-eritreischen-sozial-und-kulturvereins-20/)
+SO 10.01.
+[SO 10.01. Verein für deutsch-kurdische Freundschaft 14:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/verein-fuer-deutsch-kurdische-freundschaft-12/)
+[SO 10.01. Narcotics Anonymous | persisch 14:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-persisch-15/)
+[SO 10.01. Narcotics Anonymous 18:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-8/)
+MO 11.01.
+[Selbsthilfe The Green Room | psycholgoische Beratung für Künstler*innen 09:30 · Konferenzraum | Steigeturm](https://altefeuerwachekoeln.de/programm/the-green-room-psycholgoische-beratung-fuer-kuenstlerinnen-14/)
+[MO 11.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-399/)
+[MO 11.01. Seniorennetzwerk Neustadt-Nord | Kulturgruppe 11:00 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/seniorennetzwerk-neustadt-nord-kulturgruppe-5/)
+[MO 11.01. DAKO | Konversationskurs Deutsch B1 16:30 Raum 5 | Steigeturm](https://altefeuerwachekoeln.de/programm/englisch-fuer-anfaengerinnen-dako-e-v-17/)
+★ [MO 11.01. Junior house | Schauspielkurs für Kinder und Jugendliche 17:00 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/junior-house-schauspielkurs-fuer-kinder-und-jugendliche-111/)
+[MO 11.01. DAKO | Englischkurs "Let's learn English" A2 18:00 Raum 5 | Steigeturm](https://altefeuerwachekoeln.de/programm/sprich-dich-fit-konversationskurs-deutsch-dako-e-v-14/)
+★ [MO 11.01. Junior house | Schauspielkurs für Kinder und Jugendliche 18:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/junior-house-schauspielkurs-fuer-kinder-und-jugendliche-2/)
+[MO 11.01. Taubenhaucher - Improtheater 19:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/taubenhaucher-improtheater-14/)
+[MO 11.01. Chor JJVBB 20:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-jjvbb-14/)
+DI 12.01.
+[DI 12.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-400/)
+[DI 12.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-31/)
+[DI 12.01. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-21/)
+[DI 12.01. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-17/)
+[DI 12.01. Singen1 19:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/singen1-228/)
+[DI 12.01. Anonyme Alkoholiker 19:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-8/)
+MI 13.01.
+[Bewegung Neue Energie Tanken durch Freien Tanz 10:00 · Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-6/)
+[Frauen, TINAQ+ und Queers, Kreatives Nähen mit Paula 18:00 · M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/naehen-mit-paula-13/)
+[Kreatives Aktzeichnen 19:30 · Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/aktzeichnen-4/)
+[MI 13.01. DAKO | Yoga / Stuhl-Pysio 08:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/yoga-fuer-frauen-dako-e-v-224/)
+[MI 13.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-401/)
+[MI 13.01. Neue Energie Tanken durch Freien Tanz | 60+ 11:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-114/)
+[MI 13.01. Living Colours | Musicalgruppe 19:30 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/living-colours-16/)
+[MI 13.01. Chorillas | Chor 20:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chorillas-16/)
+[MI 13.01. Anonyme Alkoholiker | englisch 20:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-englisch-18/)
+DO 14.01.
+[DO 14.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-402/)
+[DO 14.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-32/)
+[DO 14.01. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-18/)
+[DO 14.01. Good Vibes | Chor 17:40 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-good-vibes-17/)
+[DO 14.01. SHGD Hansaring | Selbsthilfe Depressionen 18:00 Alte Feuerwache Köln](https://altefeuerwachekoeln.de/programm/shgd-hansaring-selbsthilfe-depressionen-19/)
+[DO 14.01. Himmel un Ääd | Angehörige von Bipolar Erkrankten 18:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/himmel-un-aeaed-angehoerige-von-bipolar-erkrankten/)
+[DO 14.01. DJ-Angebot 18:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/dj-angebot-9/)
+[DO 14.01. Brasilianische Tänze | Samba de Gafieira 19:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/brasilianische-tanze-samba-de-gafieira-5/)
+[DO 14.01. Der Chor der Donnerstags probt 19:15 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/der-chor-der-donnerstags-probt-11/)
+[DO 14.01. Antons Erben | Improvisationstheater 19:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/antons-erben-improvisationstheater-17/)
+[DO 14.01. Anonyme Alkoholiker | lesbisch/schwul 19:30 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-lesbisch-schwul-19/)
+[DO 14.01. Folklore Balkan-Tänze 20:15 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/folklore-balkan-taenze-14/)
+FR 15.01.
+[FR 15.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-403/)
+[FR 15.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-33/)
+[FR 15.01. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-22/)
+[FR 15.01. Write & Sing Your Song 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/write-sing-your-song-11/)
+SA 16.01.
+[SA 16.01. Griechische Folklore Tanzgruppe | Tanz und Kultur 15:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/griechische-folklore-tanzgruppe-tanz-und-kultur-6/)
+SO 17.01.
+[SO 17.01. Verein für deutsch-kurdische Freundschaft 14:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/verein-fuer-deutsch-kurdische-freundschaft-14/)
+[SO 17.01. Narcotics Anonymous | persisch 14:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-persisch-16/)
+[SO 17.01. Narcotics Anonymous 18:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-9/)
+MO 18.01.
+[MO 18.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-404/)
+[MO 18.01. The Green Room | psycholgoische Beratung für Künstler*innen 09:30 Konferenzraum | Steigeturm](https://altefeuerwachekoeln.de/programm/the-green-room-psycholgoische-beratung-fuer-kuenstlerinnen-15/)
+[MO 18.01. DAKO | Konversationskurs Deutsch B1 16:30 Raum 5 | Steigeturm](https://altefeuerwachekoeln.de/programm/englisch-fuer-anfaengerinnen-dako-e-v-18/)
+★ [MO 18.01. Junior house | Schauspielkurs für Kinder und Jugendliche 17:00 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/junior-house-schauspielkurs-fuer-kinder-und-jugendliche-112/)
+[MO 18.01. DAKO | Englischkurs "Let's learn English" A2 18:00 Raum 5 | Steigeturm](https://altefeuerwachekoeln.de/programm/sprich-dich-fit-konversationskurs-deutsch-dako-e-v-15/)
+★ [MO 18.01. Junior house | Schauspielkurs für Kinder und Jugendliche 18:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/junior-house-schauspielkurs-fuer-kinder-und-jugendliche-3/)
+[MO 18.01. Taubenhaucher - Improtheater 19:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/taubenhaucher-improtheater-15/)
+[MO 18.01. Chor JJVBB 20:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-jjvbb-15/)
+DI 19.01.
+[DI 19.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-405/)
+[DI 19.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-34/)
+[DI 19.01. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-23/)
+[DI 19.01. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-19/)
+[DI 19.01. Singen1 19:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/singen1-229/)
+[DI 19.01. Anonyme Alkoholiker 19:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-9/)
+MI 20.01.
+[MI 20.01. DAKO | Yoga / Stuhl-Pysio 08:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/yoga-fuer-frauen-dako-e-v-225/)
+[MI 20.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-406/)
+[MI 20.01. Neue Energie Tanken durch Freien Tanz 10:00 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-7/)
+[MI 20.01. Neue Energie Tanken durch Freien Tanz | 60+ 11:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-115/)
+[MI 20.01. Nähen mit Paula 18:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/naehen-mit-paula-14/)
+[MI 20.01. Living Colours | Musicalgruppe 19:30 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/living-colours-17/)
+[MI 20.01. Chorillas | Chor 20:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chorillas-17/)
+[MI 20.01. Anonyme Alkoholiker | englisch 20:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-englisch-19/)
+DO 21.01.
+[Politik & Gesellschaft, Kreatives Funkraum meets Café Konekti - Bücher & Lesen 18:00 · Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/funkraum-meets-cafe-konekti-buecher-lesen/)
+[Kreatives, Bildung Literatur um acht 20:00 · Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/literatur-um-acht/)
+[DO 21.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-407/)
+[DO 21.01. DAKO | BeratungsCafé 15:30 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/cafefamilia-7/)
+[DO 21.01. Spiel- und SprachCafé Konekti 16:00 Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/spiel-und-sprachcafe-konekti-6/)
+[DO 21.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-35/)
+[DO 21.01. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-20/)
+[DO 21.01. Good Vibes | Chor 17:40 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-good-vibes-18/)
+[DO 21.01. SHGD Hansaring | Selbsthilfe Depressionen 18:00 Alte Feuerwache Köln](https://altefeuerwachekoeln.de/programm/shgd-hansaring-selbsthilfe-depressionen-20/)
+[DO 21.01. DJ-Angebot 18:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/dj-angebot-10/)
+[DO 21.01. Brasilianische Tänze | Samba de Gafieira 19:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/brasilianische-tanze-samba-de-gafieira-6/)
+[DO 21.01. Der Chor der Donnerstags probt 19:15 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/der-chor-der-donnerstags-probt-12/)
+[DO 21.01. Antons Erben | Improvisationstheater 19:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/antons-erben-improvisationstheater-18/)
+[DO 21.01. Anonyme Alkoholiker | lesbisch/schwul 19:30 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-lesbisch-schwul-20/)
+[DO 21.01. Folklore Balkan-Tänze 20:15 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/folklore-balkan-taenze-15/)
+FR 22.01.
+[FR 22.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-408/)
+[FR 22.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-36/)
+[FR 22.01. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-24/)
+[FR 22.01. Write & Sing Your Song 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/write-sing-your-song-12/)
+SA 23.01.
+[Kultur, Politik & Gesellschaft Hrant Dink in memoriam 16:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/hrant-dink-in-memoriam/)
+[SA 23.01. Griechische Folklore Tanzgruppe | Tanz und Kultur 15:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/griechische-folklore-tanzgruppe-tanz-und-kultur-7/)
+SO 24.01.
+[SO 24.01. Verein für deutsch-kurdische Freundschaft 14:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/verein-fuer-deutsch-kurdische-freundschaft-15/)
+[SO 24.01. Narcotics Anonymous | persisch 14:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-persisch-17/)
+[SO 24.01. Narcotics Anonymous 18:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-10/)
+MO 25.01.
+[Kreatives Taubenhaucher - Improtheater 19:00 · Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/taubenhaucher-improtheater-16/)
+[MO 25.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-409/)
+[MO 25.01. The Green Room | psycholgoische Beratung für Künstler*innen 09:30 Konferenzraum | Steigeturm](https://altefeuerwachekoeln.de/programm/the-green-room-psycholgoische-beratung-fuer-kuenstlerinnen-16/)
+[MO 25.01. DAKO | Konversationskurs Deutsch B1 16:30 Raum 5 | Steigeturm](https://altefeuerwachekoeln.de/programm/englisch-fuer-anfaengerinnen-dako-e-v-19/)
+★ [MO 25.01. Junior house | Schauspielkurs für Kinder und Jugendliche 17:00 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/junior-house-schauspielkurs-fuer-kinder-und-jugendliche-113/)
+[MO 25.01. DAKO | Englischkurs "Let's learn English" A2 18:00 Raum 5 | Steigeturm](https://altefeuerwachekoeln.de/programm/sprich-dich-fit-konversationskurs-deutsch-dako-e-v-16/)
+★ [MO 25.01. Junior house | Schauspielkurs für Kinder und Jugendliche 18:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/junior-house-schauspielkurs-fuer-kinder-und-jugendliche-4/)
+[MO 25.01. Chor JJVBB 20:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-jjvbb-16/)
+DI 26.01.
+[Politik & Gesellschaft Köln gegen Rechts - antifaschistisches Aktionsbündnis 19:00 · Offener Treff | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/koeln-gegen-rechts-antifaschistisches-aktionsbuendnis-2/)
+[DI 26.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-410/)
+[DI 26.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-37/)
+[DI 26.01. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-25/)
+[DI 26.01. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-21/)
+[DI 26.01. Singen1 19:00 Säulenraum | Südtrakt](https://altefeuerwachekoeln.de/programm/singen1-230/)
+[DI 26.01. Anonyme Alkoholiker 19:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-10/)
+MI 27.01.
+[MI 27.01. DAKO | Yoga / Stuhl-Pysio 08:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/yoga-fuer-frauen-dako-e-v-226/)
+[MI 27.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-411/)
+[MI 27.01. Neue Energie Tanken durch Freien Tanz 10:00 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-8/)
+[MI 27.01. Neue Energie Tanken durch Freien Tanz | 60+ 11:30 Theaterprobenraum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/neue-energie-tanken-durch-freien-tanz-116/)
+[MI 27.01. Nähen mit Paula 18:00 M*Treff | Steigeturm](https://altefeuerwachekoeln.de/programm/naehen-mit-paula-15/)
+[MI 27.01. Living Colours | Musicalgruppe 19:30 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/living-colours-18/)
+[MI 27.01. Aktzeichnen 19:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/aktzeichnen-5/)
+[MI 27.01. Chorillas | Chor 20:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chorillas-18/)
+[MI 27.01. Anonyme Alkoholiker | englisch 20:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-englisch-20/)
+DO 28.01.
+[Kultur A.TONAL.THEATER: Plädoyer für die unglückliche Liebe 20:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/a-tonal-theater-plaedoyer-fuer-die-unglueckliche-liebe-5/)
+[DO 28.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-412/)
+[DO 28.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-38/)
+[DO 28.01. Gitarre Lernen 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/gitarre-lernen-22/)
+[DO 28.01. Good Vibes | Chor 17:40 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/chor-good-vibes-19/)
+[DO 28.01. SHGD Hansaring | Selbsthilfe Depressionen 18:00 Alte Feuerwache Köln](https://altefeuerwachekoeln.de/programm/shgd-hansaring-selbsthilfe-depressionen-21/)
+[DO 28.01. DJ-Angebot 18:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/dj-angebot-11/)
+[DO 28.01. Brasilianische Tänze | Samba de Gafieira 19:00 Kleines Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/brasilianische-tanze-samba-de-gafieira-7/)
+[DO 28.01. Der Chor der Donnerstags probt 19:15 Großes Forum | Südtrakt](https://altefeuerwachekoeln.de/programm/der-chor-der-donnerstags-probt-13/)
+[DO 28.01. Antons Erben | Improvisationstheater 19:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/antons-erben-improvisationstheater-19/)
+[DO 28.01. Anonyme Alkoholiker | lesbisch/schwul 19:30 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/anonyme-alkoholiker-lesbisch-schwul-21/)
+[DO 28.01. Folklore Balkan-Tänze 20:15 Theaterproberaum | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/folklore-balkan-taenze-16/)
+FR 29.01.
+[Kultur A.TONAL.THEATER: Plädoyer für die unglückliche Liebe 20:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/a-tonal-theater-plaedoyer-fuer-die-unglueckliche-liebe-6/)
+[FR 29.01. Activ lernen | Sprachschule 09:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/activ-lernen-sprachschule-413/)
+[FR 29.01. Offener Jugendtreff 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/offener-jugendtreff-39/)
+[FR 29.01. Studio Beats/Texte/Gesang 16:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/studio-beats-texte-gesang-26/)
+[FR 29.01. Write & Sing Your Song 17:00 Jugendbereich | Funkleitzentrale](https://altefeuerwachekoeln.de/programm/write-sing-your-song-13/)
+SA 30.01.
+[Kultur A.TONAL.THEATER: Plädoyer für die unglückliche Liebe 20:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/a-tonal-theater-plaedoyer-fuer-die-unglueckliche-liebe-7/)
+[SA 30.01. Griechische Folklore Tanzgruppe | Tanz und Kultur 15:00 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/griechische-folklore-tanzgruppe-tanz-und-kultur-8/)
+SO 31.01.
+★ [Kinder & Familie Spiele-Café 14:00 · Kinder- und Familienbereich | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/spiele-cafe-3/)
+[Kultur A.TONAL.THEATER: Plädoyer für die unglückliche Liebe 18:00 · Bühne | Mannschaftshaus](https://altefeuerwachekoeln.de/programm/a-tonal-theater-plaedoyer-fuer-die-unglueckliche-liebe-8/)
+[SO 31.01. Verein für deutsch-kurdische Freundschaft 14:00 Versammlungsraum | Branddirektion](https://altefeuerwachekoeln.de/programm/verein-fuer-deutsch-kurdische-freundschaft-16/)
+[SO 31.01. Narcotics Anonymous | persisch 14:30 Clubraum | Branddirektion](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-persisch-18/)
+[SO 31.01. Narcotics Anonymous 18:30 Raum 4 | Steigeturm](https://altefeuerwachekoeln.de/programm/narcotics-anonymous-11/)

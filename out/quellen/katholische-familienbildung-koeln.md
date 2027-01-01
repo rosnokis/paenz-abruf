@@ -13,14 +13,6 @@ Bis einschließlich 4. Januar 2027 sind wir nur eingeschränkt erreichbar. Zwisc
 Unsere Online-Anmeldung ist selbstverständlich weiterhin möglich. Keine Anmeldung geht verloren! Wir bearbeiten alle eingehenden Anmeldungen und Anfragen, sobald wir wieder für Sie da sind.
 Wir freuen uns darauf, Sie im neuen Jahr wieder bei uns begrüßen zu dürfen!
 ★ Ihr Team des FamilienForum Köln
-Bildung_a_la_Carte
-Neu! Bildung à la Carte!
-Ihr Workshop. Ihre Gruppe. Ihre Zeit.
-Sie möchten gemeinsam mit Freund:innen, Kolleg:innen, Ihrem Team, Ihrem Verein oder einer privaten Gruppe etwas Neues erleben? Dann gestalten Sie Ihr Bildungsangebot ganz nach Ihren Wünschen.
-Mit „Bildung à la Carte“ buchen Sie Workshops und Kurse exklusiv für Ihre Gruppe. Sie wählen das Thema und den Termin, wir kümmern uns um die Organisation und die passende Kursleitung.
-Ob kreativ, entspannend oder alltagspraktisch: Entdecken Sie neue Interessen, probieren Sie etwas aus und verbringen Sie gemeinsam eine besondere Zeit.
-Individuell. Persönlich. Zum Wunschtermin.
-★ [Zum Kursangebot](https://www.familienbildung-koeln.de/themen/Bildung_a_la_Carte/)
 Unser neues Programmheft 2027 ist da!
 ★ Unser [Programmheft](https://www.familienbildung-koeln.de/export/sites/familienbildung-koeln/.galleries/downloads/Programmheft_2027_FFK.pdf) für das Jahr 2027 ist online abrufbar.
 Entdecken Sie unsere vielfältigen Kurse und Workshops in Köln. Auf unserer Website finden Sie ein abwechslungsreiches Programm mit Kursen, Workshops und Veranstaltungen für alle Altersgruppen – bei uns ist für jeden etwas dabei!

@@ -49,39 +49,20 @@ bis 50 €
 ab 200 €
 ★ Kinder-Events in Köln
 Link kopiert!
-1 - 40 von 68
+1 - 40 von 67
 Veranstaltungen
 angezeigt
 ★ [nächste Seite](https://www.mvp.de/koeln/veranstaltungen/veranstaltung-fuer-kinder/?from=40)
 Kartenausschnitt geändert.
-[Linus Faber - Eine magische Elfenmission - KÖLN](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
-★ Kinderfreundliches Event
-Volksbühne am Rudolfplatz, KÖLN
-Mittwoch, 30. Dezember 2026 - Volksbühne am Rudolfplatz - KÖLN - Linus Faber - Eine magische Elfenmission
-30.12.2026
-ab
-31,75 €
-[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/linus-faber-eine-magische-elfenmission-volksbuehne-am-rudolfplatz/)
-[Tickets kaufen](https://www.eventim.de/noapp/event/21811448/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
 ★ [Der König verschenkt was](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
+★ Kinderfreundliches Event
 ★ Kinderoper, KÖLN
-★ bis Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
-30.12.26 - 02.01.27
+★ Freitag, 1. Januar 2027 und Samstag, 2. Januar 2027 - Kinderoper - KÖLN - Der König verschenkt was - Der König verschenkt was - Oper Köln
+01.01. bis 02.01.27
+(heute)
+ab
 26,50 €
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/der-koenig-verschenkt-was-kinderoper-koeln/)
-Anzeige
-[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-31&checkout=2027-01-04&q=koeln&label=ms4)
-freie Objekte in Köln bei casamundo.de
-Reisedaten:
-31.12.26 - 04.01.27
-ändern
-[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2026-12-31&checkout=2027-01-04&q=koeln&label=ms4)
-Hier ist noch ein Plätzchen frei
-So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
-aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
-Anzeigen zu einer Pause.
-[Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
-Anzeigen finanzieren dieses Portal.
 [Aladin - das Musical - Leverkusen](https://www.mvp.de/leverkusen/veranstaltungen/aladin-das-musical-forum-grosser-saal-leverkusen/)
 ★ Theater, Musical, Bühne & Comedy, Kinderfreundliches Event
 Forum Großer Saal, Leverkusen
@@ -90,6 +71,19 @@ Dienstag, 5. Januar 2027 - Forum Großer Saal - Leverkusen - Aladin - das Musica
 29 €
 [zur Veranstaltung](https://www.mvp.de/leverkusen/veranstaltungen/aladin-das-musical-forum-grosser-saal-leverkusen/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2547947)
+Anzeige
+[Ferienwohnungen & Ferienhäuser](https://link.m-vp.de/suchbox?src=casamundo&checkin=2027-01-02&checkout=2027-01-06&q=koeln&label=ms4)
+freie Objekte in Köln bei casamundo.de
+Reisedaten:
+02.01. bis 06.01.27
+ändern
+[Finden](https://link.m-vp.de/suchbox?src=casamundo&checkin=2027-01-02&checkout=2027-01-06&q=koeln&label=ms4)
+Hier ist noch ein Plätzchen frei
+So leer wie der Strand im November. Eigentlich stünde hier eine Anzeige
+aber dein Adblocker oder deine Cookie-Einstellungen zwingen unsere
+Anzeigen zu einer Pause.
+[Diesen Platz mieten](https://www.manet-marketing.de/kontakt/)
+Anzeigen finanzieren dieses Portal.
 ★ [Lachende PÄNZarena 2027](https://www.mvp.de/koeln/veranstaltungen/lachende-paenzarena-2027-lanxess-arena-koeln/)
 ★ Kinderfreundliches Event, Sonstiges Event
 LANXESS arena, KÖLN
@@ -104,10 +98,6 @@ Senftöpfchen-Theater, Köln
 10.01. bis 30.01.27
 18,70 €
 [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/engel-esel-produktionen-al-l-aaf-fridolino-entdeckt-den/)
-[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
-Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
-Regional. Flexibel. Günstig.
-[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks - Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienspecial-youtuber-matthias-berger-uncut-keine-kameratricks-pulheim/)
 Theater im Walzwerk, Pulheim
 ★ Sonntag, 10. Januar 2027 - Theater im Walzwerk - Pulheim - Familienspecial YouTuber Matthias Berger Uncut – keine Kameratricks - Familienspecial YouTuber Matthias...
@@ -115,6 +105,10 @@ Theater im Walzwerk, Pulheim
 44,45 €
 ★ [zur Veranstaltung](https://www.mvp.de/nordrhein-westfalen/veranstaltungen/familienspecial-youtuber-matthias-berger-uncut-keine-kameratricks-pulheim/)
 [Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2620760)
+[Eigenen Eintrag inserieren](https://www.manet-marketing.de/mein-mvp/)
+Nutzen Sie die Reichweite unserer Portale für Ihre Vermarktung.
+Regional. Flexibel. Günstig.
+[Jetzt registrieren](https://www.manet-marketing.de/mein-mvp/)
 ★ [Ensembleproduktion: Puppensitzung 2027](https://www.mvp.de/koeln/veranstaltungen/ensembleproduktion-puppensitzung-2027/)
 ★ Puppenspiele der Stadt Köln, KÖLN
 ★ Mittwoch, 13. Januar 2027 bis Samstag, 6. Februar 2027 - Puppenspiele der Stadt Köln - Ensembleproduktion: Puppensitzung 2027
@@ -306,10 +300,18 @@ Sonntag, 21. März 2027 und Sonntag, 21. März 2027 - Theater am Tanzbrunnen - K
 04.04.2027
 ★ [zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/familienkonzert-die-raetselhaften-7-und-andere-hotelgeheimnisse/)
 [Tickets kaufen](https://www.eventim.de/noapp/event/21474605/?affiliate=MMQ&utm_source=MMQ&utm_medium=dp&utm_campaign=manetmarketing)
+[random. Kölner Jugendtheaterpreis 2025](https://www.mvp.de/koeln/veranstaltungen/random-koelner-jugendtheaterpreis-2025/)
+★ Theater, Musical, Bühne & Comedy, Veranstaltung, Kinderfreundliches Event
+Klüngelpütz Kabarett &Theater, Köln
+Freitag, 9. April 2027 - Klüngelpütz Kabarett &Theater - Köln - random. Kölner Jugendtheaterpreis 2025 - Kristina Geßner, Olexandra Boldareva, Noah Robl
+09.04.2027
+24 €
+[zur Veranstaltung](https://www.mvp.de/koeln/veranstaltungen/random-koelner-jugendtheaterpreis-2025/)
+[Tickets kaufen](https://mvp.reservix.de/p/reservix/event/2589890)
 Karte schließen
 vorherige Seite
 Beim Verschieben der Karte automatisch suchen
-Dezember 2026
+Januar 2027
 Mo
 Di
 Mi
@@ -339,7 +341,7 @@ So
 29
 30
 31
-Januar 2027
+Februar 2027
 Zwecke
 Speichern von oder Zugriff auf Informationen auf einem Endgerät
 (633)

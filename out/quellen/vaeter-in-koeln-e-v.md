@@ -20,7 +20,7 @@ Vallendarer Straße 12, 51105 Köln in der neuen Kannebäcker-Siedlung.
 ★ In der Regel an jedem 2. Samstag 10-12 Uhr in Humboldt-Gremberg, Vallendarer Str.12, 51105 Köln. Anfahrt: KVB-Buslinie 153, Station Weilburger Straße, PKW-Parkplätze müssen in der Nachbarschaft gesucht werden. Frühstück mit Kaffee und Brötchen gibt es zum Selbstkostenpreis in Höhe einer Spende von 7 – 10 Euro pro Familie (Vater und Kinder). Um die richtige Menge an…
 [Infos und Buchung](https://koelnervaeter.de/events/vaeter-cafe-kalk-6/)
 Terminkalender
-Dezember 2026
+Januar 2027
 Mo.
 Di.
 Mi.
@@ -28,48 +28,50 @@ Do.
 Fr.
 Sa.
 So.
-★ Elternzeit-Vätertreff 10:00 – 12:00 Uhr
-3. Dezember 2026 10:00 – 12:00
-★ Väter-Kinder-Café – Köln-Neuehrenfeld – Väter in Köln e.V., Schadowstraße 28, Eingang Christine-Teusch-Platz, 50823 Köln, Deutschland
-[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=Mjk5dGZxdXZhaDNkY3FobWR0OTFlajh2NDBfMjAyNjEyMDNUMDkwMDAwWiBrb250YWt0QGtvZWxuZXJ2YWV0ZXIuZGU&ctz=Europe/Berlin)
-★ Väter-Kinder-Café Schäl Sick 10:00 – 12:00 Uhr
-5. Dezember 2026 10:00 – 12:00
-★ Väter-Kinder-Café "Schäl Sick" im Familienforum Deutz-Mülheim – Väter in Köln e.V., An St. Urban, 51063 Köln, Deutschland
-[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=NWxqbzZhdHMxYjYzaDFxanVuOGxwam42YzVfMjAyNjEyMDVUMDkwMDAwWiBrb250YWt0QGtvZWxuZXJ2YWV0ZXIuZGU&ctz=Europe/Berlin)
+Weihnachten
+23. Dezember 2026 – 6. Januar 2027
+[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=NDZ1c3Y3MzFub3Y3bnRkczRvZXBqZGlvNzQga29udGFrdEBrb2VsbmVydmFldGVyLmRl&ctz=Europe/Berlin)
+Neujahrstag
+1. Januar 2027
+[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=N3ZmbDZudWRhOGxybHY4aG12Ymk2dW04bzQga29udGFrdEBrb2VsbmVydmFldGVyLmRl&ctz=Europe/Berlin)
+Vätercafé in Humbold-Gremberg
+9. Januar 2027 10:00 – 12:00
+Quartierstreff "Q12", Vallendarer Str. 12, 51105 Köln, Deutschland
+[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=M2tsbjNqNG8wZTE4OXZ1ZmYwb2o5dGlhNTBfMjAyNzAxMDlUMDkwMDAwWiBrb250YWt0QGtvZWxuZXJ2YWV0ZXIuZGU&ctz=Europe/Berlin)
 10
 11
 12
 13
 14
+★ Elternzeit-Vätertreff
+14. Januar 2027
+★ Väter-Kinder-Café – Köln-Neuehrenfeld – Väter in Köln e.V., Schadowstraße 28, Eingang Christine-Teusch-Platz, Ehrenfeld, 50823 Köln, Deutschland
+[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=MTZxYWwwY2swYzNsZjg1YzVsbTNmNm4zNjlfMjAyNzAxMTQga29udGFrdEBrb2VsbmVydmFldGVyLmRl&ctz=Europe/Berlin)
 15
 16
+★ Vätercafé im Familienraum St. Anna
+16. Januar 2027 10:00 – 12:00
+[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=NXRlcHNuMTBtZms5NzlwbWxtcDE0a2oxdDBfMjAyNzAxMTZUMDkwMDAwWiBrb250YWt0QGtvZWxuZXJ2YWV0ZXIuZGU&ctz=Europe/Berlin)
 17
-17. Dezember 2026 10:00 – 12:00
-[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=Mjk5dGZxdXZhaDNkY3FobWR0OTFlajh2NDBfMjAyNjEyMTdUMDkwMDAwWiBrb250YWt0QGtvZWxuZXJ2YWV0ZXIuZGU&ctz=Europe/Berlin)
 18
 19
-19. Dezember 2026 10:00 – 12:00
-[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=NWxqbzZhdHMxYjYzaDFxanVuOGxwam42YzVfMjAyNjEyMTlUMDkwMDAwWiBrb250YWt0QGtvZWxuZXJ2YWV0ZXIuZGU&ctz=Europe/Berlin)
 20
 21
 22
 23
-Weihnachten
-23. Dezember 2026 – 6. Januar 2027
-[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=NDZ1c3Y3MzFub3Y3bnRkczRvZXBqZGlvNzQga29udGFrdEBrb2VsbmVydmFldGVyLmRl&ctz=Europe/Berlin)
+23. Januar 2027 10:00 – 12:00
+[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=M2tsbjNqNG8wZTE4OXZ1ZmYwb2o5dGlhNTBfMjAyNzAxMjNUMDkwMDAwWiBrb250YWt0QGtvZWxuZXJ2YWV0ZXIuZGU&ctz=Europe/Berlin)
 24
 25
-Erster Weihnachtstag
-25. Dezember 2026
-[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=NDIxajNicG80Z2dsZXM3amNkdGw2bjFzNXUga29udGFrdEBrb2VsbmVydmFldGVyLmRl&ctz=Europe/Berlin)
 26
-Zweiter Weihnachtstag
-26. Dezember 2026
-[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=MGs2cDE2b3E5bHFpbnE5Y3JybWo3djJiN2gga29udGFrdEBrb2VsbmVydmFldGVyLmRl&ctz=Europe/Berlin)
 27
 28
+28. Januar 2027
+[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=MTZxYWwwY2swYzNsZjg1YzVsbTNmNm4zNjlfMjAyNzAxMjgga29udGFrdEBrb2VsbmVydmFldGVyLmRl&ctz=Europe/Berlin)
 29
 30
+30. Januar 2027 10:00 – 12:00
+[Weitere Details anzeigen](https://www.google.com/calendar/event?eid=NXRlcHNuMTBtZms5NzlwbWxtcDE0a2oxdDBfMjAyNzAxMzBUMDkwMDAwWiBrb250YWt0QGtvZWxuZXJ2YWV0ZXIuZGU&ctz=Europe/Berlin)
 31
 Powered by [Simple Calendar](https://simplecalendar.io)
 Newsletter abonnieren, um immer aktuelle Termine und Infos zu erhalten:

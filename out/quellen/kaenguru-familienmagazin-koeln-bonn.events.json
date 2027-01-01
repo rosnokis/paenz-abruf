@@ -1,19 +1,19 @@
 [
  {
+  "name": "Armstrong – Die abenteuerliche Reise einer Maus zum Mond",
+  "location": {
+   "name": "Erkrath"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/armstrong-die-abenteuerliche-reise-einer-maus-zum-mond/2027-01-02",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
   "name": "China Light-Festival 2026",
   "location": {
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/dies-und-das/china-light-festival-2026/2027-01-01",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Circus Charles Monroe im Glanz der Weihnachtszeit",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/circus-charles-monroe-im-glanz-der-weihnachtszeit/2026-12-31",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -36,38 +36,29 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Der Regenbogenfisch und seine Freunde",
-  "location": {
-   "name": "Erkrath"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/der-regenbogenfisch-und-seine-freunde/2026-12-31",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
   "name": "Die Olchis – Das große Weltraumabenteuer",
   "location": {
    "name": "Erkrath"
   },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/die-olchis-das-grosse-weltraumabenteuer/2026-12-31",
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/die-olchis-das-grosse-weltraumabenteuer/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Hürther Wintercircus",
+  "name": "Familienführung",
   "location": {
-   "name": "Hürth"
+   "name": "Dortmund"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2026-12-31",
-  "kinder": false,
+  "url": "https://www.kaenguru-online.de/kalender/museum/familienfuehrung-5/2027-01-02",
+  "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Lichterfest 2026",
+  "name": "Figuren-Werkstatt",
   "location": {
-   "name": "Heilig Landstichting"
+   "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/lichterfest-2026-1/2026-12-31",
+  "url": "https://www.kaenguru-online.de/kalender/museum/figuren-werkstatt/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -90,11 +81,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Märchenwald-Winterzauber",
+  "name": "Mitmach-Rallye für Familien",
   "location": {
-   "name": "Odenthal"
+   "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2026-12-31",
+  "url": "https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2027-01-02",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -108,20 +99,38 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Offener Atelier-Rundgang zum Abschluss der Winterwerkstatt Alfter",
+  "name": "Märchenwald-Winterzauber",
   "location": {
-   "name": "Alfter"
+   "name": "Odenthal"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/offener-atelier-rundgang-zum-abschluss-der-winterwerkstatt-alfter/2026-12-31",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2027-01-02",
+  "kinder": true,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Olympia hautnah",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/museum/olympia-hautnah/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Silvester-Krimilichtertour – Der Fluch des Untoten aus Köln",
+  "name": "Schokoladig, bunt und lecker",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/silvester-krimilichtertour-der-fluch-des-untoten-aus-koeln/2026-12-31",
+  "url": "https://www.kaenguru-online.de/kalender/museum/1-schokoladig-bunt-und-lecker/2027-01-02",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Willkommen in der MutReiferei",
+  "location": {
+   "name": "Leverkusen"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/willkommen-in-der-mutreiferei/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -130,7 +139,7 @@
   "location": {
    "name": "Erkrath"
   },
-  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/neandersternchen-der-aktuelle-sternenhimmel-fuer-kinder/2026-12-31",
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/neandersternchen-der-aktuelle-sternenhimmel-fuer-kinder/2027-01-02",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -144,11 +153,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Der kleine Eisbär\"",
+  "name": "„Der König verschenkt was\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/der-kleine-eisbaer-2/2026-12-31",
+  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -157,25 +166,16 @@
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-stoffmarie/2026-12-31",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/die-stoffmarie/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„On Air\"",
+  "name": "„Zirkus Paletti\"",
   "location": {
-   "name": "Bonn"
+   "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/theater/on-air/2026-12-31",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "„Percy Jackson - The Lightning Thief\"",
-  "location": {
-   "name": "Bonn"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/theater/percy-jackson-the-lightning-thief/2026-12-31",
+  "url": "https://www.kaenguru-online.de/kalender/fuer-minis/zirkus-paletti/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  }
