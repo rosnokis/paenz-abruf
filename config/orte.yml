@@ -2,14 +2,35 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
+- place: AWB Betriebshof, Dillenburger Str. 98, Kalk
+  veedel: Kalk
+  versuche: 0
+- place: E-Werk, Schanzenstr. 37, Mülheim
+  veedel: Mülheim
+  versuche: 0
+- place: Eventhalle des Festkomitees Kölner Karneval
+  veedel: Ehrenfeld
+  versuche: 0
+- place: Forum der Gesamtschule Holweide, Holweide
+  veedel: Holweide
+  versuche: 0
+- place: Gymnasium Rodenkirchen, Rodenkirchen
+  veedel: Rodenkirchen
+  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
+- place: Hänneschen-Theater, Eisenmarkt 2–4, Altstadt
+  veedel: Altstadt
+  versuche: 0
 - place: Jakob-Engels-Halle, Porz-Langel
   veedel: Porz
   versuche: 3
   grund: kein passender Treffer nahe Porz
+- place: Lutherkirche, Siebachstr. 85, Nippes
+  veedel: Nippes
+  versuche: 0
 - place: Pfarr- und Gemeindesaal Heidkamp, Bergisch Gladbach
   veedel: Bergisch Gladbach
   versuche: 3
