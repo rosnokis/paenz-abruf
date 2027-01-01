@@ -1,10 +1,26 @@
 {
-"stand": "2026-12-31",
+"stand": "2027-01-01",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
-"Finkens Garten, Friedrich-Ebert-Straße 49, Rodenkirchen": [
-50.88856,
-6.98533
+"AWB Betriebshof, Dillenburger Str. 98, Kalk": [
+50.93538,
+6.99998
+],
+"E-Werk, Schanzenstr. 37, Mülheim": [
+50.97012,
+7.0158
+],
+"Gymnasium Rodenkirchen, Rodenkirchen": [
+50.88747,
+6.99876
+],
+"Hänneschen-Theater, Eisenmarkt 2–4, Altstadt": [
+50.93709,
+6.96195
+],
+"Lutherkirche, Siebachstr. 85, Nippes": [
+50.96162,
+6.94903
 ],
 "Adenauerallee 37, Bonn": [
 50.73195,
@@ -209,6 +225,10 @@
 "Festzelt an der Nikolauskirche, Pützstraße 21, Bonn-Kessenich": [
 50.71319,
 7.10792
+],
+"Finkens Garten, Friedrich-Ebert-Straße 49, Rodenkirchen": [
+50.88856,
+6.98533
 ],
 "Freies Werkstatt Theater, Zugweg 10, Südstadt": [
 50.91943,

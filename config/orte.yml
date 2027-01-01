@@ -2,35 +2,22 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: AWB Betriebshof, Dillenburger Str. 98, Kalk
-  veedel: Kalk
-  versuche: 0
-- place: E-Werk, Schanzenstr. 37, Mülheim
-  veedel: Mülheim
-  versuche: 0
 - place: Eventhalle des Festkomitees Kölner Karneval
   veedel: Ehrenfeld
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Ehrenfeld
 - place: Forum der Gesamtschule Holweide, Holweide
   veedel: Holweide
-  versuche: 0
-- place: Gymnasium Rodenkirchen, Rodenkirchen
-  veedel: Rodenkirchen
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Holweide
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
-- place: Hänneschen-Theater, Eisenmarkt 2–4, Altstadt
-  veedel: Altstadt
-  versuche: 0
 - place: Jakob-Engels-Halle, Porz-Langel
   veedel: Porz
   versuche: 3
   grund: kein passender Treffer nahe Porz
-- place: Lutherkirche, Siebachstr. 85, Nippes
-  veedel: Nippes
-  versuche: 0
 - place: Pfarr- und Gemeindesaal Heidkamp, Bergisch Gladbach
   veedel: Bergisch Gladbach
   versuche: 3
@@ -93,6 +80,12 @@ orte:
   lon: 7.10494
   quelle: osm
   stand: '2026-12-25'
+- place: AWB Betriebshof, Dillenburger Str. 98, Kalk
+  veedel: Kalk
+  lat: 50.93538
+  lon: 6.99998
+  quelle: osm
+  stand: '2027-01-01'
 - place: Bayer Erholungshaus, Nobelstraße 37, Leverkusen
   veedel: Leverkusen
   lat: 51.03428
@@ -261,6 +254,12 @@ orte:
   lon: 6.95634
   quelle: osm
   stand: '2026-12-11'
+- place: E-Werk, Schanzenstr. 37, Mülheim
+  veedel: Mülheim
+  lat: 50.97012
+  lon: 7.0158
+  quelle: osm
+  stand: '2027-01-01'
 - place: Ehrenfeld
   veedel: Ehrenfeld
   lat: 50.94886
@@ -405,6 +404,12 @@ orte:
   lon: 7.09957
   quelle: osm
   stand: '2026-12-07'
+- place: Gymnasium Rodenkirchen, Rodenkirchen
+  veedel: Rodenkirchen
+  lat: 50.88747
+  lon: 6.99876
+  quelle: osm
+  stand: '2027-01-01'
 - place: Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt
   veedel: Südstadt
   lat: 50.93209
@@ -471,6 +476,12 @@ orte:
   lon: 6.96006
   quelle: osm
   stand: '2026-12-07'
+- place: Hänneschen-Theater, Eisenmarkt 2–4, Altstadt
+  veedel: Altstadt
+  lat: 50.93709
+  lon: 6.96195
+  quelle: osm
+  stand: '2027-01-01'
 - place: Hültzstraße/Ecke Aachener Straße, Braunsfeld
   veedel: Braunsfeld
   lat: 50.93566
@@ -711,6 +722,12 @@ orte:
   lon: 6.95899
   quelle: osm
   stand: '2026-12-27'
+- place: Lutherkirche, Siebachstr. 85, Nippes
+  veedel: Nippes
+  lat: 50.96162
+  lon: 6.94903
+  quelle: osm
+  stand: '2027-01-01'
 - place: Mainzer Straße 30–34, Neustadt-Süd
   veedel: Neustadt-Süd
   lat: 50.91972
