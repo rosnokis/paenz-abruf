@@ -2,25 +2,33 @@
 "stand": "2027-01-01",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
-"AWB Betriebshof, Dillenburger Str. 98, Kalk": [
-50.93538,
-6.99998
+"Aula der GGS Buschfeldstraße, Buschfeldstraße 46, Holweide": [
+50.97072,
+7.04053
 ],
-"E-Werk, Schanzenstr. 37, Mülheim": [
-50.97012,
-7.0158
+"Aula der Realschule Dechenstraße, Neuehrenfeld": [
+50.95961,
+6.91538
 ],
-"Gymnasium Rodenkirchen, Rodenkirchen": [
-50.88747,
-6.99876
+"Festzelt Am Heckweg, Longerich": [
+50.99674,
+6.90806
 ],
-"Hänneschen-Theater, Eisenmarkt 2–4, Altstadt": [
-50.93709,
-6.96195
+"Gymnasium Thusneldastraße, Thusneldastraße 15–17, Deutz": [
+50.935,
+6.98045
 ],
-"Lutherkirche, Siebachstr. 85, Nippes": [
-50.96162,
-6.94903
+"Maritim Hotel Köln, Heumarkt 20, Altstadt": [
+50.93552,
+6.96192
+],
+"Mehrzweckhalle der Ildefons-Herwegen-Schule, Kirchweg 138, Junkersdorf": [
+50.93282,
+6.85722
+],
+"Willy-Brandt-Gesamtschule, Im Weidenbruch 214, Höhenhaus": [
+50.98391,
+7.04357
 ],
 "Adenauerallee 37, Bonn": [
 50.73195,
@@ -57,6 +65,10 @@
 "Arithmeum, Lennéstr. 2, Bonn": [
 50.73054,
 7.10494
+],
+"AWB Betriebshof, Dillenburger Str. 98, Kalk": [
+50.93538,
+6.99998
 ],
 "Bayer Erholungshaus, Nobelstraße 37, Leverkusen": [
 51.03428,
@@ -170,6 +182,10 @@
 50.94098,
 6.95634
 ],
+"E-Werk, Schanzenstr. 37, Mülheim": [
+50.97012,
+7.0158
+],
 "Ehrenfeld": [
 50.94886,
 6.91989
@@ -266,6 +282,10 @@
 50.89701,
 7.09957
 ],
+"Gymnasium Rodenkirchen, Rodenkirchen": [
+50.88747,
+6.99876
+],
 "Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt": [
 50.93209,
 6.96404
@@ -309,6 +329,10 @@
 "Horizont Theater, Thürmchenswall 25, Innenstadt": [
 50.94948,
 6.96006
+],
+"Hänneschen-Theater, Eisenmarkt 2–4, Altstadt": [
+50.93709,
+6.96195
 ],
 "Hültzstraße/Ecke Aachener Straße, Braunsfeld": [
 50.93566,
@@ -469,6 +493,10 @@
 "LouMi Kids, Niehler Straße 104, Nippes": [
 50.9648,
 6.95899
+],
+"Lutherkirche, Siebachstr. 85, Nippes": [
+50.96162,
+6.94903
 ],
 "Mainzer Straße 30–34, Neustadt-Süd": [
 50.91972,

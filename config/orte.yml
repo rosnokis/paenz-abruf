@@ -2,29 +2,18 @@
 # quelle: osm (Nominatim, automatisch), hand (von Hand, wird nie überschrieben). Offene Orte haben kein lat/lon.
 # Geodaten: © OpenStreetMap-Mitwirkende (ODbL).
 orte:
-- place: Aula der GGS Buschfeldstraße, Buschfeldstraße 46, Holweide
-  veedel: Holweide
-  versuche: 0
-- place: Aula der Realschule Dechenstraße, Neuehrenfeld
-  veedel: Neuehrenfeld
-  versuche: 0
 - place: Blaue-Funken-Turm (Sachsenturm), Südstadt
   veedel: Südstadt
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Südstadt
 - place: Eventhalle des Festkomitees Kölner Karneval
   veedel: Ehrenfeld
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Ehrenfeld
-- place: Festzelt Am Heckweg, Longerich
-  veedel: Longerich
-  versuche: 0
 - place: Forum der Gesamtschule Holweide, Holweide
   veedel: Holweide
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Holweide
-- place: Gymnasium Thusneldastraße, Thusneldastraße 15–17, Deutz
-  veedel: Deutz
-  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
@@ -33,12 +22,6 @@ orte:
   veedel: Porz
   versuche: 3
   grund: kein passender Treffer nahe Porz
-- place: Maritim Hotel Köln, Heumarkt 20, Altstadt
-  veedel: Altstadt
-  versuche: 0
-- place: Mehrzweckhalle der Ildefons-Herwegen-Schule, Kirchweg 138, Junkersdorf
-  veedel: Junkersdorf
-  versuche: 0
 - place: Pfarr- und Gemeindesaal Heidkamp, Bergisch Gladbach
   veedel: Bergisch Gladbach
   versuche: 3
@@ -47,9 +30,6 @@ orte:
   veedel: Bonn
   versuche: 3
   grund: kein passender Treffer nahe Bonn
-- place: Willy-Brandt-Gesamtschule, Im Weidenbruch 214, Höhenhaus
-  veedel: Höhenhaus
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -104,6 +84,18 @@ orte:
   lon: 7.10494
   quelle: osm
   stand: '2026-12-25'
+- place: Aula der GGS Buschfeldstraße, Buschfeldstraße 46, Holweide
+  veedel: Holweide
+  lat: 50.97072
+  lon: 7.04053
+  quelle: osm
+  stand: '2027-01-01'
+- place: Aula der Realschule Dechenstraße, Neuehrenfeld
+  veedel: Neuehrenfeld
+  lat: 50.95961
+  lon: 6.91538
+  quelle: osm
+  stand: '2027-01-01'
 - place: AWB Betriebshof, Dillenburger Str. 98, Kalk
   veedel: Kalk
   lat: 50.93538
@@ -362,6 +354,12 @@ orte:
   lon: 6.92608
   quelle: osm
   stand: '2026-12-15'
+- place: Festzelt Am Heckweg, Longerich
+  veedel: Longerich
+  lat: 50.99674
+  lon: 6.90806
+  quelle: osm
+  stand: '2027-01-01'
 - place: Festzelt an der Nikolauskirche, Pützstraße 21, Bonn-Kessenich
   veedel: Bonn
   lat: 50.71319
@@ -432,6 +430,12 @@ orte:
   veedel: Rodenkirchen
   lat: 50.88747
   lon: 6.99876
+  quelle: osm
+  stand: '2027-01-01'
+- place: Gymnasium Thusneldastraße, Thusneldastraße 15–17, Deutz
+  veedel: Deutz
+  lat: 50.935
+  lon: 6.98045
   quelle: osm
   stand: '2027-01-01'
 - place: Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt
@@ -763,12 +767,24 @@ orte:
   lat: 50.9386
   lon: 6.9529
   quelle: hand
+- place: Maritim Hotel Köln, Heumarkt 20, Altstadt
+  veedel: Altstadt
+  lat: 50.93552
+  lon: 6.96192
+  quelle: osm
+  stand: '2027-01-01'
 - place: Markusstraße, Zollstock
   veedel: Zollstock
   lat: 50.90043
   lon: 6.95054
   quelle: osm
   stand: '2026-12-07'
+- place: Mehrzweckhalle der Ildefons-Herwegen-Schule, Kirchweg 138, Junkersdorf
+  veedel: Junkersdorf
+  lat: 50.93282
+  lon: 6.85722
+  quelle: osm
+  stand: '2027-01-01'
 - place: Merheimer Treff, Hopfenstraße 76, Merheim
   veedel: Neubrück
   lat: 50.94229
@@ -1231,6 +1247,12 @@ orte:
   lon: 7.05509
   quelle: osm
   stand: '2026-12-08'
+- place: Willy-Brandt-Gesamtschule, Im Weidenbruch 214, Höhenhaus
+  veedel: Höhenhaus
+  lat: 50.98391
+  lon: 7.04357
+  quelle: osm
+  stand: '2027-01-01'
 - place: Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt
   veedel: Altstadt
   lat: 50.9373
