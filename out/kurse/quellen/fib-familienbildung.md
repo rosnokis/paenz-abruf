@@ -156,7 +156,7 @@ Kursstart: 13.01.2027
 Mi. 09:00 – 10:30 Uhr
 Vanessa Ludwig
 PK-10-K
-Wenige Plätze frei
+Ausgebucht
 ★ PEKiP - Eltern-Kind-Gruppen im 1. Lebensjahr – Apr/Mai'26 Babys
 100,00 €
 [Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19884)
@@ -420,7 +420,7 @@ Kursstart: 13.01.2027
 Mi. 09:15 – 10:15 Uhr
 Cornelia Albiez
 MK-02-B
-Wenige Plätze frei
+Ausgebucht
 ★ Musikspielmäuse – ab 1 Jahr
 70,00 €
 [Anmelden](https://www.fibev.de/kurse-und-angebote/anmeldung.php?kv_idku=19845)

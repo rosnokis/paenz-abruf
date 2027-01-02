@@ -10,19 +10,6 @@ Vorherige Seite
 ★ [Nächste Seite](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knr=2741620066&browse=forward)
 ★ Eltern-Kind-Kurse
 ★ Babys erstes (& zweites) Jahr
-Kurse in Anlehnung an E.Pikler (Vormerkliste Südstadt)
-, - Uhr
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-gebührenfrei
-Kursnummer
-2643000000
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2643000000)
-★ Eltern-Kind-Kurse
-★ Babys erstes (& zweites) Jahr
 Kurse in Anlehnung an E. Pikler (Vormerkliste Agnesviertel)
 , - Uhr
 Ort
@@ -34,6 +21,19 @@ gebührenfrei
 Kursnummer
 2741000000
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2741000000)
+★ Eltern-Kind-Kurse
+★ "Babys erstes Jahr"
+Vormerkliste (Südstadt)
+, - Uhr
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+gebührenfrei
+Kursnummer
+2743000000
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=469&knradd=2743000000)
 ★ Eltern-Kind-Kurse
 11.01.2027
 ★ Babys erstes Jahr
@@ -350,22 +350,9 @@ Vorherige Seite
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Babys 1. Jahr
 ★ Babys 1. Jahr
-1 bis 19 von 19
+1 bis 18 von 18
 Vorherige Seite
 Nächste Seite
-★ Babys 1. Jahr
-★ Babys erstes (& zweites) Jahr
-Kurse in Anlehnung an E.Pikler (Vormerkliste Südstadt)
-, - Uhr
-Ort
-★ FamilienForum Köln Südstadt,
-Arnold-von Siegen-Str. 7,
-50678 Köln
-Gebühr
-gebührenfrei
-Kursnummer
-2643000000
-★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2643000000)
 ★ Babys 1. Jahr
 ★ Babys erstes (& zweites) Jahr
 Kurse in Anlehnung an E. Pikler (Vormerkliste Agnesviertel)
@@ -671,7 +658,7 @@ Gebühr
 Kursnummer
 2742620022
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=517&knradd=2742620022)
-1 bis 19 von 19
+1 bis 18 von 18
 Vorherige Seite
 Nächste Seite
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
@@ -680,7 +667,7 @@ Nächste Seite
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Kleinkinder 2-3 Jahre
 ★ Kleinkinder 2-3 Jahre
-1 bis 13 von 13
+1 bis 14 von 14
 Vorherige Seite
 Nächste Seite
 ★ Kleinkinder 2-3 Jahre
@@ -904,7 +891,24 @@ Gebühr
 Kursnummer
 2743621006
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2743621006)
-1 bis 13 von 13
+★ Kleinkinder 2-3 Jahre
+08.04.2027
+Musik und Rhythmik
+★ für Eltern mit Kindern (1,5-2,5 Jahren)
+Do. 08.04.2027 - Do. 08.07.2027
+12 Termine | 14.45 - 15.30 Uhr | 12 Unterrichtsstunden
+Referent/in
+Verena Schüller-Standt
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+78,00 €
+Kursnummer
+2743624004
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=518&knradd=2743624004)
+1 bis 14 von 14
 Vorherige Seite
 Nächste Seite
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
@@ -1609,7 +1613,7 @@ Vorherige Seite
 ★ Kursangebote / [Bildungsbereiche](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&kathaupt=1&kathauptname=Bildungsbereiche)
 ★ / [FamilienForum](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=501&katvaterid=0&katname=FamilienForum) / [Leben mit Kindern](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=466&katvaterid=501&katname=Leben+mit+Kindern) / Spiel und Musik
 Spiel und Musik
-1 bis 16 von 16
+1 bis 17 von 17
 Vorherige Seite
 Nächste Seite
 Spiel und Musik
@@ -1877,7 +1881,24 @@ Gebühr
 Kursnummer
 2743624082
 ★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2743624082)
-1 bis 16 von 16
+Spiel und Musik
+08.04.2027
+Musik und Rhythmik
+★ für Eltern mit Kindern (1,5-2,5 Jahren)
+Do. 08.04.2027 - Do. 08.07.2027
+12 Termine | 14.45 - 15.30 Uhr | 12 Unterrichtsstunden
+Referent/in
+Verena Schüller-Standt
+Ort
+★ FamilienForum Köln Südstadt,
+Arnold-von Siegen-Str. 7,
+50678 Köln
+Gebühr
+78,00 €
+Kursnummer
+2743624004
+★ [in den Warenkorb](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=1&katid=470&knradd=2743624004)
+1 bis 17 von 17
 Vorherige Seite
 Nächste Seite
 ★ [Neue Suche starten](https://programm.familienbildung-koeln.de/webbasys/index.php?kathaupt=6&suchformular=true)
