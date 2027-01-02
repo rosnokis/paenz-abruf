@@ -1,34 +1,70 @@
 {
-"stand": "2027-01-01",
+"stand": "2027-01-02",
 "quelle": "© OpenStreetMap-Mitwirkende (ODbL)",
 "orte": {
-"Aula der GGS Buschfeldstraße, Buschfeldstraße 46, Holweide": [
-50.97072,
-7.04053
+"Bürgerhaus Kalk, Kalk-Mülheimer Straße 58, Kalk": [
+50.93981,
+7.0015
 ],
-"Aula der Realschule Dechenstraße, Neuehrenfeld": [
-50.95961,
-6.91538
+"Familienzentrum Schlebusch, Münsters Gäßchen 32, Leverkusen": [
+51.03546,
+7.05005
 ],
-"Festzelt Am Heckweg, Longerich": [
-50.99674,
-6.90806
+"Forum Leverkusen, Am Büchelter Hof 9, Leverkusen": [
+51.0348,
+6.98972
 ],
-"Gymnasium Thusneldastraße, Thusneldastraße 15–17, Deutz": [
-50.935,
-6.98045
+"Gut Leidenhausen, Porz": [
+50.89701,
+7.09957
 ],
-"Maritim Hotel Köln, Heumarkt 20, Altstadt": [
-50.93552,
-6.96192
+"KHS Im Hederichsfeld, Im Hederichsfeld 19, Leverkusen": [
+51.06462,
+7.00538
 ],
-"Mehrzweckhalle der Ildefons-Herwegen-Schule, Kirchweg 138, Junkersdorf": [
-50.93282,
-6.85722
+"Kölnisches Stadtmuseum, Minoritenstraße 13, Innenstadt": [
+50.93901,
+6.95428
 ],
-"Willy-Brandt-Gesamtschule, Im Weidenbruch 214, Höhenhaus": [
-50.98391,
-7.04357
+"LVR-Industriemuseum Papiermühle Alte Dombach, Bergisch Gladbach": [
+50.99488,
+7.15381
+],
+"Museum Schnütgen, Cäcilienstraße 29-33, Innenstadt": [
+50.93479,
+6.95166
+],
+"NaturGut Ophoven, Talstraße 62, Leverkusen": [
+51.0702,
+7.02066
+],
+"NaturGut Ophoven, Talstraße, Leverkusen": [
+51.07084,
+7.01577
+],
+"Pfarrzentrum St. Stephanus, Heinrich-Brüning-Straße 136, Leverkusen": [
+51.04845,
+6.97954
+],
+"Sartory, Köln": [
+50.94085,
+6.94306
+],
+"THEAS Theater, Jakobstraße 103, Bergisch Gladbach": [
+50.99142,
+7.12295
+],
+"Ventana-Eventlocation, Elisabeth-von-Mumm-Platz 1, Sülz": [
+50.91488,
+6.91851
+],
+"Weisshaus Kino, Luxemburger Straße, Sülz": [
+50.9214,
+6.93366
+],
+"Wiesdorfer Bürgerhalle, Hauptstraße 150, Leverkusen": [
+51.03032,
+6.97444
 ],
 "Adenauerallee 37, Bonn": [
 50.73195,
@@ -65,6 +101,14 @@
 "Arithmeum, Lennéstr. 2, Bonn": [
 50.73054,
 7.10494
+],
+"Aula der GGS Buschfeldstraße, Buschfeldstraße 46, Holweide": [
+50.97072,
+7.04053
+],
+"Aula der Realschule Dechenstraße, Neuehrenfeld": [
+50.95961,
+6.91538
 ],
 "AWB Betriebshof, Dillenburger Str. 98, Kalk": [
 50.93538,
@@ -238,6 +282,10 @@
 50.95459,
 6.92608
 ],
+"Festzelt Am Heckweg, Longerich": [
+50.99674,
+6.90806
+],
 "Festzelt an der Nikolauskirche, Pützstraße 21, Bonn-Kessenich": [
 50.71319,
 7.10792
@@ -285,6 +333,10 @@
 "Gymnasium Rodenkirchen, Rodenkirchen": [
 50.88747,
 6.99876
+],
+"Gymnasium Thusneldastraße, Thusneldastraße 15–17, Deutz": [
+50.935,
+6.98045
 ],
 "Hafen-Weihnachtsmarkt am Schokoladenmuseum, Rheinauhafen, Südstadt": [
 50.93209,
@@ -506,9 +558,17 @@
 50.9386,
 6.9529
 ],
+"Maritim Hotel Köln, Heumarkt 20, Altstadt": [
+50.93552,
+6.96192
+],
 "Markusstraße, Zollstock": [
 50.90043,
 6.95054
+],
+"Mehrzweckhalle der Ildefons-Herwegen-Schule, Kirchweg 138, Junkersdorf": [
+50.93282,
+6.85722
 ],
 "Merheimer Treff, Hopfenstraße 76, Merheim": [
 50.94229,
@@ -817,6 +877,10 @@
 "Wildpark Dünnwald, Kalkweg / Ecke Dünnwalder Mauspfad, Dünnwald": [
 50.99057,
 7.05509
+],
+"Willy-Brandt-Gesamtschule, Im Weidenbruch 214, Höhenhaus": [
+50.98391,
+7.04357
 ],
 "Workshopraum Oper.Stadt.Schule, Oper Köln, Altstadt": [
 50.9373,

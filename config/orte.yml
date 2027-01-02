@@ -4,31 +4,20 @@
 orte:
 - place: Blaue-Funken-Turm (Sachsenturm), Südstadt
   veedel: Südstadt
-  versuche: 1
+  versuche: 2
   grund: kein passender Treffer nahe Südstadt
-- place: Bürgerhaus Kalk, Kalk-Mülheimer Straße 58, Kalk
-  veedel: Kalk
-  versuche: 0
 - place: Eventhalle des Festkomitees Kölner Karneval
   veedel: Ehrenfeld
-  versuche: 2
+  versuche: 3
   grund: kein passender Treffer nahe Ehrenfeld
-- place: Familienzentrum Schlebusch, Münsters Gäßchen 32, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
 - place: Festzelt am Heckweg, Köln
   veedel: Innenstadt
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Innenstadt
 - place: Forum der Gesamtschule Holweide, Holweide
   veedel: Holweide
-  versuche: 2
+  versuche: 3
   grund: kein passender Treffer nahe Holweide
-- place: Forum Leverkusen, Am Büchelter Hof 9, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
-- place: Gut Leidenhausen, Porz
-  veedel: Porz
-  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
@@ -37,56 +26,22 @@ orte:
   veedel: Porz
   versuche: 3
   grund: kein passender Treffer nahe Porz
-- place: KHS Im Hederichsfeld, Im Hederichsfeld 19, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
-- place: Kölnisches Stadtmuseum, Minoritenstraße 13, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
 - place: Lindner Hotel Köln City Plaza, Innenstadt
   veedel: Innenstadt
-  versuche: 0
-- place: LVR-Industriemuseum Papiermühle Alte Dombach, Bergisch Gladbach
-  veedel: Bergisch Gladbach
-  versuche: 0
-- place: Museum Schnütgen, Cäcilienstraße 29-33, Innenstadt
-  veedel: Innenstadt
-  versuche: 0
-- place: NaturGut Ophoven, Talstraße 62, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
-- place: NaturGut Ophoven, Talstraße, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Innenstadt
 - place: Offene Schule Köln
   veedel: Innenstadt
-  versuche: 0
+  versuche: 1
+  grund: kein passender Treffer nahe Innenstadt
 - place: Pfarr- und Gemeindesaal Heidkamp, Bergisch Gladbach
   veedel: Bergisch Gladbach
   versuche: 3
   grund: kein passender Treffer nahe Bergisch Gladbach
-- place: Pfarrzentrum St. Stephanus, Heinrich-Brüning-Straße 136, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
-- place: Sartory, Köln
-  veedel: Altstadt
-  versuche: 0
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
   versuche: 3
   grund: kein passender Treffer nahe Bonn
-- place: THEAS Theater, Jakobstraße 103, Bergisch Gladbach
-  veedel: Bergisch Gladbach
-  versuche: 0
-- place: Ventana-Eventlocation, Elisabeth-von-Mumm-Platz 1, Sülz
-  veedel: Sülz
-  versuche: 0
-- place: Weisshaus Kino, Luxemburger Straße, Sülz
-  veedel: Sülz
-  versuche: 0
-- place: Wiesdorfer Bürgerhalle, Hauptstraße 150, Leverkusen
-  veedel: Leverkusen
-  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
@@ -207,6 +162,12 @@ orte:
   lon: 7.0015
   quelle: osm
   stand: '2026-12-07'
+- place: Bürgerhaus Kalk, Kalk-Mülheimer Straße 58, Kalk
+  veedel: Kalk
+  lat: 50.93981
+  lon: 7.0015
+  quelle: osm
+  stand: '2027-01-02'
 - place: Bürgerzentrum Chorweiler, Pariser Platz 1, Chorweiler
   veedel: Chorweiler
   lat: 51.02238
@@ -411,6 +372,12 @@ orte:
   lon: 6.92608
   quelle: osm
   stand: '2026-12-15'
+- place: Familienzentrum Schlebusch, Münsters Gäßchen 32, Leverkusen
+  veedel: Leverkusen
+  lat: 51.03546
+  lon: 7.05005
+  quelle: osm
+  stand: '2027-01-02'
 - place: Festzelt Am Heckweg, Longerich
   veedel: Longerich
   lat: 50.99674
@@ -429,6 +396,12 @@ orte:
   lon: 6.98533
   quelle: osm
   stand: '2026-12-31'
+- place: Forum Leverkusen, Am Büchelter Hof 9, Leverkusen
+  veedel: Leverkusen
+  lat: 51.0348
+  lon: 6.98972
+  quelle: osm
+  stand: '2027-01-02'
 - place: Freies Werkstatt Theater, Zugweg 10, Südstadt
   veedel: Südstadt
   lat: 50.91943
@@ -483,6 +456,12 @@ orte:
   lon: 7.09957
   quelle: osm
   stand: '2026-12-07'
+- place: Gut Leidenhausen, Porz
+  veedel: Porz
+  lat: 50.89701
+  lon: 7.09957
+  quelle: osm
+  stand: '2027-01-02'
 - place: Gymnasium Rodenkirchen, Rodenkirchen
   veedel: Rodenkirchen
   lat: 50.88747
@@ -621,6 +600,12 @@ orte:
   lon: 6.82754
   quelle: osm
   stand: '2026-12-07'
+- place: KHS Im Hederichsfeld, Im Hederichsfeld 19, Leverkusen
+  veedel: Leverkusen
+  lat: 51.06462
+  lon: 7.00538
+  quelle: osm
+  stand: '2027-01-02'
 - place: Kinderbereich, Alte Feuerwache, Melchiorstr. 3, Agnesviertel
   veedel: Agnesviertel
   lat: 50.95239
@@ -765,6 +750,12 @@ orte:
   lon: 6.97657
   quelle: osm
   stand: '2026-12-23'
+- place: Kölnisches Stadtmuseum, Minoritenstraße 13, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93901
+  lon: 6.95428
+  quelle: osm
+  stand: '2027-01-02'
 - place: LANXESS arena, Deutz
   veedel: Deutz
   lat: 50.9385
@@ -813,6 +804,12 @@ orte:
   lon: 6.94903
   quelle: osm
   stand: '2027-01-01'
+- place: LVR-Industriemuseum Papiermühle Alte Dombach, Bergisch Gladbach
+  veedel: Bergisch Gladbach
+  lat: 50.99488
+  lon: 7.15381
+  quelle: osm
+  stand: '2027-01-02'
 - place: Mainzer Straße 30–34, Neustadt-Süd
   veedel: Neustadt-Süd
   lat: 50.91972
@@ -878,6 +875,12 @@ orte:
   lon: 7.03229
   quelle: osm
   stand: '2026-12-07'
+- place: Museum Schnütgen, Cäcilienstraße 29-33, Innenstadt
+  veedel: Innenstadt
+  lat: 50.93479
+  lon: 6.95166
+  quelle: osm
+  stand: '2027-01-02'
 - place: Musikhaus Süd, Annostraße 37b, Südstadt
   veedel: Südstadt
   lat: 50.92528
@@ -902,6 +905,18 @@ orte:
   lon: 7.00958
   quelle: osm
   stand: '2026-12-23'
+- place: NaturGut Ophoven, Talstraße 62, Leverkusen
+  veedel: Leverkusen
+  lat: 51.0702
+  lon: 7.02066
+  quelle: osm
+  stand: '2027-01-02'
+- place: NaturGut Ophoven, Talstraße, Leverkusen
+  veedel: Leverkusen
+  lat: 51.07084
+  lon: 7.01577
+  quelle: osm
+  stand: '2027-01-02'
 - place: Palastzelt, Peter-Huppertz-Straße 11, Mülheim
   veedel: Mülheim
   lat: 50.97119
@@ -926,6 +941,12 @@ orte:
   lon: 6.88095
   quelle: osm
   stand: '2026-12-19'
+- place: Pfarrzentrum St. Stephanus, Heinrich-Brüning-Straße 136, Leverkusen
+  veedel: Leverkusen
+  lat: 51.04845
+  lon: 6.97954
+  quelle: osm
+  stand: '2027-01-02'
 - place: Puppenspiele der Stadt Köln, Eisenmarkt, Altstadt
   veedel: Altstadt
   lat: 50.93697
@@ -998,6 +1019,12 @@ orte:
   lon: 6.93989
   quelle: osm
   stand: '2026-12-07'
+- place: Sartory, Köln
+  veedel: Altstadt
+  lat: 50.94085
+  lon: 6.94306
+  quelle: osm
+  stand: '2027-01-02'
 - place: Schillplatz, Nippes
   veedel: Nippes
   lat: 50.96625
@@ -1202,6 +1229,12 @@ orte:
   lon: 6.90397
   quelle: osm
   stand: '2026-12-07'
+- place: THEAS Theater, Jakobstraße 103, Bergisch Gladbach
+  veedel: Bergisch Gladbach
+  lat: 50.99142
+  lon: 7.12295
+  quelle: osm
+  stand: '2027-01-02'
 - place: Theater am Tanzbrunnen, Rheinparkweg 1, Deutz
   veedel: Deutz
   lat: 50.94589
@@ -1250,6 +1283,12 @@ orte:
   lon: 6.93627
   quelle: osm
   stand: '2026-12-24'
+- place: Ventana-Eventlocation, Elisabeth-von-Mumm-Platz 1, Sülz
+  veedel: Sülz
+  lat: 50.91488
+  lon: 6.91851
+  quelle: osm
+  stand: '2027-01-02'
 - place: Verein KluG, Liebigstr. 257, Nippes
   veedel: Nippes
   lat: 50.95855
@@ -1292,12 +1331,24 @@ orte:
   lon: 6.92915
   quelle: osm
   stand: '2026-12-07'
+- place: Weisshaus Kino, Luxemburger Straße, Sülz
+  veedel: Sülz
+  lat: 50.9214
+  lon: 6.93366
+  quelle: osm
+  stand: '2027-01-02'
 - place: Weißenburgstr. 14, Agnesviertel
   veedel: Agnesviertel
   lat: 50.95399
   lon: 6.95548
   quelle: osm
   stand: '2026-12-07'
+- place: Wiesdorfer Bürgerhalle, Hauptstraße 150, Leverkusen
+  veedel: Leverkusen
+  lat: 51.03032
+  lon: 6.97444
+  quelle: osm
+  stand: '2027-01-02'
 - place: Wildpark Dünnwald, Kalkweg / Ecke Dünnwalder Mauspfad, Dünnwald
   veedel: Dünnwald
   lat: 50.99057
