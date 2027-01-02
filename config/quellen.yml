@@ -717,3 +717,15 @@ quellen:
   note: Jahresprogramm 2027 als PDF mit Naturführungen, teils ab 3 Jahren. Für 2028 die neue Ausgabe eintragen.
   typ: pdf
   seit: '2027-01-01'
+- id: bergische-familie-termine-kurse
+  name: Bergische Familie – Termine & Kurse
+  group: Übersichten
+  url: https://bergische-familie.de/termine/
+  note: Familienkalender für das Bergische Land.
+  seit: '2027-01-02'
+- id: zoom-kino-bruehl-kinderkino
+  name: ZOOM Kino Brühl – Kinderkino
+  group: Musik & Bühne
+  url: https://www.zoomkino.de
+  note: Kinderkino in Brühl mit Reihe für die Kleinsten.
+  seit: '2027-01-02'

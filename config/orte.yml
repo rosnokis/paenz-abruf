@@ -6,14 +6,29 @@ orte:
   veedel: Südstadt
   versuche: 1
   grund: kein passender Treffer nahe Südstadt
+- place: Bürgerhaus Kalk, Kalk-Mülheimer Straße 58, Kalk
+  veedel: Kalk
+  versuche: 0
 - place: Eventhalle des Festkomitees Kölner Karneval
   veedel: Ehrenfeld
   versuche: 2
   grund: kein passender Treffer nahe Ehrenfeld
+- place: Familienzentrum Schlebusch, Münsters Gäßchen 32, Leverkusen
+  veedel: Leverkusen
+  versuche: 0
+- place: Festzelt am Heckweg, Köln
+  veedel: Innenstadt
+  versuche: 0
 - place: Forum der Gesamtschule Holweide, Holweide
   veedel: Holweide
   versuche: 2
   grund: kein passender Treffer nahe Holweide
+- place: Forum Leverkusen, Am Büchelter Hof 9, Leverkusen
+  veedel: Leverkusen
+  versuche: 0
+- place: Gut Leidenhausen, Porz
+  veedel: Porz
+  versuche: 0
 - place: Hebammenpraxis, Ehrenfeld
   veedel: Ehrenfeld
   versuche: 3
@@ -22,14 +37,56 @@ orte:
   veedel: Porz
   versuche: 3
   grund: kein passender Treffer nahe Porz
+- place: KHS Im Hederichsfeld, Im Hederichsfeld 19, Leverkusen
+  veedel: Leverkusen
+  versuche: 0
+- place: Kölnisches Stadtmuseum, Minoritenstraße 13, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: Lindner Hotel Köln City Plaza, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: LVR-Industriemuseum Papiermühle Alte Dombach, Bergisch Gladbach
+  veedel: Bergisch Gladbach
+  versuche: 0
+- place: Museum Schnütgen, Cäcilienstraße 29-33, Innenstadt
+  veedel: Innenstadt
+  versuche: 0
+- place: NaturGut Ophoven, Talstraße 62, Leverkusen
+  veedel: Leverkusen
+  versuche: 0
+- place: NaturGut Ophoven, Talstraße, Leverkusen
+  veedel: Leverkusen
+  versuche: 0
+- place: Offene Schule Köln
+  veedel: Innenstadt
+  versuche: 0
 - place: Pfarr- und Gemeindesaal Heidkamp, Bergisch Gladbach
   veedel: Bergisch Gladbach
   versuche: 3
   grund: kein passender Treffer nahe Bergisch Gladbach
+- place: Pfarrzentrum St. Stephanus, Heinrich-Brüning-Straße 136, Leverkusen
+  veedel: Leverkusen
+  versuche: 0
+- place: Sartory, Köln
+  veedel: Altstadt
+  versuche: 0
 - place: Schauspielhaus-Foyer bzw. Theater Marabu, Bonn
   veedel: Bonn
   versuche: 3
   grund: kein passender Treffer nahe Bonn
+- place: THEAS Theater, Jakobstraße 103, Bergisch Gladbach
+  veedel: Bergisch Gladbach
+  versuche: 0
+- place: Ventana-Eventlocation, Elisabeth-von-Mumm-Platz 1, Sülz
+  veedel: Sülz
+  versuche: 0
+- place: Weisshaus Kino, Luxemburger Straße, Sülz
+  veedel: Sülz
+  versuche: 0
+- place: Wiesdorfer Bürgerhalle, Hauptstraße 150, Leverkusen
+  veedel: Leverkusen
+  versuche: 0
 - place: Adenauerallee 37, Bonn
   veedel: Bonn
   lat: 50.73195
