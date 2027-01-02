@@ -1,14 +1,17 @@
 {
  "stand": "2027-01-02T01:40",
- "versuche": 0,
+ "versuche": 1,
  "wetter_fehler": null,
  "extra": {
   "details": 94,
-  "details_fehler": 7,
+  "details_fehler": 9,
   "tickets": 307,
   "tickets_abgelaufen": [],
   "kandidaten": 10,
-  "kandidaten_wartend": 104
+  "kandidaten_wartend": 104,
+  "nachgeholt": [
+   "02:42 Uhr: 0 von 2 Quellen"
+  ]
  },
  "results": [
   {

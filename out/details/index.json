@@ -8526,7 +8526,7 @@
   "zeilen": 55
  },
  "https://www.kguhu.de/kindersitzung-16-01-2027/": {
-  "abgerufen": "2027-01-02T01:40",
+  "abgerufen": "2027-01-02T02:42",
   "fehler": "gesperrt (HTTP 403)",
   "von": "tickets.yml"
  },
@@ -11273,7 +11273,7 @@
   "von": "weisshaus-kino-kidskino"
  },
  "https://www.westticket.de/artist/cirque-bouffon/": {
-  "abgerufen": "2027-01-02T01:40",
+  "abgerufen": "2027-01-02T02:42",
   "fehler": "robots.txt nicht erreichbar (Timeout)",
   "von": "tickets.yml"
  },

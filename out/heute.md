@@ -5,6 +5,7 @@ Quellen: 113 | ok: 107 | geändert: 27 | Fehler: 3 | blockiert: 0 | übersprunge
 Wetter: ok (out/wetter.json)
 Legende: ★ = Kleinkind-Stichwort gefunden (nur Markierung, nichts gefiltert). Volltext je Quelle: out/quellen/<id>.md, Termine: out/quellen/<id>.events.json
 Detailseiten: 94 neu geladen (out/details/index.json: URL -> Datei) | Ticketstatus: 307 Seiten (out/tickets.json) | Veranstalter-Kandidaten: 10 neu (out/kandidaten.md)
+Ausgefallene Quellen erneut versucht: 02:42 Uhr: 0 von 2 Quellen
 
 ## Geändert (nur neue Zeilen/Termine gegenüber dem letzten erfolgreichen Abruf)
 Nur Zeilen entfallen oder umsortiert, nichts Neues: verein-klug-nippes, stadtbibliothek-koeln-nippes-chorweiler, koeln-de-tageskalender-kinderflohmaerkte, kaenguru-musik-kalender-kinderkonzerte-musiktheate, metropol-theater-koeln, qultor-kinder, porzer-rheinkirchen-katholische-gemeinden-porz, toni-singt-baby-beat-koeln, koelnbaeder-lentpark-eislaufen

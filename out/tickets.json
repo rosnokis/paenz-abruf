@@ -1035,7 +1035,7 @@
   },
   "https://www.kguhu.de/kindersitzung-16-01-2027/": {
    "fehler": "gesperrt (HTTP 403)",
-   "versucht": "2027-01-02T01:40"
+   "versucht": "2027-01-02T02:42"
   },
   "https://www.kindaling.de/indoorspielplaetze/freies-spiel-mitmachtheater-kreative-workshops/koeln-nippes": {
    "art": "detailseite",
@@ -1840,7 +1840,7 @@
   },
   "https://www.westticket.de/artist/cirque-bouffon/": {
    "fehler": "robots.txt nicht erreichbar (Timeout)",
-   "versucht": "2027-01-02T01:40"
+   "versucht": "2027-01-02T02:42"
   },
   "https://www.wildpark-duennwald.de/?start=10": {
    "art": "detailseite",
@@ -1849,5 +1849,5 @@
    "txt": "Was für ein Auftakt! Die ersten 3 Vorstellungen unseres Theaterstücks \"Das Wirtshaus in Dünnwald\" waren ein voller Erfolg! An allen 3 Aufführungen haben die Zus"
   }
  },
- "stand": "2027-01-02T01:40"
+ "stand": "2027-01-02T02:42"
 }
