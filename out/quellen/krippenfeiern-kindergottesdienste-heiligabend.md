@@ -110,9 +110,13 @@ Weihnachten in den Freikirchen
 In Köln gibt es zahlreiche freikirchliche Gemeinden, in denen das Weihnachtsfest gefeiert wird. Eine Übersicht mit den Gottesdiensten findest Du [https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/](https://www.gebetshaus-koeln.de/kirchen-in-und-um-koeln/weihnachten-2025-in-koeln-und-umgebung/).
 
 ## Quelle: https://www.kirche-koeln.de/
+[Neues Jahr, neue Kraft: Frauen-Kurse der FBS Köln für Körper, Seele und Alltag](https://www.kirche-koeln.de/neues-jahr-neue-kraft-frauen-kurse-der-fbs-koeln-fuer-koerper-seele-und-alltag/)
+2. Januar 2027
+Das neue Jahr beginnt mit Zeit für dich. Die FBS Köln bietet ein Programm, das Frauen in ihren unterschiedlichen Lebensphasen begleitet. Im Mittelpunkt stehen Wohlbefinden, Balance und innere Stärke. Die …
+[weiterlesen](https://www.kirche-koeln.de/neues-jahr-neue-kraft-frauen-kurse-der-fbs-koeln-fuer-koerper-seele-und-alltag/)
 [Segensbüro schickt Segensgruß zum neuen Jahr](https://www.kirche-koeln.de/ein-segensgruss-zum-neuen-jahr-mit-hoffnung-ins-jahr-2027/)
 1. Januar 2027
-Wir wünschen euch ein frohes und gesegnetes neues Jahr! Mit einem Segensgruß von Pfarrer Sebastian Baer-Henney aus dem Segensbüro „Hätzjeföhl“ möchten wir euch ins neue Jahr begleiten: „Segen, das ist …
+Wir wünschen euch ein frohes und gesegnetes neues Jahr! Mit einem Segensgruß von Pfarrer Sebastian Baer-Henney aus dem Segensbüro „Hätzjeföhl“ …
 [weiterlesen](https://www.kirche-koeln.de/ein-segensgruss-zum-neuen-jahr-mit-hoffnung-ins-jahr-2027/)
 [Neues Jahr, neue Wege: Evangelische Gemeinden feiern drei Zusammenschlüsse](https://www.kirche-koeln.de/neues-jahr-neue-wege-evangelische-gemeinden-feiern-drei-zusammenschluesse/)
 Mit dem Jahreswechsel beginnt für neun evangelische Kirchengemeinden in Köln ein neues Kapitel: Zum 1. Januar 2027 schließen sie sich …
@@ -133,10 +137,6 @@ Mit festlichen Gottesdiensten, stimmungsvollen Konzerten und Neujahrsempfängen 
 28. Dezember 2026
 „Droht ein neuer Faschismus?“ Unter diesem Titel sprach Richard Gebhardt, Politikwissenschaftler, Publizist und Referent in der Erwachsenenbildung, im Haus der …
 [weiterlesen](https://www.kirche-koeln.de/wie-nagelt-man-einen-pudding-an-die-wand-faschismusprophylaxe-in-zeiten-der-polykrise/)
-[Wenn das alte Jahr schmerzt und das neue Angst macht: Evangelische TelefonSeelsorge Köln ist da](https://www.kirche-koeln.de/silvester-und-neujahr-nicht-allein-evangelische-telefonseelsorge-koeln-bietet-rund-um-die-uhr-unterstuetzung-duplicate-66261/)
-27. Dezember 2026
-Während viele dankbar auf das vergangene Jahr zurückblicken und voller Hoffnung ins neue starten, blicken manche auf ein Jahr voller …
-[weiterlesen](https://www.kirche-koeln.de/silvester-und-neujahr-nicht-allein-evangelische-telefonseelsorge-koeln-bietet-rund-um-die-uhr-unterstuetzung-duplicate-66261/)
 Mediathek
 Auch auf [spotify](https://open.spotify.com/show/35rUU6JkkJZpYw8OBgRQzT),
 [deezer](https://www.deezer.com/de/show/995302) und

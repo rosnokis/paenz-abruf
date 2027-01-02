@@ -2,8 +2,8 @@
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 260 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
-[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 3 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)
+★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 259 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 2 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)
 ★ [Jan 3 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Sonntag, 03. Januar, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-koeln-7541211020804506092.html)
 ★ [Jan 7 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Donnerstag, 07. Januar, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-koeln-7541239105021061427.html)
 ★ [Eventgruppe bis Okt 14 Workshop: Offener Kreativraum für Kinder ab 1 Jahr 41 Events Tante Astrid, Köln (DE)](https://eventfrog.de/de/p/gruppen/offener-kreativraum-7517243338380019529.html)
@@ -25,24 +25,25 @@ Erfasse deinen Event mit wenigen Klicks hier und profitiere von zusätzlichen Ve
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/heute.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 260 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
-[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 3 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)
+★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 259 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 2 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)
 Fehlt dein Event?
 Erfasse deinen Event mit wenigen Klicks hier und profitiere von zusätzlichen Vermarktungsmöglichkeiten.
 [Event eintragen](https://eventfrog.de/de/cockpitv3/create-event-step1)
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/morgen.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 260 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
-[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 3 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)
+★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 259 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+★ [Jan 3 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Sonntag, 03. Januar, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-koeln-7541211020804506092.html)
+[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 2 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)
 Fehlt dein Event?
 Erfasse deinen Event mit wenigen Klicks hier und profitiere von zusätzlichen Vermarktungsmöglichkeiten.
 [Event eintragen](https://eventfrog.de/de/cockpitv3/create-event-step1)
 
 ## Quelle: https://eventfrog.de/de/events/koeln/veranstaltungen-kinder-familien/wochenende.html
 [Erfasse deinen Event](https://eventfrog.de/de/cockpitv3/create-event)
-[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 3 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)
-★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 260 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
+[Eventgruppe bis Jan 3 CIRCUS CHARLES MONROE - Im Glanz der Weihnachtszeit! 2 Events Circus Charles Monroe, Köln (DE)](https://eventfrog.de/de/p/gruppen/circus-charles-monroe-im-glanz-der-weihnachtszeit-7525991049405145911.html)
+★ [Tickets Eventgruppe bis Sep 17 Familien-Schatzsuche Köln: Rätsel-Tour Altstadt 259 Events Altstadt Köln, Köln (DE)](https://eventfrog.de/de/p/gruppen/familien-schatzsuche-koeln-raetsel-tour-altstadt-7507181188680837705.html)
 ★ [Jan 3 Räuber, Schätze und geheime Orte vor über 200 Jahren in Köln Sonntag, 03. Januar, 14:30 Chlodwigpl. 19, Köln (DE)](https://eventfrog.de/de/p/kinderveranstaltungen/familienveranstaltungen/raeuber-schaetze-und-geheime-orte-vor-ueber-200-jahren-in-koeln-koeln-7541211020804506092.html)
 Fehlt dein Event?
 Erfasse deinen Event mit wenigen Klicks hier und profitiere von zusätzlichen Vermarktungsmöglichkeiten.

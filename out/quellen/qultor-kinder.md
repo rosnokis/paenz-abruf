@@ -11,7 +11,7 @@ Samstag, 2. Januar 2027
 ★ [Ticketlink](https://www.maerchenkompanie.de/stueck.html?slug=hansel-und-gretel&booking=auf_d25a58da56e874b16255198f)
 ★ [KKT Kölner Künstler:innen Theater 4+ Kinder Puppenspiel Der kleine Eisbär Ein kleiner Eisbär trifft auf einen Bären, der Eis verkauft – Nanuk, ein kleiner Eisbär trifft auf Ursi, die Eis verkauft. Eine leise, berührende Geschichte über zwei Bären, Freundschaft und das Ankommen an einem neuen Ort. 16:00 Uhr ab 9,30 € KKT Kölner Künstler:innen Theater | Köln](https://www.qultor.de/veranstaltungen/der-kleine-eisbaer)
 Tickets
-★ [metropol Theater 4+ Kinder Theater Das Schneemädchen Es war einmal ein Mädchen… 16:00 Uhr ab 11,50 € Metropol Theater | Köln](https://www.qultor.de/veranstaltungen/das-schneemaedchen)
+★ [metropol Theater 4+ Kinder Theater Das Schneemädchen Es war einmal ein Mädchen… 16:00 Uhr ab 10,00 € Metropol Theater | Köln](https://www.qultor.de/veranstaltungen/das-schneemaedchen)
 [Scala Theater 12+ Revue/Show Scala Theater - das kölsche Lustspielhaus: TRUDE Wat e ordinär Frauezemmer. Leck mich am Aasch. – TRUDE - Wat e ordinär Frauezemmer. Leck mich am Aasch. Hätz, Geföhl un Tschingderassabum! 19:30 Uhr Scala Theater | Köln](https://www.qultor.de/veranstaltungen/trude)
 [Ticketlink](https://scala.koeln/termine-tickets/)
 Sonntag, 3. Januar 2027
@@ -42,6 +42,5 @@ Freitag, 8. Januar 2027
 Hinweis
 Samstag, 9. Januar 2027
 ★ [KKT Kölner Künstler:innen Theater 5+ Kinder Theater Winternachtstraum Undine und Paul finden den verlorenen König – Die Wesen von Pherasekias rufen Undine und Paul, weil sie das Rätsel um die Königsgeschwister lösen müssen und wundersame Knollentrolle, Linge und Elfen helfen ihnen dabei. 16:00 Uhr ab 9,30 € KKT Kölner Künstler:innen Theater | Köln](https://www.qultor.de/veranstaltungen/winternachtstraum)
-★ [metropol Theater 4+ Kinder Theater Das Schneemädchen Es war einmal ein Mädchen… 16:00 Uhr ab 10,00 € Metropol Theater | Köln](https://www.qultor.de/veranstaltungen/das-schneemaedchen)
 [Comedia Theater Lesung und Gespräch Anette Dowideit: Ich bin doch kein Rassist, aber … Für eine ehrliche Debatte über Migration – LESUNG UND GESPRÄCH Migration verändert Gesellschaften. Das schafft Chancen, aber auch neue Konflikte. Manche Zuwanderer bringen Erfahrungen oder Wertvorstellungen mit, die mit den Normen einer liberalen Demokratie kollidieren. Über diese Probleme müssen wi… 19:00 Uhr Comedia Theater (Roter Saal) | Köln](https://www.qultor.de/veranstaltungen/anette-dowideit-ich-bin-doch-kein-rassist-aber)
 Entfällt

@@ -60,6 +60,12 @@
   ],
   "zuerst": "2026-12-29"
  },
+ "althoffcollection.com": {
+  "quellen": [
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2027-01-02"
+ },
  "aok.de": {
   "quellen": [
    "kaenguru-familienmagazin-koeln-bonn"
@@ -234,6 +240,12 @@
   ],
   "zuerst": "2026-12-19"
  },
+ "cafepieper.de": {
+  "quellen": [
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2027-01-02"
+ },
  "caritas-bonn.de": {
   "quellen": [
    "kaenguru-maerkte-kalender-kinderflohmaerkte-basare"
@@ -335,6 +347,36 @@
    "verliebtinkoeln-wochenendtipps"
   ],
   "zuerst": "2026-12-17"
+ },
+ "deutsches-tanzarchiv.de": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events"
+  ],
+  "zuerst": "2027-01-02"
+ },
+ "deutschlandfunk.de": {
+  "quellen": [
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2027-01-02"
+ },
+ "diehalletor2.org": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events"
+  ],
+  "zuerst": "2027-01-02"
+ },
+ "dinneruniverse.de": {
+  "quellen": [
+   "qultor-kinder"
+  ],
+  "zuerst": "2027-01-02"
+ },
+ "do-kk.de": {
+  "quellen": [
+   "mit-vergnuegen-koeln-familien-events"
+  ],
+  "zuerst": "2027-01-02"
  },
  "domfuehrungen-koeln.de": {
   "quellen": [
@@ -439,6 +481,12 @@
    "kaenguru-familienmagazin-koeln-bonn"
   ],
   "zuerst": "2026-12-21"
+ },
+ "haie.de": {
+  "quellen": [
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2027-01-02"
  },
  "heinz-welt.de": {
   "quellen": [
@@ -936,6 +984,13 @@
   ],
   "zuerst": "2026-12-27"
  },
+ "springmaus-theater.de": {
+  "quellen": [
+   "kaenguru-kalender-fuer-minis-babys-kleinkinder",
+   "verliebtinkoeln-wochenendtipps"
+  ],
+  "zuerst": "2027-01-02"
+ },
  "spurensuche-ns.de": {
   "quellen": [
    "verliebtinkoeln-wochenendtipps"
@@ -1117,5 +1172,11 @@
    "mit-vergnuegen-koeln-familien-events"
   ],
   "zuerst": "2026-12-27"
+ },
+ "zoomkino.de": {
+  "quellen": [
+   "kaenguru-familienmagazin-koeln-bonn"
+  ],
+  "zuerst": "2027-01-02"
  }
 }

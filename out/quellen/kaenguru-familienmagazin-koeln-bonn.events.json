@@ -9,29 +9,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "China Light-Festival 2026",
+  "name": "Das magische Schwert des Ritters aus Köln",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/china-light-festival-2026/2027-01-01",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Circus Charles Monroe im Glanz der Weihnachtszeit",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/circus-charles-monroe-im-glanz-der-weihnachtszeit/2027-01-01",
-  "kinder": false,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Deine Schokoladentafel",
-  "location": {
-   "name": "Köln"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/museum/deine-schokoladentafel-1/2027-01-01",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/das-magische-schwert-des-ritters-aus-koeln-2/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -41,6 +23,15 @@
    "name": "Erkrath"
   },
   "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/die-olchis-das-grosse-weltraumabenteuer/2027-01-02",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Erlebnisausstellung „Wildnis(t)räume\"",
+  "location": {
+   "name": "Schleiden"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/natur-und-umwelt/erlebnisausstellung-wildnistraeume/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -63,11 +54,20 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "Lichterfest 2026",
+  "name": "Hürther Wintercircus",
   "location": {
-   "name": "Heilig Landstichting"
+   "name": "Hürth"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/lichterfest-2026-1/2027-01-01",
+  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/huerther-wintercircus-1/2027-01-02",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "Marcus, Pappus und Bucco - Verwandlung durch Masken",
+  "location": {
+   "name": "Köln"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/museum/marcus-pappus-und-bucco-verwandlung-durch-masken/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -76,25 +76,7 @@
   "location": {
    "name": "Bonn"
   },
-  "url": "https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2027-01-01",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Mitmach-Rallye für Familien",
-  "location": {
-   "name": "Bonn"
-  },
   "url": "https://www.kaenguru-online.de/kalender/museum/mitmach-rallye-fuer-familien/2027-01-02",
-  "kinder": true,
-  "quelle": "https://www.kaenguru-online.de/kalender"
- },
- {
-  "name": "Märchenwald-Winterzauber",
-  "location": {
-   "name": "Odenthal"
-  },
-  "url": "https://www.kaenguru-online.de/kalender/dies-und-das/maerchenwald-winterzauber-3/2027-01-01",
   "kinder": true,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -126,6 +108,15 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
+  "name": "Steinzeit",
+  "location": {
+   "name": "Mettmann"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/museum/steinzeit/2027-01-02",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
   "name": "Willkommen in der MutReiferei",
   "location": {
    "name": "Leverkusen"
@@ -144,11 +135,11 @@
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
  {
-  "name": "„Der König verschenkt was\"",
+  "name": "„Das hässliche Entlein\"",
   "location": {
    "name": "Köln"
   },
-  "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2027-01-01",
+  "url": "https://www.kaenguru-online.de/kalender/theater/1-das-haessliche-entlein/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },
@@ -158,6 +149,15 @@
    "name": "Köln"
   },
   "url": "https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2027-01-02",
+  "kinder": false,
+  "quelle": "https://www.kaenguru-online.de/kalender"
+ },
+ {
+  "name": "„Der Regenbogenfisch“",
+  "location": {
+   "name": "Brühl"
+  },
+  "url": "https://www.kaenguru-online.de/kalender/kino/der-regenbogenfisch-6/2027-01-02",
   "kinder": false,
   "quelle": "https://www.kaenguru-online.de/kalender"
  },

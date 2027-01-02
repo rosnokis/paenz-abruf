@@ -302,5 +302,24 @@
   "eventStatus": "EventScheduled",
   "kinder": false,
   "quelle": "https://www.comedia-koeln.de/"
+ },
+ {
+  "name": "Anja Rützel und Annika Brockschmidt: Jane Austen und ihre Männer",
+  "startDate": "2027-01-23T20:31:00+01:00",
+  "endDate": "2027-01-23T22:31:00+01:00",
+  "location": {
+   "name": "Comedia Theater (Roter Saal)",
+   "address": "Vondelstraße 4–8, 50677 Köln"
+  },
+  "offers": [
+   {
+    "price": "17.00",
+    "priceCurrency": "EUR"
+   }
+  ],
+  "url": "https://comedia-koeln.de/programm/unsere-gaeste/anja-ruetzel-und-annika-brockschmidt-jane-austen-und-ihre-maenner-die-neue-show/",
+  "eventStatus": "EventScheduled",
+  "kinder": false,
+  "quelle": "https://www.comedia-koeln.de/"
  }
 ]

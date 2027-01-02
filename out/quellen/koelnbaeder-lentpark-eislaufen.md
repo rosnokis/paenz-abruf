@@ -3,7 +3,6 @@
 ## Quelle: https://www.koelnbaeder.de/eis/lentpark/attraktionen/
 Eishalle Lentpark
 Die moderne Eisarena
-Bitte beachten Sie die geänderten Öffnungszeiten der KölnBäder zu Weihnachten und dem Jahreswechsel. Weitere Infos finden Sie [hier](https://koelnbaeder.de/oeffnungszeiten-waehrend-der-feiertage/). Wir wünschen Ihnen ein frohes Fest und einen guten Rutsch.
 Öffnungszeiten
 Eishochbahn
 Eishockeyfläche

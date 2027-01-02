@@ -2,7 +2,7 @@
 
 ## Quelle: https://www.museen.koeln/besuchen/veranstaltungen
 Filter nach:
-Dezember 2026
+Januar 2027
 Alle
 Erwachsene
 Erzieher*innen

@@ -15,7 +15,7 @@ KOCHEN & GENUSS
 GESUNDES & VORSORGLICHES
 ★ Rund um das Leben mit Kindern finden Sie hier die unterschiedlichsten Kursangebote. Alle Kurse bieten Möglichkeiten des Austausches. Sie stärken für die täglichen Herausforderungen des Alltags mit Kindern und ermöglichen Kontakte zu anderen Menschen.
 PEKiP-Kurse ab 6 Wochen
-★ [FAMILIE](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / PEKiP-Kurse ab 6 Wochen
+★ [FAMILIE](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / PEKiP-Kurse ab 6 Wochen
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/81/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/81/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/81/orderby/ort/orderbyasc/1)
@@ -36,9 +36,9 @@ PLÄTZE FREI /
 ★ [PEKiP® geb. März 2027 Wann: Mi. 12.05.2027, 11.00 Uhr - Mi. 26.01.2028 Wo: Gruppenraum 2 Nr.: Z1EK112](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK112/kursname/PEKiP%20geb%20Maerz%202027/kategorie-id/81)
 ★ [PEKiP® geb. April 2027 Wann: Mo. 12.07.2027, 9.00 Uhr - Mo. 08.05.2028 Wo: Gruppenraum 2 Nr.: Z3EK101](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z3EK101/kursname/PEKiP%20geb%20April%202027/kategorie-id/81)
 ★ Babymassage
-★ [FAMILIE](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Babymassage
+★ [FAMILIE](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Babymassage
 Topfit nach der Geburt
-★ [FAMILIE](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Rundum fit - Schwangerschaft und Geburt
+★ [FAMILIE](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Rundum fit - Schwangerschaft und Geburt
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/83/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/83/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/83/orderby/ort/orderbyasc/1)
@@ -54,9 +54,9 @@ fast ausgebucht /
 ★ [Einfach singen! - Schwangerenedition Wann: Di. 25.05.2027, 17.00 Uhr - Di. 06.07.2027 Wo: Café Nr.: Z1EK765](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK765/kursname/Einfach%20singen%20-%20Schwangerenedition/kategorie-id/83)
 ★ [Yoga für Mamas mit Baby oder Krabbelkind Wann: Di. 25.05.2027, 13.30 Uhr - Di. 06.07.2027 Wo: Gymnastikhalle Nr.: Z1EK623](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK623/kursname/Yoga%20fuer%20Mamas%20mit%20Baby%20oder%20Krabbelkind/kategorie-id/83)
 Es war eine schwere Geburt
-★ [FAMILIE](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Es war eine schwere Geburt
+★ [FAMILIE](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Es war eine schwere Geburt
 ★ Elternstart-Kurse 6-12 Monate - kostenlos
-★ [FAMILIE](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Elternstart NRW- kostenlos
+★ [FAMILIE](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Elternstart NRW- kostenlos
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/82/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/82/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/82/orderby/ort/orderbyasc/1)
@@ -68,7 +68,7 @@ Es war eine schwere Geburt
 ★ [Elternstart NRW - Bewegung, Spiel und Spaß für Babys 6-12 Monaten Wann: Mo. 07.06.2027, 9.00 Uhr - Mo. 05.07.2027 Wo: Gruppenraum 2 Nr.: Z1EK137](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK137/kursname/Elternstart%20NRW%20-%20Bewegung%20Spiel%20und%20Spass%20fuer%20Babys%206-12%20Monaten/kategorie-id/82)
 ★ [Elternstart NRW - Bewegung, Spiel und Spaß für Babys ab 6 Monaten Wann: Mi. 07.07.2027, 9.00 Uhr - Mi. 04.08.2027 Wo: Gruppenraum 2 Nr.: Z1EK139](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK139/kursname/Elternstart%20NRW%20-%20Bewegung%20Spiel%20und%20Spass%20fuer%20Babys%20ab%206%20Monaten/kategorie-id/82)
 ★ Bereit für den Brei?! ab 5 Monaten
-★ [FAMILIE](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Bereit für den Brei?! ab 5 Monaten
+★ [FAMILIE](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Bereit für den Brei?! ab 5 Monaten
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/88/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/88/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/88/orderby/ort/orderbyasc/1)
@@ -76,7 +76,7 @@ Es war eine schwere Geburt
 ★ [Fingerfood für Babys und Kleinkinder Wann: Mo. 15.03.2027, 10.30 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV237](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV237/kursname/Fingerfood%20fuer%20Babys%20und%20Kleinkinder/kategorie-id/88)
 ★ [Fingerfood für Babys und Kleinkinder Wann: Mo. 07.06.2027, 10.30 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV238](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV238/kursname/Fingerfood%20fuer%20Babys%20und%20Kleinkinder/kategorie-id/88)
 ★ Spieltreffs für Kinder mit Ihren Eltern (verschiedene Altersgruppen)
-★ [FAMILIE](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Spieltreffs (verschiedene Altersgruppen)
+★ [FAMILIE](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Spieltreffs (verschiedene Altersgruppen)
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/86/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/86/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/86/orderby/ort/orderbyasc/1)
@@ -104,7 +104,7 @@ Keine Anmeldung möglich
 ★ [Musikalischer Spieltreff ab 12 Monaten Wann: Di. 13.04.2027, 9.00 Uhr - Di. 06.07.2027 Wo: Spielraum Nr.: Z1EK2311](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK2311/kursname/Musikalischer%20Spieltreff%20ab%2012%20Monaten/kategorie-id/86)
 ★ [Väter zelten mit Kindern Wann: Fr. 30.04.2027, 9.30 Uhr - So. 02.05.2027 Wo: Café Nr.: Z1EK405](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK405/kursname/Vaeter%20zelten%20mit%20Kindern/kategorie-id/86)
 ★ Eltern-Kind-Bewegungsangebote (verschiedene Altergruppen)
-★ [FAMILIE](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Eltern-Kind-Bewegungsangebote (verschiedene Altersgruppen)
+★ [FAMILIE](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Eltern-Kind-Bewegungsangebote (verschiedene Altersgruppen)
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/84/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/84/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/84/orderby/ort/orderbyasc/1)
@@ -114,7 +114,7 @@ Keine Anmeldung möglich
 ★ [Eltern-Kind-Turnen Wann: Do. 08.04.2027, 10.45 Uhr - Do. 08.07.2027 Wo: Gymnastikhalle Nr.: Z1EK503](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK503/kursname/Eltern-Kind-Turnen/kategorie-id/84)
 ★ [Väter zelten mit Kindern Wann: Fr. 30.04.2027, 9.30 Uhr - So. 02.05.2027 Wo: Café Nr.: Z1EK405](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK405/kursname/Vaeter%20zelten%20mit%20Kindern/kategorie-id/84)
 Musikalische Frühförderung (verschiedene Altersgruppen)
-★ [FAMILIE](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Musikangebote (verschiedene Altersgruppen)
+★ [FAMILIE](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Musikangebote (verschiedene Altersgruppen)
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/85/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/85/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/85/orderby/ort/orderbyasc/1)
@@ -140,7 +140,7 @@ Musikalische Frühförderung (verschiedene Altersgruppen)
 ★ [Trommelworkshop für Kinder und Eltern Wann: Fr. 18.06.2027, 15.30 Uhr Wo: Gruppenraum 5 Nr.: Z1EK768](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK768/kursname/Trommelworkshop%20fuer%20Kinder%20und%20Eltern/kategorie-id/85)
 ★ [Ich -& meine! Stimme! Mit Stimme und Stimmung zu mehr Selbstwirksamkeit Wann: So. 20.06.2027, 11.00 Uhr Wo: Gymnastikhalle Nr.: Z1GV765](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV765/kursname/Ich%20-%20meine%20Stimme%20Mit%20Stimme%20und%20Stimmung%20zu%20mehr%20Selbstwirksamkeit/kategorie-id/85)
 ★ Familie in Aktion
-★ [FAMILIE](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Familie in Aktion
+★ [FAMILIE](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Familie in Aktion
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/89/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/89/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/89/orderby/ort/orderbyasc/1)
@@ -162,7 +162,7 @@ Musikalische Frühförderung (verschiedene Altersgruppen)
 ★ [Trommelworkshop für Kinder und Eltern Wann: Fr. 18.06.2027, 15.30 Uhr Wo: Gruppenraum 5 Nr.: Z1EK768](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK768/kursname/Trommelworkshop%20fuer%20Kinder%20und%20Eltern/kategorie-id/89)
 ★ [Ich -& meine! Stimme! Mit Stimme und Stimmung zu mehr Selbstwirksamkeit Wann: So. 20.06.2027, 11.00 Uhr Wo: Gymnastikhalle Nr.: Z1GV765](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV765/kursname/Ich%20-%20meine%20Stimme%20Mit%20Stimme%20und%20Stimmung%20zu%20mehr%20Selbstwirksamkeit/kategorie-id/89)
 Erziehungsfragen
-★ [FAMILIE](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Elternfragen
+★ [FAMILIE](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/73/oberkategorie-id/0/kategorie-name/FAMILIE) / Elternfragen
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/98/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/98/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/98/orderby/ort/orderbyasc/1)
@@ -176,7 +176,7 @@ Erziehungsfragen
 ★ [Gut vorbereitet in die Kita - eine Elternreihe mit Kind Wann: Mi. 14.07.2027, 9.00 Uhr Wo: Spielraum Nr.: Z1EK953](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK953/kursname/Gut%20vorbereitet%20in%20die%20Kita%20-%20eine%20Elternreihe%20mit%20Kind/kategorie-id/98)
 ★ [Gut vorbereitet in die Kita - eine Elternreihe Wann: Mi. 14.07.2027, 18.30 Uhr Wo: Café Nr.: Z1EK903](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK903/kursname/Gut%20vorbereitet%20in%20die%20Kita%20-%20eine%20Elternreihe/kategorie-id/98)
 Kreativ leben und lernen
-★ [KREATIV LEBEN & LERNEN](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/74/oberkategorie-id/0/kategorie-name/KREATIV%20LEBEN%20LERNEN) / Kreativ leben und lernen
+★ [KREATIV LEBEN & LERNEN](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/74/oberkategorie-id/0/kategorie-name/KREATIV%20LEBEN%20LERNEN) / Kreativ leben und lernen
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/100/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/100/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/100/orderby/ort/orderbyasc/1)
@@ -193,9 +193,9 @@ Kreativ leben und lernen
 ★ [Kreative Auszeit für Erwachsene - Mindful Art Workshop Wann: Mi. 30.06.2027, 17.00 Uhr Wo: Gruppenraum 3 Nr.: Z1MK150](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1MK150/kursname/Kreative%20Auszeit%20fuer%20Erwachsene%20-%20Mindful%20Art%20Workshop/kategorie-id/100)
 ★ [Kreative Auszeit für Teens - Mindful Art Workshop Wann: Mi. 07.07.2027, 17.00 Uhr Wo: Gruppenraum 3 Nr.: Z1MK151](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1MK151/kursname/Kreative%20Auszeit%20fuer%20Teens%20-%20Mindful%20Art%20Workshop/kategorie-id/100)
 Gesellschaft
-★ [KREATIV LEBEN & LERNEN](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/74/oberkategorie-id/0/kategorie-name/KREATIV%20LEBEN%20LERNEN) / Gesellschaft
+★ [KREATIV LEBEN & LERNEN](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/74/oberkategorie-id/0/kategorie-name/KREATIV%20LEBEN%20LERNEN) / Gesellschaft
 Musik
-★ [KREATIV LEBEN & LERNEN](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/74/oberkategorie-id/0/kategorie-name/KREATIV%20LEBEN%20LERNEN) / Musik
+★ [KREATIV LEBEN & LERNEN](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/74/oberkategorie-id/0/kategorie-name/KREATIV%20LEBEN%20LERNEN) / Musik
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/104/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/104/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/104/orderby/ort/orderbyasc/1)
@@ -212,19 +212,19 @@ Musik
 ★ [Einfach singen! - Schwangerenedition Wann: Di. 25.05.2027, 17.00 Uhr - Di. 06.07.2027 Wo: Café Nr.: Z1EK765](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK765/kursname/Einfach%20singen%20-%20Schwangerenedition/kategorie-id/104)
 ★ [Ich -& meine! Stimme! Mit Stimme und Stimmung zu mehr Selbstwirksamkeit Wann: So. 20.06.2027, 11.00 Uhr Wo: Gymnastikhalle Nr.: Z1GV765](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV765/kursname/Ich%20-%20meine%20Stimme%20Mit%20Stimme%20und%20Stimmung%20zu%20mehr%20Selbstwirksamkeit/kategorie-id/104)
 Nähen macht glücklich
-★ [KREATIV LEBEN & LERNEN](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/74/oberkategorie-id/0/kategorie-name/KREATIV%20LEBEN%20LERNEN) / Nähen macht glücklich
+★ [KREATIV LEBEN & LERNEN](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/74/oberkategorie-id/0/kategorie-name/KREATIV%20LEBEN%20LERNEN) / Nähen macht glücklich
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/96/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/96/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/96/orderby/ort/orderbyasc/1)
 ★ [Nr.](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/96/orderby/nr/orderbyasc/1)
 ★ [Nähen für Anfänger und Fortgeschrittene Wann: Mo. 15.02.2027, 18.00 Uhr - Mo. 10.05.2027 Wo: Treffpunkt Rheindorf Nr.: Z1MK101](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1MK101/kursname/Naehen%20fuer%20Anfaenger%20und%20Fortgeschrittene/kategorie-id/96)
 Natur
-★ [KREATIV LEBEN & LERNEN](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/74/oberkategorie-id/0/kategorie-name/KREATIV%20LEBEN%20LERNEN) / Natur
+★ [KREATIV LEBEN & LERNEN](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/74/oberkategorie-id/0/kategorie-name/KREATIV%20LEBEN%20LERNEN) / Natur
 Ob neue „Inspirationen und Ideen“, „Kulinarisches aus aller Welt“ oder unsere beliebten „Kochtreffs“ – bei unseren Kochkursen finden Sie eine bunte Vielfalt an Food-Trends und Klassikern aus dem Kochbereich.
 Neu: Die Kursgebühr der Kochkurse zum Thema „Inspiration und Ideen“ sowie zum Thema „Kulinarisches aus aller Welt“ enthält bereits die Lebensmittelumlage.
 Bei den „Kochtreffs“ bleibt es wie gewohnt bei der Lebensmittelumlage, die am Kursabend bei dem/der Dozent*in zu zahlen ist. Diese liegt je nach Thema bei 12 bis 25 €.
 Inspiration und Ideen
-★ [KOCHEN UND GENUSS](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/75/oberkategorie-id/0/kategorie-name/KOCHEN%20UND%20GENUSS) / Inspiration und Ideen
+★ [KOCHEN UND GENUSS](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/75/oberkategorie-id/0/kategorie-name/KOCHEN%20UND%20GENUSS) / Inspiration und Ideen
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/79/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/79/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/79/orderby/ort/orderbyasc/1)
@@ -257,7 +257,7 @@ Inspiration und Ideen
 ★ [Vegan Backen Wann: Di. 08.06.2027, 18.30 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV141](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV141/kursname/Vegan%20Backen/kategorie-id/79)
 ★ [Erdbeerküche Wann: Mo. 21.06.2027, 18.30 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV148](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV148/kursname/Erdbeerkueche/kategorie-id/79)
 Kulinarisches aus aller Welt
-★ [KOCHEN UND GENUSS](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/75/oberkategorie-id/0/kategorie-name/KOCHEN%20UND%20GENUSS) / Kulinarisches aus aller Welt
+★ [KOCHEN UND GENUSS](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/75/oberkategorie-id/0/kategorie-name/KOCHEN%20UND%20GENUSS) / Kulinarisches aus aller Welt
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/78/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/78/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/78/orderby/ort/orderbyasc/1)
@@ -283,7 +283,7 @@ Kulinarisches aus aller Welt
 ★ [Asiatische Küche Wann: Mi. 07.07.2027, 18.30 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV151](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV151/kursname/Asiatische%20Kueche/kategorie-id/78)
 ★ [Karibische Küche Wann: Di. 13.07.2027, 18.30 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV239](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV239/kursname/Karibische%20Kueche/kategorie-id/78)
 Kochtreffs
-★ [KOCHEN UND GENUSS](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/75/oberkategorie-id/0/kategorie-name/KOCHEN%20UND%20GENUSS) / Kochtreffs
+★ [KOCHEN UND GENUSS](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/75/oberkategorie-id/0/kategorie-name/KOCHEN%20UND%20GENUSS) / Kochtreffs
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/80/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/80/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/80/orderby/ort/orderbyasc/1)
@@ -327,9 +327,9 @@ Kochtreffs
 ★ [Gemeinsam kochen - individueller Kochkurs Wann: Fr. 16.07.2027, 18.30 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV234](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV234/kursname/Gemeinsam%20kochen%20-%20individueller%20Kochkurs/kategorie-id/80)
 ★ [Gemeinsam kochen - individueller Kochkurs Wann: Sa. 17.07.2027, 18.30 Uhr Wo: Lehrküche und /oder Essraum Nr.: Z1GV235](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV235/kursname/Gemeinsam%20kochen%20-%20individueller%20Kochkurs/kategorie-id/80)
 Online Kochkurse
-★ [KOCHEN UND GENUSS](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/75/oberkategorie-id/0/kategorie-name/KOCHEN%20UND%20GENUSS) / Online Kochkurse
+★ [KOCHEN UND GENUSS](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/75/oberkategorie-id/0/kategorie-name/KOCHEN%20UND%20GENUSS) / Online Kochkurse
 Bewegung, Tanz und Gymnastik
-★ [GESUNDES UND VORSORGLICHES](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/76/oberkategorie-id/0/kategorie-name/GESUNDES%20UND%20VORSORGLICHES) / Bewegung und Gymnastik
+★ [GESUNDES UND VORSORGLICHES](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/76/oberkategorie-id/0/kategorie-name/GESUNDES%20UND%20VORSORGLICHES) / Bewegung und Gymnastik
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/103/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/103/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/103/orderby/ort/orderbyasc/1)
@@ -353,7 +353,7 @@ Bewegung, Tanz und Gymnastik
 ★ [Fit und beweglich in den Tag! Wann: Fr. 09.04.2027, 8.45 Uhr - Fr. 09.07.2027 Wo: Gymnastikhalle Nr.: Z1GV409](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV409/kursname/Fit%20und%20beweglich%20in%20den%20Tag/kategorie-id/103)
 ★ [Stressbewältigung durch Yin Yoga Wann: Di. 13.04.2027, 19.00 Uhr - Di. 06.07.2027 Wo: Gymnastikhalle Nr.: Z1GV362](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV362/kursname/Stressbewaeltigung%20durch%20Yin%20Yoga/kategorie-id/103)
 Yoga & Entspannung
-★ [GESUNDES UND VORSORGLICHES](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/76/oberkategorie-id/0/kategorie-name/GESUNDES%20UND%20VORSORGLICHES) / Yoga, Qi Gong, Entspannung
+★ [GESUNDES UND VORSORGLICHES](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/76/oberkategorie-id/0/kategorie-name/GESUNDES%20UND%20VORSORGLICHES) / Yoga, Qi Gong, Entspannung
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/101/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/101/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/101/orderby/ort/orderbyasc/1)
@@ -365,7 +365,7 @@ Yoga & Entspannung
 ★ [Yoga für Mamas mit Baby oder Krabbelkind Wann: Di. 06.04.2027, 13.30 Uhr - Di. 11.05.2027 Wo: Gymnastikhalle Nr.: Z1EK622](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK622/kursname/Yoga%20fuer%20Mamas%20mit%20Baby%20oder%20Krabbelkind/kategorie-id/101)
 ★ [Yoga für Mamas mit Baby oder Krabbelkind Wann: Di. 25.05.2027, 13.30 Uhr - Di. 06.07.2027 Wo: Gymnastikhalle Nr.: Z1EK623](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1EK623/kursname/Yoga%20fuer%20Mamas%20mit%20Baby%20oder%20Krabbelkind/kategorie-id/101)
 Workshops & Blockkurse
-★ [GESUNDES UND VORSORGLICHES](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/76/oberkategorie-id/0/kategorie-name/GESUNDES%20UND%20VORSORGLICHES) / Weiterbildung / Workshops
+★ [GESUNDES UND VORSORGLICHES](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/76/oberkategorie-id/0/kategorie-name/GESUNDES%20UND%20VORSORGLICHES) / Weiterbildung / Workshops
 ★ [Titel](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/93/orderby/kurzbez/orderbyasc/1)
 ★ [Datum (von - bis)](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/93/orderby/beginndt/orderbyasc/1)
 ★ [Ort](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/93/orderby/ort/orderbyasc/1)
@@ -379,6 +379,6 @@ Workshops & Blockkurse
 ★ [Über den Tod zu sprechen bringt uns nicht um Wann: Mi. 14.04.2027, 19.00 Uhr Wo: Café Nr.: Z1GV382](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV382/kursname/UEber%20den%20Tod%20zu%20sprechen%20bringt%20uns%20nicht%20um/kategorie-id/93)
 ★ [Ich -& meine! Stimme! Mit Stimme und Stimmung zu mehr Selbstwirksamkeit Wann: So. 20.06.2027, 11.00 Uhr Wo: Gymnastikhalle Nr.: Z1GV765](https://www.familienseminar.info/kurse/kw/bereich/kursdetails/kurs/Z1GV765/kursname/Ich%20-%20meine%20Stimme%20Mit%20Stimme%20und%20Stimmung%20zu%20mehr%20Selbstwirksamkeit/kategorie-id/93)
 Outdoor
-★ [GESUNDES UND VORSORGLICHES](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/76/oberkategorie-id/0/kategorie-name/GESUNDES%20UND%20VORSORGLICHES) / Outdoor
+★ [GESUNDES UND VORSORGLICHES](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/76/oberkategorie-id/0/kategorie-name/GESUNDES%20UND%20VORSORGLICHES) / Outdoor
 Vorträge
-★ [GESUNDES UND VORSORGLICHES](https://www.familienseminar.info/kurse/kw/bereich/kategorien/kategorie-id/76/oberkategorie-id/0/kategorie-name/GESUNDES%20UND%20VORSORGLICHES) / Vortäge
+★ [GESUNDES UND VORSORGLICHES](https://www.familienseminar.info/programm/kw/bereich/kategorien/kategorie-id/76/oberkategorie-id/0/kategorie-name/GESUNDES%20UND%20VORSORGLICHES) / Vortäge

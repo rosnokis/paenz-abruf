@@ -47,10 +47,6 @@ Zentrum der Kultur für Junges Publikum
 Köln und NRW
 [Mehr erfahren](https://comedia-koeln.de/ueber-uns/comedia-in-der-suedstadt/profil/)
 Die nächsten Termine
-31.12.
-Do 19:00 Uhr
-[Silvester Spektakel in der HALLE »](https://comedia-koeln.de/magazin/silvester-spektakel-in-der-halle/)
-Erst Theater. Dann Fingerfood-Buffet, Party und Mitternachtszauber.
 9.1.
 Sa 15:00 Uhr
 [Das Haus vom Klaus »](https://comedia-koeln.de/magazin/das-haus-vom-klaus/)
@@ -109,5 +105,8 @@ Sa 20:30 Uhr
 [Gaston Stabiszewski: Soft Ultra »](https://comedia-koeln.de/programm/unsere-gaeste/gaston-stabiszewski-soft-ultra/)
 Comedia Theater (Studio)
 [Tickets](https://rausgegangen.de/events/gaston-stabiszewski-soft-ultra-1/)
+Sa 20:31 Uhr
+[Anja Rützel und Annika Brockschmidt: Jane Austen und ihre Männer »](https://comedia-koeln.de/programm/unsere-gaeste/anja-ruetzel-und-annika-brockschmidt-jane-austen-und-ihre-maenner-die-neue-show/)
+Ausverkauft
 Programme wählen
 [Alle Termine anzeigen](https://comedia-koeln.de/buehne/termine/)

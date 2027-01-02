@@ -90,7 +90,6 @@ Offene Baustelle Stöckchen
 30. Januar 2027 15:00 - 18:00
 [Weitere Details anzeigen](https://www.google.com/calendar/event?eid=Nmxoc2ZuODV2bHQwNW5scjhubGxkaG41NmogZ2JtbTgxdTA2dmE1MjlvbWJkZDh0a2sxZ2dAZw&ctz=Europe/Berlin)
 31
-1. Januar 2027
 2. Januar 2027
 3. Januar 2027
 4. Januar 2027

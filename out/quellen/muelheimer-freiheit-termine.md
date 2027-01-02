@@ -8,30 +8,6 @@
 [Termine](https://koeln-muelheim.de/termine.php)
 Filter
 Suche
-Ein neues Jahr? Mir reicht schon ein neuer Tag.. (© rb/MF)
-[Feiertage](https://koeln-muelheim.de/termine.php?KatID=190)
-[Neujahrsfest / Wikipedia](http://de.wikipedia.org/wiki/Neujahrsfest)
-[Vorsatz / Wikipedia](http://de.wikipedia.org/wiki/Vorsatz_%28Theologie%29)
-Neujahr 2027 (§)
-Mülheim - Willkommen am Freitag, den 01. Januar 2027 im neuen Jahr! So frisch und unberührt bekommen wir es nie wieder. Wir gehen am Neujahrstag gerne früh vor die Türe, meist kurz nach Tagesanbruch.
-Zu Fuß, mit dem Rad oder Auto. Die Geschäfte sind zu, die Menschen im Bett. Auf der Straße ist niemand. Ein paar Gestalten trifft man schon, aber die sind nicht sehr menschenähnlich. Für kurze Zeit sind wir gefühlt allein auf der Welt.
-Das neue Jahr wird wunderbar: Wir machen pünktlich die Steuer und essen weniger Fleisch und mehr Obst und Gemüse. Wir trinken weniger Bier und gönnen uns mehr Bewegung. Und vor allem eins: Wir halten uns an die guten Vorsätze! (rb/MF)
-Adler Spielzeugmarkt in der Stadthalle Köln, Jan-Wellem-Straße 2, 51065 Köln-Mülheim (Foto: ADLER Modellspielzeugmärkte)
-[ADLER Modellspielzeugmärkte](http://www.adler-maerkte.de/)
-[Lageplan / OSM](https://www.openstreetmap.org/)
-[Stadthalle Köln](https://stadthalle.koeln/)
-Modellspielzeugmarkt in Köln Mülheim
-Mülheim - Am Freitag, den 01. Januar 2027, findet in der Stadthalle Köln Mülheim von 13:00 - 17:00 Uhr ein Modellspielzeugmarkt statt. Veranstalter sind die Adler-Märkte, die auch im Umland viele Spielzeugmärkte organisieren.
-Ein Eldorado für die Modell-Spielzeugenthusiasten. Von Opas erstem Auto aus Blech bis hin zur digitalen Modelleisenbahn oder den Modellautos der Rennwagen von den bekannten Weltmeistern, finden die Besucher alles, was die Herzen höherschlagen lässt.
-★ Auch ist der Warentausch oder Verkauf von Besuchern an Händlern erlaubt. Schätze aus dem Keller, der Vitrine oder vom Dachboden also einfach mitbringen. Der Eintritt beträgt 7,00 Euro für Erwachsene. Freier Eintritt für Kinder bis 14 in Begleitung Erziehungsberechtigter. (PR)
-Mehr Fahrräder = weniger Staus, Dreck und Lärm. (Bild Freie Wege Dellbrück)
-[Brauhaus Dellbrück](https://brauhaus-dellbrueck.de/)
-[Freie Wege Dellbrück](http://www.freie-wege-dellbrueck.de/)
-[Treffpunkt / OSM](https://www.openstreetmap.org/)
-Freitagsradeln in Dellbrück..
-Dellbrück - Am Freitag, den 01. Januar 2027, startet um 18:00 Uhr unser gemeinsames Radeln. Wir treffen uns auf dem Dellbrücker Marktplatz an der Kemperwiese. Wir fahren ohne festgelegtes Ziel und folgen dem Radler an der Spitze.
-Das kennen wir von der Critical Mass. Anschließend, nach circa 1 bis 1,5 Stunden, beschließen wir unsere Ausfahrt mit einer Einkehr. Wer bei Regen nicht fahren möchte, kann sich gerne eine Stunde später im Brauhaus Dellbrück zu uns gesellen.
-Die Ausfahrt findet an jedem ersten Freitag im Monat statt. Neben dem Freizeitcharakter wollen wir mit der Ausfahrt Radfahrerpräsenz im Viertel zeigen. Soll die Verkehrswende gelingen, muss die Stadt mehr für den Radverkehr tun. (PR)
 Bild Toyota
 [Lageplan / OSM](http://www.openstreetmap.org/)
 [Toyota / Wikipedia](https://de.wikipedia.org/wiki/Toyota)
@@ -53,6 +29,7 @@ Mülheim - Am Sonntag, den 03. Januar 2027, ist von 11:00 Uhr bis 22:00 Uhr Spie
 Bei uns stehen über 300 Spiele zur Auswahl. Und es gibt richtig viel Zeit dafür. Dazu halten wir den Kaffee warm und die Getränke kalt. Unser Angebot ist für alle Altersgruppen, Anfänger und Fortgeschrittene geeignet.
 Wir treffen uns an jedem ersten Sonntag im Monat. Infos bei Tom Laroche vom [Buchladen Buchheim](https://www.antiquariat-buchheim25.de/) unter 0221-16958212. Die Teilnahme ist kostenlos. [(Evangelische Kirchengemeinde Mülheim am Rhein)](https://www.kirche-koeln-muelheim.de/)
 RadioMuseum Köln e.V., Waltherstr. 49 – 51, Haus 32 Untergeschoss, 51069 Köln-Dellbrück (© Bild Radiomuseum)
+[Lageplan / OSM](https://www.openstreetmap.org/)
 [RadiomuseumKöln](http://www.radiomuseum-koeln.de/)
 Radiomuseum Dellbrück
 Dellbrück - Am Sonntag, den 03. Januar 2027 kann man im RadioMuseum Köln wieder die Rundfunkgeschichte vor der Zeit von Smartphone und Internet hautnah anhand der wunderschönen Exponate nachvollziehen.
@@ -81,6 +58,26 @@ Derzeit präsentiert sich der Skulpturenpark zwischen seinen Wechselausstellunge
 Lichtspiele Kalk, Kalk-Mülheimer Straße 130-132, 51103 Köln
 Lichtspiele Kalk: Monster Mia
 ★ Kalk - Am Sonntag, den 03. Januar 2027 zeigen die Lichtspiele Kalk um 11:15 Uhr [Monster Mia](https://www.filmstarts.de/kritiken/1000034307.html), einen Film für die ganze Familie.
+Palladium Köln, Schanzenstraße 40, 51063 Köln-Mülheim (© rb/MF)
+[Palladium](http://www.palladium-koeln.de/)
+Heinz Erhardt Revue im Palladium
+Mülheim - Am Montag, den 04. Januar 2027 um 19:00 Uhr, gibt es im Palladium Die neue Heinz Erhardt Revue zu sehen. Einlass ist um 18:30 Uhr. Das Gebäude wurde 1899 als Maschinenbauhalle gebaut und dient seit 1998 als Veranstaltungsort, hauptsächlich für Konzerte.
+Betrieben wird das Palladium von der Köln Event Veranstaltungs- Gesellschaft mbH, die auch das E-Werk betreibt. Das Palladium hat Platz für bis zu 4.000 Besucher. (Wikipedia)
+Das Palladium ist mit dem KVB-Bus 150 gut zu erreichen, der zwischen Corintostraße und Bahnhof Mülheim pendelt. Mit der Bahn geht es bis zu Keupstraße und dann einige Meter zu Fuß. Wer mit dem Auto kommt, sollte auf der Carlswerkstraße einen Parkplatz finden. (rb/MF)
+Eltzhof, Sankt-Sebastianus-Straße 10, 51147 Köln (Porz-Wahn)
+[Kulturgut Eltzhof](https://eltzhof-kulturgut.de/)
+[Restaurant - Aktionstage](https://eltzhof-kulturgut.de/brauhaus-restaurant/aktionen)
+Reibekuchen im Eltzhof
+Porz - Am Montag, den 04. Januar 2027 von 17:00 - 22:00 Uhr heißt es im Eltzhof wieder: „Rievkooche sin fädisch!“ Genießen Sie das Kölner Traditionsgericht mit verschiedenen Beilagen zum leckeren Kölsch oder Wein.
+★ Der Eltzhof wurde unter „Paulshof“ erstmals 1735 urkundlich aufgeführt. Durch Einheirat gehörte der landwirtschaftliche Hof ab dem Jahre 1835 der Familie von Eltz und wird ab dieser Zeit „Eltzhof“ genannt.
+Heute beherbergt der Eltzhof u.a. ein Theater und eine Brauhaus- Gaststätte, die in den Räumen der ehemaligen Landarbeiter ist. Auf dem geschlossenen Innenhof finden Open Air-Veranstaltungen aller Art statt. [(Wikipedia)](https://de.wikipedia.org/wiki/Eltzhof)
+Stadthalle Köln, Jan-Wellem-Straße 2, 51065 Köln-Mülheim (Plakat Stadthalle)
+[Mett - Wikipedia](https://de.wikipedia.org/wiki/Mett)
+[Stadthalle Köln](https://stadthalle.koeln)
+Müllemer Mettmahl
+Mülheim - Die Karnevals-Session ist in vollem Gange und die Kölner können wieder richtig jeck unterwegs sein. Richtig jeck ist auch die Sitzung "Müllemer Mettmahl" am Dienstag, dem 05. Januar 2027 um 18:00 Uhr in der Stadthalle Köln.
+Im Jahr 2027 gibt es das Mettmahl direkt 4 Mal mit einem tollen Programm. Auf der Bühne die besten Bands des Fasteleer, auf dem Teller die leckersten Mettbrötchen.
+Bis zu 5000 Mettbrötchen schmieren wir um euren Hunger zu stillen, wie immer im Preis inbegriffen. (PR)
 Lade weitere Termine...
 Bitte alle Felder ausfüllen
 Name

@@ -6,15 +6,12 @@
 ★ Familienkonzerte, Kinderoper oder Events bei denen ihr gleich selbst musiziert — hier findet ihr unsere zukünftigen Termine rund um die Musik in Köln, Bonn und der Region. Musik begleitet uns und unsere Kinder auf vielfältige Weise im Leben, weitere interessante Artikel gibt es in unserer [Themenwelt Musik](https://www.kaenguru-online.de/tag/musik.html).
 ★ Musikveranstaltungen für Kinder in Köln, Bonn & der Region
 [Musik](https://www.kaenguru-online.de/kalender/musik)
-[„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2027-01-01)
-★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
-01.01.2027
-15:00 Uhr
-★ Kinderoper Köln
-Köln
 [„Der König verschenkt was"](https://www.kaenguru-online.de/kalender/musik/der-koenig-verschenkt-was/2027-01-02)
+★ Kinderoper über drei Geschwister, einen König und drei geheimnisvolle Ringe ab 6 Jahren
 02.01.2027
 11:30 Uhr
+★ Kinderoper Köln
+Köln
 [Feuerwerk der Turnkunst – hope Tournee 2027](https://www.kaenguru-online.de/kalender/musik/feuerwerk-der-turnkunst-hope-tournee-2027/2027-01-10)
 ★ Turnshow mit Akrobatik, Artistik und Choreografien für die ganze Familie
 10.01.2027
@@ -33,6 +30,7 @@ Paul-Gerhardt-Kirche Lindenthal
 [Tanz mal mit der Maus](https://www.kaenguru-online.de/kalender/musik/tanz-mal-mit-der-maus/2027-01-29)
 ★ WDR Familienkonzert für Kinder von 5 bis 10 Jahren
 29.01.2027
+15:00 Uhr
 WDR-Funkhaus
 [„Alles, was klingt"](https://www.kaenguru-online.de/kalender/musik/alles-was-klingt/2027-01-29)
 16:30 Uhr

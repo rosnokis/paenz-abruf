@@ -1,0 +1,762 @@
+[
+ {
+  "name": "Figuren-Werkstatt (Schokoladenmuseum Köln)",
+  "startDate": "2027-01-02T10:15",
+  "location": {
+   "name": "Schokoladenmuseum Köln",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/figuren-werkstatt-koeln-2027-01%2D02",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Schokoladig, bunt und lecker",
+  "startDate": "2027-01-02T13:15",
+  "location": {
+   "name": "Schokoladenmuseum Köln",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/schokoladig-bunt-und-lecker-koeln-2027-01-02",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Marcus, Pappus und Bucco - Verwandlung durch Masken",
+  "startDate": "2027-01-02T14:00",
+  "location": {
+   "name": "Römisch-Germanisches Museum",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/marcus-pappus-und-bucco-verwandlung-durch-masken-koeln-2027-01-02",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "„Harmonia“ – Weihnachtsshow des Cirque Bouffon in St. Michael",
+  "startDate": "2027-01-02T15:30",
+  "location": {
+   "name": "Kirche St. Michael",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/harmonia-weihnachtsshow-des-cirque-bouffon-in-st-michael-koeln-2027-01-02",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Der kleine Eisbär (KKT)",
+  "startDate": "2027-01-02T16:00",
+  "location": {
+   "name": "KKT. Kölner Künstler:innen Theater",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/der-kleine-eisbaer-kkt-koeln-2027-01-02",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Sonntags-Atelier (Kunstmuseum Villa Zanders)",
+  "startDate": "2027-01-03T11:30",
+  "location": {
+   "name": "Kunstmuseum Villa Zanders",
+   "address": "Bergisch Gladbach"
+  },
+  "url": "https://familienhopper.de/events/sonntags-atelier-bergisch-gladbach-2027-01%2D03",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kinderführung: Kindheit in der Alten Dombach um 1850",
+  "startDate": "2027-01-03T14:00",
+  "location": {
+   "name": "LVR-Industriemuseum Papiermühle Alte Dombach",
+   "address": "Bergisch Gladbach"
+  },
+  "url": "https://familienhopper.de/events/kinderfuehrung-kindheit-in-der-alten-dombach-um-1850-bergisch-gladbach-2027-01-03",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Dom für Spürnasen - Führungen für kleine Entdecker",
+  "startDate": "2027-01-03T14:30",
+  "location": {
+   "name": "Kölner Dom",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/dom-fuer-spuernasen-fuehrungen-fuer-kleine-entdecker-koeln-2027-01-03",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Die Entdeckerbande",
+  "startDate": "2027-01-05T17:00",
+  "location": {
+   "name": "Ev. Gemeindezentrum Schlebusch",
+   "address": "Leverkusen"
+  },
+  "url": "https://familienhopper.de/events/die-entdeckerbande-leverkusen-2027-01-05",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "\"Gebrannte Mandeln für Grisou\"",
+  "startDate": "2027-01-07T16:00",
+  "location": {
+   "name": "Museum Schnütgen",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/gebrannte-mandeln-fuer-grisou-koeln-2027-01-07",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Nachts in der Kirche St. Andreas: Führung mit Taschenlampe für Väter und Kinder",
+  "startDate": "2027-01-08T18:00",
+  "location": {
+   "name": "Familienzentrum Schlebusch",
+   "address": "Leverkusen"
+  },
+  "url": "https://familienhopper.de/events/nachts-in-der-kirche-st-andreas-fuehrung-mit-taschenlampe-fuer-vaeter-und-kinder-leverkusen-2027-01-08",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kleine Schoko-Schule öffentliche Familien-Führung",
+  "startDate": "2027-01-09T10:30",
+  "location": {
+   "name": "Schokoladenmuseum Köln",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kleine-schoko-schule-oeffentliche-familien-fuehrung-koeln-2027-01-09",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kostenfreier Eintritt für ein Kind in die MutReiferei (5-12 J.)",
+  "startDate": "2027-01-09T11:00",
+  "location": {
+   "name": "NaturGut Ophoven",
+   "address": "Leverkusen"
+  },
+  "url": "https://familienhopper.de/events/kostenfreier-eintritt-fuer-ein-kind-in-die-mutreiferei-5-12-j-leverkusen-2027-01-09",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "meinsfürdeins – Kostümtauschbörse der AWB mit Kinderprogramm",
+  "startDate": "2027-01-09T11:00",
+  "location": {
+   "name": "AWB Betriebshof Kalk",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/meinsfuerdeins-kostuemtauschboerse-der-awb-mit-kinderprogramm-koeln-2027-01-09",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Glücksbringer zum chinesischen Neujahr",
+  "startDate": "2027-01-09T14:00",
+  "location": {
+   "name": "Museum für Ostasiatische Kunst",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/gluecksbringer-zum-chinesischen-neujahr-koeln-2027-01-09",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kinderkarneval der KG Wiesdorfer Rheinkadetten",
+  "startDate": "2027-01-09T14:00",
+  "location": {
+   "name": "Wiesdorfer Bürgerhalle",
+   "address": "Leverkusen"
+  },
+  "url": "https://familienhopper.de/events/kinderkarneval-der-kg-wiesdorfer-rheinkadetten-leverkusen-2027-01-09",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Der Räuber Hotzenplotz – Puppenspiel mit den Original-Figuren von 1966",
+  "startDate": "2027-01-09T15:00",
+  "location": {
+   "name": "Theater im Puppenpavillon",
+   "address": "Bergisch Gladbach"
+  },
+  "url": "https://familienhopper.de/events/der-raeuber-hotzenplotz-puppenspiel-mit-den-original-figuren-von-1966-bergisch-gladbach-2027-01-09",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "(Ein) Winternachtstraum",
+  "startDate": "2027-01-09T16:00",
+  "location": {
+   "name": "KKT. Kölner Künstler:innen Theater",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/ein-winternachtstraum-koeln-2027-01-09",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Proklamation des Kölner Kinderdreigestirns 2027",
+  "startDate": "2027-01-10T13:15",
+  "location": {
+   "name": "Theater am Tanzbrunnen",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/proklamation-des-koelner-kinderdreigestirns-2027-koeln-2027-01-10",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kindersitzung der Grossen Bensberger KG mit Proklamation des Kinderdreigestirns",
+  "startDate": "2027-01-10T14:00",
+  "location": {
+   "name": "Pfarr- und Gemeindesaal Heidkamp",
+   "address": "Bergisch Gladbach"
+  },
+  "url": "https://familienhopper.de/events/kindersitzung-der-grossen-bensberger-kg-mit-proklamation-des-kinderdreigestirns-bergisch-gladbach-2027-01-10",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Mit Baby ins Museum",
+  "startDate": "2027-01-12T10:30",
+  "location": {
+   "name": "Kunstmuseum Villa Zanders",
+   "address": "Bergisch Gladbach"
+  },
+  "url": "https://familienhopper.de/events/mit-baby-ins-museum-bergisch-gladbach-2027-01-12",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Pänz-Party im Foyer",
+  "startDate": "2027-01-15T16:00",
+  "location": {
+   "name": "Hänneschen Theater",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/paenz-party-im-foyer-koeln-2027-01-15",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Loss mer singe för Pänz – kölscher Mitsingnachmittag für Kinder",
+  "startDate": "2027-01-16T12:30",
+  "location": {
+   "name": "DOMFORUM",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/loss-mer-singe-foer-paenz-koelscher-mitsingnachmittag-fuer-kinder-koeln-2027-01-16",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Pänz Janz Jeck – Kindersitzung der Altstädter Köln",
+  "startDate": "2027-01-16T12:30",
+  "location": {
+   "name": "Eventhalle des Festkomitees Kölner Karneval",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/paenz-janz-jeck-kindersitzung-der-altstaedter-koeln-koeln-2027-01-16",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Aus Müll mach mehr!",
+  "startDate": "2027-01-16T14:00",
+  "location": {
+   "name": "MAKK, Museum für Angewandte Kunst Köln",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/aus-muell-mach-mehr-koeln-2027-01-16",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "KAJUHU-Puutesitzung – Kindersitzung der KG UHU",
+  "startDate": "2027-01-16T15:00",
+  "location": {
+   "name": "Forum der Gesamtschule Köln-Holweide",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kajuhu-puutesitzung-kindersitzung-der-kg-uhu-koeln-2027-01-16",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Das kleine Zottel Mottel",
+  "startDate": "2027-01-16T16:00",
+  "location": {
+   "name": "KKT. Kölner Künstler:innen Theater",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/das-kleine-zottel-mottel-koeln-2027-01-16",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kindersitzung der 1. Großen KG Köln-Nord",
+  "startDate": "2027-01-17T13:40",
+  "location": {
+   "name": "Bürgerzentrum Köln-Chorweiler, großer Saal",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kindersitzung-der-1-grossen-kg-koeln-nord-koeln-2027-01-17",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Gardelino – Kindersitzung der Prinzen-Garde Köln",
+  "startDate": "2027-01-17T14:00",
+  "location": {
+   "name": "Lindner Hotel Köln City Plaza",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/gardelino-kindersitzung-der-prinzen-garde-koeln-koeln-2027-01-17",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "„Lustige Kindersitzung“ der KG Stadtgarde Opladen",
+  "startDate": "2027-01-17T14:00",
+  "location": {
+   "name": "KHS Im Hederichsfeld (Mehrzweckhalle)",
+   "address": "Leverkusen"
+  },
+  "url": "https://familienhopper.de/events/lustige-kindersitzung-der-kg-stadtgarde-opladen-leverkusen-2027-01-17",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kindersitzung der KG Steckepääd in Bürrig",
+  "startDate": "2027-01-17T14:11",
+  "location": {
+   "name": "Pfarrzentrum St. Stephanus",
+   "address": "Leverkusen"
+  },
+  "url": "https://familienhopper.de/events/kindersitzung-der-kg-steckepaeaed-in-buerrig-leverkusen-2027-01-17",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Von den Socken. Ein Waschmaschinenmärchen.",
+  "startDate": "2027-01-19T09:30",
+  "location": {
+   "name": "Forum Leverkusen",
+   "address": "Leverkusen"
+  },
+  "url": "https://familienhopper.de/events/von-den-socken-ein-waschmaschinenmaerchen-leverkusen-2027-01-19",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Der Zauber von Oz",
+  "startDate": "2027-01-20T11:00",
+  "location": {
+   "name": "COMEDIA Theater (Roter Saal)",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/der-zauber-von-oz-koeln-2027-01-20",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kreativkurs: Malen auf Holzscheiten",
+  "startDate": "2027-01-22T15:00",
+  "location": {
+   "name": "Gut Leidenhausen",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kreativkurs-malen-auf-holzscheiten-koeln-2027-01-22",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Eisvergnügen für coole Socken (6-10J.)",
+  "startDate": "2027-01-22T16:00",
+  "location": {
+   "name": "NaturGut Ophoven",
+   "address": "Leverkusen"
+  },
+  "url": "https://familienhopper.de/events/eisvergnuegen-fuer-coole-socken-6-10j-leverkusen-2027-01-22",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Grüne Farbenwerkstatt: Nachhaltig malen mit der Kraft der Pflanzen",
+  "startDate": "2027-01-22T17:00",
+  "location": {
+   "name": "Gut Leidenhausen",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/gruene-farbenwerkstatt-nachhaltig-malen-mit-der-kraft-der-pflanzen-koeln-2027-01-22",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kinderkostümfest (Aula Grundschule)",
+  "startDate": "2027-01-23T14:00",
+  "location": {
+   "name": "Aula Grundschule",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kinderkostuemfest-koeln-2027-01%2D23",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Schnütgensafari (Museum Schnütgen)",
+  "startDate": "2027-01-23T14:00",
+  "location": {
+   "name": "Museum Schnütgen",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/schnuetgensafari-koeln-2027-01%2D23",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Die Prinzessin ist futsch! – Kasperspiel",
+  "startDate": "2027-01-23T15:00",
+  "location": {
+   "name": "Theater im Puppenpavillon",
+   "address": "Bergisch Gladbach"
+  },
+  "url": "https://familienhopper.de/events/die-prinzessin-ist-futsch-kasperspiel-bergisch-gladbach-2027-01-23",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "FIGARINOS FAHRRADLADEN",
+  "startDate": "2027-01-23T16:00",
+  "location": {
+   "name": "COMEDIA Theater",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/figarinos-fahrradladen-koeln-2027-01-23",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Pettersson und Findus: Feuerwerk für den Fuchs",
+  "startDate": "2027-01-23T16:00",
+  "location": {
+   "name": "KKT. Kölner Künstler:innen Theater",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/pettersson-und-findus-feuerwerk-fuer-den-fuchs-koeln-2027-01-23",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Asterix und das Königreich Nubien",
+  "startDate": "2027-01-24T12:00",
+  "location": {
+   "name": "Weisshaus Kino",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/asterix-und-das-koenigreich-nubien-koeln-2027-01-24",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kreativkurs: Wir basteln ein Tippi aus Naturmaterialien",
+  "startDate": "2027-01-24T13:00",
+  "location": {
+   "name": "Gut Leidenhausen",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kreativkurs-wir-basteln-ein-tippi-aus-naturmaterialien-koeln-2027-01-24",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Konfettidanz – Jeckerei im Turm",
+  "startDate": "2027-01-24T13:30",
+  "location": {
+   "name": "Blaue Funken Turm",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/konfettidanz-jeckerei-im-turm-koeln-2027-01-24",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kinder-Kostüm-Fest (Josef-Barten-Halle (Schützenheim Dünnwald))",
+  "startDate": "2027-01-24T14:30",
+  "location": {
+   "name": "Josef-Barten-Halle (Schützenheim Dünnwald)",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kinder-kostuem-fest-koeln-2027-01%2D24",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Familienführungen voller Staunen (Familien mit Kindern ab 5 Jahren, Teilnahme kostenlos)",
+  "startDate": "2027-01-24T15:00",
+  "location": {
+   "name": "Museum Ludwig",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/familienfuehrungen-voller-staunen-familien-mit-kindern-ab-5-jahren-teilnahme-kostenlos-koeln-2027-01-24",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kinderkarnevalsveranstaltung (Köln-Sülz)",
+  "startDate": "2027-01-24T15:00",
+  "location": {
+   "name": "Köln-Sülz",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kinderkarnevalsveranstaltung-koeln-2027-01%2D24",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kinderkostümsitzung (Apostelgymnasium)",
+  "startDate": "2027-01-24T15:00",
+  "location": {
+   "name": "Apostelgymnasium",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kinderkostuemsitzung-koeln-2027-01%2D24",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Der Schnee von gestern",
+  "startDate": "2027-01-24T16:00",
+  "location": {
+   "name": "Freies Werkstatt Theater",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/der-schnee-von-gestern-koeln-2027-01-24",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "La Piccola Cubana",
+  "startDate": "2027-01-24T18:00",
+  "location": {
+   "name": "Kinderoper Köln",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/la-piccola-cubana-koeln-2027-01-24",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Marla, die Maifliege",
+  "startDate": "2027-01-27T10:30",
+  "location": {
+   "name": "Kinderoper Köln",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/marla-die-maifliege-koeln-2027-01-27",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Peter Pan",
+  "startDate": "2027-01-28T10:00",
+  "location": {
+   "name": "KKT. Kölner Künstler:innen Theater",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/peter-pan-koeln-2027-01-28",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Mit allen Sinnen auf Wintertour (3-6 J.)",
+  "startDate": "2027-01-28T15:30",
+  "location": {
+   "name": "NaturGut Ophoven",
+   "address": "Leverkusen"
+  },
+  "url": "https://familienhopper.de/events/mit-allen-sinnen-auf-wintertour-3-6-j-leverkusen-2027-01-28",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "40. Kinderkostümfest",
+  "startDate": "2027-01-29T14:30",
+  "location": {
+   "name": "Aula Dechenstr. (Neu-Ehrenfeld)",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/40-kinderkostuemfest-koeln-2027-01-29",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kinderkostümfest (Gymnasium Thusneldastraße)",
+  "startDate": "2027-01-29T15:30",
+  "location": {
+   "name": "Gymnasium Thusneldastraße",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kinderkostuemfest-koeln-2027-01%2D29",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Raus in die Natur: Klirrende Kälte (Fam.)",
+  "startDate": "2027-01-30T10:00",
+  "location": {
+   "name": "NaturGut Ophoven",
+   "address": "Leverkusen"
+  },
+  "url": "https://familienhopper.de/events/raus-in-die-natur-klirrende-kaelte-fam-leverkusen-2027-01-30",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Mehr als ein Kostüm: Was bedeutet es, indigen zu sein?",
+  "startDate": "2027-01-30T14:00",
+  "location": {
+   "name": "Rautenstrauch-Joest-Museum, Kulturen der Welt",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/mehr-als-ein-kostuem-was-bedeutet-es-indigen-zu-sein-koeln-2027-01-30",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Wo wir sind",
+  "startDate": "2027-01-30T16:00",
+  "location": {
+   "name": "COMEDIA Theater (Grüner Saal)",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/wo-wir-sind-koeln-2027-01-30",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "JECKE PÄNZ & FAMILLICH",
+  "startDate": "2027-01-31T13:00",
+  "location": {
+   "name": "Offene Schule Köln",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/jecke-paenz-famillich-koeln-2027-01-31",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kinder-Kostümsitzung (Gymnasium Rodenkirchen)",
+  "startDate": "2027-01-31T14:00",
+  "location": {
+   "name": "Gymnasium Rodenkirchen",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kinder-kostuemsitzung-koeln-2027-01%2D31",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kinderkostümfest (Willy-Brandt-Gesamtschule, Im Weidenbruch 214)",
+  "startDate": "2027-01-31T14:00",
+  "location": {
+   "name": "Willy-Brandt-Gesamtschule, Im Weidenbruch 214",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kinderkostuemfest-koeln-2027-01%2D31",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Familienkostümsitzung (Theater am Tanzbrunnen)",
+  "startDate": "2027-01-31T14:30",
+  "location": {
+   "name": "Theater am Tanzbrunnen",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/familienkostuemsitzung-koeln-2027-01%2D31",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Fliwatü (KKT. Kölner Künstler:innen Theater)",
+  "startDate": "2027-01-31T15:00",
+  "location": {
+   "name": "KKT. Kölner Künstler:innen Theater",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/fliwatue-koeln-2027-01%2D31",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Karneval mit Fug und Janina",
+  "startDate": "2027-01-31T15:00",
+  "location": {
+   "name": "THEAS Theater",
+   "address": "Bergisch Gladbach"
+  },
+  "url": "https://familienhopper.de/events/karneval-mit-fug-und-janina-bergisch-gladbach-2027-01-31",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kinderfastelovend im Festzelt",
+  "startDate": "2027-01-31T15:00",
+  "location": {
+   "name": "Festzelt am Heckweg",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kinderfastelovend-im-festzelt-koeln-2027-01-31",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kindersitzung (Maritim Hotel)",
+  "startDate": "2027-02-01T16:00",
+  "location": {
+   "name": "Maritim Hotel",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kindersitzung-koeln-2027-02%2D01",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "\"Die dumme Augustine\"",
+  "startDate": "2027-02-04T16:00",
+  "location": {
+   "name": "Kölnisches Stadtmuseum",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/die-dumme-augustine-koeln-2027-02-04",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kinderkostümfest (Mehrzweckhalle Ildefons-Herwegen-Schule)",
+  "startDate": "2027-02-05T15:00",
+  "location": {
+   "name": "Mehrzweckhalle Ildefons-Herwegen-Schule",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/kinderkostuemfest-koeln-2027-02%2D05",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Fastelovend famos: DIE Familiensitzung",
+  "startDate": "2027-02-07T15:00",
+  "location": {
+   "name": "Stadthalle Mülheim",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/fastelovend-famos-die-familiensitzung-koeln-2027-02-07",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "3. Internationales Orgelforum",
+  "startDate": "2027-02-07T16:00",
+  "location": {
+   "name": "St. Remigius",
+   "address": "Leverkusen"
+  },
+  "url": "https://familienhopper.de/events/3-internationales-orgelforum-leverkusen-2027-02-07",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Familijesitzung (Sartory)",
+  "startDate": "2027-02-07T17:50",
+  "location": {
+   "name": "Sartory",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/familijesitzung-koeln-2027-02%2D07",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Kölner Rosenmontagszug 2027",
+  "startDate": "2027-02-08T10:00",
+  "location": {
+   "name": "Köln Veranstalter: Gemeinnützige Gesellschaft des Kölner Karnevals mbH Hundertta",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/koelner-rosenmontagszug-2027-koeln-2027-02-08",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Die Stadt der Türme und Tore",
+  "startDate": "2027-02-13T14:00",
+  "location": {
+   "name": "Kölnisches Stadtmuseum",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/die-stadt-der-tuerme-und-tore-koeln-2027-02-13",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Das Traumfresserchen – nach Michael Ende",
+  "startDate": "2027-02-13T15:00",
+  "location": {
+   "name": "Theater im Puppenpavillon",
+   "address": "Bergisch Gladbach"
+  },
+  "url": "https://familienhopper.de/events/das-traumfresserchen-nach-michael-ende-bergisch-gladbach-2027-02-13",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Remmidemmi unter Baum Nr. 5",
+  "startDate": "2027-02-13T15:00",
+  "location": {
+   "name": "Senftöpfchen-Theater",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/remmidemmi-unter-baum-nr-5-koeln-2027-02-13",
+  "quelle": "https://familienhopper.de/koeln/"
+ },
+ {
+  "name": "Die Räuber frei nach Friedrich Schiller in einer Überarbeitung von Manuel Moser",
+  "startDate": "2027-02-13T18:00",
+  "location": {
+   "name": "COMEDIA Theater (Grüner Saal)",
+   "address": "Köln"
+  },
+  "url": "https://familienhopper.de/events/die-raeuber-frei-nach-friedrich-schiller-in-einer-ueberarbeitung-von-manuel-moser-koeln-2027-02-13",
+  "quelle": "https://familienhopper.de/koeln/"
+ }
+]

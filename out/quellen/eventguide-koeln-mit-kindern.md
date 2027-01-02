@@ -2,18 +2,13 @@
 
 ## Quelle: https://eventguide.ai/de/koeln/mit-kindern
 ★ Events mit Kindern in Köln
-★ 200 Veranstaltungen für Familien
+★ 194 Veranstaltungen für Familien
 ★ Was kannst du in Köln mit Kindern unternehmen? Hier findest du aktuelle Veranstaltungen mit Familienbezug. Prüfe auf der Eventseite Altersempfehlung, Zeiten und Eintritt, bevor ihr loszieht.
 [Cirque Bouffon – Harmonia, So., 03. Januar · 17:30 Uhr](https://eventguide.ai/de/event/cirque-bouffon-2027-01-03-a1c652af595d12e8)
 So., 03. Januar · 17:30 Uhr
 Cirque Bouffon – Harmonia
 Kirche St. Michael
 ab 59,50 €
-[China Lights, Fr., 01. Januar – So., 24. Januar](https://eventguide.ai/de/event/china-lights-2027-01-01)
-Fr., 01. Januar – So., 24. Januar
-China Lights
-Kölner Zoo
-ab 22 €
 [Der kleine Eisbär, Sa., 02. Januar – Di., 05. Januar](https://eventguide.ai/de/event/der-kleine-eisba-r-2027-01-02-67fa3badcc07de1c)
 Sa., 02. Januar – Di., 05. Januar
 Der kleine Eisbär
@@ -29,29 +24,12 @@ So., 03. Januar · 15:00 Uhr
 Ben und die Energie
 Interim Zentralbibliothek
 Gratis
-[Größter Kölner Modellspielzeugmarkt, Fr., 01. Januar · 13:00 Uhr](https://eventguide.ai/de/event/gro-ter-ko-lner-modellspielzeugmarkt-2027-01-01)
-Fr., 01. Januar · 13:00 Uhr
-Größter Kölner Modellspielzeugmarkt
-Stadthalle Köln
-ab 7 €
 [Kostümtausch im GLORIA, So., 03. Januar · 15:00 Uhr](https://eventguide.ai/de/event/gloria-kostu-mtausch-in-kooperation-mit-zero-waste-ko-ln-und-kg-gru-ne-rheinfunken-2027-01)
 Kostümtausch im GLORIA
 GLORIA
-★ [Heinzels Wintermärchen, Fr., 01. Januar · 11:00 Uhr](https://eventguide.ai/de/event/heinzels-winterma-rchen-2027-01-01)
-Fr., 01. Januar · 11:00 Uhr
-★ Heinzels Wintermärchen
-Heumarkt
 [LeseWelten, Sa., 02. Januar – Sa., 30. Januar](https://eventguide.ai/de/event/lesewelten-2027-01-02)
 Sa., 02. Januar – Sa., 30. Januar
 LeseWelten
-[Kölner Hafen-Weihnachtsmarkt, Fr., 01. Januar – So., 03. Januar](https://eventguide.ai/de/event/ko-lner-hafen-weihnachtsmarkt-2027-01-01)
-Fr., 01. Januar – So., 03. Januar
-Kölner Hafen-Weihnachtsmarkt
-Am Schokoladenmuseum Köln
-[Engel&Esel-Produktionen, So., 10. Januar · 11:00 Uhr](https://eventguide.ai/de/event/engel-esel-produktionen-2027-01-10)
-So., 10. Januar · 11:00 Uhr
-Engel&Esel-Produktionen
-Senftöpfchen
 [Drei Haselnüsse für Aschenbrödel – Das Musical, Sa., 23. Januar · 15:00 Uhr](https://eventguide.ai/de/event/drei-haselnu-sse-fu-r-aschenbro-del-das-musical-2027-01-23-1ff2c1a5dea200ca)
 Ortsbild
 Sa., 23. Januar · 15:00 Uhr
@@ -66,6 +44,8 @@ Sa., 30. Januar – So., 31. Januar
 ★ 14. Pfannekuchensitzung – die Karnevalsshow für alle ab 4 Jahren
 Comedia Theater
 ab 12 €
+[Pfannekuchensitzung, Sa., 30. Januar – So., 31. Januar](https://eventguide.ai/de/event/pfannekuchensitzung-2027-01-30-534f9e7f64945d54)
+Pfannekuchensitzung
 [DFB-Pokalfinale der Frauen, Mo., 17. Mai · ganztägig](https://eventguide.ai/de/event/dfb-pokalfinale-der-frauen-2027-05-16)
 Mo., 17. Mai · ganztägig
 DFB-Pokalfinale der Frauen
@@ -90,8 +70,11 @@ Apostelgymnasium
 Fr., 29. Januar · 15:30 Uhr
 ★ Kinderkostümfest
 Gymnasium Thusneldastraße
-[Pfannekuchensitzung, Sa., 30. Januar – So., 31. Januar](https://eventguide.ai/de/event/pfannekuchensitzung-2027-01-30-534f9e7f64945d54)
-Pfannekuchensitzung
+[POLARWELTEN – Die Immersive Ausstellung | Flex-/Geschenkticket Februar, Di., 02. Februar · 10:00 Uhr](https://eventguide.ai/de/event/polarwelten-koeln-flex-geschenkticket-februar)
+Di., 02. Februar · 10:00 Uhr
+POLARWELTEN – Die Immersive Ausstellung | Flex-/Geschenkticket Februar
+Oskar-Jäger-Str. 99
+ab 32 €
 [Hötzenhof Zaubershow - Helmut Appenzeller, So., 02. Mai · 11:00 Uhr](https://eventguide.ai/de/event/ho-tzenhof-zaubershow-helmut-appenzeller-2027-05-02)
 So., 02. Mai · 11:00 Uhr
 Hötzenhof Zaubershow - Helmut Appenzeller
@@ -103,4 +86,19 @@ Mi., 20. Januar · 10:30 Uhr
 So., 24. Januar · 14:30 Uhr
 ★ Kinder-Kostüm-Fest
 Josef-Barten-Halle (Schützenheim Dünnwald)
+★ [Kinderkarneval Köln-Vogelsang 2027, So., 24. Januar · 15:00 Uhr](https://eventguide.ai/de/event/kinderkarneval-ko-ln-vogelsang-2027-2027-01-24-3a800e0ca7e92df6)
+★ Kinderkarneval Köln-Vogelsang 2027
+Pfarrsaal St.Konrad Köln-Vogelsang
+★ [PhilharmonieVeedel Pänz »So bin ich «, Fr., 12. Februar · 10:30 Uhr](https://eventguide.ai/de/event/philharmonieveedel-pa-nz-so-bin-ich-2027-02-12-9e777bac1444c5ff)
+Fr., 12. Februar · 10:30 Uhr
+★ PhilharmonieVeedel Pänz »So bin ich «
+[Die Schöne und das Biest – Das neue Musical, Di., 06. April – Do., 08. April](https://eventguide.ai/de/event/die-schoene-und-das-biest-das-neue-musical-3)
+Di., 06. April – Do., 08. April
+Die Schöne und das Biest – Das neue Musical
+Motorworld
+ab 70,49 €
+[CAVALLUNA - Die Farben des Lebens, Sa., 08. Mai – So., 09. Mai](https://eventguide.ai/de/event/cavalluna-die-farben-des-lebens-2027-05-08)
+Sa., 08. Mai – So., 09. Mai
+CAVALLUNA - Die Farben des Lebens
+Lanxess Arena
 ★ [Mehr laden](https://eventguide.ai/de/koeln/mit-kindern?page=2)
