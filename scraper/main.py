@@ -126,6 +126,7 @@ def compile_ignore(src: dict) -> list[re.Pattern]:
     return GLOBAL_IGNORE + [re.compile(p, re.IGNORECASE) for p in src.get("ignoriere", []) or []]
 
 
+MAX_MB = 20  # upper bound for the source option max_mb
 MD_LINK = re.compile(r"\[([^\]]*)\]\((https?://[^)\s]+)\)")
 
 
@@ -135,7 +136,8 @@ def fetch_one(f: Fetcher, url: str, opts: dict, ignore) -> Section:
     if opts.get("js"):
         r = f.render(url, opts.get("js_klick"), int(opts.get("js_klick_max", 3)))
     else:
-        r = f.get(url, "pdf" if typ == "pdf" else "html")
+        grenze = {"max_bytes": min(int(opts["max_mb"]), MAX_MB) * 1024 * 1024} if opts.get("max_mb") else {}
+        r = f.get(url, "pdf" if typ == "pdf" else "html", **grenze)
     sec.status, sec.bytes = r.status, len(r.content)
     if not r.ok:
         sec.error, sec.blocked = r.error, r.blocked
@@ -225,9 +227,9 @@ def process(f: Fetcher, src: dict, today: date, old_md: str) -> tuple[list[Secti
     """Return sections (in order) and an optional source-level hint."""
     ignore = compile_ignore(src)
     base_opts = {k: src[k] for k in ("selector", "js", "js_klick", "js_klick_max", "typ", "ab", "bis", "doppelt",
-                                     "folge_pdf", "folge_link", "termine_aus_links") if k in src}
+                                     "folge_pdf", "folge_link", "termine_aus_links", "max_mb") if k in src}
     base_opts["heute"] = today
-    per_url = ("selector", "ab", "bis", "folge_pdf", "folge_link", "termine_aus_links")
+    per_url = ("selector", "ab", "bis", "folge_pdf", "folge_link", "termine_aus_links", "max_mb")
     hint = None
 
     if src.get("typ") == "nippes_pdf":

@@ -52,6 +52,7 @@ Optionale Felder:
 | `urls` | weitere Unterseiten, Liste aus URLs oder Objekten `{url: …, selector: …, paginate: …, js: …, typ: …}` |
 | `selector` | CSS-Selektor für den Bereich mit der Terminliste (nur für die Haupt-URL; Unterseiten eigene `selector`) |
 | `typ` | `html` (Standard), `pdf` (URL ist ein PDF), `nippes_pdf` (Sonderfall Freizeitkalender Nippes) |
+| `max_mb` | höhere Größengrenze in MB für eine einzelne große Datei, z. B. ein Jahresprogramm als PDF (Standard 5, höchstens 20; nur für die Haupt-URL) |
 | `paginate` | `{param: start, step: 20, max_seiten: 15}` hängt `?start=20`, `?start=40` … an, bis keine neuen Zeilen mehr kommen |
 | `js` | `true`: Seite mit Playwright rendern (nur wenn die Termine erst per JavaScript kommen; kostet ca. 1 Min. Installation) |
 | `js_klick`, `js_klick_max` | bei `js: true`: Selektor für „Mehr laden“ und wie oft geklickt wird, z. B. `"text=Mehr laden"`, `3` |

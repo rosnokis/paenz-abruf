@@ -118,7 +118,7 @@ quellen:
   termine_aus_links:
     umkreis_km: 15
     tage: 42
-    ohne: bibliothek|Gertrudenhof|Horizont Theater|LANXESS arena|NS-Dokumentationszentrum|Uhr Köln$|\bab (6|7|8|9|1\d)\b|Erwachsene
+    ohne: bibliothek|Gertrudenhof|Horizont Theater|LANXESS arena|NS-Dokumentationszentrum|Uhr Köln$|\bab (6|7|8|9|1\d)\b|Erwachsene|^Kinderfastelovend im Festzelt .*31\. Jan
   note: 'Tagesaktuell: heute, morgen, Wochenende, St. Martin, Flohmarkt. Detailseiten verlinken die Originalquelle.'
 - id: kaenguru-familienmagazin-koeln-bonn
   harvest: true
@@ -716,6 +716,7 @@ quellen:
   url: https://www.stadt-koeln.de/mediaasset/content/pdf67/sk_522_26_veranstaltungsprogramm_2027_amt_67_barrierefrei.pdf
   note: Jahresprogramm 2027 als PDF mit Naturführungen, teils ab 3 Jahren. Für 2028 die neue Ausgabe eintragen.
   typ: pdf
+  max_mb: 20
   seit: '2027-01-01'
 - id: bergische-familie-termine-kurse
   name: Bergische Familie – Termine & Kurse

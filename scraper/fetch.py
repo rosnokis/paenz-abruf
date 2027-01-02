@@ -133,15 +133,15 @@ class Fetcher:
             time.sleep(wait)
         self._last[host] = time.monotonic()
 
-    def _raw_get(self, url: str, accept: tuple[str, ...]) -> Response:
-        res = self._raw_get_once(url, accept)
+    def _raw_get(self, url: str, accept: tuple[str, ...], max_bytes: int = MAX_BYTES) -> Response:
+        res = self._raw_get_once(url, accept, max_bytes)
         if res.error and res.error.startswith(("Netzwerkfehler", "Timeout")) and not res.status:
             time.sleep(5)
-            res = self._raw_get_once(url, accept)
+            res = self._raw_get_once(url, accept, max_bytes)
             res.notes.append("zweiter Versuch")
         return res
 
-    def _raw_get_once(self, url: str, accept: tuple[str, ...]) -> Response:
+    def _raw_get_once(self, url: str, accept: tuple[str, ...], max_bytes: int = MAX_BYTES) -> Response:
         res = Response(url=url, final_url=url)
         problem = self._address_problem(url)
         if problem:
@@ -180,15 +180,15 @@ class Fetcher:
                 res.final_url = current
                 res.ctype = (r.headers.get("Content-Type") or "").split(";")[0].strip().lower()
                 length = r.headers.get("Content-Length")
-                if length and length.isdigit() and int(length) > MAX_BYTES:
+                if length and length.isdigit() and int(length) > max_bytes:
                     res.error = f"zu groß ({int(length)} Bytes)"
                     return res
                 buf = bytearray()
                 started = time.monotonic()
                 for chunk in r.iter_content(64 * 1024):
                     buf.extend(chunk)
-                    if len(buf) > MAX_BYTES:
-                        res.error = f"zu groß (> {MAX_BYTES} Bytes)"
+                    if len(buf) > max_bytes:
+                        res.error = f"zu groß (> {max_bytes} Bytes)"
                         return res
                     if time.monotonic() - started > TIMEOUT:
                         res.error = "Timeout beim Lesen"
@@ -255,13 +255,13 @@ class Fetcher:
         return True, None
 
     # ------------------------------------------------------------------ public
-    def get(self, url: str, want: str = "html") -> Response:
-        """want: 'html' or 'pdf'."""
+    def get(self, url: str, want: str = "html", max_bytes: int = MAX_BYTES) -> Response:
+        """want: 'html' or 'pdf'. max_bytes: higher limit for single large files."""
         allowed, why = self.robots_allowed(url)
         if not allowed:
             return Response(url=url, final_url=url, error=why, blocked=not why.startswith("robots.txt nicht"))
         accept = PDF_TYPES if want == "pdf" else HTML_TYPES
-        return self._raw_get(url, accept)
+        return self._raw_get(url, accept, max_bytes)
 
     def get_api(self, url: str) -> Response:
         """For the weather API (JSON, no robots.txt check, same UA and limits)."""

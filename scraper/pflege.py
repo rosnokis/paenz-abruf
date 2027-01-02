@@ -29,7 +29,7 @@ import yaml
 from .details import domain, is_placeholder
 
 ROOT = Path(__file__).resolve().parent.parent
-MAX_TICKETS = 40
+MAX_TICKETS = 60
 MAX_TICKETS_TAG = 6
 MAX_QUELLEN_TAG = 4
 MAX_NOTE = 140

@@ -106,6 +106,19 @@ def _fake_problem(url, resolve=None):
     return "interne Adresse (Test)" if host == "localhost" else None
 
 
+def _gross(self):
+    if self.path.startswith("/robots.txt"):
+        self.send_response(404); self.end_headers()
+        return
+    daten = b"%PDF-" + b"x" * (fetch.MAX_BYTES - 4)
+    self.send_response(200); self.send_header("Content-Type", "application/pdf")
+    self.send_header("Content-Length", str(len(daten))); self.end_headers()
+    try:
+        self.wfile.write(daten)
+    except OSError:  # client stops at the limit
+        pass
+
+
 class WeiterleitungTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -125,6 +138,13 @@ class WeiterleitungTest(unittest.TestCase):
         self.addCleanup(p1.stop); self.addCleanup(p2.stop)
         self.f = fetch.Fetcher()
         self.addCleanup(self.f.close)
+
+    def test_groessengrenze_je_quelle(self):
+        with mock.patch.object(_Handler, "do_GET", _gross):
+            self.assertIn("zu groß", self.f.get(self.base + "/gross.pdf", "pdf").error or "")
+            r = self.f.get(self.base + "/gross.pdf", "pdf", max_bytes=20 * 1024 * 1024)
+            self.assertTrue(r.ok, r.error)
+            self.assertEqual(len(r.content), fetch.MAX_BYTES + 1)
 
     def test_weiterleitung_nach_intern_gesperrt(self):
         r = self.f.get(self.base + "/nach-intern")
